@@ -17695,5 +17695,19 @@
   "busca": "enchente alagamento São Paulo",
   "detectadoEm": "2026-11-29T18:40:48.410937+00:00",
   "enviado": true
+ },
+ {
+  "id": "santos abre a venda de ingressos para jogo contra o botafogo",
+  "titulo": "Santos abre a venda de ingressos para jogo contra o Botafogo",
+  "fonte": "Diário do Peixe",
+  "fonteUrl": "https://www.diariodopeixe.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQU9FRWxWclpDc284WXhRQmFQUW1VZVFYaVc1YVZMM0ZkZko4eGQtaUd2X3lqdEJTNzNxc1JPaERWYUdaTjk5STFUbTZ3MFliUURyM0RqOHNUc000cUVCRmpNRnJmR2JFeWVsRkZpbEl6dkZqWU9xVF85TzNXUVVUaXVZdG0ySmFTTkJ0UG5WZHpTS0NHdmV1emNzVzB2eERIRU1sSjhn?oc=5",
+  "publicado": "2026-11-29T13:53:51+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-11-29T19:01:12.777677+00:00",
+  "anuncio": true,
+  "enviado": true
  }
 ]
