@@ -17631,5 +17631,30 @@
   "busca": "show Nubank Parque",
   "detectadoEm": "2026-11-29T16:30:56.936400+00:00",
   "enviado": true
+ },
+ {
+  "id": "fonte:ticket360.com.br/evento/34394/ingressos-para-baco-exu-do-blues",
+  "titulo": "Ticket360: Sexta · 22 Janeiro · 23h Baco Exu do Blues Espaço Unimed São Paulo / SP",
+  "fonte": "Ticket360",
+  "link": "https://www.ticket360.com.br/evento/34394/ingressos-para-baco-exu-do-blues",
+  "publicado": "2026-11-29T17:11:21.097579+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: ticket360",
+  "detectadoEm": "2026-11-29T17:11:21.097579+00:00",
+  "enviado": false
+ },
+ {
+  "id": "prefeitura de sao paulo abre inscricoes para a feira de artesanato na leroy merl",
+  "titulo": "Prefeitura de São Paulo abre inscrições para a feira de artesanato na Leroy Merlin Interlagos",
+  "fonte": "Prefeitura",
+  "fonteUrl": "https://prefeitura.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTjAxdUpNc3hCSWliRFVJdnZNMXBJRXVwMHVCM0VsaGE4R0hJX0hESFZoQWIwemhVbXZ5am1IOGxETmtmXzE0alY2UDhDWUhwbUhKVnIxamFIX2UxMUtFLUU4U1czZ3lGNzhnR2JjZW1yNW9Yd1FwUHczeGhDN213T0hjWExsQmFpYmEtVWVzbWlNU19xa2Q1UklsQW5BUGZkNm1xNU83YUtHMVkyLXR3blVQOWpNSWJTcHctYTBkSDNTbmluVzVITEZ1eTRnaHNuTXpRNExiNHYzMUdpeWNrYW4wOVo3NFpKb3RCSmFMWFo?oc=5",
+  "publicado": "2026-11-27T18:22:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2026-11-29T17:11:01.969763+00:00",
+  "enviado": true
  }
 ]
