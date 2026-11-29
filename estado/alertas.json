@@ -17433,5 +17433,17 @@
   "busca": "feira São Paulo Expo 2027",
   "detectadoEm": "2026-11-28T23:10:53.845280+00:00",
   "enviado": true
+ },
+ {
+  "id": "fonte:ticket360.com.br/evento/34564/ingressos-para-bloco-do-silva",
+  "titulo": "Ticket360: Domingo · 17 Janeiro · 19h Bloco do Silva Espaço Unimed São Paulo / SP",
+  "fonte": "Ticket360",
+  "link": "https://www.ticket360.com.br/evento/34564/ingressos-para-bloco-do-silva",
+  "publicado": "2026-11-29T00:21:31.620088+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: ticket360",
+  "detectadoEm": "2026-11-29T00:21:31.620088+00:00",
+  "enviado": false
  }
 ]
