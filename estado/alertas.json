@@ -17830,5 +17830,32 @@
   "detectadoEm": "2026-11-30T10:20:53.984694+00:00",
   "tipoAlerta": "ruptura",
   "enviado": true
+ },
+ {
+  "id": "greve de onibus atinge grande sp e deixa passageiros sem transporte nesta segund",
+  "titulo": "Greve de ônibus atinge Grande SP e deixa passageiros sem transporte nesta segunda",
+  "fonte": "ncnews.com.br",
+  "fonteUrl": "https://ncnews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGxrRlVCTnRacVQ3cTFGR3pGYXZDUDNrYXNqbTh1UEMwNjVWcGlWUUItQjFDbnUtNGpYeUdwbmd1Q21kWTZ2SEkyYXBoOGNtM3lxUDBYdXRPZTlHeGxYMUliU0puSktiVXpkZzZYLU15eDNxYXB5YS1Wdm03TWJCcjJaU3RTSUxyaWV4ZW1RT3BQa3AzYm5z?oc=5",
+  "publicado": "2026-11-30T11:05:09+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve metrô São Paulo",
+  "detectadoEm": "2026-11-30T11:10:45.931854+00:00",
+  "tipoAlerta": "ruptura",
+  "enviado": true
+ },
+ {
+  "id": "nba gui santos decide e garante vitoria do warriors no ultimo lance",
+  "titulo": "NBA: Gui Santos decide e garante vitória do Warriors no último lance",
+  "fonte": "CNN Brasil",
+  "fonteUrl": "https://www.cnnbrasil.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWUFlcVRvaC1pc1htYVNoNVg2b3lpa2N5dk5PaTFUOGhOcGV2UldiM2xRRVRpYTFwRWUybEVybG90MGVwa1MtMmFibzhtVFc5SUNoNVhxYnpuQjhWQlhMNWIzMmlMSXAydkw1bGlrVGlCa09NaUIwNkYyTXkxSTB0QUg2WTREZTNFUmtNU3lnUU5jOFpmZHRaNWhMU0NzWEtFT182ZmYzazNmb0NYR3pzSTV0V2FMUQ?oc=5",
+  "publicado": "2026-11-30T10:26:35+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "NBA jogo Brasil São Paulo",
+  "detectadoEm": "2026-11-30T11:11:16.471757+00:00",
+  "enviado": true
  }
 ]
