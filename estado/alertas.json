@@ -17802,5 +17802,19 @@
   "busca": "NBA jogo Brasil São Paulo",
   "detectadoEm": "2026-11-30T08:41:12.631695+00:00",
   "enviado": true
+ },
+ {
+  "id": "protesto de sindicalistas bloqueia garagem e paralisa onibus em sp",
+  "titulo": "Protesto de sindicalistas bloqueia garagem e paralisa ônibus em SP",
+  "fonte": "band.com.br",
+  "fonteUrl": "https://www.band.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaURiRXFva3JhMmI3ZEJBU05oMUotUEMtZWMwa1BIOWtwemV5RWFJdmpTTThhNEZ0N2JkWUQ4djE3eFh6eWZnZDZQMFhVZTVDbnhjS2xaZ0IyOHBKV3oyYnhrbE9tY1NjN2FkLUpRT2JpYThEMlRFOUZxa0oycDRzbW1qUmgtTjU0bDFrWUxEZXJ5T3lTRTJCSmpaOXRteGtqelh3TzRJeldmUQ?oc=5",
+  "publicado": "2026-11-30T09:48:29+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "protesto bloqueio Avenida Paulista",
+  "detectadoEm": "2026-11-30T10:00:49.600603+00:00",
+  "tipoAlerta": "ruptura",
+  "enviado": true
  }
 ]
