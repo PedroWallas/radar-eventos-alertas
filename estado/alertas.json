@@ -17885,5 +17885,32 @@
   "detectadoEm": "2026-11-30T11:50:47.348583+00:00",
   "tipoAlerta": "ruptura",
   "enviado": true
+ },
+ {
+  "id": "linha 11 coral e interrompida por falha eletrica perto do bras operacao retomada",
+  "titulo": "Linha 11-Coral é interrompida por falha elétrica perto do Brás; operação retomada à noite",
+  "fonte": "Diário da CPTM",
+  "fonteUrl": "https://diariodacptm.blogspot.com",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZkZ2Q2tfbVkxR1lZejVIb25YR1J4MG91OXdkWlVkdUFxYUZSSm9lV0JES2hNckhOM2ZXMTBMMDduemNJeGFmSWJVS1lvaWpFcWZMVHJ1eHUtUlVPSDJQN0Fqd25Pby0yNFd0X005ZEp1YnNVb3pwX3lNSmtiYzVabG9TSjhqUHVtUzIwQzVoQQ?oc=5",
+  "publicado": "2026-11-30T11:51:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve metrô São Paulo",
+  "detectadoEm": "2026-11-30T12:10:57.658948+00:00",
+  "tipoAlerta": "ruptura",
+  "enviado": true
+ },
+ {
+  "id": "gui santos decide jogo da nba com cesta de milesimos de segundo no fim",
+  "titulo": "Gui Santos decide jogo da NBA com cesta de milésimos de segundo no fim",
+  "fonte": "bra1.com.br",
+  "fonteUrl": "https://www.bra1.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjZXWHc5SmRTaXJWYVdsb0ZYNlRtdHhhVXNHM3FoT0RmSnF6dEotVklRNExDaFBhaVBJcUp1U1l6bmVWYmcycldyblFIWnpXblRyRG9KSDdwRTNDSWd1SUVfRE1xWW9UX3RPYUpmM3habHVIT080el9YV2ZXRG1qODJtS3g1cUs2Y21xZlB2VXNSUFpKMlhJYkRRaWx2bFh4eklya2ZuRFJheFoxeGVLUnlwVQ?oc=5",
+  "publicado": "2026-11-30T11:21:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "NBA jogo Brasil São Paulo",
+  "detectadoEm": "2026-11-30T12:11:31.104644+00:00",
+  "enviado": true
  }
 ]
