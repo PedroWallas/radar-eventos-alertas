@@ -17995,5 +17995,19 @@
   "busca": "fonte oficial: livenation",
   "detectadoEm": "2026-11-30T14:21:35.474825+00:00",
   "enviado": true
+ },
+ {
+  "id": "greve de onibus afeta mais de 150 mil pessoas na grande sao paulo",
+  "titulo": "Greve de ônibus afeta mais de 150 mil pessoas na Grande São Paulo",
+  "fonte": "O Dia",
+  "fonteUrl": "https://odia.ig.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUHZadFZPZnVacmdmZnZPa3ZRT3UwX3Z3cncwRi1KOENHcndLRDJlTDVyRmJIeUJ2aHNVaG5WVzZOLTgyY3pKRTY0OHFjeUpqR2hDSlZiRWpVY0NlYjdnM3E5SUxkVXBDSVZEZEJZSklvTTFCNEladHRGeE9XbktZNnhhLWViQ0VZQktrRWxVdVpIandHWm5ZU28xSU9vamVyRlFCQUtfN2VhUnNycklSMFBhdDFoZ1XSAbwBQVVfeXFMTkJ4MGxSZEp4MDc4aVRfWmdJRFpYa2syN1Q5TlZZNW9FUm5Kb0FkcHA3Ym5SdWtETDdEcEpWRGYxR3pXdDh1blYxWVNKY2hscjRNR0kyZ0F3QktyWWhWLVA0QlRLN19Rc0NzTjN2dXlma3ZFSTN2T08wRVc5MmdUbWQzaUpxZlFZQm56TFV5WU5FQU95ejFiVUlDOTJvOVpoWDlHYVFNN3MxV0RtcHdaaTF2SW81ZklSNWZsVEQ?oc=5",
+  "publicado": "2026-11-30T14:36:49+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve CPTM ônibus São Paulo",
+  "detectadoEm": "2026-11-30T14:50:47.700555+00:00",
+  "tipoAlerta": "ruptura",
+  "enviado": true
  }
 ]
