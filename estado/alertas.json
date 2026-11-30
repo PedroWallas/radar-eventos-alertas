@@ -17912,5 +17912,19 @@
   "busca": "NBA jogo Brasil São Paulo",
   "detectadoEm": "2026-11-30T12:11:31.104644+00:00",
   "enviado": true
+ },
+ {
+  "id": "greve de onibus em sp afeta 24 linhas veja locais afetados",
+  "titulo": "Greve de ônibus em SP afeta 24 linhas: veja locais afetados",
+  "fonte": "Jornal DCI",
+  "fonteUrl": "https://www.dci.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS18yWDNqVU9UVWY2VUFjTmNDUkxiSUk2ZEZORWcxUnBteVEyNFA0bnAxN3dzU3hYMUhqNlpzT0t1elVrV1JDWi1fNXNlVFN0bTgxWUp4TzU0X3pIVHVzUU01OW5rSTM2QUdtOE1vM0RjYnVjQ0owLWl4ZTFVcEJiMEVYeUgyeGN2NmRJclNud2ZNM2M?oc=5",
+  "publicado": "2026-11-30T12:14:49+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve metrô São Paulo",
+  "detectadoEm": "2026-11-30T12:20:46.484313+00:00",
+  "tipoAlerta": "ruptura",
+  "enviado": true
  }
 ]
