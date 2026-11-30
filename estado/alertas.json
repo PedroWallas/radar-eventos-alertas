@@ -17857,5 +17857,19 @@
   "busca": "NBA jogo Brasil São Paulo",
   "detectadoEm": "2026-11-30T11:11:16.471757+00:00",
   "enviado": true
+ },
+ {
+  "id": "paralisacao de onibus deixa 24 linhas fora de operacao na grande sao paulo e afe",
+  "titulo": "Paralisação de ônibus deixa 24 linhas fora de operação na Grande São Paulo e afeta passageiros de oito cidades e quem depende de viagens até a capital",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPSWxpdkhHTDNXYkpYQWI1V3pBb1MtV2NTYWdCX0k4SWpxOURpWFBqLW9KclFFVmNlYUV6ZWxRQnJXMmZhNWJodlllRzJDUGlVZnFnZW40Rk1rSHJIcmItM2g4SXV0bnhTdG5lUlFRLW1reHdrTVJYb1lPdXYyV1pqclBnaDRGZGNqVzNBcmdQek1MUnhRTERva25KRkNINWJxdkJLQjV4ZE55YTNRb3kyVUlTa2VYUndHX1VwbFhmV3VXT2ZsbmNBLUk4c3Blb1lyOE85dkpZcHBFUzBON0tzUHEtaG1IZ09JNU0wS3duYVBYWTEtbnNiN1NPcFVoNE5IdXduRGJTTWcxVFZydDk4R0xfQ20?oc=5",
+  "publicado": "2026-11-30T11:06:56+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "agências de viagem evento São Paulo",
+  "detectadoEm": "2026-11-30T11:21:05.973217+00:00",
+  "tipoAlerta": "ruptura",
+  "enviado": true
  }
 ]
