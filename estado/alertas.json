@@ -17816,5 +17816,19 @@
   "detectadoEm": "2026-11-30T10:00:49.600603+00:00",
   "tipoAlerta": "ruptura",
   "enviado": true
+ },
+ {
+  "id": "paralisacao interrompe atendimento de linhas intermunicipais da viacao miracatib",
+  "titulo": "Paralisação interrompe atendimento de linhas intermunicipais da Viação Miracatiba nesta segunda (30)",
+  "fonte": "Metrô CPTM",
+  "fonteUrl": "https://www.metrocptm.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM0luOGlFcVV5R0toQ25YM1FBRFVlYndrdVJoUGJZelQwb09tVE9qX2laWjZQTXZweE1tQkh1X1Rhd3hfUlZmbGc3UGdqYTNLYWdKVmxvQ0JyQ2RNUmpMRWF0MGJQUUFEZDNuVTNtdnRYbmNrcGc0VDhlWWNNQjNnWTNRMEZNUC1xemNWWjg2MWJJdFp1Z09rQ2Nzb3pIb0xCU0pPcE9oZEt6NnNWVmhac0ZVSXZsZFZWRk8zUFBiNEhIaHo1OTEw?oc=5",
+  "publicado": "2026-11-30T10:15:02+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve metrô São Paulo",
+  "detectadoEm": "2026-11-30T10:20:53.984694+00:00",
+  "tipoAlerta": "ruptura",
+  "enviado": true
  }
 ]
