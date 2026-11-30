@@ -17871,5 +17871,19 @@
   "detectadoEm": "2026-11-30T11:21:05.973217+00:00",
   "tipoAlerta": "ruptura",
   "enviado": true
+ },
+ {
+  "id": "incendio na rede aerea provoca paralisacao da linha 11 coral e assusta passageir",
+  "titulo": "Incêndio na rede aérea provoca paralisação da Linha 11-Coral e assusta passageiros na região do Brás",
+  "fonte": "Diário da CPTM",
+  "fonteUrl": "https://diariodacptm.blogspot.com",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGxPOE9zd25BMFM5bUhQbHZqUlFYZC02ZlVlazUzT3Zxd3RqaEdCNFdMVFluTGxCMXVkRjhld1NYVlBZcy1NRkhzTzk0S0xfRE1WSTFnN1FHR3BNRFdFMDlnYk91YWJVem53dGdkLXlpbmt1R3pqV0xReFI3V1JaclNONUJZR19o?oc=5",
+  "publicado": "2026-11-29T23:41:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve metrô São Paulo",
+  "detectadoEm": "2026-11-30T11:50:47.348583+00:00",
+  "tipoAlerta": "ruptura",
+  "enviado": true
  }
 ]
