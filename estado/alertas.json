@@ -17983,5 +17983,17 @@
   "tipoAlerta": "ruptura",
   "linkReal": "https://sbtnews.sbt.com.br/noticia/brasil/paralisacao-interrompe-24-linhas-de-onibus-na-grande-sp",
   "enviado": true
+ },
+ {
+  "id": "fonte:ticketmaster.com.br/event/queens-of-the-stone-age",
+  "titulo": "Live Nation Brasil: Queens of the Stone Age PERFECTH WORLD TOUR Pré-Venda Live Nation: 02/12 | Venda Geral:…",
+  "fonte": "Live Nation Brasil",
+  "link": "https://www.ticketmaster.com.br/event/queens-of-the-stone-age",
+  "publicado": "2026-11-30T14:21:35.474825+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Nova data em fonte oficial",
+  "busca": "fonte oficial: livenation",
+  "detectadoEm": "2026-11-30T14:21:35.474825+00:00",
+  "enviado": true
  }
 ]
