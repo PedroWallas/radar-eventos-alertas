@@ -17968,5 +17968,20 @@
   "busca": "NBA jogo Brasil São Paulo",
   "detectadoEm": "2026-11-30T12:41:16.692691+00:00",
   "enviado": true
+ },
+ {
+  "id": "paralisacao interrompe 24 linhas de onibus na grande sp",
+  "titulo": "Paralisação interrompe 24 linhas de ônibus na Grande SP",
+  "fonte": "SBT News",
+  "fonteUrl": "https://sbtnews.sbt.com.br",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV1ZzYkVXa3c2azl3WC1vNk5fWHlvN1lKYkZHT3JCNnBTQllKRGMwOW9uWGcyX0sxaTN5WkxjYmxQd0xxV1dlVG9WWFFmblVabXB4LW93c3BuT1ZKX0VvOWl5UWJwbnAyU0Jkb3lENklKTXhCNGRsRTRZaW9pb1dmcjJvZW9qTlF3Y2d1dnRsWWdoS1p1V1JLek14WnA2Zw?oc=5",
+  "publicado": "2026-11-30T11:09:36+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve CPTM ônibus São Paulo",
+  "detectadoEm": "2026-11-30T13:00:54.335337+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://sbtnews.sbt.com.br/noticia/brasil/paralisacao-interrompe-24-linhas-de-onibus-na-grande-sp",
+  "enviado": true
  }
 ]
