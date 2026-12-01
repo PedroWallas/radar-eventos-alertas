@@ -18336,5 +18336,33 @@
   "detectadoEm": "2026-12-01T10:30:49.107830+00:00",
   "tipoAlerta": "ruptura",
   "enviado": true
+ },
+ {
+  "id": "the town 2027 anuncia bon jovi em show unico no brasil",
+  "titulo": "The Town 2027 anuncia Bon Jovi em show único no Brasil",
+  "fonte": "Igor Miranda",
+  "fonteUrl": "https://igormiranda.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sT0tIWDZnQmRidGt1eHA4ZE9pSGFNeTBqN05JNWo5OVo0N3lTQV9sN3d3Vi1tcUFPRzY3ZmtjTUtiNm5keVJRRldwdVJ0YjctYUR0N1VRRGZ3aFpQMlp6NVlDQUpvdXpBdUE?oc=5",
+  "publicado": "2026-12-01T11:09:34+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-01T11:20:41.526746+00:00",
+  "anuncio": true,
+  "linkReal": "https://igormiranda.com.br/2026/12/bon-jovi-the-town-2027/",
+  "enviado": true
+ },
+ {
+  "id": "the town 2027 bon jovi e anunciado como atracao principal",
+  "titulo": "The Town 2027: Bon Jovi é anunciado como atração principal",
+  "fonte": "tmc.com.br",
+  "fonteUrl": "https://tmc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaVhHSER6TEt5OGU1bm5WVDk4YWI0SVB2czNmZjlQTEZQczhjZkp5MVdSb0ZfWFh5M2Y5dlBDX0k4V1h1MGFNeHdCbHlTRmJYY0phWEl4RjJvZllUeTBTSWdEUW5DVm1PNU0tT2FKM3FKQ2UwRzlUQ0RrN3duN0w4TjNDalRYT2U1OG4ya0lUSGhndUpOYVIxdlJ3b2lBQQ?oc=5",
+  "publicado": "2026-12-01T11:15:54+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-01T11:20:46.195523+00:00",
+  "enviado": true
  }
 ]
