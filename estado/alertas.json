@@ -1,29 +1,5 @@
 [
  {
-  "id": "nando reis faz show com musicas compostas para cassia eller e marisa monte em sp",
-  "titulo": "Nando Reis faz show com músicas compostas para Cássia Eller e Marisa Monte em SP",
-  "fonte": "Guia Folha",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa05sUFRpMjlOeVRDNFdDR25wTUgxOEx3aGFLVWdwTEZQWkgtR0NObTFiM29NS0xTQ3Zjd25NMEVEcE0wMU83U2FWZFBjSm1XQ2dKNnZzb1lGY3MxVEFjdG9jNjRfcGpoTHRQdUo5VmU0RVNDUmJhTEVhbXZhWDFVVXRtMG5YRTR0TW5mRElDbkFGZ2dsUndkVWVOMkRSTTZPdUtyLTB4MUhLWDd1T2VDVzVBT0MwRXVxZW1fZ1pHZGtlVGhJVF9aS2p3?oc=5",
-  "publicado": "2026-10-19T13:00:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-20T23:33:36.210780+00:00",
-  "enviado": true
- },
- {
-  "id": "rhapsody anuncia brasil na turne de despedida em 2027",
-  "titulo": "Rhapsody anuncia Brasil na turnê de despedida em 2027",
-  "fonte": "Whiplash.Net Rock e Heavy Metal",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qcmFqZkRQT0RXQk5jNzEwbDlGaWRWS0Z1M0dhVjM0NjRnb1JtcFVJZlZnRTdmR2szeHBTYUxqVTVZWmplcWJENzlkbEFCQzRSMDBFSldsbDh3aGgyYXZmVDdZaWxOYzJCdGJB?oc=5",
-  "publicado": "2026-10-20T13:41:41+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-20T23:33:36.210873+00:00",
-  "enviado": true
- },
- {
   "id": "rhapsody anuncia tres shows de despedida no brasil com fabio lione e luca turill",
   "titulo": "Rhapsody anuncia três shows de despedida no Brasil com Fabio Lione e Luca Turilli em 2027",
   "fonte": "Mundo Metal",
@@ -18413,6 +18389,35 @@
   "rotulo": "🎤 Grande evento anunciado",
   "busca": "anuncia show no Brasil 2027",
   "detectadoEm": "2026-12-01T17:20:44.177535+00:00",
+  "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "fas de sandy e junior enfrentam fila de ate tres horas em bilheteria para compra",
+  "titulo": "Fãs de Sandy e Junior enfrentam fila de até três horas em bilheteria para comprar ingressos em SP após atraso na pré-venda",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOT1phVEV4QWhGdmozYkRCaGtLSjdsOGlYMl82WEg5LWZ1aGhBcGZNdVllOGMzWU5fdlY3b1ZYNFo2MVJBMURyWGN0LWlaOU9aRGxyU3FmNkgtajRJY1R5VDdaTHpDUElTQzlmNFNrM0xKSHNLeHVaejllcGhiVDlreGNMeEZlaG1pTlE2dWQxbnZQallXMWtGM3ZWenpjbHNKaTFkSEtlZnppSEtIQll3VFBYVHIyeTZTYWVEZjIxYWhpcmhNd0p0dmFYWVR0Z2lESGN6NmVwRXU5bnVsN0toV1Y2WnVVU1hGQ3VFV280eExEMUJab1dZNDZOcS1YQzFQYWFzZGUzc25kaFlwbUHSAZwCQVVfeXFMTVlOeHoyRTZKWmNFZjlKTXNkMXh1WGUwTGRnVGNoU0hocXI1UHk2ZnBsUm90dk5sWkVGQjdyMXo3VVE3TEhrMjdBdl84a2RISUdvSkpUVW91RDFjX1dOU0hIaUcwekR4XzI4azg0bXZzSjBJWUFELTVsOFFFZ1ZhTFBpa2JUS0k0WkstazFrNU5QZURYTFg0dlBFaEk3dE9VVDk1Wk1wbHVweXM3UjVrdElLNF93YVdFeEVVQWJGSi1WS2NkLUp6TnFWay1iNm15ZVRTdHd4UkdqdFh5ck9VM3lQSXJLZWtPYlpOS25OZnh4d3hKaEx3TEZYUk5NRkVqOUNDcGVtV3RXdExDWkRqV011b1NzV1UwRmtBZlA?oc=5",
+  "publicado": "2026-12-01T16:35:57+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-01T17:31:13.844175+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.msn.com/pt-br/entretenimento/musica/f%C3%A3s-de-sandy-e-junior-enfrentam-fila-de-at%C3%A9-tr%C3%AAs-horas-em-bilheteria-para-comprar-ingressos-em-sp-ap%C3%B3s-atraso-na-pr%C3%A9-venda/ar-AA2iD3Y4",
+  "enviado": true
+ },
+ {
+  "id": "lionel richie se apresenta na sala sao paulo veja data e precos dos ingressos",
+  "titulo": "Lionel Richie se apresenta na Sala São Paulo; veja data e preços dos ingressos",
+  "fonte": "Exame",
+  "fonteUrl": "https://exame.com",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRk9tSThZTS1oNXdkRnFUYk9jalBYRXFqX09FRWRGMWU4ak8wYWlJQzJodjlWRzVVcEVHS0dGWThKaUo1emh3N0pGRDAtWXhhal9fMy1YUmk2QWVId3VENjFpZXBwcjF5WEhHa1c0aW8xbmcyLU5GMXQtQWhGS3VuRmY3cjVhUk1YZUVCRlZIUFBmamJqandNQ01xOVg3YVBjekE?oc=5",
+  "publicado": "2026-12-01T17:26:43+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-01T17:31:15.188822+00:00",
   "anuncio": true,
   "enviado": true
  }
