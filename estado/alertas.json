@@ -1,17 +1,5 @@
 [
  {
-  "id": "prefeitura debate retomada de voos no aeroporto bartolomeu lisandro",
-  "titulo": "Prefeitura debate retomada de voos no Aeroporto Bartolomeu Lisandro",
-  "fonte": "Campos 24 Horas",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcXZHbGZXeGR4OGJDYkFTbXVrZTNOanFyTnltT3hIekEzNEhXRHc2akNEclNOOVB0bnV0b3MtUURTSE1EX0ppd3E4T1BNeDhzMzBVMVNIUmdEVy13N0FmTUNfUy1BaTZkQjRXZjFkNmQ2TTJsemlhYkFVZ09NSGFvVUJQSXRrc2dtN1NuM0RZeXJ2dzB5OThpdFkwdVNXRlFISVhObnRLMA?oc=5",
-  "publicado": "2026-10-20T20:33:42+00:00",
-  "prioridade": "COMERCIAL+",
-  "rotulo": "🏨 Hotelaria / turismo (prioridade comercial)",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-10-20T23:33:33.093014+00:00",
-  "enviado": true
- },
- {
   "id": "apoiadores de flavio bolsonaro levam missil inflavel a ato na paulista com pedid",
   "titulo": "Apoiadores de Flávio Bolsonaro levam míssil inflável a ato na Paulista com pedido para Trump bombardear o Brasil",
   "fonte": "Ultima Hora Online",
@@ -18381,6 +18369,19 @@
   "busca": "enchente alagamento São Paulo",
   "detectadoEm": "2026-12-01T11:40:55.403845+00:00",
   "tipoAlerta": "ruptura",
+  "enviado": true
+ },
+ {
+  "id": "ubrafe e associacao global ufi realizam encontros ineditos da industria de feira",
+  "titulo": "UBRAFE e associação global UFI realizam encontros inéditos da indústria de feiras de negócios em São Paulo",
+  "fonte": "Brasil Inovador",
+  "fonteUrl": "https://brasilinovador.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdWFBVTVsTDhBTHJ6engwcFZkUXdxcDBMbFJUSUtHSmZ3anNMbDloTWo4Z1dfelYwQmtSaldFUWxzZERnbXRhTjRobE44ZWlmaTFqd2JpdnpiWUlreFNmdkoyRWhIc2tFRWNSWUhyeS1ydGtmamUxenpHMDJQZkdPSW01OTNzYldiZVR6ckktNmZQU19Obnc4N3JLc3QyWDZNUFVzTXFxSGphbGF3UWxUUzVmX3l5bVY4X05XeXd2NjFpNU9fNkZmQjZDaHR1ZWhGSEtr?oc=5",
+  "publicado": "2026-12-01T11:40:05+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2026-12-01T12:11:06.280541+00:00",
   "enviado": true
  }
 ]
