@@ -1,17 +1,5 @@
 [
  {
-  "id": "eventos elevam ocupacao hoteleira a 80 e ampliam fluxo turistico em sao sebastia",
-  "titulo": "Eventos elevam ocupação hoteleira a 80% e ampliam fluxo turístico em São Sebastião",
-  "fonte": "REDE BRASIL DE TELEVISÃO",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcENiaFNkUGxBS2psNmZXemtqRG9aY1ZHaGVsTGpfLWVzTFJVczJtamhCaUt0UTJveXp0NGswUi1OWVpfcXJQX0R6WFozWEVLOXVWRXA0Zkg3eHhLTkdWS2dVYVdLNERJUFJKUG5XQk1FYWhJanlvWHRka2xaQzNUZjR6TkUzVE40VGNsNmdlUTNNNzFUYjFzamJmR1dtZnBCSE1wN2JLdXg0R1FMX3A4aVduZG45dw?oc=5",
-  "publicado": "2026-10-20T01:41:16+00:00",
-  "prioridade": "COMERCIAL+",
-  "rotulo": "🏨 Hotelaria / turismo (prioridade comercial)",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-10-20T23:33:39.458793+00:00",
-  "enviado": true
- },
- {
   "id": "jorge ben jor 87 reune mais de 50 mil pessoas em show unico em sao paulo",
   "titulo": "Jorge Ben Jor, 87, reúne mais de 50 mil pessoas em show único em São Paulo",
   "fonte": "O Republicano",
@@ -18431,5 +18419,18 @@
   "busca": "fonte oficial: ticket360",
   "detectadoEm": "2026-12-01T19:41:22.968253+00:00",
   "enviado": false
+ },
+ {
+  "id": "lollapalooza brasil 2027 abre venda do lolla transfer transporte oficial com des",
+  "titulo": "Lollapalooza Brasil 2027 abre venda do Lolla Transfer, transporte oficial com desembarque dentro de Interlagos",
+  "fonte": "rocknbold",
+  "fonteUrl": "https://rocknbold.com",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMzBGVzIxZm9oTlFyT2h0MERCS0N0SHJhcFo5R3k2TjNDOXdWN0RURUVyamlsMGN3NExkd2ljSXlQSG1vWW1VVDFVdVY5YWdwZDRJV1ltNG4wQjFyQVg1NVFER3BkYmlQdjU2QTd2UXYyeVlGWUFKTllDZlRYMHBXYi12Zk5pYnJnZm10YXoxVXlNSGtNSjExb0VIS3dmVmNsVEU2Z1lEOV94eFhmUUZWOTZXMnBETVprYkFzbEx4NEF2YUYwTG5ROEdzaDFTdkFfbHZTRkxqOA?oc=5",
+  "publicado": "2026-12-01T20:19:55+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "festival Interlagos 2027",
+  "detectadoEm": "2026-12-01T20:31:02.173333+00:00",
+  "enviado": true
  }
 ]
