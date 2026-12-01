@@ -1,17 +1,5 @@
 [
  {
-  "id": "f1 fanzone anuncia shows de iza e matue durante o gp sao paulo",
-  "titulo": "F1 Fanzone anuncia shows de IZA e Matuê durante o GP São Paulo",
-  "fonte": "africanizeoficial.com.br",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLUVDNDdjNTdSX1NRRzYxeVNOWlpSdy15VUZNN3U1UFZEbmVqdmhYZjNTZGpJNHdQNTZreFlZMDd0aTZjVkg4cFg0YVRUOTRVUGpnU2U5QUZwS0VMMmJPQUJlSjJrcWxoOXBIdlFqcDNGYUdPcy1Mb2prTWNvY2JCZ0VickNySm0yZmdtamtOWVp4cm5oR014MklUYw?oc=5",
-  "publicado": "2026-10-20T19:29:49+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-20T23:33:36.209700+00:00",
-  "enviado": true
- },
- {
   "id": "rhapsody celebra 30 anos de legendary tales com show em sp",
   "titulo": "Rhapsody celebra 30 anos de \"Legendary Tales\" com show em SP",
   "fonte": "Viva a Cidade",
@@ -18386,6 +18374,20 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "anuncia show em São Paulo",
   "detectadoEm": "2026-12-01T12:40:42.118146+00:00",
+  "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "bon jovi confirma show unico no brasil em 2027 escolhe festival em sao paulo par",
+  "titulo": "Bon Jovi confirma show único no Brasil em 2027, escolhe festival em São Paulo para voltar ao país e promete noite de clássicos do rock",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZ3JYNUd5R1RrN0xHN3FfcXZ5eTRZdTMyWG5oaEY4QmJUUlN3aEYtZlc3SUk2YWdRY2lkM2tyOHUwZUVTUy16TGxVMEUtQzRTOGJ6UHZNeGNzMFdEUjV3MTJGcEZKQjNEc1l0WlJBTjQwWGRVd1Y3X19fU21UbFQ5LUhmc00wLTYyaXFxSVZzREtxbG9OcDlzMjNvOUtHQUgyWEo5XzBnVkZhV2tDWXdqNGloUFdiZkJJV0FraVNoUlBSZTBLTnFfTkpDc2pPcW0tUVZTeGJjUHFsaEstZGM0M3NGUE9IR1FTSWVCVW5mcFc0MVROZktNQkNFQnJqUQ?oc=5",
+  "publicado": "2026-12-01T12:40:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Show internacional em SP",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-01T12:50:45.607102+00:00",
   "anuncio": true,
   "enviado": true
  }
