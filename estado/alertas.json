@@ -1,17 +1,5 @@
 [
  {
-  "id": "ex cnco erick brian anuncia shows em sao paulo e rio em 2027",
-  "titulo": "Ex-CNCO, Erick Brian anuncia shows em São Paulo e Rio em 2027",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JS2RrOGdmZXMtVnpwZkd6Szlja0EyUGtnZk8yZDFxZ2pIdUdSSlpuUlBOQUM1R0RHMGI3RGxzTkNzN3I4SGRlQmZYVndsZ0FtdXhldUYyQzVya3JLdGZZOXd0akdHb0thcG00Q1Z3dnQ2cTAxSm0ycDFtZWN3QQ?oc=5",
-  "publicado": "2026-10-20T16:00:01+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-20T23:33:36.209640+00:00",
-  "enviado": true
- },
- {
   "id": "f1 fanzone anuncia shows de iza e matue durante o gp sao paulo",
   "titulo": "F1 Fanzone anuncia shows de IZA e Matuê durante o GP São Paulo",
   "fonte": "africanizeoficial.com.br",
@@ -18385,6 +18373,20 @@
   "detectadoEm": "2026-12-01T12:31:17.901979+00:00",
   "anuncio": true,
   "linkReal": "https://revistaquem.globo.com/eventos/the-town/noticia/2026/12/bon-jovi-e-confirmado-no-the-town-2027-veja-quando-comprar-ingressos-e-precos.ghtml",
+  "enviado": true
+ },
+ {
+  "id": "show de sandy e junior em sp ingressos de r 350 a r 1 450",
+  "titulo": "Show de Sandy e Junior em SP: ingressos de R$ 350 a R$ 1.450",
+  "fonte": "bntonline.com.br",
+  "fonteUrl": "https://bntonline.com.br",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HRWRlQ3ZNUlo5ZGhkc0VtRF84MUJGRU02ejZ1MkZoUHRJMVhhUnd4amNXWU1KLXNfbWpHWE5GLVViSk8tU1VPdzVYamU1SDRCYVpuTjhlbEp3SnRqZUhTUXQwUlBLVnEyU0h4TW4xaTJucmNwVnNqVA?oc=5",
+  "publicado": "2026-12-01T12:27:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-01T12:40:42.118146+00:00",
+  "anuncio": true,
   "enviado": true
  }
 ]
