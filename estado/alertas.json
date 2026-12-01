@@ -1,17 +1,5 @@
 [
  {
-  "id": "primavera na cidade anuncia shows de nation of language model actriz e mais em s",
-  "titulo": "Primavera na Cidade anuncia shows de Nation of Language, Model/Actriz e mais em São Paulo",
-  "fonte": "Rato de Show",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDRmbmhja004aWtoRVFKa09SQUFIZHRkWHo4dDNNeTJuTU1qcmlmZi0yaV83amp0RWZ3THZLVUo4TzU1VVVtLUpxcG9aRElqZWd5YVJHdGk4V2dULWxmN2tKSHFFQWJ1WE80Tnc2bjhXT2FxNnlvVDNvd0F2M1RVY2h0dUJySjF5MXNUSTRCOUN2YU40TWFpaU1aNUZPQ1NuZHZpOFV6a3I1M0o5OWlJYkVFVGtBNVNPOWc?oc=5",
-  "publicado": "2026-10-19T23:23:24+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-20T23:33:36.210017+00:00",
-  "enviado": true
- },
- {
   "id": "erick brian anuncia agenda de shows no brasil para 2027 confira",
   "titulo": "Erick Brian anuncia agenda de shows no Brasil para 2027; confira",
   "fonte": "Alpha FM 101.7",
@@ -18395,6 +18383,21 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "Bienal do Livro São Paulo 2028",
   "detectadoEm": "2026-12-01T14:11:05.729784+00:00",
+  "enviado": true
+ },
+ {
+  "id": "moradores de guarulhos sao resgatados com botes apos temporal e alagamentos",
+  "titulo": "Moradores de Guarulhos são resgatados com botes após temporal e alagamentos",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMVNfOEEwdzJzcExHM2VySVk2WV9vY3lEWXY2NkE0V19HdG1iQXRhN3oyRGwxSGxkeE5QbzFLMkZ5a3ZjMmJDUE5qNHllZEJyT042OGw5TWNJTG5SdVVPMDB5MUJJVlBtTmI2NTczRmVLdkNCZWRVNzZnbWM2dGU5ZGVGREJScFYxMEF6OEg4MWZ0aGRvSXBXSjVTNGh2cHN1akNtdGgzNmExUGY4QkhKS0ZR?oc=5",
+  "publicado": "2026-12-01T14:03:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-01T14:20:51.835635+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/moradores-de-guarulhos-sao-resgatados-com-botes-apos-temporal-e-alagamentos",
   "enviado": true
  }
 ]
