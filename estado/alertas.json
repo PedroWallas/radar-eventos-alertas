@@ -18295,5 +18295,19 @@
   "detectadoEm": "2026-12-01T04:10:54.103920+00:00",
   "tipoAlerta": "ruptura",
   "enviado": true
+ },
+ {
+  "id": "pipa metalica provoca falha eletrica e restringe a linha 12 safira ate as 14h",
+  "titulo": "Pipa metálica provoca falha elétrica e restringe a Linha 12-Safira até as 14h",
+  "fonte": "Diário da CPTM",
+  "fonteUrl": "https://diariodacptm.blogspot.com",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOalRMVzgxMDJxay0xZUpIZVZhWWctNHVGTVFqb1BzOWZ2NW1aUmpuVGZMQlpWX3dsbXh6R1Y4eFd2dWlHNGxoX0RTQW1NbEN0bFctZkx4OXBzcjJ6dFdFdkVfVU5wRXJCdXpfMkxvcnB5bHQzbndQTTVQcDFnMG9fdkl4Y3hLd0I2U3RsWEln?oc=5",
+  "publicado": "2026-11-30T20:57:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve metrô São Paulo",
+  "detectadoEm": "2026-12-01T04:20:45.717288+00:00",
+  "tipoAlerta": "ruptura",
+  "enviado": true
  }
 ]
