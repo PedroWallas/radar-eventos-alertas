@@ -1,17 +1,5 @@
 [
  {
-  "id": "rhapsody celebra 30 anos de legendary tales com show em sp",
-  "titulo": "Rhapsody celebra 30 anos de \"Legendary Tales\" com show em SP",
-  "fonte": "Viva a Cidade",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW5tRllVR1Voajh2NG8weWJUaVV2aWcwUF8yQ3B0bmgzZDRrWG1mMlpjcmtzRjdTTFhPaGtPNFhtQ3h6a0tJSURId2NzQy1jQkRoeVVkT19hTVFYQk9uQUxNcVlKT2RTcjZpbFhrMEtqV2xmS2ZrRGF5QldmU1lTYjdkOU0?oc=5",
-  "publicado": "2026-10-20T18:13:22+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-20T23:33:36.209744+00:00",
-  "enviado": true
- },
- {
   "id": "primavera sound anuncia shows paralelos em sao paulo veja datas e atracoes",
   "titulo": "Primavera Sound anuncia shows paralelos em São Paulo; veja datas e atrações",
   "fonte": "Exame",
@@ -18389,6 +18377,20 @@
   "busca": "show único no Brasil São Paulo",
   "detectadoEm": "2026-12-01T12:50:45.607102+00:00",
   "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "guarulhos registra resgates e bloqueios apos chuva intensa",
+  "titulo": "Guarulhos registra resgates e bloqueios após chuva intensa",
+  "fonte": "tmc.com.br",
+  "fonteUrl": "https://tmc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdGZVbU1UekJ2REhIclRsQ0hUZTFZVFFZczhXYkR6RHR0Vm4zcmM5cEJiU1p2Y1VsaXp6Q0xGZ2h5MEJYZDNVNm9LdUJ6WEdGRk9TZnd3d0d0bWFCSnZkQXRORTRfNWtRS3dDUFN5ejVkSnRxWU5vbHhEV3YxcXV4Tk42Q1U?oc=5",
+  "publicado": "2026-12-01T13:10:22+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-01T13:20:59.790082+00:00",
+  "tipoAlerta": "ruptura",
   "enviado": true
  }
 ]
