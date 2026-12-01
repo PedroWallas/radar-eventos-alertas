@@ -1,17 +1,5 @@
 [
  {
-  "id": "jorge ben jor arrasta 51 mil ao show alquimia popular brasileira em sp",
-  "titulo": "Jorge Ben Jor arrasta 51 mil ao show ‘Alquimia Popular Brasileira’ em SP",
-  "fonte": "93 Notícias",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNel80Znl4WWJBSU1mOHJpMDBPb2l5dm0yNkFXSmVlWUlkb0NYNkxONjhpREZxU0RIVFRiVWtGTU1HckNQYzZnM2xGZFE3UVViZUYwVWlIbjZSeHROeGYteGh4TzZFUktyVGhUQ2hvSElxdkltZUtNT2t1UGl6ZDhIZTNKZGhLLW8?oc=5",
-  "publicado": "2026-10-19T18:35:05+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-10-20T23:33:39.459548+00:00",
-  "enviado": true
- },
- {
   "id": "u2 fara show no intervalo de jogo da nfl saiba como assistir",
   "titulo": "U2 fará show no intervalo de jogo da NFL; saiba como assistir",
   "fonte": "CNN Brasil",
@@ -18435,5 +18423,17 @@
   "anuncio": true,
   "linkReal": "https://www.uol.com.br/splash/noticias/2026/12/01/pre-venda-sandy-e-junior.htm",
   "enviado": true
+ },
+ {
+  "id": "fonte:ticket360.com.br/evento/34569/ingressos-para-stewart-copeland-police-deranged",
+  "titulo": "Ticket360: Quinta · 14 Outubro · 21h Stewart Copeland Police Deranged Espaço Unimed São Paulo / SP",
+  "fonte": "Ticket360",
+  "link": "https://www.ticket360.com.br/evento/34569/ingressos-para-stewart-copeland-police-deranged",
+  "publicado": "2026-12-01T21:31:29.669986+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: ticket360",
+  "detectadoEm": "2026-12-01T21:31:29.669986+00:00",
+  "enviado": false
  }
 ]
