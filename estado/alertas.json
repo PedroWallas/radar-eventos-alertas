@@ -1,17 +1,5 @@
 [
  {
-  "id": "shintaro sakamoto faz show em sao paulo em dezembro",
-  "titulo": "Shintaro Sakamoto faz show em São Paulo em dezembro",
-  "fonte": "Crunchyroll",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQUczTFFaSnBWRlJJLWFuMVY5ZHUzRWJvNG84eVVkSlBvdHpnUjFuaXgtQVVSMGgzMHJkUVhHOEJRSTNaSGJkcTZ1T0JOWmFSYVh0X0c2SU4xOVJjVEtWMWx6bmo3dnludjkxSlBEWHpBNGJKcjREc2M2SElUQUR6Ukc3WjlCMVJUamxqUmVoQzQ0WTVMWmc?oc=5",
-  "publicado": "2026-10-20T12:33:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-20T23:33:36.210103+00:00",
-  "enviado": true
- },
- {
   "id": "an cafe anuncia show no brasil em 2027 dentro do anime summit",
   "titulo": "An Cafe anuncia show no Brasil em 2027, dentro do Anime Summit",
   "fonte": "JBox",
@@ -18399,6 +18387,19 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "feira São Paulo Expo 2027",
   "detectadoEm": "2026-12-01T14:40:58.551604+00:00",
+  "enviado": true
+ },
+ {
+  "id": "sao paulo sedia conferencia da ufi e debate expansao da industria de feiras de n",
+  "titulo": "São Paulo sedia conferência da UFI e debate expansão da indústria de feiras de negócios",
+  "fonte": "Brasil Inovador",
+  "fonteUrl": "https://brasilinovador.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMnlVVnlVYW53SF9rWDN2X1VVTS1ZY3RYVUMyYkJQcldYU1RjU2Z1eFhrZ1RTb2ItQ2lnWmQzQnA4UmpxcGFYSHY5UXNZTzZrdzhoX09MUmhhSmpkN2tobVJfdTZMSkxvT0xSMFhFSkl3YVNiNWhzM24ycGN3eURxUk5DcU5DdmdwdmtvRm4yOVlCYVJPd0dnaHdlMmpJSnFDaFdtY09ETHJKR2RlNnNsdmRzQktZMldIOEE?oc=5",
+  "publicado": "2026-12-01T14:40:08+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de hotelaria São Paulo",
+  "detectadoEm": "2026-12-01T14:50:57.167602+00:00",
   "enviado": true
  }
 ]
