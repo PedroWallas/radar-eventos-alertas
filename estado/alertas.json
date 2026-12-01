@@ -1,17 +1,5 @@
 [
  {
-  "id": "rhapsody anuncia shows de despedida no brasil em 2027",
-  "titulo": "Rhapsody anuncia shows de despedida no Brasil em 2027",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44NlgwRFRpems4bXRmNl96NWNHX3ZwTDQ5UFp2aDVCeUFrS3hwaEFPdVpCZkdGb201MkZMVUJBckltUVJxWnh1R3hRWWI0Z0VXeGZQVGVPeFNmRGtSYWZLQm9wSm4xSU9xWmcwZS05WXh3SWRDTlVsbzBn?oc=5",
-  "publicado": "2026-10-20T14:43:22+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-20T23:33:36.210548+00:00",
-  "enviado": true
- },
- {
   "id": "rhapsody com fabio lione e luca turilli anuncia 3 shows no brasil",
   "titulo": "Rhapsody, com Fabio Lione e Luca Turilli, anuncia 3 shows no Brasil",
   "fonte": "Igor Miranda",
@@ -18409,6 +18397,20 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "feira São Paulo Expo 2027",
   "detectadoEm": "2026-12-01T16:10:55.472681+00:00",
+  "enviado": true
+ },
+ {
+  "id": "sandy junior pre venda esgota em 1h30 veja quando abrem a nova venda de ingresso",
+  "titulo": "Sandy & Junior: pré-venda esgota em 1h30; veja quando abrem a nova venda de ingressos",
+  "fonte": "São Paulo para crianças",
+  "fonteUrl": "https://saopauloparacriancas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQVFHS25OWXUtVlFVRmFfZnFVQU1nZ0t6Und2Smwwdms1TmJUNkJPUFZEU2owclMxR3EwSTVSVnhEeVU3b3VjSVF0ZHhwSk9UM2hUa3p5V09keWdYRHFKNGlmZWZ2NWVQNXhMdDFCWWRlV3hwS0xCNWFwSnVTTTgzV2FESWdYT3Yzc0xQMHRzSQ?oc=5",
+  "publicado": "2026-12-01T16:18:15+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "show Allianz Parque 2027",
+  "detectadoEm": "2026-12-01T16:30:58.396477+00:00",
+  "anuncio": true,
   "enviado": true
  }
 ]
