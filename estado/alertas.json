@@ -1,17 +1,5 @@
 [
  {
-  "id": "saint levant anuncia primeiro show de sua carreira no brasil",
-  "titulo": "Saint Levant anuncia primeiro show de sua carreira no Brasil",
-  "fonte": "Terra",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPekRGcExjcDNRRk01R3M3TGhoR0h2cWFZQkFJbUZmazRfV0p4eW5RMEpzQnVDRVBjOFdTOUR1ZklSLUdnSXZFWDY4UW1PQnNINnpCbGNOM2NpMHgzYmQ1Q3YxSlVCR2ZYREE4SGhzVktRU2U1eTVVb2djQ0xLbjI0TEhBY2dwY2ZfQm44Vk90X0dWazB5R18yUURiV3pYbnhYclVTYzFTckMyNXQwaW5JYU9kazV5Yi1lZGw1MWxQUEdUc0VpQmpGN3NQVnBrdWxfWWhMcWQ4Zw?oc=5",
-  "publicado": "2026-10-20T17:44:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-20T23:33:36.210451+00:00",
-  "enviado": true
- },
- {
   "id": "primavera sound sao paulo 2026 anuncia atracoes do primavera na cidade e confirm",
   "titulo": "Primavera Sound São Paulo 2026 anuncia atrações do Primavera na Cidade e confirma festival em Interlagos; veja ingressos",
   "fonte": "Gazeta de São Paulo",
@@ -18406,6 +18394,20 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "show gratuito Avenida Paulista",
   "detectadoEm": "2026-12-01T15:50:36.756333+00:00",
+  "enviado": true
+ },
+ {
+  "id": "imagens registradas na manha desta terca feira 1o mostram um galpao no bairro bo",
+  "titulo": "Imagens registradas na manhã desta terça-feira (1º) mostram um galpão no bairro Bonsucesso, em Guarulhos, na Grande São Paulo, completamente coberto por lama após os alagamentos provocados pela forte chuva da tarde de segunda-feira (30). Carros",
+  "fonte": "Facebook",
+  "fonteUrl": "https://www.facebook.com",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMFM2VlhybXdaVC16OGJGQVA4M3E2Rkk2U0p6NldxWlprV2N6bXI2b1UwWkR0ZTAtYjd0bVpndXdFT0szMXdGa1FDTUtPWktvX3RYb25naGtMdzRyeVZ0QzVMYlQ4WDdYYWVOSEFKbVlvZm11QTN6RDJRWmo4M2JkVndqUlV1TnFONU5kOXhkeS02YW1vcnRNQ2FKUDU5a0tQUHAydDR1SnFnY21DbG9ocWtlbkNNLW5XbXFMb1EyX3dPbkZ5S2VkNW01b29GUUFoOE9Bb0o3VWdMNERLdkFEdHZmRmFTSUN5THc4?oc=5",
+  "publicado": "2026-12-01T15:26:42+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-01T16:00:51.562332+00:00",
+  "tipoAlerta": "ruptura",
   "enviado": true
  }
 ]
