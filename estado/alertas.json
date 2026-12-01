@@ -18266,5 +18266,20 @@
   "busca": "feira de negócios São Paulo 2027",
   "detectadoEm": "2026-12-01T01:41:01.001459+00:00",
   "enviado": true
+ },
+ {
+  "id": "alagamento em guarulhos sp deixa moradores ilhados e bombeiros atuam no resgate",
+  "titulo": "Alagamento em Guarulhos (SP) deixa moradores ilhados e bombeiros atuam no resgate",
+  "fonte": "R7",
+  "fonteUrl": "https://record.r7.com",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYzBfRkkxMzdpaDVFU3FEWmxqVzlZNFpKY2FLMm1rNFdXRXdpQ3RIYnEzakY1YTRJcEpWbjdtT1V6SE1ZcjNpbFBLSGlHTTZlX0QzaXFwTFo2UlFnTWNJQjNXSTJTRXFIcmRENGVnX3RVOTAwaC1ZZDRmS21HTGJhMWlXbERjbG5xM1JhOWRJZ2NxV0w0RDF3R3dTSENHaVQ2VnMyWVdfSUZKUzdZWDh4WGNCN2Rkc2c0Z005c01hblVWTTFtb0VJWlNxcw?oc=5",
+  "publicado": "2026-11-30T23:36:09+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-01T03:00:50.261201+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://record.r7.com/cidade-alerta/video/alagamento-em-guarulhos-sp-deixa-moradores-ilhados-e-bombeiros-atuam-no-resgate-30112026/",
+  "enviado": true
  }
 ]
