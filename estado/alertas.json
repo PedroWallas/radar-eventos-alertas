@@ -1,29 +1,5 @@
 [
  {
-  "id": "ceu ponte alta recebe show gratuito de talentos neste sabado em guarulhos",
-  "titulo": "CEU Ponte Alta recebe show gratuito de talentos neste sábado em Guarulhos",
-  "fonte": "GuarulhosWeb",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRGFJbUFCbV9uSWlEYWdnQ0RwOGFCTHZaY2o0cURTMlc0MFA1MF9UbzdQNjhXSVpBVUFHMEx2RHh3VlZlbFIya19tb1ZUMU1qU21neVgzVGlUR0lvU1p2aFhDM25YbHV2YXM2TnpRZl90N2ZhVjA0V2J6S2FPQUdCTGprMEl0NXpDTHBZZHVORjJJRUZib25LdnhpQ1ZJUlJrUFRmbg?oc=5",
-  "publicado": "2026-10-19T19:32:06+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-10-20T23:33:30.147304+00:00",
-  "enviado": true
- },
- {
-  "id": "matinhos aposta em planejamento e acoes internacionais para fortalecer o turismo",
-  "titulo": "Matinhos aposta em planejamento e ações internacionais para fortalecer o turismo",
-  "fonte": "Agora Litoral",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0YxVUdCTDNYZ3lGekd3U2lVSER4UzJjbTdURHBpcU1ybmtYRndWS1ZfR1hPQzR3bVV4LVpSeGZYeTdOVTVWRHdCV2s2QU9hV2g1d1gwbmRmdF9PcXlsNzlZYUtZbi1Ob0dhRE9mRHpBbHhJdm80Z1E5TnhCaXMtNWVYSnpzR3k4aTA0LUFWWF95ajNyRWhXOHRLRGtBSVlHV1JVVlhvXzFUMklhVzJ2UXFUMjcza1hpWGtEVg?oc=5",
-  "publicado": "2026-10-20T15:01:17+00:00",
-  "prioridade": "COMERCIAL+",
-  "rotulo": "🏨 Hotelaria / turismo (prioridade comercial)",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-10-20T23:33:33.092322+00:00",
-  "enviado": true
- },
- {
   "id": "prefeitura debate retomada de voos no aeroporto bartolomeu lisandro",
   "titulo": "Prefeitura debate retomada de voos no Aeroporto Bartolomeu Lisandro",
   "fonte": "Campos 24 Horas",
@@ -18377,6 +18353,34 @@
   "busca": "anuncia show em São Paulo",
   "detectadoEm": "2026-12-01T11:30:42.869525+00:00",
   "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "its now or never apos oito anos bon jovi retorna ao brasil em 2027 como headline",
+  "titulo": "It’s now or never! Após oito anos, Bon Jovi retorna ao Brasil em 2027, como headliner do dia 5 de setembro do #TheTown, em São Paulo. A apresentação que faz parte da “Forever Tour” será o único show da banda no país! A venda geral de ingressos para o",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aY1M4TFpHQ3JRQVByS0t0X0hxdjdqSnNVVzVHLWJHdW5XR19HWWlWZVVpdWhVQzJzYnVDR3BQNEFvZDk2MUgtR04zRlNEdmNZYWc?oc=5",
+  "publicado": "2026-12-01T11:34:35+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-01T11:40:49.761599+00:00",
+  "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "sp tem estragos apos fortes chuvas e 2 pessoas arrastadas por enxurrada",
+  "titulo": "SP tem estragos após fortes chuvas e 2 pessoas arrastadas por enxurrada.",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcGdadEdvSE1iWE5DUDhzTHUwc2hWTUFBTlphd3hSY2x5SEVYMFQycXNBTTNRT3dfZ21nSUY2b01ORXowVzBra0gwcXFzX1V0ZXZuVWN3RmFpYm9VcGNLdWNUQVhkS0xKdkN3dndZMEtzYUdUUGJCLU9ieGw0UGtlanlBODd6THdpbWlXamhGUzZpV0NGN0laVklpR0ZBVzBfSDN2N0M0NzlsZm1J?oc=5",
+  "publicado": "2026-12-01T11:22:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-01T11:40:55.403845+00:00",
+  "tipoAlerta": "ruptura",
   "enviado": true
  }
 ]
