@@ -1,17 +1,5 @@
 [
  {
-  "id": "primavera sound sao paulo 2026 anuncia atracoes do primavera na cidade e confirm",
-  "titulo": "Primavera Sound São Paulo 2026 anuncia atrações do Primavera na Cidade e confirma festival em Interlagos; veja ingressos",
-  "fonte": "Gazeta de São Paulo",
-  "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNSkt0Z3BJaEFReGcwYVRZYWVSM2Q0ZXhxRXVPcXRSQTg0SHA4ZjR3VW5MQW1UaExtZTItY2psdlJWSjdodFE0Q3Byd2g5Z2h5Q1g0LTBMdExObWFpYkloYkdEdlNiSkJvQUZVQndRX1FoQXJPaVljNFBtY2RUak1QaUtYb2hkdFd2aTVkWU1sMEgzRFJhaEFGRHpLSlhnSnpCZElZU2FsQjUxRmh5dTFuVGVOTVQ0TGZPdDFWV0xvdnF2WnFxaFhxTXljaE1JaXFsdThoVVBUTHU4anUzVTA2TFg4WFhSVHZfRUM2SE1TbDdIOVNIb3dfRHJsaGxNeEVvcjRyMHRaSVozeE1UNXdkSQ?oc=5",
-  "publicado": "2026-10-19T19:30:00+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento em estádio ou autódromo",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-20T23:33:36.210508+00:00",
-  "enviado": true
- },
- {
   "id": "rhapsody anuncia shows de despedida no brasil em 2027",
   "titulo": "Rhapsody anuncia shows de despedida no Brasil em 2027",
   "fonte": "Billboard Brasil",
@@ -18408,6 +18396,19 @@
   "busca": "enchente alagamento São Paulo",
   "detectadoEm": "2026-12-01T16:00:51.562332+00:00",
   "tipoAlerta": "ruptura",
+  "enviado": true
+ },
+ {
+  "id": "febre e o tema da nova bienal de sao paulo prevista para setembro de 2027",
+  "titulo": "‘Febre’ é o tema da nova Bienal de São Paulo, prevista para setembro de 2027",
+  "fonte": "VEJA SÃO PAULO",
+  "fonteUrl": "https://vejasp.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTdLS3VMdnVDQVNQYV95em9Ga0IzWEVwbk9Tb3R6ejc0bEJSN3J0QV9KcGVDbmJ0MzBEbTYwVHZiNV9vYUdhWlljQ0txRDRaWHo4WTRsNkJWSFltLUZVQmdwWERiOFFDWmlZQmdmZmhMSnJuWWw4NmxDUHA4ZUotd29HNGZQNTJMMGVuOGln?oc=5",
+  "publicado": "2026-12-01T16:01:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira São Paulo Expo 2027",
+  "detectadoEm": "2026-12-01T16:10:55.472681+00:00",
   "enviado": true
  }
 ]
