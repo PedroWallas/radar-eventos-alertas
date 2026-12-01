@@ -1,29 +1,5 @@
 [
  {
-  "id": "the rasmus anuncia ultimos ingressos para show unico no brasil em 2026",
-  "titulo": "The Rasmus anuncia últimos ingressos para show único no Brasil em 2026",
-  "fonte": "Rato de Show",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdjMta09XRkhCb3dCVnVWSnZkTVhCOGZDaVBWekNHaFpnMnA5cHNHR1pvMk5jeXVqTXI1anJMdVNxZ29EWmVwUmdOSkduNEoyQUhzM3NWREU1MjNIQ3NhVlpaZ2g1WndNYkNwaE5mMnJJclRPZmJQUEk1Z2dTYVFiOWh2dFJmdEpMSlhrN01xdXRNMjR0R0t0cDN1ZzdwdS1IUHc?oc=5",
-  "publicado": "2026-10-19T23:23:24+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-20T23:33:36.210285+00:00",
-  "enviado": true
- },
- {
-  "id": "saint levant anuncia show no brasil veja os precos",
-  "titulo": "Saint Levant anuncia show no Brasil; veja os preços",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HLTRnZE52SnJvTTQ3THBtSE9SRGcyU0pPWWZlakJHUmNvZVgzVDZxNzJHNExCbGNqLURPaVZfSGNOa0NjSmlTR2prVTlkandoUWVPUUhXZ2k5X1BWS0tFY1JMemFLdjk4OUE?oc=5",
-  "publicado": "2026-10-19T17:32:52+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-20T23:33:36.210409+00:00",
-  "enviado": true
- },
- {
   "id": "saint levant anuncia primeiro show de sua carreira no brasil",
   "titulo": "Saint Levant anuncia primeiro show de sua carreira no Brasil",
   "fonte": "Terra",
@@ -18405,6 +18381,31 @@
   "detectadoEm": "2026-12-01T15:31:27.836889+00:00",
   "anuncio": true,
   "linkReal": "https://exame.com/pop/com-pista-premium-e-area-vip-the-town-revela-precos-dos-ingressos-para-2027/",
+  "enviado": true
+ },
+ {
+  "id": "fonte:ticketmaster.com.br/event/daniel-boaventura-tokio-marine-hall",
+  "titulo": "Tokio Marine Hall: Daniel boaventura tokio marine hall",
+  "fonte": "Tokio Marine Hall",
+  "link": "https://www.ticketmaster.com.br/event/daniel-boaventura-tokio-marine-hall",
+  "publicado": "2026-12-01T15:51:37.553134+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: tokiomarine",
+  "detectadoEm": "2026-12-01T15:51:37.553134+00:00",
+  "enviado": false
+ },
+ {
+  "id": "explosao dos anos 2000 companhia do calypso volta a sao paulo com show gratuito",
+  "titulo": "Explosão dos anos 2000, Companhia do Calypso volta a São Paulo com show gratuito",
+  "fonte": "ncnews.com.br",
+  "fonteUrl": "https://ncnews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUlRWjhGcURIa2J2cnh4SllJc2t4WTdEaGVLdlJqbUQ2SW9JVjdHQVlZbktWSm9JMWJMYTRpcFFuS01oMEZaYU81bjBPS3hacnpxMkJEeGRjQmxzZ29BRDFFYng3TXlSV2YwYlNTbzZDZ2x6Sy1wdWNfZVE5Wk1veTJlV1V5UGZXN2xCbTByTGpUQUpK?oc=5",
+  "publicado": "2026-12-01T15:42:21+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-01T15:50:36.756333+00:00",
   "enviado": true
  }
 ]
