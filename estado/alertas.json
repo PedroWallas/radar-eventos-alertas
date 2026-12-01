@@ -18281,5 +18281,19 @@
   "tipoAlerta": "ruptura",
   "linkReal": "https://record.r7.com/cidade-alerta/video/alagamento-em-guarulhos-sp-deixa-moradores-ilhados-e-bombeiros-atuam-no-resgate-30112026/",
   "enviado": true
+ },
+ {
+  "id": "as fortes chuvas que atingiram a grande sao paulo nesta segunda feira 30 provoca",
+  "titulo": "As fortes chuvas que atingiram a Grande São Paulo nesta segunda-feira (30) provocaram alagamentos e deixaram diversas famílias ilhadas no bairro de Bonsucesso, em Guarulhos. Equipes do Corpo de Bombeiros, com o apoio da Defesa Civil, foram mobili",
+  "fonte": "Facebook",
+  "fonteUrl": "https://www.facebook.com",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOUt6Z2E1UnJVNndBSmh0NWp2SVY1MmE2ZVpVM3d0YUlyN1pmM1hYamk4czRmZ3I0bXpGaFZSZ0o5OWhMa1d5SHIxX3pOWEMtXzdnVHlES21PYkpGTDBxb3VEZXFkOC1YYVpDYVk1VUhMX3ZoUUZjR2k3UFhwR1gxdGFxMk51YjBXd2FkcndOM1kwcHd4aE5wc2NxZE9LaGhPZmxTaHlKWlRySFNwRHQwQVlIak5Ub0lWSkZxTm9xS1NsdERpVTNkYW5xT2Jqc0gtZTRnVHRFb3A4bk5IU2c?oc=5",
+  "publicado": "2026-12-01T04:00:37+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-01T04:10:54.103920+00:00",
+  "tipoAlerta": "ruptura",
+  "enviado": true
  }
 ]
