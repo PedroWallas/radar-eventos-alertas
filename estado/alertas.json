@@ -1,17 +1,5 @@
 [
  {
-  "id": "primavera sound anuncia shows paralelos em sao paulo veja datas e atracoes",
-  "titulo": "Primavera Sound anuncia shows paralelos em São Paulo; veja datas e atrações",
-  "fonte": "Exame",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYU1ocWhpaEpIUjRIUFVVWFZVLTNHX3hDNUhiRlZrYURBYkNMMnN6VGF4cDY3eGFBbm9YUWZOSW5JVFdmc0ZHQlZUbGRhTElPSWFOOXlwUEtTa1p1emJFTTNsNENfWXREcFdtQjBHd2h5S1ZKNHlxanlIbzgzVDFGekhtUnVZc0FXRWdXcEVqdkRnNmdDR29JMzFlaVBvdw?oc=5",
-  "publicado": "2026-10-19T15:25:41+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-20T23:33:36.209794+00:00",
-  "enviado": true
- },
- {
   "id": "u2 no brasil em 2027 banda anuncia shows em sao paulo veja detalhes",
   "titulo": "U2 no Brasil em 2027: banda anuncia shows em São Paulo; veja detalhes",
   "fonte": "tvlw.com.br",
@@ -18391,6 +18379,20 @@
   "busca": "enchente alagamento São Paulo",
   "detectadoEm": "2026-12-01T13:20:59.790082+00:00",
   "tipoAlerta": "ruptura",
+  "enviado": true
+ },
+ {
+  "id": "the town anuncia bon jovi como headliner e data de venda do the town card",
+  "titulo": "The Town anuncia Bon Jovi como headliner e data de venda do The Town Card",
+  "fonte": "Omelete",
+  "fonteUrl": "https://www.omelete.com.br",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yY2lmMVJMeFMwWDAwandwU29NV0NZRU1XWkNNamgwZFlMbzVqN01BMlB3MFk3Sno2S0NkeHRrLXZxRDdJbldUYUlud2VDLVNLUXZVTW55UEZVak1lQmtaWk50UTdIVlZ3WHgtb0RXN055bmF2?oc=5",
+  "publicado": "2026-12-01T13:17:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "The Town 2027 line-up",
+  "detectadoEm": "2026-12-01T13:31:25.365636+00:00",
+  "linkReal": "https://concertsinbrazil.com/2026/12/01/the-town-anuncia-bon-jovi-como-headliner-em-show-unico-no-brasil-e-a-aguardada-data-de-venda-do-the-town-card/",
   "enviado": true
  }
 ]
