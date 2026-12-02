@@ -1,17 +1,5 @@
 [
  {
-  "id": "programacao e locais de shows primavera na cidade 2026 sp",
-  "titulo": "Programação e Locais de Shows: Primavera na Cidade 2026 – SP",
-  "fonte": "topingressos.com.br",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0ybGE0bVdfR3FzcTdFVGctNDFvYzRxcURBU09TeVUtZmxJT0Z0SVR4Z2V2MUZwd0lWbXRGcUNuYUVzNlVLelNYY1pMX05BTEx0ejlnRHBaeEpFTHNnR0pySXVmYXMwRnpacWxGU2VzV3UtVjVq?oc=5",
-  "publicado": "2026-10-19T22:26:21+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-20T23:34:02.212829+00:00",
-  "enviado": true
- },
- {
   "id": "primavera na cidade leva tres shows internacionais a sao paulo 2 4 12",
   "titulo": "Primavera na Cidade leva três shows internacionais a São Paulo (2-4/12)",
   "fonte": "93 Notícias",
@@ -18478,6 +18466,18 @@
   "rotulo": "🆕 Nova data em fonte oficial",
   "busca": "fonte oficial: expocenternorte",
   "detectadoEm": "2026-12-02T18:41:23.572135+00:00",
+  "enviado": true
+ },
+ {
+  "id": "fonte:expocenternorte.com.br/eventos/smart-city-business-congress-2027",
+  "titulo": "Expo Center Norte: Smart City Business Congress 2027 O encontro que conecta lideranças, soluções e…",
+  "fonte": "Expo Center Norte",
+  "link": "https://www.expocenternorte.com.br/eventos/smart-city-business-congress-2027",
+  "publicado": "2026-12-02T18:51:35.531331+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Nova data em fonte oficial",
+  "busca": "fonte oficial: expocenternorte",
+  "detectadoEm": "2026-12-02T18:51:35.531331+00:00",
   "enviado": true
  }
 ]
