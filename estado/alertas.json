@@ -1,17 +1,5 @@
 [
  {
-  "id": "fanzone do gp de sao paulo de formula 1 tera iza joao gomes matue e paralamas",
-  "titulo": "Fanzone do GP de São Paulo de Fórmula 1 terá IZA, João Gomes, Matuê e Paralamas",
-  "fonte": "CBN",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUmtyUzVtcmJtQTFsQ1h1Q3dCeF9yakU5S1ZXc3VXZVlQdFptSTRzTExPcUxBYmJPdWdHQ1VZc2pLU281MVdDQkRnVHowcGNDZndnT1FyTDR0UzJVZ1UxZVJrYWczX1drTjNVMEpWRk50MUJwdWU1YTY2cm0zRHN5NHBYd3JJUUdMTzd1V2NPZWw0SzNjUXlPY0RDZUhNM3p3QzltT3g4MFFJUEZCMmlNV29kV015eUJwZjFlNEx0dnlrTElVdElGaUxsTTU2eXNqZERDNTVIU1I2M1nSAdsBQVVfeXFMTVJrclM1bXJibUExbENYdUN3QnhfcmpFOUtWV3N1V2VZUHRabUk0c0xMT3FMQWJiT3VnR0NVWXNqS1NvNTFXQ0JEZ1R6MHBjQ2Z3Z09Rckw0dFMyVWdVMWVSa2FnM19Xa04zVTBKVkZOdDFCcHVlNWE2NnJtM0RzeTRwWHdySVFHTE83dVdjT2VsNEszY1F5T2NEQ2VITTN6d0M5bU94ODBRSVBGQjJpTVdvZFdNeXlCcGYxZTRMdHZ5a0xJVXRJRmlMbE01NnlzamREQzU1SFNSNjNZ?oc=5",
-  "publicado": "2026-10-19T19:32:51+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-20T23:34:02.212295+00:00",
-  "enviado": true
- },
- {
   "id": "banda paulistana fraterna apresenta novo album em show com jambu e verdan em man",
   "titulo": "Banda paulistana Fraterna apresenta novo álbum em show com Jambu e Verdan em Manaus",
   "fonte": "Portal Edilene Mafra",
@@ -18469,6 +18457,18 @@
   "rotulo": "🆕 Nova data em fonte oficial",
   "busca": "fonte oficial: expocenternorte",
   "detectadoEm": "2026-12-02T18:01:32.312059+00:00",
+  "enviado": true
+ },
+ {
+  "id": "fonte:expocenternorte.com.br/eventos/ifat-brasil",
+  "titulo": "Expo Center Norte: IFAT Brasil A IFAT Brasil 2027 – Feira Internacional de Tecnologias Ambientais conecta…",
+  "fonte": "Expo Center Norte",
+  "link": "https://www.expocenternorte.com.br/eventos/ifat-brasil",
+  "publicado": "2026-12-02T18:21:42.079173+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Nova data em fonte oficial",
+  "busca": "fonte oficial: expocenternorte",
+  "detectadoEm": "2026-12-02T18:21:42.079173+00:00",
   "enviado": true
  }
 ]
