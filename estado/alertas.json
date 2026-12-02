@@ -1,29 +1,5 @@
 [
  {
-  "id": "shows do bts no morumbis triagem de fas comeca as 8h em cinco pontos de acesso e",
-  "titulo": "Shows do BTS no MorumBis: triagem de fãs começa às 8h em cinco pontos de acesso - Espaço do Povo -",
-  "fonte": "Espaço do Povo -",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EME9weDJXZTN6aGRUY0J4cmMzUVdPV2pJcDZ3ek9xRHJJa0FhdVJtWEstZzljdS1zRG1hVUpGbW9OZkJpWVVtLTY2UTQzNFljTGdXZkFJQ0JSdnV5eWV6dWtzQTA?oc=5",
-  "publicado": "2026-10-20T22:27:24+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento em estádio ou autódromo",
-  "busca": "Live Nation Brasil anuncia",
-  "detectadoEm": "2026-10-20T23:34:09.726206+00:00",
-  "enviado": true
- },
- {
-  "id": "live nation esclarece situacao sobre tamanho dos teloes nos shows do bts no bras",
-  "titulo": "Live Nation esclarece situação sobre tamanho dos telões nos shows do BTS no Brasil",
-  "fonte": "Recreio",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWUlnLXp2U2U3M3M2eTFpTkFUMW1MNEo1TXc2cDdMN0hzYkNtbU5taDl5VHItVWtER25ER1pnd05EOHpjN3RPWTIzMDJWUHVzMGcwTjgwVXY3bzE0Z2lQUDItblZjOU91eXZZemlJaUFualBEYXlCYjVPZlhvM3ZhQzh5RVJfdUZOR1pUMnYxemRkak81b3RYOXRHSGtaX2RXSXlRVmNCckt5QWxqUHJYMFV3dDdpR1J4WEN5c0t1SDZwNWVfaWhCeGJhMFVENTB5?oc=5",
-  "publicado": "2026-10-20T14:07:30+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "Live Nation Brasil anuncia",
-  "detectadoEm": "2026-10-20T23:34:09.726365+00:00",
-  "enviado": true
- },
- {
   "id": "bts teloes dos shows em sp serao os mesmos usados na america latina",
   "titulo": "BTS: telões dos shows em SP serão os mesmos usados na América Latina",
   "fonte": "VEJA",
@@ -18485,6 +18461,34 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "Prefeitura de São Paulo show internacional gratuito",
   "detectadoEm": "2026-12-02T21:10:41.097085+00:00",
+  "enviado": true
+ },
+ {
+  "id": "cabore 2026 anuncia vencedores nesta quarta feira no vibra sao paulo",
+  "titulo": "CABORÉ 2026 ANUNCIA VENCEDORES NESTA QUARTA-FEIRA NO VIBRA SÃO PAULO",
+  "fonte": "Fernando Vasconcelos",
+  "fonteUrl": "https://fernandovasconcelos.com",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUVV0elpYX2pHbE9xaE52VXFxOXRrQkxfWW5CeGkyUjBWd19xOWFIQzMwLTE1NHZzNGduaEtxd1RpN2ZFVzJUb05sRU9oMmdRN0JwYzJ5c25aTUxCcU5RMl92LXBwdXJ2RVNNenFocFNRbkpRbVpnVGdhVE1JZmlUQmxpamd5U1dHa3p5LVdoXzZ1dUxFMnVXY1Z1dl9Ga1J5MXhR?oc=5",
+  "publicado": "2026-12-02T21:20:59+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Live Nation Brasil anuncia",
+  "detectadoEm": "2026-12-02T21:31:21.476880+00:00",
+  "enviado": true
+ },
+ {
+  "id": "the town anuncia tres modalidades de ingresso para edicao de 2027 veja precos",
+  "titulo": "The Town anuncia três modalidades de ingresso para edição de 2027; veja preços",
+  "fonte": "NSC Total",
+  "fonteUrl": "https://www.nsctotal.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVdFR2hLaWd6UnJQRDh2MUN3OFJ5eGNlNEVfc2lHdkc3dFl6Y2VjalBaX0ZiY3FyWUtIcGFCV3I2bmdrZ1FGWGhrM29zMHhNRE1sMnRrQXZ0MG5UMVZiQWItQW9hZnJSUXZXSVV2eGg1cXRpblRRRl9BTnloNWpmNkZIbHBKR0pOdlQ1UVota3M2YnhzY0pZ?oc=5",
+  "publicado": "2026-12-02T21:24:29+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "The Town 2027 line-up",
+  "detectadoEm": "2026-12-02T21:31:25.955916+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.nsctotal.com.br/entretenimento/the-town-2027-modalidades-ingressos-precos-vendas",
   "enviado": true
  }
 ]
