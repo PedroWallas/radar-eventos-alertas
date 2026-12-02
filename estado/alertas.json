@@ -1,17 +1,5 @@
 [
  {
-  "id": "duda beat e letrux fazem show juntas na sala sao paulo saiba mais",
-  "titulo": "Duda Beat e Letrux fazem show juntas na Sala São Paulo; saiba mais",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oWjJPOUpNRTlvTkdMWUhwZlJsSGNGMkVidV8xVGJweWMxY1B3aV9rMDFEUDFTUF9ZRWlmWXBBV0gwRkNKdVBkb013ZEpVQTdZeVlwZUhBOHV6bGFoMW9COVNZSHNMTktuMHY1VHdhWQ?oc=5",
-  "publicado": "2026-10-19T18:52:28+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-20T23:34:02.212243+00:00",
-  "enviado": true
- },
- {
   "id": "fanzone do gp de sao paulo de formula 1 tera iza joao gomes matue e paralamas",
   "titulo": "Fanzone do GP de São Paulo de Fórmula 1 terá IZA, João Gomes, Matuê e Paralamas",
   "fonte": "CBN",
@@ -18469,6 +18457,18 @@
   "rotulo": "🆕 Nova data em fonte oficial",
   "busca": "fonte oficial: expocenternorte",
   "detectadoEm": "2026-12-02T17:41:24.672514+00:00",
+  "enviado": true
+ },
+ {
+  "id": "fonte:expocenternorte.com.br/eventos/cooptech-credito-2027",
+  "titulo": "Expo Center Norte: Cooptech Crédito 2027 O Cooptech Crédito é o maior congresso independente do…",
+  "fonte": "Expo Center Norte",
+  "link": "https://www.expocenternorte.com.br/eventos/cooptech-credito-2027",
+  "publicado": "2026-12-02T18:01:32.312059+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Nova data em fonte oficial",
+  "busca": "fonte oficial: expocenternorte",
+  "detectadoEm": "2026-12-02T18:01:32.312059+00:00",
   "enviado": true
  }
 ]
