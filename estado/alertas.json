@@ -1,17 +1,5 @@
 [
  {
-  "id": "nubank cria experiencia imersiva inspirada na formula 1 em sao paulo",
-  "titulo": "Nubank cria experiência imersiva inspirada na Fórmula 1 em São Paulo",
-  "fonte": "Publicitários Criativos",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVNtcXgxN1RHRmFhWGVlQ0JhRGd5ZUVETFVwQjQxUXc3VlZnNTZhWmlObnNPRS1sc2t5ZnVQdnU0QmRXbDlKWUhBc05TV21BMHFORExxYzZqODBCX3RHeW9xSTY5Q1BxR2hMVExCVFh4UXBPRkxzRGpvVE9ZN1Jyb084b0QtNjh3VXB5b0NUdXMtYWlkcm1uak9IeFg1WlBTWmQtLXBZT1NPa1BG?oc=5",
-  "publicado": "2026-10-20T12:53:33+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-10-20T23:33:43.992393+00:00",
-  "enviado": true
- },
- {
   "id": "pussycat dolls promete show de tirar o folego em sao paulo",
   "titulo": "Pussycat Dolls promete show \"de tirar o fôlego\" em São Paulo",
   "fonte": "Alpha FM 101.7",
@@ -18445,6 +18433,20 @@
   "busca": "feira São Paulo Expo 2027",
   "detectadoEm": "2026-12-02T03:10:57.694641+00:00",
   "linkReal": "https://www.arrobanerd.com.br/ccxp26-sony-anuncia-painel-e-vinda-de-diretores-de-homem-aranha-alem-do-aranhaverso/",
+  "enviado": true
+ },
+ {
+  "id": "ccxp26 comeca nesta quarta mirando alto com line up surpresa e projecao bilionar",
+  "titulo": "CCXP26 começa nesta quarta mirando alto com line-up surpresa e projeção bilionária",
+  "fonte": "tmc.com.br",
+  "fonteUrl": "https://tmc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTDVsZUN3TzJDQ2szaU10ZkU4RDYwekdGdUZkcWhrOFcyTTdzbmt1Q2tIdEZEQXlPT0NJcVZGRV9DM2VIU0tTR21SSnQ2VjdVbi16VjdmQnQyVW5JT0IxZVlPZ0o4d3BwWkE4bktwdFpjYm5tUk9QRTBqbVRacFA5M0RTenpmQUZTRGI0V1JaV1NlOHBzNklj?oc=5",
+  "publicado": "2026-12-02T09:00:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "feira São Paulo Expo 2027",
+  "detectadoEm": "2026-12-02T09:10:56.402394+00:00",
+  "anuncio": true,
   "enviado": true
  }
 ]
