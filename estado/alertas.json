@@ -1,29 +1,5 @@
 [
  {
-  "id": "fabio jr apresenta show beneficente no tokio marine hall em sao paulo",
-  "titulo": "Fábio Jr. apresenta show beneficente no Tokio Marine Hall, em São Paulo",
-  "fonte": "Boomerang Music",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOek1USEF0U3BuenZmNXRLdUNtcTJ1Nk5jS3pUbmtyM3VrdVRhR2d5UGJaWVVzd1ZkRFkzTE1PWDdWaHplRmVCWE9td1hMYkpLcGhpcWNPR3V2OVdXTllIMXE3UU5mNVlBZTJZRS1yRTNIVTJqWUR3anAxa1Bjdm1ET2UzeGhOdEl1NktIdHZlNTJkNHhqV0JxTElBRHo1TV85NEE?oc=5",
-  "publicado": "2026-10-20T15:39:26+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "show Tokio Marine Hall",
-  "detectadoEm": "2026-10-20T23:33:55.868505+00:00",
-  "enviado": true
- },
- {
-  "id": "elymar santos celebra 40 anos de carreira com o show estrela luminosa em sao pau",
-  "titulo": "Elymar Santos celebra 40 anos de carreira com o show “Estrela Luminosa” em São Paulo",
-  "fonte": "Jornal Tudo Aqui",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSlRrNVZoVXdaRmRXRldDSm4xdS1WdFRWTS1KVWttRGpndVJqeFI2Zld1eEkxOXNvTHdOVTZaWlRudkltS0N0ZG9SeFdST0hRMkdPSjhuS3hjUjBxQkNQbjhEUHZTVHZLNFpzSVBYVHBFa1dZUnhaWmtPbE1UY1dULWhoS2EtRk1wanpsLUY2bFY4TFpuLUZ2QTBkSDBoWEpJZFctTjhfaDFfeUwwU2h5RjVqelZybTNnbWhFRUtjS2JCbEltNG1HeXdCMFZ3ejN4d3lr?oc=5",
-  "publicado": "2026-10-20T17:29:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "show Tokio Marine Hall",
-  "detectadoEm": "2026-10-20T23:33:55.868570+00:00",
-  "enviado": true
- },
- {
   "id": "instituto tokio marine apoia show beneficente em sao paulo",
   "titulo": "Instituto Tokio Marine apoia show beneficente em São Paulo",
   "fonte": "Revista Apólice",
@@ -18456,6 +18432,35 @@
   "rotulo": "🆕 Nova data em fonte oficial",
   "busca": "fonte oficial: expocenternorte",
   "detectadoEm": "2026-12-02T14:11:32.275373+00:00",
+  "enviado": true
+ },
+ {
+  "id": "video falha causa paralisacao nas linhas 11 e 12 de trem em sao paulo",
+  "titulo": "Vídeo: Falha causa paralisação nas linhas 11 e 12 de trem em São Paulo",
+  "fonte": "CNN Brasil",
+  "fonteUrl": "https://www.cnnbrasil.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRlIxRF9CUUxWZ2IzMUF2TzZhdGlKZGd6YlVreTFXUGtPemxxd1VDRkFIQTBhRFJTdmZ6eFFTc1ZWa1AwSDhXWE1nbzVaODJoSjU4Wm44bHYtMFpZWTZKVkpFbkRhcW1CSmdFUk5lZU9lQmVGUmZJM21GN0JIYlU5YXlHeXBJTjBBaXA4UHR2QUhfekpSWlp2NFlvVHlLSGFnY2VVMEVGWThKYzU5MzV3eTVxZU1aRzZQNm9F?oc=5",
+  "publicado": "2026-12-02T10:39:34+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve metrô São Paulo",
+  "detectadoEm": "2026-12-02T14:30:47.398383+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-falha-causa-paralisacao-nas-linhas-11-e-12-de-trem-em-sao-paulo/",
+  "enviado": true
+ },
+ {
+  "id": "pre venda para residencia inedita de sandy e junior em sao paulo ja esta aberta",
+  "titulo": "Pré-venda para residência inédita de Sandy e Junior em São Paulo já está aberta",
+  "fonte": "onstage.mus.br",
+  "fonteUrl": "https://onstage.mus.br",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2xkRGt4b0lieTlidkdrMzR5RDdzUGU2Ykw1Q2Rsb3RBOHp6NlB2RkFCdWIxN0ZrSWtEZ2ExNmUxUVVIZ1FhbXIxZ09jUG41cHdmelljT1l3dXg0aEszM0E0MmhqcUR1cm5teTVUeWs4Q0tickVpM2tCRXRONHNRNDJrVHZCbXFHa2VUanVFa0NQa2Q5R3J0NTlLUFBTZ2FGR05qSXpKNXhULTl0a0FRSQ?oc=5",
+  "publicado": "2026-12-02T14:02:20+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "show Vibra São Paulo 2027",
+  "detectadoEm": "2026-12-02T14:31:07.651144+00:00",
+  "anuncio": true,
   "enviado": true
  }
 ]
