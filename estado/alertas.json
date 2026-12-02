@@ -1,17 +1,5 @@
 [
  {
-  "id": "elymar santos celebra 40 anos de carreira com show estrela luminosa em sao paulo",
-  "titulo": "Elymar Santos celebra 40 anos de carreira com show “Estrela Luminosa” em São Paulo",
-  "fonte": "Site GLP4",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaC1PSmRwel9VT2kxVXN3NmhjY1hWNWZQZGpwREdnT1cyNmx5QV9haS1ZZnZsMkpLVE1CbmxBVGtOWkQtNl9lcm1FMFNLbmJsVFJKQno3OGhpbEx5dnlxOWNMRm9wZWVmQlJRalNIOG1kLUQ2SXAwdXU3ZElXRzNnTGk1Z1lPRWw4X0NEUVBWMnBvY3ZSOG5RWGdKWEhwZDdpaUZrUEM0Z0Y?oc=5",
-  "publicado": "2026-10-20T18:36:05+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "show Tokio Marine Hall",
-  "detectadoEm": "2026-10-20T23:33:55.868797+00:00",
-  "enviado": true
- },
- {
   "id": "rhapsody encerra formacao classica com shows no brasil em 2027",
   "titulo": "Rhapsody encerra formação clássica com shows no Brasil em 2027",
   "fonte": "UOL",
@@ -18462,6 +18450,18 @@
   "rotulo": "🚨 MEGASHOW / PAULISTA",
   "busca": "feira de negócios São Paulo 2027",
   "detectadoEm": "2026-12-02T14:41:05.539534+00:00",
+  "enviado": true
+ },
+ {
+  "id": "fonte:ticketmaster.com.br/event/babymonster",
+  "titulo": "Live Nation Brasil: BABYMONSTER 2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN SÃO PAULO Pré-Venda Weverse e…",
+  "fonte": "Live Nation Brasil",
+  "link": "https://www.ticketmaster.com.br/event/babymonster",
+  "publicado": "2026-12-02T15:11:23.375163+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Nova data em fonte oficial",
+  "busca": "fonte oficial: livenation",
+  "detectadoEm": "2026-12-02T15:11:23.375163+00:00",
   "enviado": true
  }
 ]
