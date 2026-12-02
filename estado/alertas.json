@@ -1,17 +1,5 @@
 [
  {
-  "id": "primavera na cidade 2026 veja programacao de shows",
-  "titulo": "Primavera na Cidade 2026: veja programação de shows",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PbHBnY05qMUFHdzkzaWZOZVpPNzl4VU1fRUJYUG4wTnJfVkFrR3hRVW9rd0ZSM09FanZMZFZyTkI5WU5UYkRZRzJUV1loTkhUeWJla212X19OMnB5eEs2dThhanNQbEM5QlZUbnplUXNRc1VXUjFr?oc=5",
-  "publicado": "2026-10-19T15:52:16+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "festival Interlagos 2027",
-  "detectadoEm": "2026-10-20T23:33:48.415782+00:00",
-  "enviado": true
- },
- {
   "id": "the last ceremony sepultura fara show intimista em sp tmdqa",
   "titulo": "\"The Last Ceremony\": Sepultura fará show intimista em SP | TMDQA!",
   "fonte": "Tenho Mais Discos Que Amigos",
@@ -18455,6 +18443,18 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "feira São Paulo Expo 2027",
   "detectadoEm": "2026-12-02T13:40:58.070986+00:00",
+  "enviado": true
+ },
+ {
+  "id": "fonte:expocenternorte.com.br/eventos/wtm-latin-america",
+  "titulo": "Expo Center Norte: WTM Latin America A WTM Latin America é a plataforma mais dinâmica de viagens e turismo…",
+  "fonte": "Expo Center Norte",
+  "link": "https://www.expocenternorte.com.br/eventos/wtm-latin-america",
+  "publicado": "2026-12-02T13:51:41.254154+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Nova data em fonte oficial",
+  "busca": "fonte oficial: expocenternorte",
+  "detectadoEm": "2026-12-02T13:51:41.254154+00:00",
   "enviado": true
  }
 ]
