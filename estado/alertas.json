@@ -1,17 +1,5 @@
 [
  {
-  "id": "marisa monte orquestra se apresenta em sao paulo para show de despedida da turne",
-  "titulo": "Marisa Monte & Orquestra se apresenta em São Paulo, para show de despedida da turnê",
-  "fonte": "Folha do ABC",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMjlRaE51Y0dwWmVKQ0o3UFpNd3hzdWh6UVh3ZjBhRmNfVXR5UkpqaGpXckxaUkFQRmloMGhVWV8waWRHbDViQU5mLTVvMkRMbHpyTVNNRVhacU9hWXZSTy12SGhsM2VRWjh0UVdCdXNsT05VNVJpdEpsanVKTWR0UGVGa1k3UzFheDhVMWM3WVNXR2ZhcU1rXzgtemh5SlJ0LXRzQ2VyZlFCbWs?oc=5",
-  "publicado": "2026-10-19T18:56:03+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-10-20T23:33:43.992333+00:00",
-  "enviado": true
- },
- {
   "id": "nubank cria experiencia imersiva inspirada na formula 1 em sao paulo",
   "titulo": "Nubank cria experiência imersiva inspirada na Fórmula 1 em São Paulo",
   "fonte": "Publicitários Criativos",
@@ -18443,6 +18431,20 @@
   "rotulo": "🎤 Grande evento anunciado",
   "busca": "CCXP 2027",
   "detectadoEm": "2026-12-02T01:41:10.955687+00:00",
+  "enviado": true
+ },
+ {
+  "id": "ccxp26 sony anuncia painel e vinda de diretores de homem aranha alem do aranhave",
+  "titulo": "CCXP26 | Sony anuncia painel e vinda de diretores de Homem-Aranha: Além do Aranhaverso",
+  "fonte": "ArrobaNerd",
+  "fonteUrl": "https://www.arrobanerd.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMENNd0tUWUxKYjRjN3UzYUFkYjFtWFdRZFl4aEFBSlkyR0p5XzJXbXNIZFBsN2J0OG5IQ1RnQ0lLZmtxMDM0eFBOeDVVcE9RRzJSQ19wNlJka1pCXzZHQWhyemhoZEdZcXVBOW1RUlJfTXh6M25zaVdXNVNwX2FEMmpEaW12QkdUcWk3bEJKWFphZmlSZlMxd0ZXZDhLYTBZejE5UjNYTjlKMlZYVnp3cUhFdFbSAboBQVVfeXFMTU1YZHI4VGdUMkRQa2ZjeUx1Y1BOcVAyS0hCMXJYS3JmRDZkYmtZakNadWtiWXhNWHJWc29Na3FEQ2l6SkhJRTRwSE9XZmRYQXVRZ05HaDB2a0dCMWZuUWVPQ2JtWVRReTdZZUN0RGJFVTU2Y2cyNVdvNndmOGhLU0Nvc00wNndWakU5N3V4VFc0Ni1ZXzFSc3lhZVVQLW85aDNLYlhFcnBPTWNvdkhONmdMOGlqckd3T2RB?oc=5",
+  "publicado": "2026-12-01T22:15:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "feira São Paulo Expo 2027",
+  "detectadoEm": "2026-12-02T03:10:57.694641+00:00",
+  "linkReal": "https://www.arrobanerd.com.br/ccxp26-sony-anuncia-painel-e-vinda-de-diretores-de-homem-aranha-alem-do-aranhaverso/",
   "enviado": true
  }
 ]
