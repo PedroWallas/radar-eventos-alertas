@@ -1,17 +1,5 @@
 [
  {
-  "id": "ep games 2027 festival gamer de campinas volta com indie devs esports e inscrico",
-  "titulo": "EP Games 2027: Festival Gamer de Campinas Volta com Indie Devs, eSports e Inscrições Abertas!",
-  "fonte": "Gamerscore Brasil",
-  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sZGlrUG5BblhPajNHVFBGSndOOWE2dlZEQWxNVzdWMTM3X1NJNWRQbFhHVjg3WnFDT3FGN0RrblFKdGZrNHpuZ3N0M19keVU?oc=5",
-  "publicado": "2026-10-20T14:32:16+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "festival São Paulo 2027",
-  "detectadoEm": "2026-10-20T23:34:17.309537+00:00",
-  "enviado": true
- },
- {
   "id": "feira da blindagem de carros reune mais de mil profissionais em sao paulo e gara",
   "titulo": "Feira da blindagem de carros reúne mais de mil profissionais em São Paulo e garante espaço para 2027",
   "fonte": "bra1.com.br",
@@ -18495,6 +18483,21 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "Prefeitura de São Paulo show internacional gratuito",
   "detectadoEm": "2026-12-02T23:30:38.711442+00:00",
+  "enviado": true
+ },
+ {
+  "id": "ccxp 2026 datas ingressos como chegar e destaques de games e tecnologia",
+  "titulo": "CCXP 2026: datas, ingressos, como chegar e destaques de games e tecnologia",
+  "fonte": "EpicGeek",
+  "fonteUrl": "https://epicgeek.com.br",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdFNLUjlpOVA4eVVDS0pYU3RiZ3dMRTlLWkxjc29DdDk2U0VBcW5oMG5jb0J0N0dpRHNIdlRMbndTRTdrdkFyclFDck9fNWlzNHZQVVdhQ0ZqVFJUZ3ljaWRpU1lIWF9NUXoxZmtoZ1BUdlpTYTh1R0p6Nmo5WXFyZW56azNLZw?oc=5",
+  "publicado": "2026-12-02T23:00:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "CCXP 2027 datas",
+  "detectadoEm": "2026-12-02T23:51:38.810076+00:00",
+  "anuncio": true,
+  "linkReal": "https://epicgeek.com.br/ccxp-2026-datas-ingressos-como-chegar-games-tecnologia/",
   "enviado": true
  }
 ]
