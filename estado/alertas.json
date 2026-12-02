@@ -1,17 +1,5 @@
 [
  {
-  "id": "nathan sykes confirma shows em sao paulo e rio de janeiro em 2027",
-  "titulo": "Nathan Sykes confirma shows em São Paulo e Rio de Janeiro em 2027 |...",
-  "fonte": "Alpha FM 101.7",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMHhHb2xtbWRXX2ozbWNPOFppd09VS1JOeFg1TXFUMGJCS3VCMkF2bEJwM2p0VlBaXzZPOXJmZ2NIYl9uTjRPdDc5dDloSjBwMGE4d21YU1AtZmtnVmNXQmp5VEVWSGw1eUc3NjhxZ2N2ZDFwSGNSaXZGNU1rc1BIZGVpeXNySkF6RFNiTEtjY3dZUEJ4SEhIbTE5Q1Y?oc=5",
-  "publicado": "2026-10-20T18:53:16+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-20T23:34:02.211999+00:00",
-  "enviado": true
- },
- {
   "id": "duda beat e letrux fazem show juntas na sala sao paulo saiba mais",
   "titulo": "Duda Beat e Letrux fazem show juntas na Sala São Paulo; saiba mais",
   "fonte": "Billboard Brasil",
@@ -18469,6 +18457,18 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "megashow Avenida Paulista",
   "detectadoEm": "2026-12-02T16:50:34.900020+00:00",
+  "enviado": true
+ },
+ {
+  "id": "fonte:expocenternorte.com.br/eventos/celebra-show-2027",
+  "titulo": "Expo Center Norte: CELEBRA SHOW 2027 A Celebra Show é uma feira de negócios B2B (Business-to-Business), ou…",
+  "fonte": "Expo Center Norte",
+  "link": "https://www.expocenternorte.com.br/eventos/celebra-show-2027",
+  "publicado": "2026-12-02T17:41:24.672514+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Nova data em fonte oficial",
+  "busca": "fonte oficial: expocenternorte",
+  "detectadoEm": "2026-12-02T17:41:24.672514+00:00",
   "enviado": true
  }
 ]
