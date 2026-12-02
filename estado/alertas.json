@@ -1,29 +1,5 @@
 [
  {
-  "id": "bristol mira publico de grandes shows em sao paulo",
-  "titulo": "Bristol mira público de grandes shows em São Paulo",
-  "fonte": "Hotelier News",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOGpJZ0xfaHBkRlowRjA3UXB0eDNZazVVbjVfeXFocXdYekowdlVOOXJRUU1GRGFlMEU0Y3M3cHJzQlJ5Zk43LXZOZUNaZ196bmZoaUFHc2lrUzRRcFE3QlhlbHg2Y2hpd05NQkc2MkFTc1NoaDNmVEloSEtuZHpYSm9ZVTNrUQ?oc=5",
-  "publicado": "2026-10-20T12:44:26+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-10-20T23:33:43.991866+00:00",
-  "enviado": true
- },
- {
-  "id": "marisa monte esgota ultimo show da turne phonica em sp",
-  "titulo": "Marisa Monte esgota último show da turnê Phonica em SP",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpTkZ2ak4zRUdqYXQ5ZzlJM3lDMVFwUkpiR0E0VDZYTTNpNjRpc2lGaUpQaHFIMkNHRFRZbzA0N2wxa2xkSFlkQjJIUGhsdTJtZzBMS0xiOTZCbUR5SUo0UF9pZjBMTFpGT2JyUGdrSTNfYVlCUnc?oc=5",
-  "publicado": "2026-10-19T18:41:07+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-10-20T23:33:43.991917+00:00",
-  "enviado": true
- },
- {
   "id": "jorge ben jor reune 50 mil pessoas em show marcado por classicos e participacoes",
   "titulo": "Jorge Ben Jor reúne 50 mil pessoas em show marcado por clássicos e participações especiais",
   "fonte": "Revista Raça Brasil",
@@ -18438,6 +18414,33 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "evento de turismo São Paulo 2027",
   "detectadoEm": "2026-12-02T00:51:15.795691+00:00",
+  "enviado": true
+ },
+ {
+  "id": "a selecao brasileira masculina de basquete esta classificada para a copa do mund",
+  "titulo": "A Seleção Brasileira masculina de basquete está classificada para a Copa do Mundo de 2027. A vaga foi confirmada nesta segunda-feira (30), após a vitória por 85 a 71 sobre o México, no Ginásio do Ibirapuera, em São Paulo, pelas Eliminatórias das Améric",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Zb2dRbTFFb3ZObG94dS1rVXJiV1VlX044MEVoWHlITE5xZHdnX3Rfb3V0N1hlSEFVVVdDLXlrZDF5amtjdWxJQksxSERfU0ZCY1E?oc=5",
+  "publicado": "2026-12-01T21:08:45+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Vibra São Paulo 2027",
+  "detectadoEm": "2026-12-02T01:01:05.149335+00:00",
+  "enviado": true
+ },
+ {
+  "id": "primavera sound ba strokes faz a festa e da bis extra",
+  "titulo": "Primavera Sound BA: Strokes faz a festa e dá bis extra",
+  "fonte": "89 A Rádio Rock",
+  "fonteUrl": "https://www.radiorock.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZmg0a0h2YVJoWi13T044b0FscngwSzZoZncta3J3eEFDeE00blVrRXdpSEpZR1lkVngxOWxGeERZT09mYjJGVnRoNW9ENkRuQXhCSVZhdm82ZXp0d2JCMXVnQXk1TXNRSEJzVUZtRGJmT2FJb3U4d1RRekpPYXRWd3dpOFk0dUFGVVhGOVZWV1JrQQ?oc=5",
+  "publicado": "2026-11-30T06:37:59+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "data extra show São Paulo",
+  "detectadoEm": "2026-12-02T01:01:14.150690+00:00",
+  "linkReal": "https://www.radiorock.com.br/noticias/primavera-sound-buenos-aires-dia-2-strokes-setlist",
   "enviado": true
  }
 ]
