@@ -1,17 +1,5 @@
 [
  {
-  "id": "pussycat dolls promete show de tirar o folego em sao paulo",
-  "titulo": "Pussycat Dolls promete show \"de tirar o fôlego\" em São Paulo",
-  "fonte": "Alpha FM 101.7",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOFZ4c1VucTVENmRSSm01Y1o0SEVhZVI5MzNvUkZJbzBWa09QMThEVFBjQlg2bmV6UExBTk9aZnBWUzJSWldBa25zazFsWWg5NWZTaW5WazhLRnFWTUpFZXJDNlBaang2R3RBajE3bG9OZGp5ZllMTTJZV0ZZVHp0UTV4NC1OdGlYSm9HZ04wdlFrVWxnRFowbw?oc=5",
-  "publicado": "2026-10-19T19:00:04+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-10-20T23:33:43.992576+00:00",
-  "enviado": true
- },
- {
   "id": "shows internacionais em sao paulo movem turismo hoteleiro",
   "titulo": "Shows internacionais em São Paulo movem turismo hoteleiro",
   "fonte": "Portal ABC do ABC",
@@ -18446,6 +18434,20 @@
   "rotulo": "🎤 Grande evento anunciado",
   "busca": "feira São Paulo Expo 2027",
   "detectadoEm": "2026-12-02T09:10:56.402394+00:00",
+  "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "ingressos do carnaval 2027 retornam a venda nesta quarta as 18h com precos que v",
+  "titulo": "Ingressos do Carnaval 2027 retornam à venda nesta quarta às 18h com preços que vão de R$ 125 a R$ 10.200 e limite por CPF",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSGowb0QzZEp4eHRYMWJILXdDZzFONzVsY29idVNVcmVPNUNUOGlFSmlhcXBxcHJKaVprd05kLTRIYkZqa1AzNTdzVUJnTGFpVlNPMWhWRGpUMkRjdEc2eUVhMlQtSFJLQkxjMzF0UHo4X3dSNFhucjFISk03NEhMV2xfbUROc3NTdTkxbndONUxnSWs5X1BlZWNURXVLRExEMTN4NmtfR2tDYWdoUm9yYXJ1VlRZcmtDMXZ5cmtpR0dsWVVzQm9nY1BaVF9TSWtfSGppcHQ5X1R0UlZZVDJGM1NBSnVQSUdNUEdFN3dORWt2TVBUSWc?oc=5",
+  "publicado": "2026-12-01T23:37:56+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "evento de turismo São Paulo 2027",
+  "detectadoEm": "2026-12-02T10:21:05.933981+00:00",
   "anuncio": true,
   "enviado": true
  }
