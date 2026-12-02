@@ -1,29 +1,5 @@
 [
  {
-  "id": "the last ceremony sepultura fara show intimista em sp tmdqa",
-  "titulo": "\"The Last Ceremony\": Sepultura fará show intimista em SP | TMDQA!",
-  "fonte": "Tenho Mais Discos Que Amigos",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdXdtRGVYbjhVX2dvcXJqeW50bVM4em9xbjNiblVJbUV0dmFnOVFidllWTy1RSjAyaTJjMkN6SWlZUWw1OUdERnVUVi1oUmJPdDNTZ0xFMU9RSkFESThuVXFVRGRsZzNvaFd1Qk1kUGVhSU9EXzhPbldhRjY0N1FmTmtmZXcyVnZMd0RzdnlIaThKOWlKaGk1Y002MA?oc=5",
-  "publicado": "2026-10-20T18:15:42+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "show Suhai Music Hall",
-  "detectadoEm": "2026-10-20T23:33:52.937525+00:00",
-  "enviado": true
- },
- {
-  "id": "a perfect circle lanca clipe para starless e antecipa show em sao paulo",
-  "titulo": "A PERFECT CIRCLE lança clipe para “Starless” e antecipa show em São Paulo",
-  "fonte": "Roadie Crew",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaG1KdHV0bGVWSG9tQVhSVkN3bjRkaGkzb0RqbTVqYktPVjNHMS1EWXRsZWU0bGpOeUJFRERpalZwai1LWlgwOTVHZ0czSDJxQlh0ckp3Q3U4LVZQZE9iYk45VHo3bWFMTGx4WnhUTHVpWjBrSHV1b0F6SzFPZWd3LUNic3FvUlFmMHdKRUpBdkZUVGZBR21VZk9HMA?oc=5",
-  "publicado": "2026-10-19T06:12:05+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "show Suhai Music Hall",
-  "detectadoEm": "2026-10-20T23:33:52.937681+00:00",
-  "enviado": true
- },
- {
   "id": "fabio jr apresenta show beneficente no tokio marine hall em sao paulo",
   "titulo": "Fábio Jr. apresenta show beneficente no Tokio Marine Hall, em São Paulo",
   "fonte": "Boomerang Music",
@@ -18455,6 +18431,31 @@
   "rotulo": "🆕 Nova data em fonte oficial",
   "busca": "fonte oficial: expocenternorte",
   "detectadoEm": "2026-12-02T13:51:41.254154+00:00",
+  "enviado": true
+ },
+ {
+  "id": "blocos de sp solicitam adiamento de megashow na paulista durante o pre carn",
+  "titulo": "Blocos de SP solicitam adiamento de megashow na Paulista durante o pré-carn",
+  "fonte": "band.com.br",
+  "fonteUrl": "https://www.band.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOXpweVYzWmV1VUM2QnFGWUJVU3RsOVVDYk9IczB4U0NSZFVUX0NDZEMyLU5tMW9lZEN4WnZSSk5KSFl3TGFuZ1Z1UkZPSkNweXhSaG9OM3gwT2tnSUdHc2NSMWVRMHBIYlJXWGFIMG9pa2h1dVF3NUlrMDhKNFpFRzR4aTdocV9RZUxpYmZuTVNQQXgyUVlLbTJrX3kxaVMxQmY3elJLdk9YZXBaUWx6Nl9SN3FsMmIzMHpFdTRFNmtKcWNyTHFR?oc=5",
+  "publicado": "2026-12-02T13:50:17+00:00",
+  "prioridade": "CRITICO",
+  "rotulo": "🚨 MEGASHOW / PAULISTA",
+  "busca": "megashow Avenida Paulista",
+  "detectadoEm": "2026-12-02T14:10:45.130957+00:00",
+  "enviado": true
+ },
+ {
+  "id": "fonte:expocenternorte.com.br/eventos/arnold-south-america",
+  "titulo": "Expo Center Norte: Arnold South America \"O maior evento multiesportivo, de nutrição, saúde, bem-estar,…",
+  "fonte": "Expo Center Norte",
+  "link": "https://www.expocenternorte.com.br/eventos/arnold-south-america",
+  "publicado": "2026-12-02T14:11:32.275373+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Nova data em fonte oficial",
+  "busca": "fonte oficial: expocenternorte",
+  "detectadoEm": "2026-12-02T14:11:32.275373+00:00",
   "enviado": true
  }
 ]
