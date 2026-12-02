@@ -1,17 +1,5 @@
 [
  {
-  "id": "normani brilha em sp com show desfile e danca no after",
-  "titulo": "Normani brilha em SP com show, desfile e dança no after",
-  "fonte": "Terra",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWE9JalBsUEdfUkp5bmN3SlZWb3Y1eERGUGNXcFUzVkpseFkwQnBvUjY1WHhJNFQ0OUhWdEliblJ1MlN2Xzl4SjRHT0UtNW5DSkpHdTF6RWVwR0gzYWFFUkt0VnZrWE1CbTRtWkRERlpOZEo5NnVoSjVRNGI2bzhZek1oY3Fwd1pZVzBKMHpUNlVLTVYyTTBtVTNfSzUtOWQ1SEQzRXpRdEV4NnU1cVpIc2RreDNSTjhoRFNDQng2T2NzVnR4TURoU29FRVhEZEU?oc=5",
-  "publicado": "2026-10-19T21:10:26+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "show Mercado Livre Arena Pacaembu",
-  "detectadoEm": "2026-10-20T23:33:45.483364+00:00",
-  "enviado": true
- },
- {
   "id": "jet faz primeiro show no brasil em abril de 2027 ingressos ja estao a venda",
   "titulo": "JET faz primeiro show no Brasil em abril de 2027; ingressos já estão à venda",
   "fonte": "Tenho Mais Discos Que Amigos",
@@ -18451,6 +18439,18 @@
   "rotulo": "🆕 Nova data em fonte oficial",
   "busca": "fonte oficial: expocenternorte",
   "detectadoEm": "2026-12-02T13:11:23.810027+00:00",
+  "enviado": true
+ },
+ {
+  "id": "fonte:expocenternorte.com.br/eventos/expo-optica-2027",
+  "titulo": "Expo Center Norte: Expo Óptica 2027 A Expo Óptica é o maior evento do setor óptico da América Latina.…",
+  "fonte": "Expo Center Norte",
+  "link": "https://www.expocenternorte.com.br/eventos/expo-optica-2027",
+  "publicado": "2026-12-02T13:31:34.296813+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Nova data em fonte oficial",
+  "busca": "fonte oficial: expocenternorte",
+  "detectadoEm": "2026-12-02T13:31:34.296813+00:00",
   "enviado": true
  }
 ]
