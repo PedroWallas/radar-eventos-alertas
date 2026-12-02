@@ -1,17 +1,5 @@
 [
  {
-  "id": "instituto tokio marine apoia show beneficente em sao paulo",
-  "titulo": "Instituto Tokio Marine apoia show beneficente em São Paulo",
-  "fonte": "Revista Apólice",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVpySS1FWFFSTTIyTUJZbVJoc0x6cktNZW0tQzlxX2lnSzNCMVRuOTJYOHRSSHBEQVRvcHVTeUxYSGhPZmtlU2dfU0tOMHVLNENwcXJLUUJ3ZS1BMzZkakI1NDR3Q3JRYkU4aTNKZGNtVHhlMkFCZWVpNmliZWEwUUVNeGo4czlxTUJPRGx2T2ZkSXRTdjk1OFpqUHpNZw?oc=5",
-  "publicado": "2026-10-19T20:24:38+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "show Tokio Marine Hall",
-  "detectadoEm": "2026-10-20T23:33:55.868698+00:00",
-  "enviado": true
- },
- {
   "id": "elymar santos celebra 40 anos de carreira com show estrela luminosa em sao paulo",
   "titulo": "Elymar Santos celebra 40 anos de carreira com show “Estrela Luminosa” em São Paulo",
   "fonte": "Site GLP4",
@@ -18461,6 +18449,19 @@
   "busca": "show Vibra São Paulo 2027",
   "detectadoEm": "2026-12-02T14:31:07.651144+00:00",
   "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "sao paulo apresenta atrativos e empresas paulistanas em road show na iltm cannes",
+  "titulo": "São Paulo apresenta atrativos e empresas paulistanas em Road Show na ILTM Cannes 2026",
+  "fonte": "Prefeitura de São Paulo",
+  "fonteUrl": "https://prefeitura.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdjJLSmxRaWJ0WUY1SjNxWXU3UWhER0FsYkxMSFl5MWJWX2dXdklscEhOQ0szUzNMeWg0aGNWd3M0R05pbTB2VEhGYlhBbGR0SnRDVEdVNWM2djFLWTBhczFKYkRRTTNKV3FCdkY3T2xiT05HMXZfb2RfV19xSEJ0blNMNFhqb2paNUZ2SFBtZWJKWEMxUUM2MXY4b29aRGhHNDlpcF9HeHVTdFNNSWxMeHB5U01aR2M3YXpoUmtnaHVRMGVZMEpkUmpNcWw1dw?oc=5",
+  "publicado": "2026-12-02T14:36:59+00:00",
+  "prioridade": "CRITICO",
+  "rotulo": "🚨 MEGASHOW / PAULISTA",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2026-12-02T14:41:05.539534+00:00",
   "enviado": true
  }
 ]
