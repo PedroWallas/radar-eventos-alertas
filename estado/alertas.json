@@ -1,17 +1,5 @@
 [
  {
-  "id": "bts teloes dos shows em sp serao os mesmos usados na america latina",
-  "titulo": "BTS: telões dos shows em SP serão os mesmos usados na América Latina",
-  "fonte": "VEJA",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZDdCSS12ZjFYS2pqbVQyODNMVjI3QWFIX1RjckJ6aFR1bGpNVFJJVTRqSHNMaGphaEpUNTBBcmRyZWpIdktFRDJlaWtFUjFGbjVFZF9LMjQtVktaTk1ERTAyTXlldFRDUDhUNGxtaFFLMGRKb2RwSFBKelJ4TDBJSXRiZ2NMY09VWkxPWllqdUtGaUM2LUd6eVAyZFVLYjFwNGY1Y1pZWUxMMjExRVk5aGYxWndzQTZNbmI4?oc=5",
-  "publicado": "2026-10-19T20:23:25+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "Live Nation Brasil anuncia",
-  "detectadoEm": "2026-10-20T23:34:09.726412+00:00",
-  "enviado": true
- },
- {
   "id": "caldas country festival 2026 anuncia line up completo veja atracoes",
   "titulo": "Caldas Country Festival 2026 anuncia line-up completo; veja atrações",
   "fonte": "CNN Brasil",
@@ -18490,5 +18478,17 @@
   "anuncio": true,
   "linkReal": "https://www.nsctotal.com.br/entretenimento/the-town-2027-modalidades-ingressos-precos-vendas",
   "enviado": true
+ },
+ {
+  "id": "fonte:ticket360.com.br/evento/34600/ingressos-para-milsinho-toque-dez-e-netto-brito",
+  "titulo": "Ticket360: Terça · 20 Abril · 22h Milsinho Toque Dez e Netto Brito Espaço Unimed São Paulo / SP",
+  "fonte": "Ticket360",
+  "link": "https://www.ticket360.com.br/evento/34600/ingressos-para-milsinho-toque-dez-e-netto-brito",
+  "publicado": "2026-12-02T21:41:25.961685+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: ticket360",
+  "detectadoEm": "2026-12-02T21:41:25.961685+00:00",
+  "enviado": false
  }
 ]
