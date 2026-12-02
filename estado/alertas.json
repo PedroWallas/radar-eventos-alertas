@@ -1,17 +1,5 @@
 [
  {
-  "id": "banda paulistana fraterna apresenta novo album em show com jambu e verdan em man",
-  "titulo": "Banda paulistana Fraterna apresenta novo álbum em show com Jambu e Verdan em Manaus",
-  "fonte": "Portal Edilene Mafra",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZkRQQllEVTc2UzRwdGZ6bFhwemE3NUJQU1Bka0JmZWlIVmJab2N6SUQ5Q093bnJfdExaOFRMMm5WN3dpVDVweW5vTFQ0ZzNJQlVDMHEtOGQxYlRxY2U0bTJ0cTVxczcxV2FvTkJyTU5VNFByQXJJYTVvQXNNQktzX3oxN19IUGl3QlUwQzJpNnYzU2k5eHVRNzlnMndSOE43V0VfRklRSGQtZWxPODI3RWF1YTZ0OUU?oc=5",
-  "publicado": "2026-10-20T15:18:40+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-20T23:34:02.212415+00:00",
-  "enviado": true
- },
- {
   "id": "sao sebastiao sp tera temporada de verao com shows gratuitos de grandes nomes da",
   "titulo": "São Sebastião (SP) terá temporada de verão com shows gratuitos de grandes nomes da música nacional",
   "fonte": "VOENEWS",
@@ -18469,6 +18457,20 @@
   "rotulo": "🆕 Nova data em fonte oficial",
   "busca": "fonte oficial: expocenternorte",
   "detectadoEm": "2026-12-02T18:21:42.079173+00:00",
+  "enviado": true
+ },
+ {
+  "id": "babymonster em sao paulo data local e ingressos",
+  "titulo": "BABYMONSTER em São Paulo: data, local e ingressos",
+  "fonte": "Moodgate",
+  "fonteUrl": "https://moodgate.com.br",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQamppa2tjR0tLYk4xSVdwYzFtY056emVxekZlaDZ4T1N3ZDgtVTJSeFF2U01KX19zdXZuRHBMSmNOT2xHZ2p6Y1RWTkUwLUFuSmZ1b3E2c19SY3Fid0tBVTFGSnktSTJvNFVQSDRqSWk4ZmlhN25FTXhoN2owbWtLcjJkMjE1QlRUd3hnMy1YV2pFT3RGWWtxSHg1bzdjRVE?oc=5",
+  "publicado": "2026-12-02T18:06:30+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Suhai Music Hall",
+  "detectadoEm": "2026-12-02T18:31:10.224985+00:00",
+  "anuncio": true,
   "enviado": true
  }
 ]
