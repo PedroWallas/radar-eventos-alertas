@@ -1,29 +1,5 @@
 [
  {
-  "id": "rhapsody encerra formacao classica com shows no brasil em 2027",
-  "titulo": "Rhapsody encerra formação clássica com shows no Brasil em 2027",
-  "fonte": "UOL",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQnNtemNpZVAtNzlocERIV1o1U1lDUmVvazNUS1p3MDV3VkhRam9lQ2s1NHp1bUQxVTZKeHJGZHFjSTRsaXdYckdwZG9vSUpiTTJiTDAtWHlHTWdWeEM1bzctTDgyUERJeDcyQUh6VFZmVmlNeWExc003N2NacHpvYklkWElqLVdxdzIyLUhKVkFpeWVFSzBiZHo2Vm9DVTl1OFRmWTQxczVVVUtfQi10cHFaUXQyZThn?oc=5",
-  "publicado": "2026-10-20T16:24:05+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "anuncia turnê no Brasil 2027",
-  "detectadoEm": "2026-10-20T23:33:57.492513+00:00",
-  "enviado": true
- },
- {
-  "id": "panda anuncia primeira turne internacional com shows na europa",
-  "titulo": "Panda anuncia primeira turnê internacional com shows na Europa",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFUFV1TE04ZTFPZ2UwbkU2RkdRcFNtakxmaThOZXBLR1VHTEZCM1owR0N0d2k5LThLbFVmNnZDbGJObndxcjROQ3lQYnNWT2o2VVlydlhBTEtVXzZqVnVCMDZCdTQ0ZVJjMm5SSg?oc=5",
-  "publicado": "2026-10-20T21:10:55+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "anuncia turnê no Brasil 2027",
-  "detectadoEm": "2026-10-20T23:33:57.492686+00:00",
-  "enviado": true
- },
- {
   "id": "mika kobayashi conhecida por musicas de attack on titan e mais animes fara dois ",
   "titulo": "Mika Kobayashi, conhecida por músicas de ‘Attack on Titan’ e mais animês, fará dois shows no Brasil em 2027",
   "fonte": "JBox",
@@ -18462,6 +18438,32 @@
   "rotulo": "🆕 Nova data em fonte oficial",
   "busca": "fonte oficial: livenation",
   "detectadoEm": "2026-12-02T15:11:23.375163+00:00",
+  "enviado": true
+ },
+ {
+  "id": "fonte:ticketmaster.com.br/event/simone-tokio-marine-hall",
+  "titulo": "Tokio Marine Hall: Simone tokio marine hall",
+  "fonte": "Tokio Marine Hall",
+  "link": "https://www.ticketmaster.com.br/event/simone-tokio-marine-hall",
+  "publicado": "2026-12-02T15:31:31.306909+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: tokiomarine",
+  "detectadoEm": "2026-12-02T15:31:31.306909+00:00",
+  "enviado": false
+ },
+ {
+  "id": "sandy e junior esgotam pre venda de seis shows em sao paulo venda geral comeca n",
+  "titulo": "Sandy e Junior esgotam pré-venda de seis shows em São Paulo; venda geral começa nesta quinta (3)",
+  "fonte": "Imirante.com",
+  "fonteUrl": "https://imirante.com",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0pYRzVsb3Y4MTNzUTBfQWFSRjhvUVpsRFpFVFR0TE9nM081VjR5SEozQWlKd19wOVVLNmRHRlV0LTRyc3h6SDBraC03SGp1bnhUc1BubVdoU2ZlS0diaGVXamY2NUNndTYxa2lOMG1yV2hEZ0Q4N19sM0JPVU8zSkQ2SXdmYWNZaGI1SU9pME5YZFVXcGlWUWhSdGN4cEnSAaQBQVVfeXFMT1M0eU5BYkRhVmlRZ2M1WHAzZFdrSkFPRXNybEFhdThmMG4xT1NFYWF4YzB5SW5JNUdBcVoyVGdRS1daRTAwak9SME1qZUx2MHZFdTUxREdHZEtuUkM2ZVlTVEx1cDdZdC1wa2lDT2JCT1ZuUWtCYTZBUGF5UjFxWXBhemxRTERiRnlwaXdUeFdGYWs0eFZoamtlTlF2RUVjN3VNXzc?oc=5",
+  "publicado": "2026-12-02T12:54:24+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "pré-venda ingressos São Paulo show",
+  "detectadoEm": "2026-12-02T15:31:17.279041+00:00",
+  "anuncio": true,
   "enviado": true
  }
 ]
