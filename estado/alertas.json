@@ -1,29 +1,5 @@
 [
  {
-  "id": "jet faz primeiro show no brasil em abril de 2027 ingressos ja estao a venda",
-  "titulo": "JET faz primeiro show no Brasil em abril de 2027; ingressos já estão à venda",
-  "fonte": "Tenho Mais Discos Que Amigos",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRG9uUllicG0tbUt3aEwxQWFaU045MUFjc2I5T1NlU0Q2R0RLTHI3MFdDS1ItU2pJOW1BcHJwdnBRS0ZJVVRCRzdqQTZxZTdsRHpiYzFJYjRWeVRZNC0zTUpOamQwUU4zeXRTOWJQcF9IQjZ5cUVkMTRKZWRhTUNBMDAwRjdXR0NQMFE?oc=5",
-  "publicado": "2026-10-19T15:26:42+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "festival Interlagos 2027",
-  "detectadoEm": "2026-10-20T23:33:48.415595+00:00",
-  "enviado": true
- },
- {
-  "id": "lollapalooza brasil celebra 15 anos com line up que reune grandes nomes internac",
-  "titulo": "Lollapalooza Brasil celebra 15 anos com line-up que reúne grandes nomes internacionais e potência da música brasileira",
-  "fonte": "africanizeoficial.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMXpBaEhGYW5ENEhOV3BFZ2ctaDdCRXhMb3VXSUN5Z0VtSk1SZEJ6T2ZneGJIOVN3VUJBYmlpSzR5d2xLVWRlYnB6UWFKbXhCZjVyTEhGMlladmxXZ0U4N0JDTkdyWk1vQXJQbDlnamY2VWhuSnlvdmQ1V3NqZ1kzN0FXcWxNMi1iX2pkSHBPSWtJX3VrOThTQlgxR2dxMlJGTGtFeUFoTVRVS2hRY3dBcHZ3eTVGUXNFSjA1OHJfcUctenpNVFR5QVlaX01EVlpHME1hdnIwbUFUOHNpNnJQdWZjVExPdw?oc=5",
-  "publicado": "2026-10-19T20:38:34+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "festival Interlagos 2027",
-  "detectadoEm": "2026-10-20T23:33:48.415732+00:00",
-  "enviado": true
- },
- {
   "id": "primavera na cidade 2026 veja programacao de shows",
   "titulo": "Primavera na Cidade 2026: veja programação de shows",
   "fonte": "Billboard Brasil",
@@ -18451,6 +18427,34 @@
   "rotulo": "🆕 Nova data em fonte oficial",
   "busca": "fonte oficial: expocenternorte",
   "detectadoEm": "2026-12-02T13:31:34.296813+00:00",
+  "enviado": true
+ },
+ {
+  "id": "falha de sinalizacao afeta linha 5 lilas do metro de sp horas apos descarrilamen",
+  "titulo": "Falha de sinalização afeta Linha 5-Lilás do Metrô de SP horas após descarrilamento na Linha 9-Esmeralda",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQY210VlZ2bjduWXZFTkw4WVhCeC1FYXBUZVhVM0pTTHJLUWtTNFIyMmViWmNseDhWV2xsSlhHRDZYQ0Jwcm8xbVBGblpPYldCdWJOMTBwb3haZWl5OHhneXpRQVBrNUh0OGJEQ19HZ2NMSng0SUk4WXl6Sy14Ri1mRy1ueEpTUFVnLWFjYWRNMzhvci1zY1N3U3I3blNEdm95WkljQkk0MlZDb3hWdE9uanBSYnY4a0ktcHJwcTJ4Y1BqYkVGeFo3Q1V4U0FLV0didkNIaUtxVzFNMmhaZjllUENrRF91OTI4MDQ3SlVwSGlXelBLcUVWc2htc0NQUXQxUzFWWlBjTdIBlgJBVV95cUxObXpkSTloM0tsa3A4TEhaNDlvM0lpNzhtQlFtUUJwbEdpaEtxeGFwRWNYc0lJcjliQXl1VExWdEZkQWhWRW1aUUlaWEdDMXZWRnhKLXNCOVZ5RlI4V3duX0tCLXdTeVBlSmk3U2hyaGhSQnA3bWR3c3hWcWozZmFXNXpjMHltbHNTRTc0d3oyME1OUVR1Skp3MVNYSkJlSHV2NFNVWXV2MEdJODFwdnpoeDJiSGNTcERfUHlQb2pXdXk0eW5XbWI3OVNxSlg2OThYc2NtSnlibTlCaklDRDV5M25PT0owMUVwSXBERkZKb1h1NDBfRHZrZDc0bXNuWUdZNm5iYkhySUdWMHhOU1VLS1pYazFwZw?oc=5",
+  "publicado": "2026-12-02T11:41:09+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve metrô São Paulo",
+  "detectadoEm": "2026-12-02T13:40:47.968308+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/02/falha-de-sinalizacao-afeta-circulacao-da-linha-5-lilas-do-metro-de-sp-horas-apos-descarrilamento-na-linha-9-esmeralda.ghtml",
+  "enviado": true
+ },
+ {
+  "id": "empresas de sumare podem reservar estandes para a feira do empreendedor 2027 do ",
+  "titulo": "Empresas de Sumaré podem reservar estandes para a Feira do Empreendedor 2027 do Sebrae - Portal da Cidade",
+  "fonte": "Portal da Cidade - Sumaré / SP",
+  "fonteUrl": "https://sumare.portaldacidade.com",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSFZzNnRyTk5PTnVEa1AyMlZiYnAwanhLMmlxcXp2ZEttUlc3TUJzdHo0aTh2VVNPVFM2eWQtYlBpSmI4c3VIc1JiMHlUUGNsbnE5SkhEZXJJcDhXWG53bmNCb0pyVUtmS2U3eEVYb20xYmhmdWhmYVU2RmRzd251LVcxdGZqZ1dKNzNJSWRZY1J1YVNHc2JUTkhOaWw0V3gtVTg5aTFQV0Y0ejd1R1lZZGllNV81bmJYblhJRW9SRVFEaUREMmR0NFk3amc0X2tuX3Z2TVhKMGo2WlE?oc=5",
+  "publicado": "2026-12-02T13:17:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira São Paulo Expo 2027",
+  "detectadoEm": "2026-12-02T13:40:58.070986+00:00",
   "enviado": true
  }
 ]
