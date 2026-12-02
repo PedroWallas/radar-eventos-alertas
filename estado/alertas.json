@@ -1,17 +1,5 @@
 [
  {
-  "id": "mobilidade 5 dicas para os shows do bts em sp",
-  "titulo": "Mobilidade: 5 dicas para os shows do BTS em SP",
-  "fonte": "Mobilidade Sampa",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQU5xQURYRVpKd3BtdnZ4YUZsakxZWHRJY2RYbURuS2haRkV5NkV2eV8zdldRQS1uVjhBNklEYnRvRHF6M1YtT1lGNTdvSzMtVW9rdXY1Q0Z5eUVqT09kN2hHd0RGSGRCTFpmZnFqZlJ2Zk5OU3dUMm5KYzFFaTZUWlhwbkphTWRoN3M0MlFycWNWZXRqcXZRSE16VHNSdw?oc=5",
-  "publicado": "2026-10-19T01:27:43+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "pré-venda ingressos São Paulo show",
-  "detectadoEm": "2026-10-20T23:34:03.790432+00:00",
-  "enviado": true
- },
- {
   "id": "ticketmaster brasil confirma vazamento de dados de clientes que compraram ingres",
   "titulo": "Ticketmaster Brasil confirma vazamento de dados de clientes que compraram ingressos em 2025",
   "fonte": "Mix Vale",
@@ -18481,6 +18469,21 @@
   "rotulo": "🚨 MEGASHOW / PAULISTA",
   "busca": "feira de negócios São Paulo 2027",
   "detectadoEm": "2026-12-02T20:41:05.909948+00:00",
+  "enviado": true
+ },
+ {
+  "id": "babymonster no brasil confira os detalhes sobre a turne show em sao paulo e prec",
+  "titulo": "BABYMONSTER no Brasil: confira os detalhes sobre a turnê, show em São Paulo e preços",
+  "fonte": "Entretetizei",
+  "fonteUrl": "https://entretetizei.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOGRPU0dJdHVwYWU0N21YRFhUWXZwNVVDVExESlpCZ2dZN193X2lqNUY0MTBLekpBZ0ZBU051aEVwLWdROFNBZUZ2UFVTd2I1MWZiblV5eDRjODlhZm9TcUhudml0UENUdmp2M2ZiQ3VTM3FUYkpOanJFZnAxVFJlVHpYM1p2YU9meUNRMGdPRUxEMU1Db3J6a1NOdTdLbFRnQ3JBcG5seGtUblJkRE9Icg?oc=5",
+  "publicado": "2026-12-02T20:55:37+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Show internacional em SP",
+  "busca": "Live Nation Brasil anuncia",
+  "detectadoEm": "2026-12-02T21:01:18.833379+00:00",
+  "anuncio": true,
+  "linkReal": "https://entretetizei.com.br/babymonster-no-brasil-confira-os-detalhes-sobre-a-turne-show-em-sao-paulo-e-precos/",
   "enviado": true
  }
 ]
