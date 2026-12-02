@@ -1,17 +1,5 @@
 [
  {
-  "id": "caldas country festival 2026 anuncia line up completo veja atracoes",
-  "titulo": "Caldas Country Festival 2026 anuncia line-up completo; veja atrações",
-  "fonte": "CNN Brasil",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQUpTV0tYYWw3TVFnNWhvc1pXOUY0aEdvSjRPWGZ0VjhrNzg5NDVNSUdaZmQ1Y0twdVFzMVlYYkJlRW9qMnhkelRTcDNuS1ladV84dVA4aGlsRW5weHFDUHVPaXpyVF9pSGxvNkRlcjg2Rkk0dUc0elJXOUtob0NaTFdzcnB1LVlyTjBnWTdPTUFyZTdBN1R4aElOWEgtbVllV1lNVGlhY2F4UHZl?oc=5",
-  "publicado": "2026-10-20T18:11:35+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "Live Nation Brasil anuncia",
-  "detectadoEm": "2026-10-20T23:34:09.726563+00:00",
-  "enviado": true
- },
- {
   "id": "live nation confirma estrutura de teloes para shows do bts no brasil e esclarece",
   "titulo": "Live Nation confirma estrutura de telões para shows do BTS no Brasil e esclarece dúvidas dos fãs",
   "fonte": "BH 24 Horas",
@@ -18490,5 +18478,20 @@
   "busca": "fonte oficial: ticket360",
   "detectadoEm": "2026-12-02T21:41:25.961685+00:00",
   "enviado": false
+ },
+ {
+  "id": "the town 2027 quando comecam as vendas de ingressos e quais atracoes estao confi",
+  "titulo": "The Town 2027: quando começam as vendas de ingressos e quais atrações estão confirmadas?",
+  "fonte": "BNews SP",
+  "fonteUrl": "https://www.bnewssaopaulo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdHZyVTE2R0pqNDFHSml3aDdhN2M3UjU4dUFpUkcyZmhqVmV1ZEJqV19BUDh6OG1Pc2t5d2J0Q1BORW1FY0pVU21jamJzeHpqY180ZXN4VnF3SU1RNVJWSEM0QXFPRFVxVnFLY01QYVFPRElyM1Z0a3FlRS11S3J5MWdyUzhyWm1sQUFLNEZiTElBWXBxX3FqeWh1OW1IaE5adXNybFlOM1RZaHZPczhMb1F4OTR5Mjk4N25TMWZSTm5ObGRkT2hhQUVBZ2RBOU93YzIyUVEwVUhzYmp2N3RHUWRn0gHnAUFVX3lxTE1JZEloMUhKb3ZNMHRLMnVTWlg2NmhSenc2RjlVUm83bGdGOFNEczhHWlFPUVVxNlpXLTdBWEEyWkswUjVEbHRsWDdSamVKckh4REpUTDlLbWczVmZBanFnQnNxSFVJVDBDVzhCdkFBdmt4TExVb1k3enl6dlBuVnUtTFpnWjBMSHpwLXVZZlJRMVRyMTNCbzMtNkJUeFNuUHZ1REJTblVUQktnT3VSVWJJa0JDbGtnNWNBLTYzdHJ6cGZOSEJyb3dNcExxVjZSQ2xpX04wUURzeXE0N0MwUmVVX2NPRGp3Yw?oc=5",
+  "publicado": "2026-12-02T22:15:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-02T23:01:12.550798+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.bnewssaopaulo.com.br/noticias/entretenimento/the-town-2027-quando-comecam-as-vendas-de-ingressos-e-quais-atracoes-estao-confirmadas.html",
+  "enviado": true
  }
 ]
