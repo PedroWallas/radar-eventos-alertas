@@ -1,29 +1,5 @@
 [
  {
-  "id": "sao sebastiao sp tera temporada de verao com shows gratuitos de grandes nomes da",
-  "titulo": "São Sebastião (SP) terá temporada de verão com shows gratuitos de grandes nomes da música nacional",
-  "fonte": "VOENEWS",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVlk2RnI3MWJheGxOMzBEREhqaWtTOHdENEllWGpfVVFqVkRsMGtFMmQtN3BZaG0zbVBqeFR0T3FEdG5jQXlXRjZqZndQZHVjamgzY2l3TVpMbXF6cS1nQnR6a1FpNkxKM0RmTzZjMUM1UHhkNjdVWTdxWlhQd3BTa2ltTEppWFNKVjVvbGlHR3hpWWdBSFI5V1BDMDQxblBlZGhHTXFGaEREMTFIdFRiQVNUWWlxZ1JHWllaYQ?oc=5",
-  "publicado": "2026-10-20T16:48:02+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-20T23:34:02.212572+00:00",
-  "enviado": true
- },
- {
-  "id": "iza e matue sao confirmados no gp sao paulo de f1 e reforcam shows da fanzone em",
-  "titulo": "IZA e Matuê são confirmados no GP São Paulo de F1 e reforçam shows da Fanzone em Interlagos",
-  "fonte": "Trambicast",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRlo0SkJtcUFJSWRlUXpVbjhkRHhDdzJ0TWdZNzJUdE9HeVUwMXRlYXdCMVVOWV83Vjg4bXdzbHB0Zmt0T0wzenpCVDV0eW0yVGhmZ1ZOMVpKZGtieUJxQnBwckpMT3RHeXo4dV9pZ0xyTllBNGdNYS1XMk91Q0xBY1ZZQU1mYU0?oc=5",
-  "publicado": "2026-10-20T00:55:00+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento em estádio ou autódromo",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-20T23:34:02.212767+00:00",
-  "enviado": true
- },
- {
   "id": "programacao e locais de shows primavera na cidade 2026 sp",
   "titulo": "Programação e Locais de Shows: Primavera na Cidade 2026 – SP",
   "fonte": "topingressos.com.br",
@@ -18471,6 +18447,37 @@
   "busca": "show Suhai Music Hall",
   "detectadoEm": "2026-12-02T18:31:10.224985+00:00",
   "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "fonte:visitesp:azaleia-oriental-o-povo-yi-e-a-memoria-viva-da-china",
+  "titulo": "Visite São Paulo (calendário de eventos): Azaleia Oriental – O Povo Yi e a Memória Viva da China (12/12 a 16/12) · Memorial da América Latina",
+  "fonte": "Visite São Paulo (calendário de eventos)",
+  "link": "https://visitesaopaulo.com/evento/azaleia-oriental-o-povo-yi-e-a-memoria-viva-da-china/",
+  "publicado": "2026-12-02T18:41:23.572135+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: visitesp",
+  "detectadoEm": "2026-12-02T18:41:23.572135+00:00",
+  "evento": {
+   "nome": "Azaleia Oriental – O Povo Yi e a Memória Viva da China",
+   "inicio": "2026-12-12",
+   "fim": "2026-12-16",
+   "local": "Memorial da América Latina",
+   "tipo": "Shows e Festivais"
+  },
+  "enviado": false
+ },
+ {
+  "id": "fonte:expocenternorte.com.br/eventos/circuito-doutor-ie-2027",
+  "titulo": "Expo Center Norte: Circuito Doutor-IE 2027 O Circuito Doutor-IE é um evento técnico automotivo voltado a…",
+  "fonte": "Expo Center Norte",
+  "link": "https://www.expocenternorte.com.br/eventos/circuito-doutor-ie-2027",
+  "publicado": "2026-12-02T18:41:23.572135+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Nova data em fonte oficial",
+  "busca": "fonte oficial: expocenternorte",
+  "detectadoEm": "2026-12-02T18:41:23.572135+00:00",
   "enviado": true
  }
 ]
