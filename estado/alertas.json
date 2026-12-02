@@ -1,17 +1,5 @@
 [
  {
-  "id": "primavera na cidade 2026 programacao e shows em sp",
-  "titulo": "Primavera na Cidade 2026 – Programação e Shows em SP",
-  "fonte": "ingressomais.com.br",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDSTlsdGFtNFVGZXJqdmRHbFk4MlFLWm9tUURNOFB5OVFrWWVFTWJENUlWbEU5UDVfWnhqaTFvQVpUdGxCV09MTWFseFlfR0ZvdkF5QWluVDJzcnRlLUtqZUhORDhjR3pFdjdjdEVBMGRxNm8?oc=5",
-  "publicado": "2026-10-20T13:07:03+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-20T23:34:02.212972+00:00",
-  "enviado": true
- },
- {
   "id": "buritama rodeio festival 2026 divulga programacao por dia e pontos de venda ingr",
   "titulo": "Buritama Rodeio Festival 2026 divulga programação por dia e pontos de venda ingressos",
   "fonte": "Portal Brasil",
@@ -18478,6 +18466,18 @@
   "rotulo": "🆕 Nova data em fonte oficial",
   "busca": "fonte oficial: expocenternorte",
   "detectadoEm": "2026-12-02T19:11:26.016212+00:00",
+  "enviado": true
+ },
+ {
+  "id": "fonte:expocenternorte.com.br/eventos/abcasa-fair-agosto-2027",
+  "titulo": "Expo Center Norte: ABCASA FAIR AGOSTO 2027 A ABCasa Fair é a maior feira B2B de Casa e Decoração da América…",
+  "fonte": "Expo Center Norte",
+  "link": "https://www.expocenternorte.com.br/eventos/abcasa-fair-agosto-2027",
+  "publicado": "2026-12-02T19:31:35.116802+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Nova data em fonte oficial",
+  "busca": "fonte oficial: expocenternorte",
+  "detectadoEm": "2026-12-02T19:31:35.116802+00:00",
   "enviado": true
  }
 ]
