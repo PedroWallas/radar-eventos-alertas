@@ -1,29 +1,5 @@
 [
  {
-  "id": "es leva moqueca e pescado capixaba a feira em sao paulo",
-  "titulo": "ES leva moqueca e pescado capixaba a feira em São Paulo",
-  "fonte": "ES Hoje",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15X2VOaHB6cFlaMDQ0d3N3TzBvQW1CTGJvWWlUMzFuaWNvWTEtSzQxcUxleTdBQ0V5M0tyMlBWdlRHY05hNmgtZzQtZDVGZ3JYaEFNMVhaeFZlcW1lWGhvRDBhdjF6VGRWWDdtU05RZVY3QQ?oc=5",
-  "publicado": "2026-10-22T13:29:52+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-10-23T21:51:00.416794+00:00",
-  "enviado": true
- },
- {
-  "id": "bts em sao paulo veja o que procon exige sobre palco teloes e ingressos",
-  "titulo": "BTS em São Paulo: veja o que Procon exige sobre palco, telões e ingressos",
-  "fonte": "BNews SP",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZXRjX3FCX2NvZ1dvV1ZqMEJpYU9TZVg1OUUwY1ZEb3pzZ2pFWUM3TnJGeV80Yl8yQW1rd0N2VkpqN200RENEdFFLMjFyOTdZb2RNLThRQ2VOUF9ycDVGMjB0MS1UZ1BKaUl1eUNJNWt6bDM1eVRhMmVRdG9zR0FCT09wb0pITl8xNzh2aVc5OWtDS05fSkJVSFhqT0N0UzRtcDNwRG9MbTI4WC1KY29JeFhRaGhPRG5TZ0VmQ3Z2XzR0YThJZlNPZjEza01LSHVTRGp30gHTAUFVX3lxTE9ldGNfcUJfY29nV29XVmowQmlhT1NlWDU5RTBjVkRvenNnakVZQzdOckZ5XzRiXzJBbWt3Q3ZWSmo3bTREQ0R0UUsyMXI5N1lvZE0tOFFDZU5QX3JwNUYyMHQxLVRnUEppSXV5Q0k1a3psMzV5VGEyZVF0b3NHQUJPT3BvSkhOXzE3OHZpVzk5a0NLTl9KQlVIWGpPQ3RTNG1wM3BEb0xtMjhYLUpjb0l4WFFoaE9EblNnRWZDdnZfNHRhOElmU09mMTNrTUtIdVNEanc?oc=5",
-  "publicado": "2026-10-23T22:14:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Live Nation Brasil anuncia",
-  "detectadoEm": "2026-10-24T00:01:17.688338+00:00",
-  "enviado": true
- },
- {
   "id": "aguia branca anuncia viagens diarias entre sao paulo e flamengo no rio de janeir",
   "titulo": "Águia Branca anuncia viagens diárias entre São Paulo e Flamengo, no Rio de Janeiro, a partir desta sexta-feira (23)",
   "fonte": "Diário do Transporte",
@@ -19422,6 +19398,34 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "evento de turismo São Paulo 2027",
   "detectadoEm": "2026-12-03T20:21:09.565109+00:00",
+  "enviado": true
+ },
+ {
+  "id": "sesi anuncia shows gratis com tassia reis mpb4 mariana aydar e paula lima",
+  "titulo": "Sesi anuncia shows grátis com Tássia Reis, MPB4, Mariana Aydar e Paula Lima",
+  "fonte": "VEJA SÃO PAULO",
+  "fonteUrl": "https://vejasp.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMXphbzZ3Vk5fN29zYmJjMlN3RFRYUFhZRVRoZFB6bVlnZ05CaHJVRWFFUHUxRVhPYlVkejd5MFM5dFdxaDJfdmlpelZiVFpuVXZLYXhzX3pWSHplN0R2TndJOC1CWWptQjktR3loWG5BRGh3ejEyMzdrcXJIdzJ5NW1QYk1PZGtDaUtZMGRaN2tTcXUxWFQ2ckJ4eHFzd2EtSnVkT1VlU2RLMlJsOGVR?oc=5",
+  "publicado": "2026-12-03T20:18:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-03T20:30:41.687540+00:00",
+  "anuncio": true,
+  "linkReal": "https://vejasp.abril.com.br/cultura-lazer/sesi-shows-gratis-tony-tornado-cordel-do-fogo-encantado-tassia-reis/",
+  "enviado": true
+ },
+ {
+  "id": "centro de convivencia recebe feira hippie de natal todos os dias ate 24 de dezem",
+  "titulo": "Centro de Convivência recebe Feira Hippie de Natal todos os dias até 24 de dezembro",
+  "fonte": "Campinas.com.br",
+  "fonteUrl": "https://campinas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMV8yTWpBTHVKRlNsSkd2OFhaRVpnaEg5azM5YjJfVDlVZzVWNW9keFlIa1lPaXVkSUQ4ekFzSkVSZDFjTnphTTcwcFVRTEY5Z0tWUmZfYWxINFhFRGh1OFMxdVpEZ2FPRHJNNmZucmlNd2t2dTVTdk9SdDJQNGdLcVlEekhLU0V0WkUwSFcyRUZWZ2VMcXczV1hFSXEzQmpaRFh4ZGJ4dkprMU95NUIzMzRwLU9YUQ?oc=5",
+  "publicado": "2026-12-03T19:06:40+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival Campinas 2027",
+  "detectadoEm": "2026-12-03T20:31:27.887052+00:00",
   "enviado": true
  }
 ]
