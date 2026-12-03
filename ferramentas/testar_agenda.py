@@ -11,6 +11,8 @@ assert F.datas_texto("30 de outubro a 1º de novembro de 2026") == ["2026-10-30"
 assert F.datas_texto("19 a 22 de novembro de 2026")[-1] == "2026-11-22" and F.datas_texto("Múltiplas datas") == []
 assert F.fim_ld({"startDate": "2027-04-10T22:00:00-03:00", "endDate": "2027-04-11T04:00:00-03:00"}) == "2027-04-10"  # acaba de madrugada: um dia só
 assert F.fim_ld({"startDate": "2027-04-10T10:00", "endDate": "2027-04-11T20:00"}) == "2027-04-11" and F.fim_ld({"startDate": "2027-04-10", "endDate": "2027-04-12"}) == "2027-04-12"
+t = F.ev_ticketmaster("https://x.test", "STARSHIP featuring Mickey Thomas | São Paulo | 13/05/2027", "13 de Maio de 2027", "", {"local": "Espaço Unimed"})
+assert t["nome"] == "STARSHIP featuring Mickey Thomas" and t["inicio"] == t["fim"] == "2027-05-13" and F.ev_ticketmaster("u", "X Tour", "Múltiplas datas", "", {}) is None
 assert F.ev("Zoológico de São Paulo", "2027-01-01") is None
 
 assert A.rua("R. Augusta, 2.075 - Cerqueira César") == "Rua Augusta 2075" and A.rua("Alameda Lorena 1501 Jardim Paulista") == "Alameda Lorena 1501"

@@ -162,19 +162,29 @@ def visitesp(_, tudo):
     return out
 
 
+BILHETERIA = "https://faro.radar-eventos.workers.dev/publico/bilheteria"  # vitrine da Ticketmaster lida pelo Faro
+
+
+def ev_ticketmaster(url, nome, descricao, inicio, lugar):
+    nome = re.sub(r"\s*\|\s*(venda geral|\d\d/\d\d/\d{4}|s[aã]o paulo)(?=\s*(\||$))", "", txt(nome), flags=re.I).strip(" |")
+    dias = datas_texto(descricao) or ([inicio] if re.fullmatch(r"20\d\d-\d\d-\d\d", inicio or "") else [])
+    e = ev(nome, dias[0], dias[-1], url=url, **lugar) if dias else None
+    if e and (date.fromisoformat(dias[-1]) - date.fromisoformat(dias[0])).days + 1 != len(dias):
+        e["dias"] = dias
+    return e
+
+
 def ticketmaster(cache, _):
-    h = ler("https://www.ticketmaster.com.br/")
+    """A Ticketmaster recusa os servidores do GitHub (403): quando isso acontece, vale a lista que o Faro lê e publica."""
+    try:
+        h = ler("https://www.ticketmaster.com.br/")
+    except Exception as err:  # noqa: BLE001
+        print("  ticketmaster direto:", str(err)[:50])
+        d = json.loads(ler(BILHETERIA))
+        return [ev_ticketmaster(x["url"], x["nome"], x["descricao"], x.get("inicio"), {"local": re.split(r" - AVCB| \| | - Alvar", x.get("local") or "")[0], **{k: x.get(k) for k in ("endereco", "cidade", "uf")}}) for x in d["eventos"]]
 
     def pagina(u, p):
-        for o in ld(p):
-            nome = re.sub(r"\s*\|\s*(venda geral|\d\d/\d\d/\d{4}|s[aã]o paulo)(?=\s*(\||$))", "", txt(o.get("name")), flags=re.I).strip(" |")
-            dias = datas_texto(o.get("description")) or ([str(o["startDate"])[:10]] if re.match(r"20\d\d-", str(o.get("startDate"))) else [])
-            if dias:
-                e = ev(nome, dias[0], dias[-1], url=u, **lugar_ld(o))
-                if (date.fromisoformat(dias[-1]) - date.fromisoformat(dias[0])).days + 1 != len(dias):
-                    e["dias"] = dias
-                return [e]
-        return []
+        return [ev_ticketmaster(u, o.get("name"), o.get("description"), str(o.get("startDate"))[:10], lugar_ld(o)) for o in ld(p)][:1]
     return paginas(["https://www.ticketmaster.com.br/event/" + s for s in re.findall(r"event/([a-z0-9-]+)", h)], pagina, cache)
 
 
