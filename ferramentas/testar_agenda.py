@@ -9,6 +9,8 @@ import agenda_fontes as F  # noqa: E402
 assert F.datas_texto("01, 03, 09, 11, 23 e 25 de Julho de 2027") == ["2027-07-01", "2027-07-03", "2027-07-09", "2027-07-11", "2027-07-23", "2027-07-25"]
 assert F.datas_texto("30 de outubro a 1º de novembro de 2026") == ["2026-10-30", "2026-10-31", "2026-11-01"]
 assert F.datas_texto("19 a 22 de novembro de 2026")[-1] == "2026-11-22" and F.datas_texto("Múltiplas datas") == []
+assert F.fim_ld({"startDate": "2027-04-10T22:00:00-03:00", "endDate": "2027-04-11T04:00:00-03:00"}) == "2027-04-10"  # acaba de madrugada: um dia só
+assert F.fim_ld({"startDate": "2027-04-10T10:00", "endDate": "2027-04-11T20:00"}) == "2027-04-11" and F.fim_ld({"startDate": "2027-04-10", "endDate": "2027-04-12"}) == "2027-04-12"
 assert F.ev("Zoológico de São Paulo", "2027-01-01") is None
 
 assert A.rua("R. Augusta, 2.075 - Cerqueira César") == "Rua Augusta 2075" and A.rua("Alameda Lorena 1501 Jardim Paulista") == "Alameda Lorena 1501"

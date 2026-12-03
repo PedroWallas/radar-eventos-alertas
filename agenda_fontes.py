@@ -116,6 +116,14 @@ def lugar_ld(o):
     return {"local": re.split(r" - AVCB| \| | - Alvar", txt(l.get("name")))[0], "endereco": txt(a.get("streetAddress")), "cidade": txt(a.get("addressLocality")), "uf": txt(a.get("addressRegion"))}
 
 
+def fim_ld(o):
+    """Último dia do evento. Show que começa às 22h e acaba às 4h é de um dia só: fim até o meio-dia conta para a véspera."""
+    ini, fim = str(o.get("startDate")), str(o.get("endDate"))
+    if re.match(r"20\d\d-\d\d-\d\dT(0\d|1[0-2]):", fim) and fim[:10] > ini[:10]:
+        return (date.fromisoformat(fim[:10]) - timedelta(days=1)).isoformat()
+    return fim[:10]
+
+
 def paginas(urls, ler_pagina, cache):
     """Lê a página de cada evento uma vez por semana, dentro do limite da rodada. O que já foi lido sai do cache."""
     out, velho = [], (date.fromisoformat(HOJE) - timedelta(days=7)).isoformat()
@@ -177,7 +185,7 @@ def ticket360(cache, _):
         time.sleep(0.6)
 
     def pagina(u, p):
-        return [ev(o.get("name"), str(o.get("startDate"))[:10], str(o.get("endDate"))[:10], url=u, **lugar_ld(o)) for o in ld(p) if re.match(r"20\d\d-", str(o.get("startDate")))][:1]
+        return [ev(o.get("name"), str(o.get("startDate"))[:10], fim_ld(o), url=u, **lugar_ld(o)) for o in ld(p) if re.match(r"20\d\d-", str(o.get("startDate")))][:1]
     return paginas([u for u in urls if "confraternizacao" not in u and "estacionamento" not in u], pagina, cache)
 
 
@@ -289,7 +297,7 @@ def eventbrite(_, __):
                     from agenda import municipio  # o site põe o bairro no lugar da cidade
                     if not municipio(l["cidade"]):
                         l["endereco"], l["cidade"] = f"{l['endereco']} {l['cidade']}".strip(), nome
-                    out.append(ev(o.get("name"), str(o.get("startDate"))[:10], str(o.get("endDate"))[:10], url=o.get("url"), **l))
+                    out.append(ev(o.get("name"), str(o.get("startDate"))[:10], fim_ld(o), url=o.get("url"), **l))
             time.sleep(1)
     return out
 
