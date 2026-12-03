@@ -1,17 +1,5 @@
 [
  {
-  "id": "paverama fest 2027 veja datas atracoes musicais e feiras da programacao oficial",
-  "titulo": "Paverama Fest 2027: veja datas, atrações musicais e feiras da programação oficial",
-  "fonte": "Passeios.org",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnenJwbFRDZW1zUGh0Z0czSWlXODd1SVk5VlFqZkdFdEFEOElzdHkwYmlzdnRFNTdEdklybUFJaU1BR05VaHlkN0oxMkJ0QTR5RkNZTDFMX2ZBNXdfbk8zT1p3?oc=5",
-  "publicado": "2026-10-19T16:16:39+00:00",
-  "prioridade": "COMERCIAL",
-  "rotulo": "💼 Feira / congresso",
-  "busca": "calendário de eventos São Paulo 2027",
-  "detectadoEm": "2026-10-21T01:51:11.084615+00:00",
-  "enviado": true
- },
- {
   "id": "camarote do festival virada salvador 2027 tem ingressos de ate r 1 8 mil",
   "titulo": "Camarote do Festival Virada Salvador 2027 tem ingressos de até R$ 1,8 mil",
   "fonte": "Muita Informação",
@@ -18606,6 +18594,20 @@
   "busca": "show Santos 2027",
   "detectadoEm": "2026-12-03T08:51:21.186900+00:00",
   "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "sandy e junior venda geral comeca quinta veja precos e regras",
+  "titulo": "Sandy e Junior: venda geral começa quinta; veja preços e regras",
+  "fonte": "tmc.com.br",
+  "fonteUrl": "https://tmc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMUTlNcDV0YXAzV050VE9CNnhxaWRBM3J5dzRsdTNXaDRUSmpjaDNIQ19YUS03a1BTOVJrdTd3NEpLRkxydmRmSmZ2cWdEdmlzMXZHVE1TN0RpZXJ6VldZclZ3TWZkM2tyM215SlBneUZjcUNKM0xTeTVDblJyc3c?oc=5",
+  "publicado": "2026-12-03T09:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-03T09:12:26.222637+00:00",
+  "artista": "Sandy e Junior",
   "enviado": true
  }
 ]
