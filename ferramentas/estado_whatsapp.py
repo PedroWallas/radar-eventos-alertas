@@ -28,7 +28,7 @@ if not (BASE and INST and TOK):
     sys.exit("Green-API não configurado.")
 print("conta:", (ler("getStateInstance") or {}).get("stateInstance"))
 s = ler("getSettings") or {}
-print("intervalo entre mensagens (ms):", s.get("delaySendMessagesMilliseconds"), "| fila:", len(ler("showMessagesQueue") or []))
+print("intervalo entre mensagens (ms):", s.get("delaySendMessagesMilliseconds"), "| registra entrega:", s.get("outgoingWebhook"), "| registra recebidas:", s.get("incomingWebhook"), "| fila:", len(ler("showMessagesQueue") or []))
 so_num = lambda t: "".join(c for c in str(t or "") if c.isdigit())  # noqa: E731
 para, grupo, dono = so_num(os.environ.get("WHATSAPP_TO")), os.environ.get("GREENAPI_GRUPO_APE", "").strip(), so_num(str(s.get("wid", "")).split("@")[0])
 fim = lambda n: n[-8:]  # noqa: E731 - compara sem DDI, DDD e nono dígito
@@ -36,6 +36,8 @@ print("destino é o mesmo número que envia:", bool(para) and fim(para) == fim(d
 if para:
     r = ler("checkWhatsapp", corpo={"phoneNumber": int(para)}) or {}
     print("destino existe no WhatsApp:", r.get("existsWhatsapp"), "| endereço igual ao cadastrado:", (so_num(str(r.get("chatId")).split("@")[0]) == para) if r.get("chatId") else "não informado")
+    cid = str(r.get("chatId") or "")
+    print("endereço do WhatsApp: tipo", cid.split("@")[-1] or "?", "| dígitos:", len(so_num(cid.split("@")[0])), "| mesmo final:", fim(so_num(cid.split("@")[0])) == fim(para))
 if grupo:
     g = ler("getGroupData", corpo={"groupId": grupo if grupo.endswith("@g.us") else grupo + "@g.us"}) or {}
     ps = g.get("participants") or []
