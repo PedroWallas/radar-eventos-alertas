@@ -1,17 +1,5 @@
 [
  {
-  "id": "polemica com ingressos do bts leva ministerio publico a agir em sp",
-  "titulo": "Polêmica com ingressos do BTS leva Ministério Público a agir em SP",
-  "fonte": "VEJA SÃO PAULO",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbEJxa3hyeGJHS2pDczJxWVFJOGIxUkxlQklOWTFpLUhfd1hNdjdnSWVSY3ZhSE1EZjVOWXYwUTgzTS1PcHlQWFJBUGlZYTdhbHZLQWplNzVZQ3N1TVc0NFlTd3hWWXFNS0RoQ2haSmFFemQyNGdPbXVUQW9rLWVVVE1yY2Q5ajkxaDRjWEVJd2pXYURvVkhJMEhXS0FTTVJj?oc=5",
-  "publicado": "2026-10-22T15:14:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-23T21:01:10.520972+00:00",
-  "enviado": true
- },
- {
   "id": "onde comprar a army bomb do bts em sao paulo para o show",
   "titulo": "Onde comprar a ARMY Bomb do BTS em São Paulo para o show",
   "fonte": "Agora Litoral",
@@ -19410,6 +19398,21 @@
   "busca": "show único no Brasil São Paulo",
   "detectadoEm": "2026-12-03T18:50:50.784058+00:00",
   "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "xlov lota show em sao paulo apos cancelamento no inicio do ano",
+  "titulo": "XLOV lota show em São Paulo após cancelamento no início do ano",
+  "fonte": "UOL",
+  "fonteUrl": "https://www.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcFp4UFhRcjRLX3hmWHliMmtyOFZqNE9GcHVPR1VpeFpLcmZUenlBTHBXQkh3aU9kQXlMWUViZ1BhQmFUM3lTWTZVOS04bmJuUzZJdUctenM4VEg5eEs0WmdrWXNVNW8tWldYZ203cHhLMU9wRmQzTmdPaVFINDRpVWJjZlRxOUhUWnNqRGFSWE44SS1GckVNVjFGNVZvZkdzX19ETFRsZDhRS1Z3MUhPRWYtTm93YTdFMVE?oc=5",
+  "publicado": "2026-12-03T16:31:14+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "k-pop show São Paulo 2027",
+  "detectadoEm": "2026-12-03T19:01:40.573397+00:00",
+  "tipoAlerta": "mudanca-data",
+  "linkReal": "https://www.uol.com.br/toca/noticias/2026/12/03/xlov-lota-show-em-sao-paulo-apos-cancelamento-no-inicio-do-ano.ghtm",
   "enviado": true
  }
 ]
