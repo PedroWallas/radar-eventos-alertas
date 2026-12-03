@@ -1,17 +1,5 @@
 [
  {
-  "id": "u2 confirma show extra no morumbis veja data e venda de ingressos",
-  "titulo": "U2 confirma show extra no MorumBIS; veja data e venda de ingressos",
-  "fonte": "BNews SP",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRkhMTjg2cmNuQXlMbUFMb2ljTjk5NEkzcmlTQ3JkcnBKNlRBV2V5RV82U1ZUUTNNVkl5MkFyUVA1ZnJpeGZqc1RucGlxQUg4c3B0VWdQc0QxQVROalVJWklPN0d4NnR6YlBKWXEweElyQzFSZFF2MDgwQkZwOE96ZS1GQXA2MEhxcldMWUp2c3FJTWQ0QnVZRU1Wb0VSbDdfeUhndE80akZRbHE2bjdfTDdRamZFZUd3QU44dzY4Nnp4dGhWdnfSAcsBQVVfeXFMT2t1RUVhNWVXU1VoTXBQVUpaa3FOVmZMSkdVb0NFdWlnbTZlV1NIaEhhVTBreW1nR0g1UXM2X1FfZWwtLUc0RUFlWUtDYXNPOVBjQW15ckpuekFQU2Z6TlJUMkVGWkdQOFhvRVZXMl9JQ0ZYSjE3SEVNSk9WWGJiRHZkenRJeHhRQWFhN0wycGRrTGhVa25rd0ZJQjF0M1czdFY1Q0twN3F4TkhGaE5Ma1dPZzI2MTRXZzAyQUNic1VtNGRQVlFfNjQ2cWM?oc=5",
-  "publicado": "2026-10-22T21:46:00+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "show MorumBIS 2027",
-  "detectadoEm": "2026-10-22T23:40:03.012706+00:00",
-  "enviado": true
- },
- {
   "id": "sao paulo define datas dos jogos contra o santos pelo paulistao feminino",
   "titulo": "São Paulo define datas dos jogos contra o Santos pelo Paulistão Feminino",
   "fonte": "Arquibancada Tricolor",
@@ -19373,6 +19361,19 @@
   "detectadoEm": "2026-12-03T16:01:22.503448+00:00",
   "tipoAlerta": "ruptura",
   "linkReal": "https://cbn.globo.com/sao-paulo/noticia/2026/12/03/onibus-eletricos-em-sp-apresentam-indice-de-falhas-diarias-quase-70percent-menor-que-os-veiculos-a-diesel.ghtml",
+  "enviado": true
+ },
+ {
+  "id": "sao paulo recebe festival gratuito de cinema dedicado ao universo animal",
+  "titulo": "São Paulo recebe festival gratuito de cinema dedicado ao universo animal",
+  "fonte": "Viagem e Turismo",
+  "fonteUrl": "https://viagemeturismo.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORDR6Zzc4QlBnamxCeHM2QThJNEk1UXVUdHdTVVNlOGswMDYzN3BXekd4QnFyTWtXYnVPNEtfMmhEbWM3RndaeHh6QmsxX2JjNVFuRzVTRklkRUloWXUzZ0JwenZkQzJHTjAySXZBQVRrQ3h5QkktR1VJdEtzblVjcUxkcEhuZ2pBWWVnSlNIZVRtTEVXc0pqQk91VnotQnNleWhxYjlnemt5RzlPaWhnM2NtRWNoVzg?oc=5",
+  "publicado": "2026-12-03T16:01:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agências de viagem evento São Paulo",
+  "detectadoEm": "2026-12-03T16:11:19.459468+00:00",
   "enviado": true
  }
 ]
