@@ -1,29 +1,5 @@
 [
  {
-  "id": "formula 1 aquece turismo em sao paulo e impacta viagens ate de quem nao vai a co",
-  "titulo": "Fórmula 1 aquece turismo em São Paulo e impacta viagens até de quem não vai à corrida",
-  "fonte": "R7",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZWpxS3BtSXJBM1NDd2lpLVBTcDk5WkNIQmxyLWJtWlRlWDRsWWpxem9PMVBNWG5HVk1uQThIQ0thVHdYZV9sZ3lrY2l5Z1dBcWVVY0pZdVl1UDctNmN2bXZvWTZqOEFXc3JadjcwRlQzeTF4OGM0VThnb3ZIQnlENlNWa3lXNnh1bmUzWkhSN2lVX0VGandJeGV5cjNHRUhJUGZRd19FVXgyN3F0ay1CLVpoZkZxb1Y1WGI2ZmtJbmk2OWpJTTViVjlNWFc0cXJnV1ctRVgxOHV3MTdmYmc?oc=5",
-  "publicado": "2026-10-24T05:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-10-24T05:21:00.395117+00:00",
-  "enviado": true
- },
- {
-  "id": "roteiro bts em sao paulo veja outras atividades para os fas de k pop alem dos sh",
-  "titulo": "Roteiro BTS em São Paulo: Veja outras atividades para os fãs de k-pop, além dos shows",
-  "fonte": "Estadão",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUDFNS2ZIOWtOYXF6dlhTMEx1Z1BRV0t0eGNER2pZVDAxSXlzcVpRYjRKOFo4MTJzTFdpV0RJb2lyQXRXOGl5Mlhja2NhS1dQVFRmclJDd0VkcDFrOVg1NHhNTGI5N1dlY2NpQ1lybkdpSEdWM18wQzRZcG9SQ2tvTFJONUFlV1llNmVpZkJQUjN0b1F6LVFWYUpNcXlON1JxS1ItaUtLeFJLeXVNUzhTRURwZFhmbThRWHM1X25Ob0RkaGto0gHEAUFVX3lxTE9QMU1LZkg5a05hcXp2WFMwTHVnUFFXS3R4Y0RHallUMDFJeXNxWlFiNEo4WjgxMnNMV2lXRElvaXJBdFc4aXkyWGNrY2FLV1BUVGZyUkN3RWRwMWs5WDU0eE1MYjk3V2VjY2lDWXJuR2lIR1YzXzBDNFlwb1JDa29MUk41QWVXWWU2ZWlmQlBSM3RvUXotUVZhSk1xeU43UnFLUi1pS0t4Ukt5dU1TOFNFRHBkWGZtOFFYczVfbk5vRGRoa2g?oc=5",
-  "publicado": "2026-10-24T09:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-10-24T10:10:35.821831+00:00",
-  "enviado": true
- },
- {
   "id": "show barra possibilidade de fanfast no nubank parque",
   "titulo": "Show barra possibilidade de fanfast no Nubank Parque",
   "fonte": "tmc.com.br",
@@ -19431,5 +19407,29 @@
   "tipoAlerta": "ruptura",
   "linkReal": "https://odia.ig.com.br/cabo-frio/2026/12/7328452-procon-abre-processo-de-multa-contra-enel-por-apagao-em-cabo-frio.html",
   "enviado": true
+ },
+ {
+  "id": "fonte:ticket360.com.br/evento/34592/ingressos-para-menos-e-mais",
+  "titulo": "Ticket360: Sexta · 12 Março · 22h30 Menos é Mais Espaço Unimed São Paulo / SP",
+  "fonte": "Ticket360",
+  "link": "https://www.ticket360.com.br/evento/34592/ingressos-para-menos-e-mais",
+  "publicado": "2026-12-03T22:01:35.739775+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: ticket360",
+  "detectadoEm": "2026-12-03T22:01:35.739775+00:00",
+  "enviado": false
+ },
+ {
+  "id": "fonte:ticket360.com.br/evento/33896/ingressos-para-samba-sampa-2027-com-ferrugem-e-sorriso-maroto-e-belo",
+  "titulo": "Ticket360: Sábado · 8 Maio · 12h Samba Sampa 2027 com Ferrugem, Sorriso Maroto e Belo Sambódromo do…",
+  "fonte": "Ticket360",
+  "link": "https://www.ticket360.com.br/evento/33896/ingressos-para-samba-sampa-2027-com-ferrugem-e-sorriso-maroto-e-belo",
+  "publicado": "2026-12-03T22:01:35.739775+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: ticket360",
+  "detectadoEm": "2026-12-03T22:01:35.739775+00:00",
+  "enviado": false
  }
 ]
