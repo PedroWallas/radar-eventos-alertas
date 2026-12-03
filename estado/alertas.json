@@ -1,29 +1,5 @@
 [
  {
-  "id": "que horas comeca o show do iron maiden em sao paulo no domingo 25",
-  "titulo": "Que horas começa o show do Iron Maiden em São Paulo no domingo (25)?",
-  "fonte": "Rolling Stone Brasil",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS3RPU1dHU0MyR3lWcWNlSFp4MHpxYl9PeXB6MGNOSzBPeXFxaFotWDRmRjQ4T3d0TGZBQ21FSVBRcG14Q3NVWldWY3NZM2gwYlBpdEdvMl9Qcnk5RkxYd253b2RTUk1vTHFVUXd1OTBWWUk2TmxSNW9zWE8zelpWYTJtYzd6a0pHNzFMb1VzRXhUR3gyOE9nU1BaaV9sVlpqZ2cyZA?oc=5",
-  "publicado": "2026-10-23T20:20:12+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-10-23T21:00:48.061120+00:00",
-  "enviado": true
- },
- {
-  "id": "rainbow six siege ingressos para o six invitational 2027 em sp",
-  "titulo": "Rainbow Six Siege: ingressos para o Six Invitational 2027 em SP",
-  "fonte": "Última Ficha",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUUM4WmRVR3dBQ0FkNjJiZGVZN010aDZ0Vzd4OGhvcHVzXzNNSHdhckRMQ1VCbHk5WV9GYmtNUmRSc2lDa2ROMDBRZkFNTmw2TzFlTkhKN3BFZDBDMi1QdkpPekRyZHI2UjlldUV1ZTBzMkhheXA1TjJFN1pkbDdUcFU4YjJBblFrbWhDdlVnZi05dw?oc=5",
-  "publicado": "2026-10-23T20:16:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Suhai Music Hall",
-  "detectadoEm": "2026-10-23T21:01:01.281997+00:00",
-  "enviado": true
- },
- {
   "id": "polemica com ingressos do bts leva ministerio publico a agir em sp",
   "titulo": "Polêmica com ingressos do BTS leva Ministério Público a agir em SP",
   "fonte": "VEJA SÃO PAULO",
@@ -19405,6 +19381,35 @@
   "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
   "detectadoEm": "2026-12-03T18:22:28.467367+00:00",
   "artista": "Sandy e Junior",
+  "enviado": true
+ },
+ {
+  "id": "daniel caesar anuncia show em sao paulo em dezembro com a turne son of spergy",
+  "titulo": "Daniel Caesar anuncia show em São Paulo em dezembro com a turnê 'Son of Spergy'",
+  "fonte": "Terra",
+  "fonteUrl": "https://www.terra.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd3VYekxyVEtYcWFUYmdHSVR3N2hJR0NxTndjekVUOGRHMWRvcm1TMjdKcDJlUkhDMFVGQWlOdXN5bVZXWGQxOHlIOWtJS1JCajRHSFo4TVktTWZQc3JuZ3l6NG1kTUJ1WU1mR1VLc21XM3NUYzl2UXJ5emc1QjR6UGhLbFB0Vm81N0Ywc010ZDIwQUpWZlhtMnY3elI3T3l1X1ZQNVo0bG5ZU2pHM1p0R1lpZ3h4ckY0UFA5QUFDLW02MzFWbnRwVVp6aUotOEMxUXJiTDhJaFRBSHRzV3lPbllLclBKTk1EQXpqV0NzV3czYkJzQkFN?oc=5",
+  "publicado": "2026-12-02T08:00:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-03T18:50:46.169447+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.msn.com/pt-br/musica/noticias/daniel-caesar-anuncia-show-em-s%C3%A3o-paulo-em-dezembro-com-a-turn%C3%AA-son-of-spergy/ar-AA29kNIf",
+  "enviado": true
+ },
+ {
+  "id": "the town 2027 bon jovi slipknot e marilyn manson sao as primeiras atracoes veja ",
+  "titulo": "The Town 2027: Bon Jovi, Slipknot e Marilyn Manson são as primeiras atrações; veja o line-up",
+  "fonte": "Mix FM",
+  "fonteUrl": "https://radiomixfm.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SbndNZ0dDZllGYmRRNHJUTld3VW1TZGdIV0hhX3VGYWllZ3RndXhNZ3dZQm45cnA4dlRnZDd2TXo0Y3U4NkJwdmU2SkNKaDlrUnZuWkVxWHNGTl9VQnVFZElyeFFMVUU2?oc=5",
+  "publicado": "2026-12-03T18:38:58+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-03T18:50:50.784058+00:00",
+  "anuncio": true,
   "enviado": true
  }
 ]
