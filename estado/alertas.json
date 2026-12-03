@@ -1,18 +1,5 @@
 [
  {
-  "id": "u2 no brasil venda de show extra em sp comeca nesta sexta feira 23 saiba mais",
-  "titulo": "U2 no Brasil: venda de show extra em SP começa nesta sexta-feira (23); saiba mais",
-  "fonte": "Conexão POP",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd2ZjdFhmXy1WODVXWEpia200N2hJV3BYTklxdkhoN1V2SVBfbUpyem9fcURyNTdtR1h3cUdtcDZlUzM3TjdCZmVJbEg4UWkyRF9ybFdfWlRmSVRlOHhwT1dmSHFyUzNZb1Y2WDUyS2lKUXUxRU0yUnh1MmdPa1Blc1NOUkN0ZC0tSGVJczZkMm5tTS1BV2xfWW0tZ045QWpTSWNNMjZHSQ?oc=5",
-  "publicado": "2026-10-23T17:54:58+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "pré-venda ingressos São Paulo show",
-  "detectadoEm": "2026-10-24T17:37:47.247389+00:00",
-  "tipoAlerta": "mudanca-data",
-  "enviado": true
- },
- {
   "id": "gp de sao paulo 2026 corrida em interlagos movimentou r 2 3 bilhoes no ano passa",
   "titulo": "GP de São Paulo 2026: corrida em Interlagos movimentou R$ 2,3 bilhões no ano passado; veja ingressos",
   "fonte": "melhorinvestimento.net",
@@ -19437,6 +19424,25 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "anunciado festival São Paulo line-up",
   "detectadoEm": "2026-12-03T22:40:50.416721+00:00",
+  "enviado": true
+ },
+ {
+  "id": "agenda:menos-e-mais-2027-03-12-3550308",
+  "titulo": "Menos é Mais · 12/03/2027 · Espaço Unimed, São Paulo",
+  "fonte": "Ticket360",
+  "link": "https://www.ticket360.com.br/evento/34592/ingressos-para-menos-e-mais",
+  "publicado": "2026-12-03T22:52:19+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Evento novo na agenda",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-03T23:02:37.374302+00:00",
+  "evento": {
+   "nome": "Menos é Mais",
+   "inicio": "2027-03-12",
+   "fim": "2027-03-12",
+   "local": "Espaço Unimed",
+   "tipo": ""
+  },
   "enviado": true
  }
 ]
