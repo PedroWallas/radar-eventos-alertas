@@ -23,5 +23,7 @@ jobs:
           GREENAPI_URL: ${{ secrets.GREENAPI_URL }}
           GREENAPI_INSTANCE: ${{ secrets.GREENAPI_INSTANCE }}
           GREENAPI_TOKEN: ${{ secrets.GREENAPI_TOKEN }}
+          WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
+          GREENAPI_GRUPO_APE: ${{ secrets.GREENAPI_GRUPO_APE }}
           PROCURAR: ${{ inputs.procurar }}
         run: python ferramentas/estado_whatsapp.py
