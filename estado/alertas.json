@@ -1,17 +1,5 @@
 [
  {
-  "id": "mercedes benz projeta fenatran 10 menor do que edicao anterior",
-  "titulo": "Mercedes-Benz projeta Fenatran 10% menor do que edição anterior",
-  "fonte": "AutoData Editora",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdnh1d2c3a1N0TVlXa1p5YmJfY1dsYlJ2SE1EN1JlX2JHTUppM00wb1ZpQXhfaWF5aTYwWVE2b1AwZ3lDbXp3anBmdGFSSXhsYkZpc012aTBoNHJBSTRDWmVhd0hRcHNBYXZhcWwtSTF1Y0V2QW9jTEJfNzI4ZzRBOHhrTjdyR3dMNDg0OC1WNHBlTUYzY3RpdGFyc3FmSTZTTXc2V3ppeFdmaGZCY055VGJLUDh1UQ?oc=5",
-  "publicado": "2026-10-22T22:13:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-10-23T06:49:22.587305+00:00",
-  "enviado": true
- },
- {
   "id": "slayer toca album classico na integra em show unico no brasil",
   "titulo": "Slayer toca álbum clássico na íntegra em show único no Brasil",
   "fonte": "VEJA SÃO PAULO",
@@ -19389,6 +19377,19 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "congresso internacional São Paulo 2027",
   "detectadoEm": "2026-12-03T16:51:07.013436+00:00",
+  "enviado": true
+ },
+ {
+  "id": "rabeca cultural recebe tributo a luiz melodia nesta sexta feira",
+  "titulo": "Rabeca Cultural recebe tributo a Luiz Melodia nesta sexta-feira",
+  "fonte": "Campinas.com.br",
+  "fonteUrl": "https://campinas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZExUWEZMdldpZW95RU9PcXROY0ExVFI1UnBkRzZNN1FYMDc5TXBqcjZrWmduZ2oyMnpIYUNKVm0wYzNhVU5seW1pM2VEQzNoTEZJUDNuQ0hELXFVWEYzUHNUWjlLWlBjZmlwOUx6OXBBUTY2UjJxa1k4V0VMN0xuSWdPNjREUWtuTnZOSTIyQ05nMzdQejRtX215RQ?oc=5",
+  "publicado": "2026-12-03T00:58:09+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival Campinas 2027",
+  "detectadoEm": "2026-12-03T17:11:34.491816+00:00",
   "enviado": true
  }
 ]
