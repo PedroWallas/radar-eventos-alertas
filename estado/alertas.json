@@ -1,17 +1,5 @@
 [
  {
-  "id": "u2 adiciona show ao morumbis complicando agenda do sao paulo",
-  "titulo": "U2 adiciona show ao MorumBIS, complicando agenda do São Paulo",
-  "fonte": "Portal Hortolândia",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS2RFRHFUaGtGS0R1X1VCOFRkRHJlSUZEakl1a1g2ZF9QeWlZSGowMDU0S3BBZEpKS2Q2WW9XRzV3cG9RUXpsZGplM2QyNDE4ald3U19IYVlZTHY4NEY3RzZ6TDFWMm1yazJsbDVmNWZGQ0s4NnhxRW8zdmVCalJsZG5uamtjbThXa0ZZV043aEo1OGVZR3hmd0JPLThKV0FabmRLRTJGRjVUVDN2V3Y3eHNIb01YVkUxN0E?oc=5",
-  "publicado": "2026-10-22T21:27:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show MorumBIS 2027",
-  "detectadoEm": "2026-10-22T23:40:03.012459+00:00",
-  "enviado": true
- },
- {
   "id": "u2 confirma show extra no morumbis veja data e venda de ingressos",
   "titulo": "U2 confirma show extra no MorumBIS; veja data e venda de ingressos",
   "fonte": "BNews SP",
@@ -19370,6 +19358,21 @@
   "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
   "detectadoEm": "2026-12-03T15:52:35.565906+00:00",
   "artista": "Sandy e Junior",
+  "enviado": true
+ },
+ {
+  "id": "onibus eletricos em sp apresentam indice de falhas diarias quase 70 menor que os",
+  "titulo": "Ônibus elétricos em SP apresentam índice de falhas diárias quase 70% menor que os veículos a diesel",
+  "fonte": "CBN",
+  "fonteUrl": "https://cbn.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPOUZWSF91WlFXbFhwTVVUQzF6OHFSQXh3ZkZwRG93TW95V1F3WGlQY2tuNDNzSURlNnNubFJGTDJvY2ZKZS1rLV8yNnpfVGg1RTlpZ0FzRDdqNGJsMmRVZEFTTGZkWE15UnNlSU9pSW51V0t4N1hUb3gtQTROZFk2ZDFkOVNRZTdJWFplaWZJVFlTNGZnOWQwSTN4OXNjLVk2VnBYWjV4cDhBWmVhM3BLdHhld2FjNEdsTXJsN2doTFY1a3JRYjEyWGZMakJ6NE42c3MyQkwybGEzc0g4Z2FMY1dObmZ5aWtIZDlXbkpFYmlyMW5fQ0hXQUJ1a0VlckF6LUNv0gGDAkFVX3lxTE85RlZIX3VaUVdsWHBNVVRDMXo4cVJBeHdmRnBEb3dNb3lXUXdYaVBja240M3NJRGU2c25sUkZMMm9jZkplLWstXzI2el9UaDVFOWlnQXNEN2o0YmwyZFVkQVNMZmRYTXlSc2VJT2lJbnVXS3g3WFRveC1BNE5kWTZkMWQ5U1FlN0lYWmVpZklUWVM0Zmc5ZDBJM3g5c2MtWTZWcFhaNXhwOEFaZWEzcEt0eGV3YWM0R2xNcmw3Z2hMVjVrclFiMTJYZkxqQno0TjZzczJCTDJsYTNzSDhnYUxjV05uZnlpa0hkOVduSkViaXIxbl9DSFdBQnVrRWVyQXotQ28?oc=5",
+  "publicado": "2026-12-03T14:48:28+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "GP São Paulo Fórmula 1 2028",
+  "detectadoEm": "2026-12-03T16:01:22.503448+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://cbn.globo.com/sao-paulo/noticia/2026/12/03/onibus-eletricos-em-sp-apresentam-indice-de-falhas-diarias-quase-70percent-menor-que-os-veiculos-a-diesel.ghtml",
   "enviado": true
  }
 ]
