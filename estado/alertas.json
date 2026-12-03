@@ -1,41 +1,5 @@
 [
  {
-  "id": "show barra possibilidade de fanfast no nubank parque",
-  "titulo": "Show barra possibilidade de fanfast no Nubank Parque",
-  "fonte": "tmc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVlhsdl81YVpfdFBCVlBhUDVrdEd4c3JxOC1CbHpGU3ZiektoSkIyMElUVkN6RWxweTd3OVBlSXNCdUtHOHdNLV9QN1NQaXdaU0MxRDVEM0ZPN0s0WW5fSUxkSVBWdkVyWmZZem5fVWhMNGgxbjZhZDQ3Zk9vNGtGdlJhVkF2VVk?oc=5",
-  "publicado": "2026-10-24T10:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-10-24T10:30:50.862990+00:00",
-  "enviado": true
- },
- {
-  "id": "overkill anuncia shows no brasil em 2027 veja cidades e ingressos",
-  "titulo": "Overkill anuncia shows no Brasil em 2027; veja cidades e ingressos",
-  "fonte": "VEJA SÃO PAULO",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54SXY5YUtEUF83NDdSaldFUktUbjRlTm5WNmdLTUVpeDBsbUZLaEF2RDFTNldFOXdCWDZCTDRXa09XS2NWZGIxNkx4eHY3SUJEaUdwb3dkczhZZkJiYno0Qm9rRzFNUWtlV0g1Y05LTW44UllrMzNGVg?oc=5",
-  "publicado": "2026-10-24T11:00:03+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show internacional em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-24T11:10:42.771969+00:00",
-  "enviado": true
- },
- {
-  "id": "charles leclerc lidera primeiro treino livre do gp dos eua de formula 1 gabriel ",
-  "titulo": "Charles Leclerc lidera primeiro treino livre do GP dos EUA de Fórmula 1; Gabriel Bortoleto termina em oitavo",
-  "fonte": "Diário de São Paulo",
-  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdVcwNDZTWGRIUm1WR0YxNS12bzBnazVBanhkdHNpNEdTbnloeGg5Tk4zcWxwSUszYmhUd0cyLXdlRHBqZTBXWVR2QTh4X1VZSFloaVpEVHlJU3dVV0JPVGZJVDhsaEJoVGVEeURDLV9LUzNNV1dnS0hwWlk4ODgtdFJlNm02YWJwa00yc21NVzkxaktuZ1dFbUFHOHZNQ016MGtXM2NPVURXamVPRGk3TmpJNC1lZWVfaFJWbUdSWW1GSmQ5OWQyZ0hPMVVVbzJFaUNycDVidlBERU1oR2p1cnJnc0o5OEprWWfSAe8BQVVfeXFMT3B1aG52STdFOHhjcnZRNjlYMzdaOHlfamE0OFFSbGcwM0VNV1ljUDZGRXBmdGVRRG0wQmxLbXZMT0FtRU5JNUVTcFRiVGttM2U3SDhaWmdKVVhSUnR2cW5BMWIyZG5TbzFYQ185NElvM2RKSFdYUUk0bmZKUzBIYkU2Zl85d0tfeV93cFlKR08tT2NLaFVQUjJYYjZhMDFfME1INmtPNkxrblpiRENLaUFpdGhBRVJCRmVKU2xQRzNaRzV2YXNnNWRodVM1eHo5UHFBY2hRNG12YVY2NGFERzV0SmNuaFNsM2RKRGp0SVk?oc=5",
-  "publicado": "2026-10-23T19:33:30+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "GP São Paulo Fórmula 1 2028",
-  "detectadoEm": "2026-10-24T15:11:09.049766+00:00",
-  "enviado": true
- },
- {
   "id": "deep purple lanca videoclipe de splat e esquenta expectativas para show em sao p",
   "titulo": "Deep Purple lança videoclipe de “Splat!” e esquenta expectativas para show em São Paulo",
   "fonte": "Mundo Metal",
@@ -19431,5 +19395,47 @@
   "busca": "fonte oficial: ticket360",
   "detectadoEm": "2026-12-03T22:01:35.739775+00:00",
   "enviado": false
+ },
+ {
+  "id": "protesto na praca da se cobra respostas apos sequencia de panes e falhas nos tre",
+  "titulo": "Protesto na Praça da Sé cobra respostas após sequência de panes e falhas nos trens de São Paulo",
+  "fonte": "ncnews.com.br",
+  "fonteUrl": "https://ncnews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUXVVeEM2LXZfb1Z3VlNTNDZSWVdleGJhVXVUcXlGQUJJTVdJcWEzV2o0cVRGWEdTYzI3M2liTjhoS2laR1V3NWtRYmVzZEh4cmlROTE2Y19lSFJ4Vk13eVp4blZod29FazJ1a1ZZZ3hLQkpid014RndGUUlUTUpiVEVrQWRUeXM2V3V3YWFYTnBLN2R4Z0c1OTBrVTNUeHZNWW1xNGc1QzQ3WFpOZExYNkRuVmQ5UkxhaUNjakFBc0Z1dUZwQ2tsMQ?oc=5",
+  "publicado": "2026-12-03T10:27:33+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve CPTM ônibus São Paulo",
+  "detectadoEm": "2026-12-03T22:31:02.398373+00:00",
+  "tipoAlerta": "ruptura",
+  "enviado": true
+ },
+ {
+  "id": "ingressos para evento extra com federer e fonseca em sp esgotam em 9 min",
+  "titulo": "Ingressos para evento extra com Federer e Fonseca em SP esgotam em 9 min",
+  "fonte": "UOL",
+  "fonteUrl": "https://www.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWGQ4WDRjWlBPNHA4aUM2MmdwdkhZQUpUcVFCendSZ2hXU2pZT2wxeW9IR05RT1FPR3N0VnRha0kwTklqUV9VM3FVMUc1VnNBTW1pdDBuRzVNN3hXVWF1RTZyWVNKRWJRMVVCanVuQUN3aHhRQ1BlNFp3OWdncC15Qy1fSDRURmQ0cUZuZ3M0WmdSMmlOaGttMDhrMV85X3FVVmRSVFlOQWRldw?oc=5",
+  "publicado": "2026-12-03T20:40:42+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "data extra show São Paulo",
+  "detectadoEm": "2026-12-03T22:31:26.676029+00:00",
+  "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "sandy junior esgotam shows e deixam atriz em choque",
+  "titulo": "Sandy & Junior esgotam shows e deixam atriz em choque",
+  "fonte": "NaTelinha",
+  "fonteUrl": "https://natelinha.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR0RpRG00dy1najQ4Zm1tNWtCVkdudFZrYy1sUnVIVk5nQ0J0WWlCYXIyREpRR3A0dnNmVFAyS2JURjhqbE1LTnUtYjZ4NS1ZcFRSY0Fod19IRVNaOTk5X2p1SkllSEFCZmRHdFl4U1VfRUV0OGJJT01WcEFxWWVzdFhETU05MVplRVVIa0UyTUZTcjFZdWlRUEpPcUNZVzJTLTRrcHhfVHQ0NmJOZlVoa9IBtgFBVV95cUxOUUg0TjVrMzRoMnlxRERVcXdNNlJaVDN6ODdmZ3RXVEMza25iRkdzNzI0aGxRZkY0eGdjdjhlWkJUVHhUbVlxYndFeDF3cjJuSjJyQmZfMWNPWnFvUzYzNnBBQW9pZzZmMjAyMjRhTjg0MTJITW9jRzRZd0l6elF0YlFfLUNoa3Z2T3AxV1ZwV2Z4UzV2X0ZCZXBoSGVKdlRmZUlkUGdRYUJSMlYxWnFMSDZwWmo1Zw?oc=5",
+  "publicado": "2026-12-03T22:08:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-03T22:32:32.651645+00:00",
+  "artista": "Sandy e Junior",
+  "enviado": true
  }
 ]
