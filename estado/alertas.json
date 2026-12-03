@@ -1,17 +1,5 @@
 [
  {
-  "id": "avioes fantasy 2026 em sao paulo horarios line up e mais informacoes",
-  "titulo": "Aviões Fantasy 2026 em São Paulo: horários, line-up e mais informações",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jZU5OQVdEVjdYQ1k3QUIwRGpSN2Y3ei1QSVA3TFdfVlFFRmQ4OTJaemxXQUl2OW8wSUZGVXdBeHdXSjhyZDNsYmFUX0ZDZUliX0E1aXRwZHlsMkZ5MENlalZ4WEIxa1JtV0NKc0dNZDExMkV2dFVZcDA1WVNzdw?oc=5",
-  "publicado": "2026-10-21T18:54:56+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "shows internacionais 2027 agenda Brasil",
-  "detectadoEm": "2026-10-21T19:35:10.204361+00:00",
-  "enviado": true
- },
- {
   "id": "paramount anuncia experiencia imersiva de dexter com ingressos gratuitos em sao ",
   "titulo": "Paramount+ anuncia experiência imersiva de Dexter com ingressos gratuitos em São Paulo",
   "fonte": "Portal G",
@@ -19326,6 +19314,21 @@
   "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
   "detectadoEm": "2026-12-03T12:32:25.761490+00:00",
   "artista": "Sandy e Junior",
+  "enviado": true
+ },
+ {
+  "id": "johnny marr volta ao brasil apos 11 anos para show unico em sao paulo",
+  "titulo": "Johnny Marr volta ao Brasil após 11 anos para show único em São Paulo",
+  "fonte": "Estadão",
+  "fonteUrl": "https://www.estadao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3ZFUE0xeVRRdDFPTWxHQkd1U0tvVEt0amZhTjM2WGVDZTl2Q25yUWFGU2djbHZSeHhXcnBpbWdEcDVBRFJudk1qY0ljVFRtbjhrQzVsSDFCek5Kb05fQ0dueWdrbWpjakc1eFhYb0V3Sm9yOEx4QmRSbDRFclJYb291MDZ4YVQ3bmNPVTJ6cXVJN0tQaTkxUmh1Y0RCd1htaHI4Um8yN1c2UEYzSTROSlNwdW0?oc=5",
+  "publicado": "2026-12-03T04:52:35+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-03T13:00:45.955257+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.estadao.com.br/eldorado/johnny-marr-volta-ao-brasil-apos-11-anos-para-show-unico-em-sao-paulo/",
   "enviado": true
  }
 ]
