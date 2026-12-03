@@ -1,17 +1,5 @@
 [
  {
-  "id": "governo lula leia a agenda de ministros do governo nesta 3a feira",
-  "titulo": "Governo Lula: leia a agenda de ministros do governo nesta 3ª feira",
-  "fonte": "Poder360",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbXFrUmY0bTlFQm1QVWRiU3llbkhvV1ItMVp4Qk4tVkwwT2p0RmpqbzZTZWFpdVRRY2Q3Nml1RG1UTVZyV19mSldkYVNOR0RLUTFLU2tiaktpaVFoX3liYTQyeVRLVFFIaUNGVl82ZWZFNWVCWFNIQWNiVWd1c0FOZEM1c0RoSERpcGhIa01nVFlDamVlNmRTbFlRbW1ZZXhUOHpJRlp4UmZDazNJZkd3bFln?oc=5",
-  "publicado": "2026-10-20T09:07:47+00:00",
-  "prioridade": "COMERCIAL",
-  "rotulo": "💼 Feira / congresso",
-  "busca": "calendário de eventos São Paulo 2027",
-  "detectadoEm": "2026-10-21T01:51:11.082385+00:00",
-  "enviado": true
- },
- {
   "id": "salvador boat show chega para reforcar desenvolvimento do mercado nautico na bah",
   "titulo": "Salvador Boat Show chega para reforçar desenvolvimento do mercado náutico na Bahia novo template",
   "fonte": "Portal Radar",
@@ -18599,6 +18587,20 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "show Santos 2027",
   "detectadoEm": "2026-12-03T07:11:18.365566+00:00",
+  "enviado": true
+ },
+ {
+  "id": "capital inicial leva a turne musica urbana a brava arena jockey na lagoa no saba",
+  "titulo": "Capital Inicial leva a turnê “Música Urbana” à Brava Arena Jockey, na Lagoa, no sábado (5/12) - ABIH-RJ",
+  "fonte": "ABIH-RJ",
+  "fonteUrl": "https://abihrj.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTBrenlwNU1mSnRaeHF6bFA2MThLdUFzdnZCWnE3U0R3cGNZQ0xzXzd4RnhNcDV3VS1pdjFqVWdnYUdUZjM5YlNzU2JsaUtKb25OYldhZTMxQ0hHUmpCYkFfRGpaNF8ydEFoUzZIRDduSExERGY3R3JiN3VCTERmdVZpNDV5OEZMMlV0NzZSWVNLbFhHRDl0VlY5aFVzTjA4SF93?oc=5",
+  "publicado": "2026-12-03T07:20:33+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Capital Inicial\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-03T07:32:28.654261+00:00",
+  "artista": "Capital Inicial",
   "enviado": true
  }
 ]
