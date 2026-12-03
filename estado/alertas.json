@@ -1,17 +1,5 @@
 [
  {
-  "id": "faesp show em avare sera de 12 a 14 de novembro com entrada solidaria",
-  "titulo": "FAESP Show em Avaré será de 12 a 14 de novembro, com entrada solidária",
-  "fonte": "Portal Brasil",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WZWl3TnFSRl9jVHVfZnNWcTB1RV9HS3kzOEk4SnI3ejljM3lhMXV6Ry1wcFhBUWV1REFBZ0lrREdQUElpTlRkNnhDdUVwTmFiRE9Td0p3VmbSAV5BVV95cUxNWXpVamRXekh1bDdUbVl6RThGMGxWbmNwandOdjhYWW5nRjJEZGhHdTZhaHFkeGFlRWRzZmhGbERzVUp1WlZ2NV85M3FMMjY1Z2c5THRJdXpqV2NlWGdR?oc=5",
-  "publicado": "2026-10-19T12:02:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show / festival / esporte",
-  "busca": "festival São Paulo 2027",
-  "detectadoEm": "2026-10-20T23:34:17.310174+00:00",
-  "enviado": true
- },
- {
   "id": "galicia cruz faz turne pela grande sp conheca a artista",
   "titulo": "Galícia Cruz faz turnê pela Grande SP; conheça a artista",
   "fonte": "Billboard Brasil",
@@ -18500,6 +18488,20 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "show Nubank Parque",
   "detectadoEm": "2026-12-03T01:00:59.137813+00:00",
+  "enviado": true
+ },
+ {
+  "id": "gusttavo lima anuncia retorno do buteco a sao paulo com shows de leonardo e calc",
+  "titulo": "Gusttavo Lima anuncia retorno do Buteco a São Paulo com shows de Leonardo e Calcinha Preta",
+  "fonte": "Metropolitana",
+  "fonteUrl": "https://www.metropolitana.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYXRHdGY2UkNnNTBnS0ZLa3V6czZERThoU2t6Wm8wZFljX0V6VWJGbzRBTmp0Q1FORnY2ZzNJRzhvZGxiVXFKUEFzYWQwQ1hYcFhhM2diSV9TMEY1azNhblN5NDdaRFdyWDV0M3lPQ0JFV0c5aVBNdEpZX0dLeTN2WXFOanM0N2tESS1iVENOcmMyWmR1TVFjLTl2bElqdlJueFRUcjZya3ZMNFBJMll3ZEF0WkRrZTFWQ2RMS25QQzB2NElPLU12NTZJS3dzMGgzWk1TU0cyNFJJNzQ?oc=5",
+  "publicado": "2026-12-03T01:30:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-03T01:50:49.708213+00:00",
+  "anuncio": true,
   "enviado": true
  }
 ]
