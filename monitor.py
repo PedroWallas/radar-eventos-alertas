@@ -18,7 +18,7 @@ Variáveis de ambiente (segredos do GitHub). Configure pelo menos um canal:
   GREENAPI_GRUPO_APE id do grupo "Operação Precificação" (opcional, termina em @g.us)
 Opcionais:
   MODO_TESTE=1      não envia nada, só imprime
-  GRUPO=a|b|c       força um grupo de buscas (padrão: reveza pelo minuto)
+  GRUPO=a|b|c|d|e   força um grupo de buscas (padrão: reveza pelo minuto)
 """
 import html as html_mod
 import json
@@ -34,12 +34,13 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
 from buscas import (ARTISTAS, VENDA, BUSCAS, COMERCIAL, CRITICO, EVENTO, EXCLUIR, PAVILHOES, EVENTOS_SP, DEMANDA, OUTRO_LUGAR, NOVIDADE,
-                    GRANDES_LOCAIS, HOTELARIA, SAO_PAULO, ANUNCIO, RUPTURA_FATO, RUPTURA_ALVO, RUPTURA_ALVO_SP, RUPTURA_RUIDO)
+                    GRANDES_LOCAIS, HOTELARIA, SAO_PAULO, INTERIOR, GRANDE_INTERIOR, GUIA, ANUNCIO, ANUNCIO_FORTE, GENERICAS, RUPTURA_FATO, RUPTURA_ALVO, RUPTURA_ALVO_SP, RUPTURA_RUIDO)
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 ESTADO = os.path.join(AQUI, "estado")
 VISTOS = os.path.join(ESTADO, "vistos.json")
 ALERTAS = os.path.join(ESTADO, "alertas.json")
+AGENDA_NOVOS = os.path.join(ESTADO, "agenda_novos.json")
 SP_TZ = timezone(timedelta(hours=-3))
 JANELA_H = 48           # só notícias publicadas nas últimas 48 horas
 MAX_VISTOS = 5000
@@ -156,10 +157,37 @@ def palavras(titulo):
     return {w for w in chave(titulo).split() if len(w) > 3}
 
 
-def parecido(a, b, minimo=0.3):
+def parecido(a, b, minimo=0.6):
     if not a or not b:
         return False
     return len(a & b) / len(a | b) >= minimo
+
+
+def assunto(titulo):
+    """O que a manchete tem de próprio (artista, festival, casa) e em que pé está: anúncio, data extra, esgotou ou cancelou."""
+    t = norm(titulo)
+    fase = "cancelou" if tem(t, ["cancel", "adiad", "adia "]) else "extra" if tem(t, ["data extra", "show extra", "nova data", "novas datas", "segunda data"]) else "esgotou" if "esgot" in t else ""
+    ws = chave(titulo).split()
+    propria = lambda w: len(w) > 2 and w not in GENERICAS  # noqa: E731
+    pares = {(p, q) for p, q in zip(ws, ws[1:]) if propria(p) and propria(q) and not (p in DE_EVENTO or q in DE_EVENTO)}
+    proprias = {w for w in ws if propria(w)}
+    return (proprias - DE_EVENTO) or proprias, fase, palavras(titulo), pares  # "The Town anuncia X": o assunto é o X
+
+
+def mesma_noticia(a, b):
+    """Duas manchetes do mesmo fato. Compara só as palavras próprias: antes, "Placebo anuncia show em São Paulo" apagava "Pixies anuncia show em São Paulo"."""
+    (x, fx, px), (y, fy, py) = a[:3], b[:3]
+    if fx != fy:
+        return False
+    if not x or not y:
+        return parecido(px, py)
+    if a[3] & b[3]:  # mesmo nome próprio de duas palavras ("andrea bocelli"), fora nome de festival, que se repete a cada atração
+        return True
+    c, menor, maior = len(x & y), min(len(x), len(y)), max(len(x), len(y))
+    return c / menor >= 0.6 and (menor > 1 or maior <= 4)
+
+
+DE_EVENTO = {w for e in EVENTOS_SP for w in e.split()}
 
 
 def tem(texto, lista):
@@ -174,9 +202,10 @@ def classificar(item):
     pavilhão, eventos que o Radar já acompanha e notícias de ocupação hoteleira
     na cidade. O resto vira REGISTRO (fica no arquivo para o Claude) ou é descartado.
     """
-    t = " " + norm(item["titulo"]) + " "
-    em_sp = tem(t, SAO_PAULO)
-    fora = tem(t, OUTRO_LUGAR) and not em_sp
+    t = (" " + norm(item["titulo"]) + " ").replace("grande premio", "gp")
+    em_interior = tem(t, INTERIOR)
+    em_sp = tem(t.replace("morro de sao paulo", " "), SAO_PAULO)
+    fora = tem(t, OUTRO_LUGAR) and not em_sp and not em_interior
     # Ruptura vem antes de EXCLUIR (que descarta "greve", "protesto" etc.). Notícia de show/evento segue o caminho
     # de sempre (cancelamento e data extra continuam indo ao celular) e o megashow mantém a prioridade máxima.
     if (not fora and not tem(t, CRITICO) and not tem(t, EVENTO) and not tem(t, RUPTURA_RUIDO) and tem(t, RUPTURA_FATO) and tem(t, RUPTURA_ALVO)
@@ -197,14 +226,19 @@ def classificar(item):
         return ("ALTO", "🎤 Grande evento anunciado")
     if tem(t, COMERCIAL) and (tem(t, PAVILHOES) or (conhecido and tem(t, NOVIDADE))):
         return ("COMERCIAL", "💼 Feira / congresso em SP")
-    if conhecido and tem(t, NOVIDADE):
+    if conhecido and tem(t, NOVIDADE) and not tem(t, GUIA):
         return ("EVENTO", "🎫 Evento acompanhado pelo Radar")
     if em_sp and tem(t, EVENTO) and tem(t, ["pre-venda", "venda geral", "data extra", "show extra", "nova data", "adiad", "cancel"]):
         _mudanca = tem(t, ["data extra", "show extra", "nova data", "adiad", "cancel"])
         return ("EVENTO", "🎫 Venda, data extra ou mudança de data em SP", "mudanca-data" if _mudanca else None)
-    if em_sp and tem(t, EVENTO) and tem(t, ANUNCIO) and tem(t, [" no brasil", " ao brasil", "show unico", "unico show", "pela primeira vez"]):
-        return ("EVENTO", "🎫 Show internacional em SP")
-    if em_sp and (tem(t, EVENTO) or tem(t, COMERCIAL)):
+    if em_sp and tem(t, EVENTO) and (tem(t, ANUNCIO_FORTE) or (tem(t, ANUNCIO) and tem(t, [" no brasil", " ao brasil", "pela primeira vez"]))):
+        return ("EVENTO", "🎤 Evento anunciado em SP")
+    if em_interior and not em_sp and tem(t, EVENTO + COMERCIAL + ["rodeio", "festa do peao"]) and tem(t, ANUNCIO_FORTE) and tem(t, GRANDE_INTERIOR):
+        return ("EVENTO", "📍 Evento no interior e litoral")
+    # "X anuncia show no Brasil" sem dizer a cidade: quase sempre passa por São Paulo
+    if tem(t, ["show", "turne", "festival"]) and tem(t, ANUNCIO_FORTE) and tem(t, [" no brasil", " ao brasil", " pelo brasil", "em solo brasileiro"]):
+        return ("EVENTO", "🌎 Show no Brasil (confira a cidade)")
+    if (em_sp or em_interior) and (tem(t, EVENTO) or tem(t, COMERCIAL)):
         return ("REGISTRO", "Registro (sem aviso)")
     return None
 
@@ -371,20 +405,41 @@ def montar_mensagens(novos, agora_dt=None):
     return msgs
 
 
+def da_agenda(vistos, novos, recentes, alertas):
+    """Evento novo e grande que o agenda.py achou em bilheteria ou calendário: avisa no celular e vai com data e local para virar card no Faro.
+
+    Na primeira carga da agenda (marcada com "carga") os eventos só viram card: não manda centenas de mensagens de uma vez.
+    """
+    fila = [x for x in carregar(AGENDA_NOVOS, []) if x["em"] > vistos.get("agendaAte", "")]
+    for x in fila:
+        ini, fim = (d[8:] + "/" + d[5:7] + "/" + d[:4] for d in (x["inicio"], x["fim"]))
+        dias = ", ".join(d[8:] + "/" + d[5:7] for d in x["dias"]) + "/" + x["fim"][:4] if x.get("dias") else ini + (" a " + fim if fim != ini else "")
+        titulo = f"{x['nome']} · {dias} · {', '.join(v for v in (x.get('local'), x.get('cidade')) if v)}"
+        avisa = not x.get("carga") and not any(mesma_noticia((assunto(x["nome"])[0], "", set(), assunto(x["nome"])[3]), r) for r in recentes if r[0] and not r[1])
+        reg = {"id": ("agenda:" + x["id"])[:120], "titulo": titulo[:260], "fonte": x.get("fonteNome") or "Agenda", "link": x.get("url"), "publicado": x["em"], "prioridade": "FONTE" if avisa else "REGISTRO",
+               "rotulo": "🆕 Evento novo na agenda" if avisa else "Registro (sem aviso)", "busca": "agenda do estado", "detectadoEm": datetime.now(timezone.utc).isoformat()}
+        if x.get("m") in ("3550308", "3548500"):  # capital e Santos, onde a Apê tem unidade: vira card
+            reg["evento"] = {k: v for k, v in {"nome": x["nome"], "inicio": x["inicio"], "fim": x["fim"], "dias": x.get("dias"), "local": x.get("local") or "", "tipo": x.get("tipo") or "", "participantes": x.get("publico")}.items() if v is not None}
+        (novos if avisa else alertas).append(reg if avisa else dict(reg, enviado=False))
+        recentes.append(assunto(x["nome"]))
+    if fila:
+        vistos["agendaAte"] = max(x["em"] for x in fila)
+
+
 def main():
     vistos = carregar(VISTOS, {"chaves": [], "iniciado": False})
     alertas = carregar(ALERTAS, [])
     conhecidas = set(vistos["chaves"])
     primeira = not vistos.get("iniciado")
 
-    grupo = os.environ.get("GRUPO") or ["a", "b", "c"][(int(time.time() // 600)) % 3]
+    grupo = os.environ.get("GRUPO") or ["a", "b", "c", "d", "e"][(int(time.time() // 600)) % 5]
     # As buscas por artista vêm por último: o que as buscas gerais avisariam no celular já foi avisado antes de virar registro.
     artistas = {consulta_artista(n): n for n in ARTISTAS} if grupo == "a" else {}
     consultas = BUSCAS["sempre"] + BUSCAS[grupo] + list(artistas)
     limite = datetime.now(timezone.utc) - timedelta(hours=JANELA_H)
     novos, erros, buscas_link = [], 0, 0
     # Registro de artista não conta como "já avisado" para as buscas gerais
-    recentes = [palavras(a["titulo"]) for a in alertas[-300:] if not a.get("artista")]
+    recentes = [assunto(a["titulo"]) for a in alertas[-300:] if not a.get("artista")]
     recentes_artista = [palavras(a["titulo"]) for a in alertas[-300:]]
     grupo_de = {c: g for g, lista in BUSCAS.items() for c in lista}
     for c in consultas:
@@ -410,13 +465,13 @@ def main():
             cl = ("REGISTRO", "Ingressos e turnê") if artista else classificar(it)
             if not cl:
                 continue
-            pw = palavras(it["titulo"])
+            pw, assun = palavras(it["titulo"]), assunto(re.sub(r"\s+-\s+[^-]+$", "", it["titulo"]))
             # Na venda de um mesmo show as manchetes se parecem ("abre", "esgota", "data extra"): só corta as quase iguais
-            if any(parecido(pw, r, 0.6) for r in recentes_artista) if artista else any(parecido(pw, r) for r in recentes):
+            if any(parecido(pw, r) for r in recentes_artista) if artista else any(mesma_noticia(assun, r) for r in recentes):
                 continue  # mesma notícia em outro site
             recentes_artista.append(pw)
             if not artista:
-                recentes.append(pw)
+                recentes.append(assun)
             reg = {
                 "id": k[:80], "titulo": re.sub(r"\s+-\s+[^-]+$", "", it["titulo"]),
                 "fonte": it["fonte"], "fonteUrl": it.get("fonteUrl", ""), "link": it["link"],
@@ -452,6 +507,7 @@ def main():
             alertas.extend(dict(x, enviado=False) for x in f_reg)
         except Exception as e:  # noqa: BLE001
             print(f"Fontes oficiais: falhou ({e})")
+    da_agenda(vistos, novos, recentes, alertas)
     if os.environ.get("ENVIAR_TESTE") == "1":
         enviar("✅ *Teste do Faro.* Se você recebeu esta mensagem, este canal está funcionando.")
     if primeira and not TESTE:

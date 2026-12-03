@@ -1,7 +1,7 @@
 # Lista de buscas do monitor. Cada busca vira uma consulta no Google Notícias
 # (últimas 48h, Brasil, português). Para incluir uma busca nova, adicione uma
 # linha no grupo certo. Grupo "sempre" roda em toda execução; os demais se
-# revezam (cada um roda a cada 3 execuções, ou seja, a cada ~30 min).
+# revezam (cada um roda a cada 5 execuções, ou seja, a cada ~50 min).
 
 BUSCAS = {
     # Megashow da Paulista e eventos sem data que precisam de atenção imediata
@@ -14,6 +14,9 @@ BUSCAS = {
         "anuncia show em São Paulo",
         "anuncia show no Brasil 2027",
         "show único no Brasil São Paulo",
+        "anuncia turnê Brasil",
+        "confirma show São Paulo 2027",
+        "anunciado festival São Paulo line-up",
         # Rupturas que derrubam ou deslocam a demanda (viram alerta "ruptura", só registro, sem aviso no celular)
         "greve metrô São Paulo",
         "greve CPTM ônibus São Paulo",
@@ -103,6 +106,26 @@ BUSCAS = {
         "CCXP 2027 datas",
         "Lollapalooza Brasil 2028",
     ],
+    # Interior, litoral e Grande São Paulo
+    "d": [
+        "Festa do Peão de Barretos 2027", "rodeio 2027 interior de São Paulo", "festa do peão 2027 shows anuncia", "Jaguariúna Rodeo Festival 2027",
+        "Ribeirão Rodeo Music 2027", "João Rock 2027", "Agrishow 2027", "Expoflora 2027", "Festa do Peão de Americana 2027", "Limeira Rodeo Music",
+        "show Campinas 2027", "show Ribeirão Preto 2027", "show São José do Rio Preto 2027", "show Sorocaba 2027", "show São José dos Campos 2027",
+        "show Santos 2027", "show Bauru 2027", "show Piracicaba 2027", "show Jundiaí 2027", "show Guarulhos 2027", "show São Bernardo do Campo 2027",
+        "show Santo André 2027", "show Osasco Barueri 2027", "festival Campinas 2027", "festival Ilhabela São Sebastião 2027", "Festival de Inverno Campos do Jordão 2027",
+        "Campos do Jordão evento 2027", "Aparecida romaria evento 2027", "Réveillon litoral paulista shows", "Carnaval 2027 interior de São Paulo", "feira de negócios Campinas 2027",
+        "congresso Ribeirão Preto 2027", "Hopi Hari evento 2027", "Guarujá Praia Grande show verão", "aniversário da cidade shows 2027 prefeitura SP",
+    ],
+    # Outros tipos de evento que enchem: luta, esporte, humor, religioso, geek, infantil, gastronomia
+    "e": [
+        "Fight Music Show São Paulo", "UFC São Paulo 2027", "boxe luta evento São Paulo 2027", "Jungle Fight São Paulo", "Spaten Fight Night",
+        "maratona São Paulo 2027", "meia maratona São Paulo 2027", "Ironman São Paulo 2027", "triathlon Santos 2027", "final campeonato São Paulo 2027 ingressos",
+        "Copa do Mundo Feminina 2027 São Paulo", "basquete vôlei mundial São Paulo 2027", "tênis torneio São Paulo 2027", "Fórmula E São Paulo 2027", "WEC 6 Horas de São Paulo 2027",
+        "stand-up comedy São Paulo 2027", "musical estreia São Paulo 2027", "Cirque du Soleil São Paulo", "Disney On Ice São Paulo 2027", "exposição imersiva São Paulo estreia",
+        "congresso evangélico São Paulo 2027", "show gospel São Paulo 2027", "evento católico São Paulo 2027", "convenção geek anime São Paulo 2027", "campeonato e-sports São Paulo 2027",
+        "festival gastronômico São Paulo 2027", "festival cerveja vinho São Paulo 2027", "Oktoberfest São Paulo", "Carnaval São Paulo 2027 blocos", "Carnaval Sambódromo Anhembi 2027",
+        "festival música eletrônica São Paulo 2027", "k-pop show São Paulo 2027", "festival sertanejo São Paulo 2027", "show rap trap São Paulo 2027", "festa junina São Paulo 2027", "vestibular concurso prova São Paulo 2027 data",
+    ],
 }
 
 # Shows e festivais já anunciados que o Faro acompanha: uma busca por nome, só sobre ingresso e turnê.
@@ -173,16 +196,24 @@ EVENTO = [
 SAO_PAULO = [
     "sao paulo", " sp ", "(sp)", "sp:", " sp,", " em sp", "na capital paulista",
     "paulistano", "paulistana", "santos", "guarulhos", "congonhas",
-] + GRANDES_LOCAIS + PAVILHOES
+]  + GRANDES_LOCAIS + PAVILHOES
+# Resto do estado. Cidade com nome que também é palavra comum (Franca, Salto, Assis, Americana) só conta com "em" na frente.
+INTERIOR = [
+    "interior de sp", "interior paulista", "interior de sao paulo", "litoral paulista", "litoral de sp", "litoral norte", "baixada santista", "grande sp", "grande sao paulo", " abc ",
+    "campinas", "ribeirao preto", "sao jose do rio preto", "rio preto", "sorocaba", "sao jose dos campos", "bauru", "piracicaba", "jundiai", "barretos", "jaguariuna", "presidente prudente",
+    "aracatuba", "marilia", "araraquara", "sao carlos", "limeira", "taubate", "holambra", "campos do jordao", "ilhabela", "ubatuba", "caraguatatuba", "sao sebastiao", "guaruja", "praia grande",
+    "sao bernardo", "santo andre", "sao caetano", "diadema", "osasco", "barueri", "alphaville", "carapicuiba", "cotia", "mogi das cruzes", "suzano", "guarulhos", "itu ", "indaiatuba", "valinhos",
+    "vinhedo", "atibaia", "braganca paulista", "sao roque", "ribeirao pires", "rio claro", "botucatu", "catanduva", "votuporanga", "fernandopolis", "sertaozinho", "olimpia", "lencois paulista",
+    "avare", "ourinhos", "registro (sp)", "itapetininga", "tatui", "guaratingueta", "aparecida", "lorena", "cruzeiro (sp)", "itanhaem", "bertioga", "peruibe", "mongagua", "hopi hari",
+    " em franca", " em salto", " em assis", " em americana", " em jau", " em lins", " em birigui", " em jales", " em itapira", " em leme", " em araras", " em matao", " em mococa", " em paulinia",
+]
 # Outro lugar citado no título derruba a notícia (a não ser que também cite SP)
 OUTRO_LUGAR = [
     "rio de janeiro", " rio ", "-rj", " rj", "(rj)", "belo horizonte", " bh ", " bh,", "curitiba",
     "porto alegre", "salvador", "recife", "fortaleza", "brasilia", "goiania", "florianopolis",
     "manaus", "belem", "natal (rn)", "bahia", "minas gerais", "parana", "santa catarina",
     "rio grande do sul", "pernambuco", "ceara", "cumbuco", "paris", "lisboa", "europa",
-    "estados unidos", " eua", "interior de sp", "interior paulista", "interior de sao paulo",
-    "litoral norte", "campinas", "ribeirao preto", "sorocaba", "barretos", "guaxupe",
-    "sao roque", "novo hamburgo", "valinhos", "jundiai",
+    "estados unidos", " eua", "guaxupe", "novo hamburgo", "morro de sao paulo", "pinhais", "parintins", "joinville", "balneario camboriu", "maringa", "londrina", "uberlandia",
 ]
 # Notícias que não interessam
 EXCLUIR = [
@@ -197,8 +228,7 @@ EXCLUIR = [
     "lei ", "projeto de lei", "senado", "camara", "musicas que", "motivos para",
     "veja agenda", "agenda de shows", "o que fazer", "programacao gratuita", "fim de semana em sp",
     "temporada da nba", "abertura da nba", "league pass", "prime video", "carro", "suv",
-    "lancamento do", "preco e fotos", "novo template", "reune ", "reuniu", "despedida",
-    "ultimo show", "trofeu", "essencial para",
+    "lancamento do", "preco e fotos", "novo template", "reune ", "reuniu", "torcida visitante", "trofeu", "rebaixamento", "relacionados", "escalacao", "jogo decisivo", "essencial para",
 ]
 # Para um show virar alerta no celular, a manchete precisa ser de anúncio.
 ANUNCIO = [
@@ -206,6 +236,22 @@ ANUNCIO = [
     "pre-venda", "venda geral", "turne", "line-up", "lineup", "atracoes", "vem ao brasil",
     "volta ao brasil", "retorno ao brasil", "primeiro show", "show unico", "adiad", "cancel",
 ]
+# Anúncio forte: basta isto, o tipo do evento e o lugar para ir ao celular
+ANUNCIO_FORTE = [
+    "anuncia", "confirma", "vem ao brasil", "volta ao brasil", "retorna ao brasil", "retorno ao brasil", "desembarca", "fara show", "fara unico show", "tera show", "data extra", "show extra",
+    "nova data", "novas datas", "pre-venda", "venda geral", "abre venda", "abrem venda", "ingressos a venda", "ja estao a venda", "comecam a ser vendidos", "estreia brasileira", "primeiro show no brasil",
+    "line-up", "lineup", "data, local e ingressos", "quando comprar", "como comprar", "veja datas", "veja data", "show unico", "unico show",
+]
+# Guia e programação de evento que já começou a ser divulgado: fica no registro
+GUIA = ["painel", "paineis", "guia", "ativacao", "programacao", "atracoes", "transfer", "como chegar", "o que levar", "horarios", "mapa do"]
+# No interior e no litoral só vai ao celular o que junta gente de fora da cidade
+GRANDE_INTERIOR = ["rodeio", "rodeo", "festa do peao", "festival", "agrishow", "expoflora", "expo ", "carnaval", "reveillon", "estadio", "arena", "turne", "joao rock", "congresso", "feira", "hopi hari", "internacional"]
+# Palavras que aparecem em toda manchete de evento: não servem para dizer se duas notícias falam da mesma coisa
+GENERICAS = set("""show shows anuncia anunciam anunciado anunciada anunciou anunciados confirma confirmam confirmado confirmada confirmados sao paulo paulista brasil brasileiro brasileira ingresso ingressos venda vendas
+turne tour data datas extra veja para como com dos das nos nas sera serao unico unica primeira primeiro retorna volta festival pre geral inicio precos preco local saiba comprar 2026 2027 2028 apresentacao apresentacoes capital
+abre abrem esgotados esgotam esgota esgotado tem mais sobre pelo pela apos anos ano dia dias janeiro fevereiro marco abril maio junho julho agosto setembro outubro novembro dezembro onde quando quem faz fara fazem traz chega
+vai mundial nova novo novas novos neste nesta semana domingo sabado sexta segunda terca quarta quinta feira evento eventos programacao atracoes atracao line confira pais banda cantor cantora grupo edicao headliner principal
+internacional retorno retornam voltam comecam comeca valores detalhes tudo sabe que uma um por ser sao entre ate desde estreia noite publico cidade estado interior exclusivo exclusiva exclusivos""".split())
 # Para um evento já acompanhado virar alerta: novidade de data, venda ou programação
 NOVIDADE = [
     "data", "datas", "ingresso", "pre-venda", "venda", "adiad", "cancel", "line-up", "lineup",
