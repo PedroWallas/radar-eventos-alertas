@@ -37,7 +37,7 @@ def buscar(c):
 
 
 with tempfile.TemporaryDirectory() as d:
-    m.VISTOS, m.ALERTAS = os.path.join(d, "v.json"), os.path.join(d, "a.json")
+    m.VISTOS, m.ALERTAS, m.AGENDA_NOVOS = (os.path.join(d, x) for x in ("v.json", "a.json", "n.json"))
     m.salvar(m.VISTOS, {"chaves": [], "iniciado": True})
     m.buscar, m.resolver_link, m.enviar = buscar, lambda t: {}, lambda t: enviados.append(t) or True
     m.time.sleep = lambda s: None
