@@ -1,0 +1,1828 @@
+[
+{
+"carga":1,
+"cidade":"São Paulo",
+"dias":[
+"2026-11-07",
+"2026-12-20"
+],
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-20",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"cruise-minha-ultima-noite-na-terra-2026-11-07-3550308",
+"inicio":"2026-11-07",
+"local":"Teatro Ruth Escobar",
+"m":"3550308",
+"nome":"Cruise Minha Última Noite na Terra",
+"url":"https://www.ticketmaster.com.br/event/cruise-minha-ltima-noite-na-terra-teatro-ruth-escobar"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-13",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"naked-boys-2026-11-07-3550308",
+"inicio":"2026-11-07",
+"local":"Teatro Ruth Escobar",
+"m":"3550308",
+"nome":"Naked Boys",
+"url":"https://www.ticketmaster.com.br/event/naked-boys-teatro-ruth-escobar"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-23",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"villa-de-natal-2026-11-27-3550308",
+"inicio":"2026-11-27",
+"local":"Jockey Club São Paulo - Portão 4",
+"m":"3550308",
+"nome":"Villa de Natal",
+"url":"https://www.ticketmaster.com.br/event/villa-de-natal-sao-paulo-2026"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-05",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-brasileiro-do-sono-2026-12-02-3550308",
+"inicio":"2026-12-02",
+"local":"Centro de Convenções Frei Caneca",
+"m":"3550308",
+"nome":"Congresso Brasileiro do Sono",
+"publico":3000,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-brasileiro-do-sono-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-06",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"ccxp26-2026-12-03-3550308",
+"inicio":"2026-12-03",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"CCXP26",
+"publico":300000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/ccxp26-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-03",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"nxt-media-days-brasil-2026-12-03-3550308",
+"inicio":"2026-12-03",
+"local":"Novotel São Paulo Morumbi",
+"m":"3550308",
+"nome":"NXT Media Days Brasil",
+"publico":150,
+"tipo":"Conferência",
+"url":"https://visitesaopaulo.com/evento/nxt-media-days-brasil-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-04",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"ticket360",
+"visitesp"
+],
+"id":"classicos-do-forro-limao-com-mel-magnificos-e-mastruz-com-leite-2026-12-04-3550308",
+"inicio":"2026-12-04",
+"local":"CTN - Centro de Tradições Nordestinas",
+"m":"3550308",
+"nome":"Clássicos do Forró, Limão com Mel, Magníficos e Mastruz com Leite",
+"publico":4600,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/classicos-do-forro-limao-com-mel-magnificos-e-mastruz-com-leite-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-04",
+"fonteNome":"Uhuu",
+"fontes":[
+"uhuu"
+],
+"id":"fresno-sinfonia-26-2026-12-04-3550308",
+"inicio":"2026-12-04",
+"local":"Vibra São Paulo",
+"m":"3550308",
+"nome":"Fresno – Sinfonia'26",
+"url":"https://uhuu.com/evento/sp/sao-paulo/fresno-sinfonia-17028"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-04",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"tributo-a-dorival-caymmi-2026-12-04-3550308",
+"inicio":"2026-12-04",
+"local":"Teatro Itália",
+"m":"3550308",
+"nome":"Tributo a Dorival Caymmi",
+"url":"https://www.ticketmaster.com.br/event/tributo-a-dorival-caymmi--teatro-italia-sao-paulo"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-06",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"primavera-sound-2026-12-05-3550308",
+"inicio":"2026-12-05",
+"local":"Autódromo de Interlagos",
+"m":"3550308",
+"nome":"Primavera Sound",
+"publico":110000,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/primavera-sound-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-05",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"deep-purple-2026-12-05-3550308",
+"inicio":"2026-12-05",
+"local":"Suhai Music Hall",
+"m":"3550308",
+"nome":"Deep Purple",
+"publico":9000,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/deep-purple-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-06",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"ed-sheeran-loop-tour-2026-12-05-3550308",
+"inicio":"2026-12-05",
+"local":"Nubank Parque",
+"m":"3550308",
+"nome":"Ed Sheeran Loop Tour",
+"publico":100000,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/ed-sheeran-loop-tour-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-05",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"clubedoingresso",
+"visitesp"
+],
+"id":"tarja-turunen-the-spirit-of-christmas-2026-12-05-3550308",
+"inicio":"2026-12-05",
+"local":"Terra SP",
+"m":"3550308",
+"nome":"Tarja Turunen – The Spirit of Christmas",
+"publico":4000,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/tarja-turunen-the-spirit-of-christmas-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-05",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"fusa-festival-gastronomia-2026-12-05-3550308",
+"inicio":"2026-12-05",
+"local":"Parque da Mooca",
+"m":"3550308",
+"nome":"FUSA Festival Gastronomia",
+"publico":25000,
+"tipo":"Festival",
+"url":"https://visitesaopaulo.com/evento/fusa-festival-gastronomia-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-05",
+"fonteNome":"Uhuu",
+"fontes":[
+"uhuu"
+],
+"id":"paula-fernandes-30-poucos-anos-2026-12-05-3550308",
+"inicio":"2026-12-05",
+"local":"Vibra São Paulo",
+"m":"3550308",
+"nome":"Paula Fernandes - 30 & Poucos Anos",
+"url":"https://uhuu.com/evento/sp/sao-paulo/paula-fernandes-30-e-poucos-anos-16904"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-05",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"samba-90-com-netinho-de-paula-chrigor-e-marcio-art-2026-12-05-3550308",
+"inicio":"2026-12-05",
+"local":"Varanda Estaiada",
+"m":"3550308",
+"nome":"Samba 90 com Netinho de Paula, Chrigor e Marcio Art",
+"url":"https://www.ticket360.com.br/evento/34447/ingressos-para-samba-90-com-netinho-de-paula-chrigor-e-marcio-art"
+},
+{
+"carga":1,
+"cidade":"Ribeirão Preto",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-05",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"lagum-ribeirao-preto-2026-12-05-3543402",
+"inicio":"2026-12-05",
+"local":"Multiplan Hall Ribeirão Shopping",
+"m":"3543402",
+"nome":"Lagum | Ribeirão Preto",
+"url":"https://www.ticketmaster.com.br/event/venda-geral-lagum-ribeirao-preto"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-05",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"leoni-2026-12-05-3550308",
+"inicio":"2026-12-05",
+"local":"The Cavern Club",
+"m":"3550308",
+"nome":"Leoni",
+"url":"https://www.ticketmaster.com.br/event/leoni-the-cavern-club"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-06",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"ticket360",
+"visitesp"
+],
+"id":"mauricio-manieri-classics-tour-inesquecivel-2026-12-06-3550308",
+"inicio":"2026-12-06",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Maurício Manieri Classics Tour Inesquecível",
+"publico":2215,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/mauricio-manieri-classics-tour-inesquecivel-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-06",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"kidzhouse-2026-12-06-3550308",
+"inicio":"2026-12-06",
+"local":"Suhai Music Hall",
+"m":"3550308",
+"nome":"Kidzhouse",
+"url":"https://www.ticketmaster.com.br/event/kidz-house-suhai-music-hall"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-08",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"premio-caio-2026-12-08-3550308",
+"inicio":"2026-12-08",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Prêmio Caio",
+"publico":800,
+"tipo":"Prêmio",
+"url":"https://visitesaopaulo.com/evento/premio-caio-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-13",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"ticketmaster",
+"visitesp"
+],
+"id":"campeonato-mundial-de-clubes-feminino-de-volei-2026-2026-12-08-3550308",
+"inicio":"2026-12-08",
+"local":"Ginásio Poliesportivo Wlamir Marques",
+"m":"3550308",
+"nome":"Campeonato Mundial de Clubes Feminino de Vôlei 2026",
+"publico":47360,
+"tipo":"Campeonato",
+"url":"https://visitesaopaulo.com/evento/campeonato-mundial-de-clubes-feminino-de-volei-2026-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-13",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"vegfest-brasil-2026-2026-12-10-3550308",
+"inicio":"2026-12-10",
+"local":"Bienal do Ibirapuera",
+"m":"3550308",
+"nome":"VegFest Brasil 2026",
+"publico":10000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/vegfest-brasil-2026-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-10",
+"fonteNome":"Uhuu",
+"fontes":[
+"uhuu"
+],
+"id":"juan-duran-2026-12-10-3550308",
+"inicio":"2026-12-10",
+"local":"Vibra São Paulo",
+"m":"3550308",
+"nome":"Juan Duran",
+"url":"https://uhuu.com/evento/sp/sao-paulo/juan-duran-16679"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-11",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"ticket360",
+"visitesp"
+],
+"id":"festa-do-branco-com-joelma-2026-12-11-3550308",
+"inicio":"2026-12-11",
+"local":"CTN - Centro de Tradições Nordestinas",
+"m":"3550308",
+"nome":"Festa do Branco com Joelma",
+"publico":5000,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/festa-do-branco-com-joelma-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-11",
+"fonteNome":"Uhuu",
+"fontes":[
+"uhuu"
+],
+"id":"raca-negra-2026-12-11-3550308",
+"inicio":"2026-12-11",
+"local":"Vibra São Paulo",
+"m":"3550308",
+"nome":"Raça Negra",
+"url":"https://uhuu.com/evento/sp/sao-paulo/raca-negra-16908"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-13",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"clubedoingresso",
+"visitesp"
+],
+"id":"liberation-festival-2026-blind-ticket-2026-12-12-3550308",
+"inicio":"2026-12-12",
+"local":"Vibra São Paulo",
+"m":"3550308",
+"nome":"Liberation Festival 2026 – Blind Ticket",
+"publico":7000,
+"tipo":"Festival",
+"url":"https://visitesaopaulo.com/evento/liberation-festival-2026-blind-ticket-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-13",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"mystic-fair-2026-12-12-3550308",
+"inicio":"2026-12-12",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Mystic Fair",
+"publico":25000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/mystic-fair-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-13",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"djavan-50-anos-2026-12-12-3550308",
+"inicio":"2026-12-12",
+"local":"Mercado Livre Arena Pacaembu",
+"m":"3550308",
+"nome":"Djavan : 50 anos",
+"publico":30971,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/djavan-50-anos-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-16",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"azaleia-oriental-o-povo-yi-e-a-memoria-viva-da-china-2026-12-12-3550308",
+"inicio":"2026-12-12",
+"local":"Memorial da América Latina",
+"m":"3550308",
+"nome":"Azaleia Oriental – O Povo Yi e a Memória Viva da China",
+"tipo":"Shows e Festivais",
+"url":"https://visitesaopaulo.com/evento/azaleia-oriental-o-povo-yi-e-a-memoria-viva-da-china/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-12",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"reimaginario-com-claudia-leitte-2026-12-12-3550308",
+"inicio":"2026-12-12",
+"local":"Varanda Estaiada",
+"m":"3550308",
+"nome":"Reimaginário com Claudia Leitte",
+"url":"https://www.ticket360.com.br/evento/34436/ingressos-para-reimaginario-com-claudia-leitte"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-13",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"sls-super-crown-2026-apresentado-pela-bb-seguros-2026-12-12-3550308",
+"inicio":"2026-12-12",
+"local":"Ginásio do Ibirapuera",
+"m":"3550308",
+"nome":"SLS Super Crown 2026 Apresentado pela BB Seguros",
+"url":"https://www.ticketmaster.com.br/event/sls-supercrown-2026"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-17",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"slayer-2026-12-17-3550308",
+"inicio":"2026-12-17",
+"local":"Nubank Parque",
+"m":"3550308",
+"nome":"Slayer",
+"publico":55000,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/slayer-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-19",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"humberto-gessinger-2026-12-18-3550308",
+"inicio":"2026-12-18",
+"local":"The Cavern Club",
+"m":"3550308",
+"nome":"Humberto Gessinger",
+"url":"https://www.ticketmaster.com.br/event/humberto-gessinger-the-cavern-club"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-19",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"lionel-richie-2026-12-19-3550308",
+"inicio":"2026-12-19",
+"local":"Nubank Parque",
+"m":"3550308",
+"nome":"Lionel Richie",
+"publico":46270,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/lionel-richie-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-20",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"luan-registro-historico-em-sao-paulo-2026-12-19-3550308",
+"inicio":"2026-12-19",
+"local":"Mercado Livre Arena Pacaembu - São Paulo, SP",
+"m":"3550308",
+"nome":"LUAN REGISTRO HISTÓRICO EM SÃO PAULO",
+"publico":40000,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/luan-registro-historico-em-sao-paulo-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-19",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"ticket360",
+"visitesp"
+],
+"id":"deixa-arder-let-it-burn-chico-chico-show-de-encerramento-2026-12-19-3550308",
+"inicio":"2026-12-19",
+"local":"Audio",
+"m":"3550308",
+"nome":"Deixa Arder Let It Burn Chico Chico Show de Encerramento",
+"publico":3100,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/deixa-arder-let-it-burn-chico-chico-show-de-encerramento-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-19",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"mundo-psicodelico-festival-2026-12-19-3550308",
+"inicio":"2026-12-19",
+"local":"Estádio do Canindé - Portuguesa",
+"m":"3550308",
+"nome":"Mundo Psicodélico Festival",
+"publico":15000,
+"tipo":"Festa",
+"url":"https://visitesaopaulo.com/evento/mundo-psicodelico-festival-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-19",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"jota-quest-2026-12-19-3550308",
+"inicio":"2026-12-19",
+"local":"Suhai Music Hall",
+"m":"3550308",
+"nome":"Jota Quest",
+"url":"https://www.ticketmaster.com.br/event/jota-quest-sao-paulo"
+},
+{
+"carga":1,
+"cidade":"Ribeirão Preto",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-19",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"ney-matogrosso-ribeirao-preto-2026-12-19-3543402",
+"inicio":"2026-12-19",
+"local":"Multiplan Hall Ribeirão Shopping",
+"m":"3543402",
+"nome":"Ney Matogrosso | Ribeirão Preto",
+"url":"https://www.ticketmaster.com.br/event/ney-matogrosso-bloco-de-rua"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-20",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"ticket360",
+"visitesp"
+],
+"id":"carol-biazin-odeio-muito-a-despedida-2026-12-20-3550308",
+"inicio":"2026-12-20",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Carol Biazin Odeio Muito a Despedida",
+"publico":7500,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/carol-biazin-odeio-muito-a-despedida-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-21",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"victor-leo-turne-essencia-2026-12-20-3550308",
+"inicio":"2026-12-20",
+"local":"Suhai Music Hall",
+"m":"3550308",
+"nome":"Victor & Leo Turnê Essência",
+"url":"https://www.ticket360.com.br/evento/34258/ingressos-para-victor-e-leo-turne-essencia"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-23",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"ticket360",
+"visitesp"
+],
+"id":"livinho-fazer-falta-tour-2026-12-23-3550308",
+"inicio":"2026-12-23",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Livinho Fazer Falta Tour",
+"publico":7500,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/livinho-fazer-falta-tour-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-23",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"anyma-presents-den-2026-12-23-3550308",
+"inicio":"2026-12-23",
+"local":"Nubank Parque",
+"m":"3550308",
+"nome":"Anyma presents ÆDEN",
+"publico":35000,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/anyma-presents-aeden-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-31",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"corridas",
+"visitesp"
+],
+"id":"corrida-internacional-de-sao-silvestre-2026-12-31-3550308",
+"inicio":"2026-12-31",
+"local":"Avenida Paulista",
+"m":"3550308",
+"nome":"Corrida Internacional de São Silvestre",
+"publico":34000,
+"tipo":"Corrida (Maratona)",
+"url":"https://visitesaopaulo.com/evento/corrida-internacional-de-sao-silvestre-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-31",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"ticket360",
+"visitesp"
+],
+"id":"reveillon-na-avenida-paulista-2026-12-31-3550308",
+"inicio":"2026-12-31",
+"local":"Avenida Paulista",
+"m":"3550308",
+"nome":"REVEILLÓN NA AVENIDA PAULISTA",
+"publico":2000000,
+"tipo":"Comemorações, Eventos e Festas Populares",
+"url":"https://visitesaopaulo.com/evento/reveillon-na-avenida-paulista-2026/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2026-12-31",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"reveillon-sampa-festival-2027-2026-12-31-3550308",
+"inicio":"2026-12-31",
+"local":"Sonora Garden (Canindé)",
+"m":"3550308",
+"nome":"Réveillon Sampa Festival 2027",
+"url":"https://www.ticket360.com.br/evento/32943/ingressos-para-reveillon-sampa-festival-2027"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-01-13",
+"fonteNome":"Uhuu",
+"fontes":[
+"uhuu"
+],
+"id":"corrida-das-blogueiras-8-final-ao-vivo-2027-01-13-3550308",
+"inicio":"2027-01-13",
+"local":"Vibra São Paulo",
+"m":"3550308",
+"nome":"Corrida das Blogueiras 8 - Final ao Vivo",
+"url":"https://uhuu.com/evento/sp/sao-paulo/corrida-das-blogueiras-17129"
+},
+{
+"carga":1,
+"cidade":"Santa Cruz do Rio Pardo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-01-17",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"31a-festa-do-peao-de-santa-cruz-do-rio-pardo-2027-01-14-3546405",
+"inicio":"2027-01-14",
+"m":"3546405",
+"nome":"31ª Festa do Peão de Santa Cruz do Rio Pardo",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-01-16",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"ms-lauryn-hill-wyclef-jean-2027-01-16-3550308",
+"inicio":"2027-01-16",
+"local":"Nubank Parque",
+"m":"3550308",
+"nome":"Ms. Lauryn Hill & Wyclef Jean",
+"url":"https://www.ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-01-18",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"bloco-do-silva-2027-01-17-3550308",
+"inicio":"2027-01-17",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Bloco do Silva",
+"url":"https://www.ticket360.com.br/evento/34564/ingressos-para-bloco-do-silva"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-01-23",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"baco-exu-do-blues-2027-01-22-3550308",
+"inicio":"2027-01-22",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Baco Exu do Blues",
+"url":"https://www.ticket360.com.br/evento/34394/ingressos-para-baco-exu-do-blues"
+},
+{
+"carga":1,
+"cidade":"Ribeirão Preto",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-01-23",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"di-ferrero-ribeirao-preto-23-01-2027-2027-01-23-3543402",
+"inicio":"2027-01-23",
+"local":"Multiplan Hall Ribeirão Shopping",
+"m":"3543402",
+"nome":"Di Ferrero - Ribeirão Preto - 23/01/2027",
+"url":"https://www.ticketmaster.com.br/event/di-ferrero-ribeirao-preto"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-01-24",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"saint-levant-2027-01-24-3550308",
+"inicio":"2027-01-24",
+"local":"Cine Joia",
+"m":"3550308",
+"nome":"Saint Levant",
+"url":"https://www.ticketmaster.com.br/event/saint-levant"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-01-25",
+"fonteNome":"Uhuu",
+"fontes":[
+"uhuu"
+],
+"id":"david-phelps-the-speak-of-love-tour-brazil-2027-01-25-3550308",
+"inicio":"2027-01-25",
+"local":"Vibra São Paulo",
+"m":"3550308",
+"nome":"David Phelps - The Speak of Love Tour Brazil",
+"tipo":"Show",
+"url":"https://uhuu.com/evento/sp/sao-paulo/david-phelps-15901"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-01-28",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"sampagode-gravacao-de-dvd-alexandre-pires-2027-01-27-3550308",
+"inicio":"2027-01-27",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Sampagode Gravação de DVD Alexandre Pires",
+"url":"https://www.ticket360.com.br/evento/34499/ingressos-para-sampagode-gravacao-de-dvd-alexandre-pires"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-01-28",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"freya-skye-stars-align-tour-2027-01-27-3550308",
+"inicio":"2027-01-27",
+"local":"Audio",
+"m":"3550308",
+"nome":"Freya Skye: Stars Align Tour",
+"url":"https://www.ticketmaster.com.br/event/freya-skye"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-01-30",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"simone-mendes-intimidade-2027-01-29-3550308",
+"inicio":"2027-01-29",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Simone Mendes Intimidade",
+"url":"https://www.ticket360.com.br/evento/33921/ingressos-para-simone-mendes-intimidade"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-01-30",
+"fonteNome":"Clube do Ingresso",
+"fontes":[
+"clubedoingresso"
+],
+"id":"carnaval-2027-desfile-das-escolas-de-samba-2027-01-30-3550308",
+"inicio":"2027-01-30",
+"local":"Sambódromo do Anhembi",
+"m":"3550308",
+"nome":"Carnaval 2027: desfile das escolas de samba",
+"tipo":"Cultural",
+"url":"https://www.clubedoingresso.com/evento/carnavalsp-2027-30-01-esquenta"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-02-05",
+"fonteNome":"Clube do Ingresso",
+"fontes":[
+"clubedoingresso"
+],
+"id":"carnaval-2027-desfile-das-escolas-de-samba-2027-02-05-3550308",
+"inicio":"2027-02-05",
+"local":"Sambódromo do Anhembi",
+"m":"3550308",
+"nome":"Carnaval 2027: desfile das escolas de samba",
+"tipo":"Cultural",
+"url":"https://www.clubedoingresso.com/evento/camarote-nota10-especial-sexta"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-02-06",
+"fonteNome":"Clube do Ingresso",
+"fontes":[
+"clubedoingresso"
+],
+"id":"carnaval-2027-desfile-das-escolas-de-samba-2027-02-06-3550308",
+"inicio":"2027-02-06",
+"local":"Sambódromo do Anhembi",
+"m":"3550308",
+"nome":"Carnaval 2027: desfile das escolas de samba",
+"tipo":"Cultural",
+"url":"https://www.clubedoingresso.com/evento/camarote-nota10-especial-sabado"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-02-07",
+"fonteNome":"Clube do Ingresso",
+"fontes":[
+"clubedoingresso"
+],
+"id":"carnaval-2027-desfile-das-escolas-de-samba-2027-02-07-3550308",
+"inicio":"2027-02-07",
+"local":"Sambódromo do Anhembi",
+"m":"3550308",
+"nome":"Carnaval 2027: desfile das escolas de samba",
+"tipo":"Cultural",
+"url":"https://www.clubedoingresso.com/evento/camarotenota10-acesso-1"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-02-13",
+"fonteNome":"Clube do Ingresso",
+"fontes":[
+"clubedoingresso"
+],
+"id":"carnaval-2027-desfile-das-escolas-de-samba-2027-02-13-3550308",
+"inicio":"2027-02-13",
+"local":"Sambódromo do Anhembi",
+"m":"3550308",
+"nome":"Carnaval 2027: desfile das escolas de samba",
+"tipo":"Cultural",
+"url":"https://www.clubedoingresso.com/evento/camarotenota10-campeas"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-01-30",
+"fonteNome":"Clube do Ingresso",
+"fontes":[
+"clubedoingresso"
+],
+"id":"cenabr-festival-2027-2027-01-30-3550308",
+"inicio":"2027-01-30",
+"local":"Komplexo Tempo",
+"m":"3550308",
+"nome":"Cenabr Festival 2027",
+"url":"https://www.clubedoingresso.com/evento/cenabr-festival-2027"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-01-31",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"pitbull-i-m-back-2027-01-31-3550308",
+"inicio":"2027-01-31",
+"local":"Nubank Parque",
+"m":"3550308",
+"nome":"Pitbull: I'm Back",
+"url":"https://www.ticketmaster.com.br/event/pitbull"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-01-31",
+"fonteNome":"Clube do Ingresso",
+"fontes":[
+"clubedoingresso"
+],
+"id":"eazy-teen-festa-do-farol-2027-01-31-3550308",
+"inicio":"2027-01-31",
+"local":"Komplexo Tempo",
+"m":"3550308",
+"nome":"Eazy Teen - Festa do Farol",
+"url":"https://www.clubedoingresso.com/evento/eazyteen-festadofarol"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-02-12",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"karol-g-viajando-por-el-mundo-tropitour-2027-02-12-3550308",
+"inicio":"2027-02-12",
+"local":"Mercado Livre Arena Pacaembu",
+"m":"3550308",
+"nome":"KAROL G: Viajando Por El Mundo Tropitour",
+"url":"https://www.ticketmaster.com.br/event/karol-g"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-02-27",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"belo-in-concert-2027-02-26-3550308",
+"inicio":"2027-02-26",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Belo In Concert",
+"url":"https://www.ticket360.com.br/evento/34587/ingressos-para-belo-in-concert"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-02-27",
+"fonteNome":"Uhuu",
+"fontes":[
+"uhuu"
+],
+"id":"a-bela-e-a-fera-symphonic-2027-02-27-3550308",
+"inicio":"2027-02-27",
+"local":"Vibra São Paulo",
+"m":"3550308",
+"nome":"A Bela e a Fera Symphonic",
+"url":"https://uhuu.com/evento/sp/sao-paulo/a-bela-e-a-fera-symphonic-17115"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-02-27",
+"fonteNome":"Uhuu",
+"fontes":[
+"uhuu"
+],
+"id":"broadway-night-s-o-musical-in-concert-2027-02-27-3550308",
+"inicio":"2027-02-27",
+"local":"Vibra São Paulo",
+"m":"3550308",
+"nome":"Broadway Night´s. O Musical In Concert",
+"url":"https://uhuu.com/evento/sp/sao-paulo/broadway-nigths-o-musical-in-concert-17147"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-02-28",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"fabio-jr-2027-02-27-3550308",
+"inicio":"2027-02-27",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Fabio Jr",
+"url":"https://www.ticket360.com.br/evento/34501/ingressos-para-fabio-jr"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-03-06",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"motionless-in-white-the-come-to-latin-america-tour-2027-03-05-3550308",
+"inicio":"2027-03-05",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Motionless In White The Come To Latin America Tour",
+"url":"https://www.ticket360.com.br/evento/34390/ingressos-para-motionless-in-white-the-come-to-latin-america-tour"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-03-08",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"ballet-de-kiev-world-ballet-tour-apresenta-o-lago-dos-cisnes-2027-03-07-3550308",
+"inicio":"2027-03-07",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Ballet de Kiev World Ballet Tour apresenta O Lago dos Cisnes",
+"url":"https://www.ticket360.com.br/evento/34584/ingressos-para-ballet-de-kiev-world-ballet-tour-apresenta-o-lago-dos-cisnes"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"dias":[
+"2027-03-10",
+"2027-03-12",
+"2027-03-14",
+"2027-03-16"
+],
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-03-16",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"u2-the-greatest-show-on-earth-2027-03-10-3550308",
+"inicio":"2027-03-10",
+"local":"MorumBis",
+"m":"3550308",
+"nome":"U2: The Greatest Show on Earth",
+"url":"https://www.ticketmaster.com.br/event/u2"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-03-13",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"calema-2027-03-13-3550308",
+"inicio":"2027-03-13",
+"local":"Tokio Marine Hall",
+"m":"3550308",
+"nome":"Calema",
+"url":"https://www.ticketmaster.com.br/event/calema-tokio-marine-hall"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-03-16",
+"fonteNome":"Eventbrite",
+"fontes":[
+"eventbrite"
+],
+"id":"gitex-ai-latam-2027-03-16-3550308",
+"inicio":"2027-03-16",
+"local":"Anhembi Convention Center",
+"m":"3550308",
+"nome":"GITEX AI LATAM",
+"url":"https://www.eventbrite.com/e/gitex-ai-latam-tickets-1981552715514"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-03-18",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"babymonster-202627-babymonster-world-tour-choom-2027-03-18-3550308",
+"inicio":"2027-03-18",
+"local":"Suhai Music Hall",
+"m":"3550308",
+"nome":"BABYMONSTER: 2026–27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+"url":"https://www.ticketmaster.com.br/event/babymonster"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-03-21",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"lollapalooza-brasil-2027-2027-03-19-3550308",
+"inicio":"2027-03-19",
+"local":"Autódromo de Interlagos",
+"m":"3550308",
+"nome":"Lollapalooza Brasil 2027",
+"url":"https://www.ticketmaster.com.br/event/lollapaloozabr"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-03-25",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"gravacao-de-dvd-rick-renner-pra-sempre-o-legado-2027-03-24-3550308",
+"inicio":"2027-03-24",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Gravação de DVD Rick & Renner Pra Sempre O Legado",
+"url":"https://www.ticket360.com.br/evento/34303/ingressos-para-gravacao-de-dvd-rick-e-renner-pra-sempre-o-legado"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-04-03",
+"fonteNome":"Uhuu",
+"fontes":[
+"uhuu"
+],
+"id":"9a-de-beethoven-em-7-1-2027-04-03-3550308",
+"inicio":"2027-04-03",
+"local":"Vibra São Paulo",
+"m":"3550308",
+"nome":"9ª de Beethoven em 7.1",
+"url":"https://uhuu.com/evento/sp/sao-paulo/9a-sinfonia-de-beethoven-em-71-16796"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-04-07",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"louis-tomlinson-how-did-we-get-here-latin-american-tour-2027-04-06-3550308",
+"inicio":"2027-04-06",
+"local":"Suhai Music Hall",
+"m":"3550308",
+"nome":"Louis Tomlinson: How Did We Get Here? Latin American Tour",
+"url":"https://www.ticketmaster.com.br/event/louis-tomlinson"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-04-11",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"luisa-sonza-brutal-paraiso-tour-2027-04-10-3550308",
+"inicio":"2027-04-10",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Luísa Sonza Brutal Paraíso Tour",
+"url":"https://www.ticket360.com.br/evento/34590/ingressos-para-luisa-sonza-brutal-paraiso-tour"
+},
+{
+"carga":1,
+"cidade":"Campinas",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-04-15",
+"fonteNome":"nFeiras",
+"fontes":[
+"nfeiras"
+],
+"id":"feira-super-pet-2027-2027-04-13-3509502",
+"inicio":"2027-04-13",
+"m":"3509502",
+"nome":"Feira Super Pet 2027",
+"tipo":"Feira",
+"url":"https://www.nfeiras.com/feira-super-pet/"
+},
+{
+"carga":1,
+"cidade":"Palmital",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-04-18",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"33a-festa-do-peao-e-31a-fapip-de-palmital-2027-04-15-3535309",
+"inicio":"2027-04-15",
+"m":"3535309",
+"nome":"33ª Festa do Peão e 31ª FAPIP de Palmital",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-04-18",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"leonardo-uma-historia-sem-fim-2027-04-17-3550308",
+"inicio":"2027-04-17",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Leonardo uma História sem Fim",
+"url":"https://www.ticket360.com.br/evento/34437/ingressos-para-leonardo-uma-historia-sem-fim"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-04-21",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"milsinho-toque-dez-e-netto-brito-2027-04-20-3550308",
+"inicio":"2027-04-20",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Milsinho Toque Dez e Netto Brito",
+"url":"https://www.ticket360.com.br/evento/34600/ingressos-para-milsinho-toque-dez-e-netto-brito"
+},
+{
+"carga":1,
+"cidade":"Ribeirão Preto",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-05-08",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"ribeirao-rodeo-music-2027-04-30-3543402",
+"inicio":"2027-04-30",
+"m":"3543402",
+"nome":"Ribeirão Rodeo Music",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-05-06",
+"fonteNome":"nFeiras",
+"fontes":[
+"nfeiras"
+],
+"id":"travelweek-sao-paulo-2027-2027-05-03-3550308",
+"inicio":"2027-05-03",
+"m":"3550308",
+"nome":"Travelweek São Paulo 2027",
+"tipo":"Feira",
+"url":"https://www.nfeiras.com/travelweek-sa-paulo/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-05-06",
+"fonteNome":"nFeiras",
+"fontes":[
+"nfeiras"
+],
+"id":"iltm-2027-2027-05-03-3550308",
+"inicio":"2027-05-03",
+"m":"3550308",
+"nome":"ILTM 2027",
+"tipo":"Feira",
+"url":"https://www.nfeiras.com/iltm/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-05-08",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"samba-sampa-2027-com-ferrugem-e-sorriso-maroto-2027-05-08-3550308",
+"inicio":"2027-05-08",
+"local":"Sambódromo do Anhembi",
+"m":"3550308",
+"nome":"Samba Sampa 2027 com Ferrugem e Sorriso Maroto",
+"url":"https://www.ticket360.com.br/evento/33896/ingressos-para-samba-sampa-2027-com-ferrugem-e-sorriso-maroto"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-05-12",
+"fonteNome":"Clube do Ingresso",
+"fontes":[
+"clubedoingresso"
+],
+"id":"centimillimental-latin-america-tour-2027-2027-05-12-3550308",
+"inicio":"2027-05-12",
+"local":"Terra SP",
+"m":"3550308",
+"nome":"Centimillimental Latin America Tour 2027",
+"url":"https://www.clubedoingresso.com/evento/centimillimental-sp"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-05-13",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"starship-featuring-mickey-thomas-2027-05-13-3550308",
+"inicio":"2027-05-13",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"STARSHIP featuring Mickey Thomas",
+"url":"https://www.ticketmaster.com.br/event/starship-featuring-mickey-thomas-sao-paulo"
+},
+{
+"carga":1,
+"cidade":"Hortolândia",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-05-23",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"festa-do-peao-de-hortolandia-2027-05-14-3519071",
+"inicio":"2027-05-14",
+"m":"3519071",
+"nome":"Festa do Peão de Hortolândia",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-05-15",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"farraial-2027-com-ana-castela-simone-mendes-matheus-kauan-dennis-dj-e-mais-2027-05-15-3550308",
+"inicio":"2027-05-15",
+"local":"Sambódromo do Anhembi",
+"m":"3550308",
+"nome":"Farraial 2027 com Ana Castela, Simone Mendes, Matheus & Kauan, Dennis DJ e mais",
+"url":"https://www.ticket360.com.br/evento/33174/ingressos-parafarraial-2027-com-ana-castela-simone-mendes-matheus-e-kauan-dennis-dj-e-mais"
+},
+{
+"carga":1,
+"cidade":"Americana",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-06-13",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"39a-festa-do-peao-de-americana-2027-06-04-3501608",
+"inicio":"2027-06-04",
+"m":"3501608",
+"nome":"39ª Festa do Peão de Americana",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"dias":[
+"2027-07-01",
+"2027-07-03",
+"2027-07-09",
+"2027-07-11",
+"2027-07-23",
+"2027-07-25"
+],
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-07-25",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"sandy-e-junior-nada-e-por-acaso-2027-07-01-3550308",
+"inicio":"2027-07-01",
+"local":"Nubank Parque",
+"m":"3550308",
+"nome":"Sandy e Junior: Nada É Por Acaso",
+"url":"https://www.ticketmaster.com.br/event/sandy-e-junior"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-07-04",
+"fonteNome":"nFeiras",
+"fontes":[
+"nfeiras"
+],
+"id":"expocatolica-2027-2027-07-01-3550308",
+"inicio":"2027-07-01",
+"m":"3550308",
+"nome":"Expocatólica 2027",
+"tipo":"Feira",
+"url":"https://www.nfeiras.com/expocatolica-1/"
+},
+{
+"carga":1,
+"cidade":"São José do Rio Preto",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-07-11",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"rio-preto-country-bulls-2027-07-08-3549805",
+"inicio":"2027-07-08",
+"m":"3549805",
+"nome":"Rio Preto Country Bulls",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-07-11",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"rolex-6-horas-de-sao-paulo-2027-2027-07-09-3550308",
+"inicio":"2027-07-09",
+"local":"Autódromo de Interlagos",
+"m":"3550308",
+"nome":"Rolex 6 Horas de São Paulo 2027",
+"url":"https://www.ticketmaster.com.br/event/fiawecsaopaulo"
+},
+{
+"carga":1,
+"cidade":"Tabapuã",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-07-18",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"53a-festa-do-peao-de-tabapua-2027-07-15-3552601",
+"inicio":"2027-07-15",
+"m":"3552601",
+"nome":"53ª Festa do Peão de Tabapuã",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"carga":1,
+"cidade":"Sertãozinho",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-08-13",
+"fonteNome":"nFeiras",
+"fontes":[
+"nfeiras"
+],
+"id":"fenasucro-agrocana-2027-2027-08-10-3551702",
+"inicio":"2027-08-10",
+"m":"3551702",
+"nome":"Fenasucro & Agrocana 2027",
+"tipo":"Feira",
+"url":"https://www.nfeiras.com/fenasucro-agrocana/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-08-14",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"hilary-duff-the-lucky-me-tour-2027-08-13-3550308",
+"inicio":"2027-08-13",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Hilary Duff: the lucky me tour",
+"url":"https://www.ticketmaster.com.br/event/hilary-duff"
+},
+{
+"carga":1,
+"cidade":"Barretos",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-08-29",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"72a-festa-do-peao-de-boiadeiro-de-barretos-2027-08-19-3505500",
+"inicio":"2027-08-19",
+"m":"3505500",
+"nome":"72ª Festa do Peão de Boiadeiro de Barretos",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"dias":[
+"2027-09-04",
+"2027-09-05",
+"2027-09-06",
+"2027-09-07",
+"2027-09-11",
+"2027-09-12"
+],
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-09-12",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"the-town-2027-2027-09-04-3550308",
+"inicio":"2027-09-04",
+"local":"Autódromo de Interlagos",
+"m":"3550308",
+"nome":"The Town 2027",
+"url":"https://www.ticketmaster.com.br/event/thetown"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-09-16",
+"fonteNome":"nFeiras",
+"fontes":[
+"nfeiras"
+],
+"id":"victam-latam-2027-2027-09-14-3550308",
+"inicio":"2027-09-14",
+"m":"3550308",
+"nome":"VICTAM LatAm 2027",
+"tipo":"Feira",
+"url":"https://www.nfeiras.com/victam-latam/"
+},
+{
+"carga":1,
+"cidade":"Holambra",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-09-26",
+"fonteNome":"nFeiras",
+"fontes":[
+"nfeiras"
+],
+"id":"expoflora-2027-2027-09-21-3519055",
+"inicio":"2027-09-21",
+"m":"3519055",
+"nome":"Expoflora 2027",
+"tipo":"Feira",
+"url":"https://www.nfeiras.com/expoflora/"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-10-15",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"stewart-copeland-police-deranged-2027-10-14-3550308",
+"inicio":"2027-10-14",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Stewart Copeland Police Deranged",
+"url":"https://www.ticket360.com.br/evento/34569/ingressos-para-stewart-copeland-police-deranged"
+},
+{
+"carga":1,
+"cidade":"São Paulo",
+"em":"2026-12-03T04:11:06+00:00",
+"fim":"2027-11-19",
+"fonteNome":"nFeiras",
+"fontes":[
+"nfeiras"
+],
+"id":"bauma-brazil-2027-2027-11-16-3550308",
+"inicio":"2027-11-16",
+"m":"3550308",
+"nome":"Bauma Brazil 2027",
+"tipo":"Feira",
+"url":"https://www.nfeiras.com/bauma-brazil/"
+}
+]

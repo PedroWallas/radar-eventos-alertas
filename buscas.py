@@ -174,7 +174,7 @@ EVENTOS_SP = [
     "marcha para jesus", "virada cultural", "sao silvestre", "anime friends",
     "festival do japao", "innovation week", "gp sao paulo", "gp de sao paulo",
     "grande premio de sao paulo", "stock car", "tattoo week", "salao do automovel de sao paulo",
-    "megashow",
+    "megashow", "fight music show", "nomade festival", "tomorrowland brasil", "joao rock", "festa do peao de barretos", "agrishow", "expoflora", "jaguariuna rodeo", "ribeirao rodeo",
 ]
 HOTELARIA = [
     "hotelaria", "hoteleir", "hospedagem", "hoteis", "hotel",
@@ -240,7 +240,7 @@ ANUNCIO = [
 ANUNCIO_FORTE = [
     "anuncia", "confirma", "vem ao brasil", "volta ao brasil", "retorna ao brasil", "retorno ao brasil", "desembarca", "fara show", "fara unico show", "tera show", "data extra", "show extra",
     "nova data", "novas datas", "pre-venda", "venda geral", "abre venda", "abrem venda", "ingressos a venda", "ja estao a venda", "comecam a ser vendidos", "estreia brasileira", "primeiro show no brasil",
-    "line-up", "lineup", "data, local e ingressos", "quando comprar", "como comprar", "veja datas", "veja data", "show unico", "unico show",
+    "line-up", "lineup", "tera tres dias", "tera dois dias", "acontece em", "sera em", "data, local e ingressos", "quando comprar", "como comprar", "veja datas", "veja data", "show unico", "unico show",
 ]
 # Guia e programação de evento que já começou a ser divulgado: fica no registro
 GUIA = ["painel", "paineis", "guia", "ativacao", "programacao", "atracoes", "transfer", "como chegar", "o que levar", "horarios", "mapa do"]

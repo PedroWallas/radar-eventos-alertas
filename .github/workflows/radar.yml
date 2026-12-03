@@ -15,6 +15,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # para pedir a rodada da agenda do estado
 
 concurrency:
   group: radar-eventos
@@ -52,3 +53,14 @@ jobs:
           git diff --cached --quiet || git commit -m "radar: atualiza estado $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase --autostash || true
           git push || true
+      - name: Pedir a agenda do estado a cada 3 horas (o agendamento do GitHub atrasa)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY' || exit 0
+          import json, sys
+          from datetime import datetime, timezone
+          em = json.load(open("estado/agenda.json", encoding="utf-8"))["geradoEm"]
+          sys.exit(0 if (datetime.now(timezone.utc) - datetime.fromisoformat(em)).total_seconds() > 3 * 3600 else 1)
+          PY
+          gh workflow run agenda.yml || true
