@@ -138,6 +138,8 @@ ARTISTAS = [
     "Ivete Sangalo", "Cavalera", "U2", "Jão", "Jungle", "Louis Tomlinson", "Pixies", "Slash", "Till Lindemann",
     "Zé Neto e Cristiano", "Simple Plan", "Tarja", "Capital Inicial", "Sandy e Junior", "Hilary Duff",
     "Tomorrowland Brasil", "C6 Fest",
+    "Bon Jovi", "Faith No More", "Within Temptation", "Andrea Bocelli", "Black Eyed Peas", "Nômade Festival", "Bangers Open Air", "Architects", "Dave Matthews Band", "BABYMONSTER",
+    "Lauryn Hill", "Luan Santana", "Djavan", "Luísa Sonza", "Starship", "Stewart Copeland", "Fight Music Show", "Epica", "Arch Enemy", "Best of Blues and Rock",
 ]
 # O que a manchete precisa ter, além do nome, para contar a história da venda (minúsculas, sem acento)
 VENDA = [
