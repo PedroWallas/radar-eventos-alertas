@@ -1,17 +1,5 @@
 [
  {
-  "id": "bts em sao paulo veja como se preparar para o show e quais ruas estarao bloquead",
-  "titulo": "BTS em São Paulo: veja como se preparar para o show e quais ruas estarão bloqueadas",
-  "fonte": "Exame",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2xfWVROR2g0Uk94VENKMjE3bjQ1MEVxNlpFaWt2NmZleUo1aXRqVVN2X2xYX0x5TFRJMVlfNlJVdDNHQWp4X0x0Wlo1SUJjSXh5OUluT2xPSndhQWJ2dkZQa1dEYWpuZlBYbjRwekswN05aOVRUUkE1amM2WnhKems0MjlmLXVCNXE5b2JUZko0MTI5cFNDb0k3QWE1T2NZM2Jzak0tbGI?oc=5",
-  "publicado": "2026-10-22T08:03:43+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Live Nation Avenida Paulista",
-  "detectadoEm": "2026-10-23T21:20:42.537529+00:00",
-  "enviado": true
- },
- {
   "id": "restaurantes do nubank parque combinam gastronomia e shows em experiencia premiu",
   "titulo": "Restaurantes do Nubank Parque combinam gastronomia e shows em experiência premium",
   "fonte": "Jornal Turismo & Eventos",
@@ -19419,6 +19407,20 @@
   "rotulo": "💼 Feira / congresso em SP",
   "busca": "feira São Paulo Expo 2027",
   "detectadoEm": "2026-12-03T19:21:07.702883+00:00",
+  "enviado": true
+ },
+ {
+  "id": "fas pedem shows extras de sandy e junior e novas datas podem ser anunciadas em b",
+  "titulo": "Fãs pedem shows extras de Sandy e Junior e novas datas podem ser anunciadas em breve",
+  "fonte": "Banda B",
+  "fonteUrl": "https://www.bandab.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ09hVjMwRHBrV3BwNFp2clhCelVlak1FalZ4UkFEUklqb0l5NHdtMWdiT2U5Z29rb0RSU2lqU1N2ODU0SXZOa2VSckZCc29KdlNfQ1VISXp6YmJmWUZFLTJCQURXVUR1cjdwSDNJR3ViZFZmaEFrU04ydFNuQk9zU3B6UzMyem1sb21aUDFheEZHT0NuMDU5Mk5B?oc=5",
+  "publicado": "2026-12-03T19:47:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-03T20:02:25.502095+00:00",
+  "artista": "Sandy e Junior",
   "enviado": true
  }
 ]
