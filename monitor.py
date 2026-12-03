@@ -33,7 +33,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
-from buscas import (BUSCAS, COMERCIAL, CRITICO, EVENTO, EXCLUIR, PAVILHOES, EVENTOS_SP, DEMANDA, OUTRO_LUGAR, NOVIDADE,
+from buscas import (ARTISTAS, VENDA, BUSCAS, COMERCIAL, CRITICO, EVENTO, EXCLUIR, PAVILHOES, EVENTOS_SP, DEMANDA, OUTRO_LUGAR, NOVIDADE,
                     GRANDES_LOCAIS, HOTELARIA, SAO_PAULO, ANUNCIO, RUPTURA_FATO, RUPTURA_ALVO, RUPTURA_ALVO_SP, RUPTURA_RUIDO)
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -156,10 +156,10 @@ def palavras(titulo):
     return {w for w in chave(titulo).split() if len(w) > 3}
 
 
-def parecido(a, b):
+def parecido(a, b, minimo=0.3):
     if not a or not b:
         return False
-    return len(a & b) / len(a | b) >= 0.3
+    return len(a & b) / len(a | b) >= minimo
 
 
 def tem(texto, lista):
@@ -207,6 +207,19 @@ def classificar(item):
     if em_sp and (tem(t, EVENTO) or tem(t, COMERCIAL)):
         return ("REGISTRO", "Registro (sem aviso)")
     return None
+
+
+def consulta_artista(nome):
+    return f'"{nome}" (ingressos OR esgotado OR esgotados OR esgotam OR "data extra" OR "pré-venda" OR turnê)'
+
+
+def fala_da_venda(titulo, artista):
+    """True quando a manchete cita o artista (nome inteiro) e fala de ingresso, data extra ou turnê."""
+    def limpo(x):
+        return " " + re.sub(r"[^a-z0-9]+", " ", norm(x).replace("&", " e ")).strip() + " "
+    # sem o nome do jornal no fim, para "Ingresso.com" ou "Turnê News" não contarem como assunto
+    t = re.sub(r"\s+-\s+[^-]+$", "", titulo or "")
+    return limpo(artista) in limpo(t) and tem(norm(t), VENDA)
 
 
 ORDEM = ["CRITICO", "FONTE", "ALTO", "COMERCIAL+", "COMERCIAL", "EVENTO", "REGISTRO"]
@@ -365,10 +378,14 @@ def main():
     primeira = not vistos.get("iniciado")
 
     grupo = os.environ.get("GRUPO") or ["a", "b", "c"][(int(time.time() // 600)) % 3]
-    consultas = BUSCAS["sempre"] + BUSCAS[grupo]
+    # As buscas por artista vêm por último: o que as buscas gerais avisariam no celular já foi avisado antes de virar registro.
+    artistas = {consulta_artista(n): n for n in ARTISTAS} if grupo == "a" else {}
+    consultas = BUSCAS["sempre"] + BUSCAS[grupo] + list(artistas)
     limite = datetime.now(timezone.utc) - timedelta(hours=JANELA_H)
     novos, erros, buscas_link = [], 0, 0
-    recentes = [palavras(a["titulo"]) for a in alertas[-300:]]
+    # Registro de artista não conta como "já avisado" para as buscas gerais
+    recentes = [palavras(a["titulo"]) for a in alertas[-300:] if not a.get("artista")]
+    recentes_artista = [palavras(a["titulo"]) for a in alertas[-300:]]
     grupo_de = {c: g for g, lista in BUSCAS.items() for c in lista}
     for c in consultas:
         try:
@@ -385,15 +402,21 @@ def main():
             k = chave(it["titulo"])
             if not k or k in conhecidas:
                 continue
+            artista = artistas.get(c)
+            if artista and not fala_da_venda(it["titulo"], artista):
+                continue
             conhecidas.add(k)
             vistos["chaves"].append(k)
-            cl = classificar(it)
+            cl = ("REGISTRO", "Ingressos e turnê") if artista else classificar(it)
             if not cl:
                 continue
             pw = palavras(it["titulo"])
-            if any(parecido(pw, r) for r in recentes):
+            # Na venda de um mesmo show as manchetes se parecem ("abre", "esgota", "data extra"): só corta as quase iguais
+            if any(parecido(pw, r, 0.6) for r in recentes_artista) if artista else any(parecido(pw, r) for r in recentes):
                 continue  # mesma notícia em outro site
-            recentes.append(pw)
+            recentes_artista.append(pw)
+            if not artista:
+                recentes.append(pw)
             reg = {
                 "id": k[:80], "titulo": re.sub(r"\s+-\s+[^-]+$", "", it["titulo"]),
                 "fonte": it["fonte"], "fonteUrl": it.get("fonteUrl", ""), "link": it["link"],
@@ -403,7 +426,9 @@ def main():
             }
             if len(cl) > 2 and cl[2]:
                 reg["tipoAlerta"] = cl[2]
-            if anuncio_de_evento(reg["titulo"]) and reg.get("tipoAlerta") != "ruptura":
+            if artista:
+                reg["artista"] = artista
+            elif anuncio_de_evento(reg["titulo"]) and reg.get("tipoAlerta") != "ruptura":
                 reg["anuncio"] = True
             # Imagem da matéria: só para o que importa e no máximo MAX_LINKS_REAIS por execução (1 consulta cada)
             if (cl[0] != "REGISTRO" or reg.get("tipoAlerta") == "ruptura") and buscas_link < MAX_LINKS_REAIS:

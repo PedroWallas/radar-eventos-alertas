@@ -105,6 +105,23 @@ BUSCAS = {
     ],
 }
 
+# Shows e festivais já anunciados que o Faro acompanha: uma busca por nome, só sobre ingresso e turnê.
+# Rodam junto com o grupo "a" (~30 min) e viram só registro: não mandam mensagem no celular nem criam card.
+# Show novo: adicione o nome como sai no jornal ("e" no lugar de "&"). Show que já passou: apague a linha.
+ARTISTAS = [
+    "Deep Purple", "Ed Sheeran", "Maurício Manieri", "Claudia Leitte", "Slayer", "Lionel Richie", "Anyma", "Livinho",
+    "RuPaul", "Rush", "Saint Levant", "Ney Matogrosso", "The Jacksons", "Pitbull", "Karol G", "Foo Fighters",
+    "Jack Johnson", "Placebo", "Laura Pausini", "Rhapsody", "Xuxa", "Ludovico Einaudi", "Motionless In White",
+    "Ivete Sangalo", "Cavalera", "U2", "Jão", "Jungle", "Louis Tomlinson", "Pixies", "Slash", "Till Lindemann",
+    "Zé Neto e Cristiano", "Simple Plan", "Tarja", "Capital Inicial", "Sandy e Junior", "Hilary Duff",
+    "Tomorrowland Brasil", "C6 Fest",
+]
+# O que a manchete precisa ter, além do nome, para contar a história da venda (minúsculas, sem acento)
+VENDA = [
+    "ingresso", "esgot", "pre-venda", "pre venda", "venda geral", "a venda", "vendas", "sold out", "data extra", "datas extras",
+    "show extra", "shows extras", "nova data", "novas datas", "turne", "adiad", "adia ", "cancel",
+]
+
 # Palavras que definem a prioridade do alerta (minúsculas, sem acento).
 # Regra geral: só vai para o celular o que pode mexer na demanda das unidades
 # em São Paulo (e Santos). O resto fica só registrado para o Claude revisar no Radar.
