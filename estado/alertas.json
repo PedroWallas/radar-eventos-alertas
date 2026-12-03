@@ -1,17 +1,5 @@
 [
  {
-  "id": "one life de michael bibi em sp ingressos e informacoes",
-  "titulo": "ONE LIFE de Michael Bibi em SP: Ingressos e Informações",
-  "fonte": "ingressomais.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pcmh6TlYxSDR2UXZvTHl5d3lOMEZLaGZoMVFpN01UVEphalNsVk82RXo0bkQtdkhoaTdESXBQUU84MklVUHQ2X21lZGNWSDd4b29DSTdmV0RqY2xnQ0ZSdnk5b1FkanM4?oc=5",
-  "publicado": "2026-10-21T21:01:38+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-22T00:33:02.775058+00:00",
-  "enviado": true
- },
- {
   "id": "santos deve abrir nesta quarta 21 a venda de ingressos contra o bahia vila belmi",
   "titulo": "Santos deve abrir nesta quarta (21) a venda de ingressos contra o Bahia; Vila Belmiro passa por reformas",
   "fonte": "LANCE!",
@@ -19339,6 +19327,19 @@
   "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
   "detectadoEm": "2026-12-03T13:22:33.131449+00:00",
   "artista": "Sandy e Junior",
+  "enviado": true
+ },
+ {
+  "id": "chuva persistente coloca sp em alerta nesta quinta feira 03",
+  "titulo": "Chuva persistente coloca SP em alerta nesta quinta-feira (03)",
+  "fonte": "MAUÁ AGORA!",
+  "fonteUrl": "https://mauaagora.com.br",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYnRmOENZcVBlNTRmZWFLVnhPT0hoMWRsYVlDRlFQQ1gya25tb0FuVmN1cVpMeXVQa3pDVDFGeGJvVlpmWE9BUEkwdUlieFdkWlJueEl6emtrbktVS3VpY1p2MHcweVBHTUUycDRieGd5QWo5QUxlN0hFc0J1QmlZY3pqbURWbEduSldwRzVJMmxoay1wT3kwdTFMUG7SAaQBQVVfeXFMUDE5elF0aFRReldYX0ZfQzJnTGt4U2pkQS04ZFZkTzk3dVlqeF9aWGwwUFJaUXVzWTl3TkViMFF6Rzdfbl9DdUhSdEpKaGFIb0EtX19tUkFiaHFCaFJEX1RfS2lQd3ZTVS1kVERER0VhUG5xWVUyT0ZqOUFYYThuMWxudW8xSEUtMlNyT3dBX0l5TVQxZ3NZUG5JTTNoZHliMzlZS0U?oc=5",
+  "publicado": "2026-12-03T11:06:24+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-03T13:40:54.404060+00:00",
   "enviado": true
  }
 ]
