@@ -1,29 +1,5 @@
 [
  {
-  "id": "kitkat ativara formula 1 com distribuicao de campanha para carrinhos de chocolat",
-  "titulo": "KitKat ativará Fórmula 1 com distribuição de campanha para carrinhos de chocolate no GP São Paulo",
-  "fonte": "Máquina do Esporte",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaVMxVnlESnBxMU05b1VDdWV1d01FMlNBNDNNeUFhUmtXNHdqZ2JscXNMeXFyT0FjNS1LVG16NjJVeHZOUGY0VW1XSk44ejM2YWs4eWxWaDhCdXVIX0lYS1VqU2hmNzAyd2dXaDBtajRGMnlWci1veHQ1dFpKajdlUnZTNnB1Y3gyN3AyOFZfVzFTYUFjbHV4UEtvaWtXbUhYMUVmNVJ3Rzl0M21mOHdGOVFlcTVwY0NYWkZ6NEJtenJ6c3dIaXdBeEpZTnlpdw?oc=5",
-  "publicado": "2026-10-23T14:47:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "GP São Paulo Fórmula 1 2028",
-  "detectadoEm": "2026-10-23T17:10:47.041505+00:00",
-  "enviado": true
- },
- {
-  "id": "com taxa de cura de 80 hospital do graacc celebra 35 anos de historia com um fes",
-  "titulo": "Com taxa de cura de 80%, Hospital do GRAACC celebra 35 anos de história com um festival gigante de shows gratuitos e oficinas infantis no Parque do Povo",
-  "fonte": "São Paulo Secreto",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdnZhRlBHbFZUd2h5MjNjMGlfSVkyWE5lQl93WDRpT0JqMDl1eFp5RTJHVjJPNnFVN2hyZElaR25HemVDd09XRUZqei1CV2ZlWXRBVTIxRE5GLWtMN0FFWG9tSWxOSkFtSElQVkt2MEszQkttaWd1bDJ3UE9JalpDcWZqQXBzbXVBWTFueTk2T1JsLXhQU1BGOVc4bw?oc=5",
-  "publicado": "2026-10-23T18:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-10-23T20:24:13.359388+00:00",
-  "enviado": true
- },
- {
   "id": "santa casa de patrocinio participa de feira sobre limpeza profissional e hotelar",
   "titulo": "Santa Casa de Patrocínio participa de feira sobre limpeza profissional e hotelaria hospitalar em São Paulo",
   "fonte": "Módulo FM",
@@ -19396,6 +19372,34 @@
   "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
   "detectadoEm": "2026-12-03T17:32:19.332824+00:00",
   "artista": "Sandy e Junior",
+  "enviado": true
+ },
+ {
+  "id": "somos rock festival anuncia the calling candlebox e grandes nomes do rock nacion",
+  "titulo": "Somos Rock Festival anuncia The Calling, Candlebox e grandes nomes do rock nacional em São Paulo",
+  "fonte": "89 A Rádio Rock",
+  "fonteUrl": "https://www.radiorock.com.br",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdGw4NEhBRjlYelpyZjAyWGxBc0VCWnhwZE9BMDdvTjYteHk5dGhlSFRoTFRKT05oYU82NkQ2LUNYNzJKb0xGYnYtUXQ2ZWZ2ZlpodWN5WnAxRnU3bTlkLXYxMFdNTV9PX2Rpb2JKZFNQel81cktDWkNvMGVXYVYzQ3Bacw?oc=5",
+  "publicado": "2026-12-03T17:25:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-03T17:40:54.168193+00:00",
+  "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "the town 2027 anuncia mudancas nos ingressos entenda",
+  "titulo": "The Town 2027 anuncia mudanças nos ingressos; entenda",
+  "fonte": "Tracklist",
+  "fonteUrl": "https://tracklist.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLUFpdHFsdUhVQmJGUW52U1ZMLTBzU1FRTGFtTFVQNVB1REJJZWFxd2Jha3dsUklBWkR0dUdJUjNTYjJ2TU1vRjA0V2Rid1U5M2lfb3VoZFFBOWFwU2pxYmpaZS1zT0ZEMVlZNXFwcU9rTDNTYXZwb3ZmQkFBdnlRZFowMXBuN09HanEtbg?oc=5",
+  "publicado": "2026-12-03T16:57:52+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-03T17:41:03.093874+00:00",
+  "anuncio": true,
   "enviado": true
  }
 ]
