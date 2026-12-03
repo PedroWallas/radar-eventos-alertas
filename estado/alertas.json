@@ -1,53 +1,5 @@
 [
  {
-  "id": "feira de chocolate reune marcas artesanais no mercado de pinheiros",
-  "titulo": "Feira de chocolate reúne marcas artesanais no Mercado de Pinheiros",
-  "fonte": "CNN Brasil",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd1pFNU14RXNQVnJwU0oxRW4wYnU3dXFpVkFnNk43UTlOdUVLTmdRSUQ5Y0V4VjlIUVVnaWRoRkdlaVBLeTZWVEg4aW4zLVNoTERTU3J3SWJhZEgwcmgtOWUxbjZ4REhzT2RfZzRyNno0T2h0ajZZRlZkTVdKZm85ci1rd1hPRzRpLTFwSGd5WVA0cUZ3LVh5YVhPQmtzRW02Rkt2RDNCQkZwcGhvOElidmpvUkxGUGpOOUhsYXcxNXpKTlZrWXc?oc=5",
-  "publicado": "2026-10-19T15:40:46+00:00",
-  "prioridade": "COMERCIAL",
-  "rotulo": "💼 Feira / congresso",
-  "busca": "feira de hotelaria São Paulo",
-  "detectadoEm": "2026-10-21T01:50:50.009901+00:00",
-  "enviado": true
- },
- {
-  "id": "vai voando mira expansao de rede na feira do empreendedor sebrae 2026",
-  "titulo": "Vai Voando mira expansão de rede na Feira do Empreendedor Sebrae 2026",
-  "fonte": "VOENEWS",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNFpXcmtENk42Mm1DR0VMOHRWVndrRGlwZ0Zkd3RJV0lMV0pLVUtBcTMyYnF6WW9aQ00wRnZ6ZWw4c1ZwZ3BpY2ZzbDdrRVluYnpsZnpFS2I2Sld4TE5nY3dmY0dFMHVkSldkRi1ocDZ4T0hmVFFpQlUtRV9XYUxNUVkyREg3Y0RTWF9USzVOSDIwTjZFMXh2SQ?oc=5",
-  "publicado": "2026-10-20T15:31:24+00:00",
-  "prioridade": "COMERCIAL",
-  "rotulo": "💼 Feira / congresso",
-  "busca": "feira de hotelaria São Paulo",
-  "detectadoEm": "2026-10-21T01:50:50.010101+00:00",
-  "enviado": true
- },
- {
-  "id": "creditursp apoia cerca de r 4 bilhoes em operacoes de credito para o turismo pau",
-  "titulo": "CrediturSP apoia cerca de R$ 4 bilhões em operações de crédito para o turismo paulista",
-  "fonte": "Portal Eventos",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2tGTjNycVZSa2ZPakVtZDMzSUc5LWllam5vWVlHSGJ2UGhOVTNKMVRpdVZhbl9sa2h1bHM0YzN0dlgzREs0SXpBM0ZkeWNrbDJuVWF2RE1kS2tVQ29pSmwxSWZZUklOY3dZLXFURXRnbmZVeEpiVEJCMUJhZVVlQmNuaU8wclNHaHJxZ0VNZGEwUVp2cGk0Uk5Pd3NrQTJqRlByR05KLWhNVy0tdHJ1MENPMFJtVEE4d0tqY01pRFlJQQ?oc=5",
-  "publicado": "2026-10-20T15:16:40+00:00",
-  "prioridade": "COMERCIAL+",
-  "rotulo": "🏨 Hotelaria / turismo (prioridade comercial)",
-  "busca": "feira de hotelaria São Paulo",
-  "detectadoEm": "2026-10-21T01:50:50.010511+00:00",
-  "enviado": true
- },
- {
-  "id": "visite sao paulo lanca calculadora de carbono e amplia acoes por um turismo mais",
-  "titulo": "Visite São Paulo lança Calculadora de Carbono e amplia ações por um turismo mais sustentável",
-  "fonte": "Portal Eventos",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa0o4WG1CQUJOUjJwWThJYVBXY2ZKR0tvcGJSMXFDcnZLUVF6cVJOc25PNGp5N3YzSWJtRVRFYWxSX2RUWkUwQVBzcTZHcWgzaV92S0h1d2tsRG1JMG8xSWRNdkEyMHVhNF9VcWlHSFUtZlJvazZvdU9lczdUNmF5a25fVmVoSEl0RFlwaXcyUWc5WlFGcmliSTRQenhpYTN6RXhoaDF4Yzc3d0hBczR1RlhhZkxBS2x2ME9EVFBwTUZSenJsb1BpQ2h3?oc=5",
-  "publicado": "2026-10-20T15:11:32+00:00",
-  "prioridade": "COMERCIAL+",
-  "rotulo": "🏨 Hotelaria / turismo (prioridade comercial)",
-  "busca": "feira de hotelaria São Paulo",
-  "detectadoEm": "2026-10-21T01:50:50.010793+00:00",
-  "enviado": true
- },
- {
   "id": "caraguatatuba oferece 189 vagas de emprego nesta segunda feira 19 confira os car",
   "titulo": "Caraguatatuba oferece 189 vagas de emprego nesta segunda-feira (19); confira os cargos",
   "fonte": "Costa Norte",
@@ -18546,6 +18498,59 @@
   "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
   "detectadoEm": "2026-12-03T03:01:49.915138+00:00",
   "artista": "Xuxa",
+  "enviado": true
+ },
+ {
+  "id": "patrick watson confirma primeiro show no brasil apos mais de duas decadas de car",
+  "titulo": "Patrick Watson confirma primeiro show no Brasil após mais de duas décadas de carreira",
+  "fonte": "Caderno Pop",
+  "fonteUrl": "https://cadernopop.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSWRyZnhnTzhDY001M2ttSXNRMUFJQ2V0YkFwRnMwS1RjSFAyNV9obk9TY214Rmk5bF9aaF83NEU1WGpCTVJxWnQ2N20yOFA5b1V1eGs1cXVIbEp3Q3BWMDhjenQ4OElxMElZbjJmQ3BLeUlGTl9tUUpXakJ4czBGYkJVSXRrandZdWFsOXlyS1RHSEZMUVAtdnMydEdmQ04xZVlNSk1obTZSTVFDd0o0N1dR?oc=5",
+  "publicado": "2026-12-02T10:53:17+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-03T03:15:00.904699+00:00",
+  "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "fight music show 9 tera tres dias de programacao em guarulhos com atividades gra",
+  "titulo": "Fight Music Show 9 terá três dias de programação em Guarulhos, com atividades gratuitas abertas ao público",
+  "fonte": "Sala da Notícia",
+  "fonteUrl": "https://portal.saladanoticia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPX05iUVNRS3dIRG1EZFQtc0Njc3lCckFxOGptTENKUmpWRmMweXJlVktrZ25rVmhHdHpyNFN3dkR5QjZxRUc1NmplenhfUGJrVmpjZzRMRk9LYWExa0N2ZWpycHl0ZEd3SHI2NWJvdFN1WklBQndBbzlxWlY4YnFCYm15V2xRNHRrMmpYV0xZVTYxTS1aT3hpY1liYVB0eHE1UWdDZ3l3STJDNEdfX2JIYWFVa1R1Z09oWU0zZEV1eFM5Z2k0dWRnYm1xSDkxTXAxaWdZQjdzUk5yTDEwcC1ob2RxR05SeGhNdzZnUF85Rkw?oc=5",
+  "publicado": "2026-12-01T05:29:20+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Fight Music Show São Paulo",
+  "detectadoEm": "2026-12-03T03:15:13.863471+00:00",
+  "enviado": true
+ },
+ {
+  "id": "viado desalmado rodrigo bittes transforma sofrencia em ocupacao e estreia show d",
+  "titulo": "Viado Desalmado!! Rodrigo Bittes transforma sofrência em ocupação e estreia show do álbum em São Paulo",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcExLSVhFMEZrMTJ0ai1xSHNRR3djS256SzJPYlRvSDJvYlFqclZkbHZjeVE3Zm5nUWFIamowcTk5dzhOZkJOeVdQTnBleTE0NHJIMmRBSGlhQmNPYjFMX3ZMbDBPbzZodURjUE51bUpOaDdraFE1Z0k5bXJMT2VpRlNiY2dCNmgtalgzZDFOUFlzOFphWG5UeVJLWVVITktIMGZEVF9YY1dMNU1BdHcxSDROU0Q5ZlhLV3pkSHc1TnRCeGc?oc=5",
+  "publicado": "2026-12-02T14:21:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "musical estreia São Paulo 2027",
+  "detectadoEm": "2026-12-03T03:15:38.245907+00:00",
+  "enviado": true
+ },
+ {
+  "id": "festival de cultura asiatica tera k pop cosplay e gastronomia no litoral de sp v",
+  "titulo": "Festival de cultura asiática terá K-pop, cosplay e gastronomia no litoral de SP; veja a programação",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxORUotSlp3M0phTDl5SnJ2ZUZWR3dwRVN0aFVuRExtNjFNSlBBcG1LZUM1eGVqdWplbEdxZEFYY0EzWkZWT3I4LUFEYlAzVlhIQlJUWW5yTU4tZ015aXk3dlllNnJLMDIyWHBubFZFTVVUVnFJS2tDeEV3VjctZ2VjNEtad2hzcVNPTmxVOFJleW8xeFczZW0zalU5bzR4Uk5XYnk2NjQxUTBfQUQ4N3B6dEdJdmtzM2RqZEJEcndjVVM3WURHWEREMlBvdE5oWjg4a0k2UVoyQWRvU3dPRE95djFibWppZndDcFBrX09oclZ5VGptRHFOSWN2Z1RPRkhhS1VpdWRyYjBVRXQ4MnFOdGZmSjd2M2FhVFhqMU5B0gGeAkFVX3lxTE5FSi1KWnczSmFMOXlKcnZlRlZHd3BFU3RoVW5ETG02MU1KUEFwbUtlQzV4ZWp1amVsR3FkQVhjQTNaRlZPcjgtQURiUDNWWEhCUlRZbnJNTi1nTXlpeTd2WWU2ckswMjJYcG5sVkVNVVRWcUlLa0N4RXdWNy1nZWM0S1p3aHNxU09ObFU4UmV5bzF4VzNlbTNqVTlvNHhSTldieTY2NDFRMF9BRDg3cHp0R0l2a3MzZGpkQkRyd2NVUzdZREdYREQyUG90TmhaODhrSTZRWjJBZG9Td09ET3l2MWJtamlmd0NwUGtfT2hyVnlUam1EcU5JY3ZnVE9GSGFLVWl1ZHJiMFVFdDgycU50ZmZKN3YzYWFUWGoxTkE?oc=5",
+  "publicado": "2026-12-02T19:39:06+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival gastronômico São Paulo 2027",
+  "detectadoEm": "2026-12-03T03:15:51.810395+00:00",
   "enviado": true
  }
 ]
