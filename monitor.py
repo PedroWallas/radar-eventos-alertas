@@ -380,19 +380,26 @@ def fala_da_harpia(itens, periodo):
     return f"No meu voo da {periodo} achei {len(itens)} novidades. A mais importante é de criticidade {crit}:"
 
 
+def chamada(itens):
+    """Primeira linha da mensagem, a única que aparece na notificação do celular: o nome do evento, não o da Hárpia."""
+    t = itens[0]["titulo"].replace("*", "")
+    t = t if len(t) <= 110 else t[:110].rsplit(" ", 1)[0] + "…"
+    return f"*{t}*" + (f" (+{len(itens) - 1})" if len(itens) > 1 else "")
+
+
 def montar_mensagens(novos, agora_dt=None):
     agora_dt = agora_dt or datetime.now(SP_TZ)
     agora, periodo = agora_dt.strftime("%d/%m %H:%M"), periodo_do_voo(agora_dt.hour)
     msgs = []
     for n in [x for x in novos if x["prioridade"] == "CRITICO"]:
-        msgs.append(f"🚨 *Faro · ALERTA CRÍTICO* · {agora}\n\nNo meu voo da {periodo} vi algo urgente:\n\n*{n['titulo']}*\n{n['fonte']}\n{n['link']}\n\n"
+        msgs.append(f"🚨 {chamada([n])}\n*Faro · ALERTA CRÍTICO* · {agora}\n\nNo meu voo da {periodo} vi algo urgente.\n{n['fonte']}\n{n['link']}\n\n"
                     "Se houver data: criar regra de proteção no Climber agora.")
     resto = [x for x in novos if x["prioridade"] not in ("CRITICO", "REGISTRO")]
     resto.sort(key=lambda x: ORDEM.index(x["prioridade"]))
     for i in range(0, len(resto), MAX_POR_MENSAGEM):
         bloco = resto[i:i + MAX_POR_MENSAGEM]
         parte_info = f" · parte {i // MAX_POR_MENSAGEM + 1}" if len(resto) > MAX_POR_MENSAGEM else ""
-        linhas = [f"🦅 *Hárpia · Faro* · {agora}{parte_info}"]
+        linhas = [f"🎫 {chamada(bloco)}", f"🦅 *Hárpia · Faro* · {agora}{parte_info}"]
         if i == 0:
             linhas.append(fala_da_harpia(resto, periodo))
         grupo = None
