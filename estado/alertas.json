@@ -1,17 +1,5 @@
 [
  {
-  "id": "restaurantes do nubank parque combinam gastronomia e shows em experiencia premiu",
-  "titulo": "Restaurantes do Nubank Parque combinam gastronomia e shows em experiência premium",
-  "fonte": "Jornal Turismo & Eventos",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT0hKbTBvY0RwVTZQLUNJRkg2VnNuN2NpRHcxanVUTlA0YlRVNldwUnBnMk5zX25WTHVZbDU1QmxnX18yX3VRcjNwMHAyU1VCa1VjZVVJRlVKeUxsdHViOVBPMW1rSUc0YVFEdFpGWktGS0UxQU95QjVCOFBMNnJMMjFBQnIwQVYzY3gzejNn?oc=5",
-  "publicado": "2026-10-23T21:00:32+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-10-23T21:30:52.709981+00:00",
-  "enviado": true
- },
- {
   "id": "es leva moqueca e pescado capixaba a feira em sao paulo",
   "titulo": "ES leva moqueca e pescado capixaba a feira em São Paulo",
   "fonte": "ES Hoje",
@@ -19421,6 +19409,19 @@
   "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
   "detectadoEm": "2026-12-03T20:02:25.502095+00:00",
   "artista": "Sandy e Junior",
+  "enviado": true
+ },
+ {
+  "id": "olimpia vai receber festival mundial de criatividade em 2027",
+  "titulo": "Olímpia vai receber festival mundial de criatividade em 2027",
+  "fonte": "Diário de Olímpia",
+  "fonteUrl": "https://leonardoconcon.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUhHbFpvcU1MX0pQUDdfR3BvRnhvUWxNLU5DT1BFVElZYmdDVjdNUGpXYkJwUG83WUJpR3JLelZnWVdaRF8xNTJZWUcyaERnSzVlNDBfMXBsZ0xmVFhnTVVKblFaT1dkNTFlQ3doQWIxNmFtdXRnckZxWTR0N3A2TUJUWnlTUVUzSXRnR3dBZVJwelpOdkZkRw?oc=5",
+  "publicado": "2026-12-03T20:09:45+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "evento de turismo São Paulo 2027",
+  "detectadoEm": "2026-12-03T20:21:09.565109+00:00",
   "enviado": true
  }
 ]
