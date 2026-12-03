@@ -1,0 +1,27 @@
+name: Conferir entrega do WhatsApp
+
+on:
+  workflow_dispatch:
+    inputs:
+      procurar:
+        description: "Palavra para procurar nas mensagens enviadas (o texto não aparece no log)"
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - env:
+          GREENAPI_URL: ${{ secrets.GREENAPI_URL }}
+          GREENAPI_INSTANCE: ${{ secrets.GREENAPI_INSTANCE }}
+          GREENAPI_TOKEN: ${{ secrets.GREENAPI_TOKEN }}
+          PROCURAR: ${{ inputs.procurar }}
+        run: python ferramentas/estado_whatsapp.py
