@@ -1,17 +1,5 @@
 [
  {
-  "id": "atracao do lollapalooza brasil rawayana transforma sonho em turne mundial",
-  "titulo": "Atração do Lollapalooza Brasil, Rawayana transforma sonho em turnê mundial",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwby0zY3JnZk1KSzI0MnVRcEU5bFRLZ0k1b2x1WDJFejhzd0lJaTlTQmw4T05jQ0tSWWhsZl9vU3JjTmE1ZDBEYnJNemt0aU5jaDZ5VDlxcXBuQk5XQlFHVzRPWVk3ZkdhakxFS3hmVGxjTDNRX3Zr?oc=5",
-  "publicado": "2026-10-25T21:00:22+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "anuncia show no Brasil 2027",
-  "detectadoEm": "2026-10-25T21:10:45.432833+00:00",
-  "enviado": true
- },
- {
   "id": "venda de ingressos para santos fc x palmeiras pelo campeonato brasileiro na vila",
   "titulo": "Venda de ingressos para Santos FC x Palmeiras, pelo Campeonato Brasileiro, na Vila Belmiro",
   "fonte": "www.santosfc.com.br",
@@ -19478,6 +19466,19 @@
   "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
   "detectadoEm": "2026-12-04T11:52:26.018558+00:00",
   "artista": "Sandy e Junior",
+  "enviado": true
+ },
+ {
+  "id": "popo enfrenta dois irmaos no fight music show 9 neste sabado em guarulhos",
+  "titulo": "Popó enfrenta dois irmãos no Fight Music Show 9, neste sábado, em Guarulhos",
+  "fonte": "GuarulhosWeb",
+  "fonteUrl": "https://guarulhosweb.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZEVKUWVrMTBtaTRrdUVyY3h4SUtKWUNmTXNqZndlaXlQdF9FWEJmOU0zODE0QVVqR0VVdGgwODFXQXR5MmlfaVhjaHVGM3NmMWxRNl9IWXJlNHNwc3JOYWxBNUdsd1ppajZiMGNBV2M0Q0huMGFiX0k5UFZWNU96RWJudE5KQ2d1b3lsS0UyYkg4Ukhsc0VsWDBkTlBkUVFXTGJwUQ?oc=5",
+  "publicado": "2026-12-04T11:29:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Guarulhos 2027",
+  "detectadoEm": "2026-12-04T12:21:27.043841+00:00",
   "enviado": true
  }
 ]
