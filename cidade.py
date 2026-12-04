@@ -28,19 +28,20 @@ SAIDA = os.path.join(AQUI, "estado", "cidade.json")
 DIAS, MAX = 30, 6000
 POR_RODADA = 30  # buscas no Google Notícias por rodada; o resto fica para a próxima hora
 
+# Recusam o servidor do GitHub (chegam pelo Google Notícias): Metrô CPTM, Repórter Diário, Mercado & Eventos, IT Forum e Webrun.
 # (nome, endereço do RSS, é jornal da cidade?). No jornal da cidade a manchete não precisa dizer "São Paulo".
 FEEDS = [
     ("Folha de S.Paulo", "https://feeds.folha.uol.com.br/cotidiano/rss091.xml", False), ("Folha Ilustrada", "https://feeds.folha.uol.com.br/ilustrada/rss091.xml", False), ("Folha Turismo", "https://feeds.folha.uol.com.br/turismo/rss091.xml", False),
     ("Veja São Paulo", "https://vejasp.abril.com.br/feed/", True), ("Metrópoles São Paulo", "https://www.metropoles.com/sao-paulo/feed", True), ("Agência SP", "https://www.agenciasp.sp.gov.br/feed/", True), ("Gazeta de S.Paulo", "https://www.gazetasp.com.br/rss", False),
     ("Catraca Livre", "https://catracalivre.com.br/feed/", False), ("São Paulo Secreto", "https://saopaulosecreto.com/feed/", True), ("SP City", "https://spcity.com.br/feed/", True), ("São Paulo para Crianças", "https://saopauloparacriancas.com.br/feed/", True),
-    ("Mobilidade Sampa", "https://mobilidadesampa.com.br/feed/", True), ("Metrô CPTM", "https://www.metrocptm.com.br/feed/", True), ("Via Trolebus", "https://viatrolebus.com.br/feed/", True), ("Diário do Transporte", "https://diariodotransporte.com.br/feed/", False),
-    ("Repórter Diário (ABC)", "https://www.reporterdiario.com.br/feed/", True), ("Jornal da Orla (Santos)", "https://jornaldaorla.com.br/feed/", True), ("Diário do Litoral", "https://www.diariodolitoral.com.br/rss", False), ("Juicy Santos", "https://www.juicysantos.com.br/feed/", True),
-    ("Jornal Zona Sul", "https://www.jornalzonasul.com.br/feed/", True), ("Gazeta Virtual (Zona Leste)", "https://www.gazetavirtual.com.br/feed/", True), ("Jornal da USP", "https://jornal.usp.br/feed/", False), ("g1 Campinas", "https://g1.globo.com/rss/g1/campinas-regiao/", True),
-    ("Hotelier News", "https://www.hoteliernews.com.br/feed/", False), ("Revista Hotéis", "https://www.revistahoteis.com.br/feed/", False), ("Mercado & Eventos", "https://www.mercadoeeventos.com.br/feed/", False), ("Portal Radar", "https://www.portalradar.com.br/feed/", False),
+    ("Mobilidade Sampa", "https://mobilidadesampa.com.br/feed/", True), ("Via Trolebus", "https://viatrolebus.com.br/feed/", True), ("Diário do Transporte", "https://diariodotransporte.com.br/feed/", False),
+    ("Jornal da Orla (Santos)", "https://jornaldaorla.com.br/feed/", True), ("Diário do Litoral", "https://www.diariodolitoral.com.br/rss", False), ("Juicy Santos", "https://www.juicysantos.com.br/feed/", True),
+    ("Jornal Zona Sul", "https://www.jornalzonasul.com.br/feed/", True), ("Jornal da USP", "https://jornal.usp.br/feed/", False),
+    ("Hotelier News", "https://www.hoteliernews.com.br/feed/", False), ("Revista Hotéis", "https://www.revistahoteis.com.br/feed/", False), ("Portal Radar", "https://www.portalradar.com.br/feed/", False),
     ("Promoview", "https://www.promoview.com.br/feed", False), ("Propmark", "https://propmark.com.br/feed/", False), ("Meio & Mensagem", "https://www.meioemensagem.com.br/feed", False), ("Mercado & Consumo", "https://mercadoeconsumo.com.br/feed/", False),
-    ("Startups", "https://startups.com.br/feed/", False), ("Startupi", "https://startupi.com.br/feed/", False), ("TI Inside", "https://tiinside.com.br/feed/", False), ("IT Forum", "https://itforum.com.br/feed/", False),
+    ("Startups", "https://startups.com.br/feed/", False), ("Startupi", "https://startupi.com.br/feed/", False), ("TI Inside", "https://tiinside.com.br/feed/", False),
     ("Tenho Mais Discos", "https://www.tenhomaisdiscosqueamigos.com/feed/", False), ("Popline", "https://portalpopline.com.br/feed/", False), ("Wikimetal", "https://www.wikimetal.com.br/feed/", False), ("Igor Miranda", "https://igormiranda.com.br/feed/", False),
-    ("Rolling Stone Brasil", "https://rollingstone.com.br/feed/", False), ("Prazeres da Mesa", "https://www.prazeresdamesa.com.br/feed/", False), ("Webrun", "https://www.webrun.com.br/feed/", False), ("CNN Brasil", "https://www.cnnbrasil.com.br/feed/", False), ("Agência Brasil", "https://agenciabrasil.ebc.com.br/rss/geral/feed.xml", False),
+    ("Rolling Stone Brasil", "https://rollingstone.com.br/feed/", False), ("Prazeres da Mesa", "https://www.prazeresdamesa.com.br/feed/", False), ("CNN Brasil", "https://www.cnnbrasil.com.br/feed/", False), ("Agência Brasil", "https://agenciabrasil.ebc.com.br/rss/geral/feed.xml", False),
 ]
 
 # Buscas no Google Notícias que o monitor não faz: evento pequeno, de empresa e de bairro

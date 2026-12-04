@@ -14,7 +14,7 @@ from agenda_fontes import HOJE, MESES, com_ano, datas_texto, ev, fim_ld, iso, ld
 
 ONLINE = re.compile(r"\bon-?line\b|\bwebinar|\bwebin[aá]rio|\bead\b|\bao vivo no youtube|\bzoom\b|\btransmiss[aã]o\b|\b[aà] dist[aâ]ncia\b|\bremoto\b|\bvirtual\b", re.I)
 LONGO = timedelta(days=200)  # inscrição aberta o ano todo, e-book e loja não são evento com data
-NAO = re.compile(r"semana de provas|^provas?|exame presencial|avalia[cç][aã]o (presencial|substitutiva)|polo unip|visita (guiada )?([aà] )?maternidade|free walking tour", re.I)
+NAO = re.compile(r"semana de provas|(t[eé]cnico|fiscal) (e|de) (fiscal|base|prova)|processo seletivo|^provas?|exame presencial|avalia[cç][aã]o (presencial|substitutiva)|polo unip|visita (guiada )?([aà] )?maternidade|free walking tour", re.I)
 
 
 def presencial(nome, ini, fim, **k):
