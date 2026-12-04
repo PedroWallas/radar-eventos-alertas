@@ -1,17 +1,5 @@
 [
  {
-  "id": "bts no brasil datas horarios e regras para os shows em sao paulo",
-  "titulo": "BTS no Brasil: datas, horários e regras para os shows em São Paulo",
-  "fonte": "Caderno Pop",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM0NJcjVnQVdoc0RjTlJ6MldQNTBJOFFRMG9kRVJEMHgweElKd2ZWemlob2pCRUpOeUJIVjRObENyVDAyY2c5WjBidzZ4dkxfY0hLTndIc195bVphWUw2V3JmTXpfTnJxWmhDaVlQWWZHNzdmeW9nRVZLeDRZSGdKQ093WkpsLXJiS1JyeUp3NTRnY3daWWc?oc=5",
-  "publicado": "2026-10-27T09:13:43+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Ticketmaster Brasil anuncia show",
-  "detectadoEm": "2026-10-27T15:31:14.593492+00:00",
-  "enviado": true
- },
- {
   "id": "maior festival de jogos de luta do mundo confirma primeira edicao em sao paulo",
   "titulo": "Maior festival de jogos de luta do mundo confirma primeira edição em São Paulo",
   "fonte": "VEJA",
@@ -19574,6 +19562,22 @@
    "pop-br",
    "f-venda",
    "f-cancel"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "reservistas devem fazer apresentacao anual as forcas armadas prazo vai ate 31 01",
+  "titulo": "Reservistas devem fazer apresentação anual às Forças Armadas; prazo vai até 31/01/2027",
+  "fonte": "Portal do Município de Piracicaba",
+  "fonteUrl": "https://piracicaba.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUXQ1VlBoajliaTVCRzN6aV9RSFF5YllFdE1EX1BDdm5XTjJDYV9fQXZCY0ttU1drMEVTSzkxMG00YWI4blNIRzNxcVNmelR5a2E2aW12cE8wT0M3RGNQb0tDSnJwN19rX3diTThUM2dmYTA2SnZ5M0tnTWJnZU4tal9Tb0xEUVNvUGhaU3hwRjl4UTExbnZvdWdPTlUtRi1fZ2FkbnNLNzNCZlBpN2JNcXFQbE82VmVxRUxPWlpZaUdTQQ?oc=5",
+  "publicado": "2026-12-04T17:48:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Piracicaba 2027",
+  "detectadoEm": "2026-12-04T19:51:27.589530+00:00",
+  "tags": [
+   "outros"
   ],
   "enviado": true
  }
