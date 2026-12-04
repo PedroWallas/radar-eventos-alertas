@@ -1,17 +1,5 @@
 [
  {
-  "id": "true club sp 2026 no espaco usine ingressos e informacoes",
-  "titulo": "True Club SP 2026 no Espaço Usine: ingressos e informações",
-  "fonte": "topingressos.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93VEtPNlZTYUxnb1NJMWdWcWpGRkhXd0duTnZBSFFHMEVyMlg4ekJXeU9HRmtvUXVXbmpDaEdtMkxWWWw1TzNSdjlsWThhV09LSlF4OHBQbElieHh3b3NrR2NRVXNsX0ZmUVE?oc=5",
-  "publicado": "2026-10-24T00:10:09+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-25T16:31:10.822856+00:00",
-  "enviado": true
- },
- {
   "id": "iron maiden inicia hoje shows no brasil com apresentacao esgotada em sao paulo c",
   "titulo": "Iron Maiden inicia hoje shows no Brasil com apresentação esgotada em São Paulo; confira horários e detalhes da turnê",
   "fonte": "Mundo Metal",
@@ -19472,6 +19460,19 @@
   "busca": "anunciado festival São Paulo line-up",
   "detectadoEm": "2026-12-04T10:20:49.209244+00:00",
   "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "sexta feira fria em sao paulo antecede fim de semana com previsao de chuva forte",
+  "titulo": "Sexta-feira fria em São Paulo antecede fim de semana com previsão de chuva forte",
+  "fonte": "Fato Paulista",
+  "fonteUrl": "https://fatopaulista.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcklrX3lya1hzR2V5TXRGdkJmY0R3ZDVsZWtVbWlYRzUtLUNKVzlUUjBBREpXUTl5WW8wV2wzbHJSbUZhWEY2U1hIaHJ0NUhqVXFZUzdyYU9PaTQ4dmNZbUI5VWpUeWxCdVFoUG40WTRaUEZ2VHNvVkQ5bld3cHBXcFBkQ2hoRHBk?oc=5",
+  "publicado": "2026-12-04T10:27:20+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-04T10:50:53.928431+00:00",
   "enviado": true
  }
 ]
