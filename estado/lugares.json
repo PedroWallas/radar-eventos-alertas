@@ -1742,6 +1742,11 @@
 "lat":-23.59195,
 "lng":-46.64599
 },
+"circo spacial|sao paulo":{
+"b":"Socorro",
+"lat":-23.69011,
+"lng":-46.71575
+},
 "circolo italiano san paolo|sao paulo":{
 "b":"República",
 "lat":-23.54531,
@@ -2965,6 +2970,11 @@
 "b":"Parque Monteiro Soares",
 "lat":-23.50144,
 "lng":-46.68749
+},
+"feijao de corda vila yara|osasco":{
+"b":"Jardim das Flòres",
+"lat":-23.53141,
+"lng":-46.78584
 },
 "feirinha bar|sao paulo":{
 "b":"Vila Olímpia",
