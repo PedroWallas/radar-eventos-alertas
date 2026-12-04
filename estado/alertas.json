@@ -1,17 +1,5 @@
 [
  {
-  "id": "prefeitura de guarulhos divulga programacao da 4a bienal internacional do livro",
-  "titulo": "Prefeitura de Guarulhos divulga programação da 4ª Bienal Internacional do Livro",
-  "fonte": "Guarulhos Hoje",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc09GVkhwUXZ1WDN3RnhHczRLQjgwUGcyVnJ1aFFpLW14aG0wT0RZdlcweW9XbnI4SXNFREUySW5rWEk2ekpTZFZIb0Ridmd2SzFiQW9NcWV1OTN4V3Q4NXBIanRVNmZvTVo0bFhBU3pyV3hzUml5cWFnbkxrUTRuRjQwN3ZiTVZSN1BYMWQ4NXI2Vi1zWlVBOVNvU2JucWV0SEtpRmJCaUVnQXJiMG56VGRDTjBCUURyeFp5OFpaMTNLdnB0bkttQnFn0gHKAUFVX3lxTE5zT0ZWSHBRdnVYM3dGeEdzNEtCODBQZzJWcnVoUWktbXhobTBPRFl2VzB5b1ducjhJc0VERTJJbmtYSTZ6SlNkVkhvRGJ2Z3ZLMWJBb01xZXU5M3hXdDg1cEhqdFU2Zm9NWjRsWEFTenJXeHNSaXlxYWduTGtRNG5GNDA3dmJNVlI3UFgxZDg1cjZWLXNaVUE5U29TYm5xZXRIS2lGYkJpRWdBcmIwbnpUZENOMEJRRHJ4Wnk4WloxM0t2cHRuS21CcWc?oc=5",
-  "publicado": "2026-10-27T23:48:54+00:00",
-  "prioridade": "COMERCIAL",
-  "rotulo": "💼 Feira / congresso em SP",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-10-28T02:30:41.204420+00:00",
-  "enviado": true
- },
- {
   "id": "ingressos para sao paulo x corinthians na vila veja o cronograma de vendas e inf",
   "titulo": "Ingressos para São Paulo x Corinthians na Vila: veja o cronograma de vendas e informações para o clássico pelo Brasileirão",
   "fonte": "Avante Meu Tricolor",
@@ -19731,6 +19719,26 @@
   "tags": [
    "l-santos",
    "outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "sandy e junior anunciam datas extras e chegam a 12 shows em sp",
+  "titulo": "Sandy e Junior anunciam datas extras e chegam a 12 shows em SP",
+  "fonte": "Caderno Pop",
+  "fonteUrl": "https://cadernopop.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPejlmRU15SzNxb1BTalk2YnpuYzRLWUxNV29UaTQ1QmdGTXhmUS1XdXJOYUNwWU15clFZZFUwMXhmNEpndzVKUkdEWkhTMVYtYk91RUJ1YmNmR24yazNnS0pEVlhwTGJvQV9hcVVnYkpNT0xTMjJCaV9IRlBBUy1xMTVCanFGQU45Z2Z5Z0JjRS00LTg?oc=5",
+  "publicado": "2026-12-04T22:51:56+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "musical estreia São Paulo 2027",
+  "detectadoEm": "2026-12-04T23:21:23.162862+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-extra",
+   "l-capital"
   ],
   "enviado": true
  }
