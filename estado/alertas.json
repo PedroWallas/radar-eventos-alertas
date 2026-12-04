@@ -1,29 +1,5 @@
 [
  {
-  "id": "simple plan em sao paulo confira datas ingressos e local do show",
-  "titulo": "Simple Plan em São Paulo: confira datas, ingressos e local do show",
-  "fonte": "VEJA SÃO PAULO",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT0pPMERUek1JdzdSeGRmZlBBNHZyc2Z2eFE2M3d5a1FVME5tUEoxNVpoc3plREJjWEtldFB4ZWZnRG5xRnBCZmVzOFBjSFYxMDlqTTVlUjMyWm1qaVdHVDMwZHNka1hmWXN4a0VkT3lVOVhjS1Z4R2p3M09fU1l5SU56bFRfZzJUaGEtaHZ1dGJLbk9jWlp2TWFHSmhxS3A3OXlBa0ZwcXJOYzA?oc=5",
-  "publicado": "2026-10-27T21:33:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Allianz Parque 2027",
-  "detectadoEm": "2026-10-27T22:00:51.407228+00:00",
-  "enviado": true
- },
- {
-  "id": "bts em sao paulo saiba o que levar para shows e como chegar ao morumbis",
-  "titulo": "BTS em São Paulo: saiba o que levar para shows e como chegar ao Morumbis",
-  "fonte": "Guia Folha",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQazBzU2hnTUF2bUxJQUU0QkhUcl9TQ3dXZFhEX0xQWTdlWHBxMlBPSGJqc09CQUVfM3BzZllsX2did18ydUVvUEw5VDBpVC1CUk80MXFqd05BYVFPdjg0R2VhejR6eS0yX2JvUmdJUThFSTFkYmpIQkJXN0QteEZ0OFJmeUNjczdGaThuZGtJb0ZFbHVlSzNiaGVfY3loRHJfZ2tUYmNYaGFsMlZLbjNUNFJFbnNOM3UwSlFkSF93?oc=5",
-  "publicado": "2026-10-27T21:43:12+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-10-27T22:00:53.040167+00:00",
-  "enviado": true
- },
- {
   "id": "lollapalooza brasil 2027 diretor revela bastidores do line up e co",
   "titulo": "Lollapalooza Brasil 2027: diretor revela bastidores do line-up e co...",
   "fonte": "Alpha FM 101.7",
@@ -19678,6 +19654,42 @@
   "tags": [
    "feira",
    "f-anuncio"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "ana curra anuncia show em sao paulo para celebrar 45 anos de el acto",
+  "titulo": "Ana Curra anuncia show em São Paulo para celebrar 45 anos de “El Acto”",
+  "fonte": "Agenda Metal",
+  "fonteUrl": "https://agendametal.com.br",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbmI2NDlGVzlPeVdNVV9nQzdNc3lPSTZDMjZ2U0NSRkk4SFpiSm1HVHU5X29ac0tHNFh1dGRtN2hJcGhtVnY1VjY2WDdoNkhsRTV4TkRrRnVMR2RhZGpvT1FWNlBfQ2hmcW9wdUZiakFjakNicGhXRVRwc3E1ZkhXclBGMmpmbUFaYkp5NmxNOEtOa2Z1Y3JZMk8xckY?oc=5",
+  "publicado": "2026-12-04T22:00:16+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-04T22:10:49.764246+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "ccxp 26 animacao de homem aranha ganha poster oficial e data de estreia",
+  "titulo": "CCXP 26: animação de “Homem-Aranha” ganha pôster oficial e data de estreia",
+  "fonte": "CNN Brasil",
+  "fonteUrl": "https://www.cnnbrasil.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaUphTEpNUGljdmg4TnVfTEFUMGdhc1R4bHJvNm00V1g1WDZRZG93Q2EzZ2dNZ3FUTFVGazlJeElZV0xPRm1HUU1FLVotZVVKYUxDR210U25LcE96bFVFaTduR09vdkttempXd3JSc3VDTldBbjA2ZS1aQ0ZZazJpUEFrbjRXTmhkeHVMN2V0MVJUUldzajBnNGFNNU9PSXZZeEJ2dm1Gdw?oc=5",
+  "publicado": "2026-12-04T21:45:11+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "CCXP 2027 datas",
+  "detectadoEm": "2026-12-04T22:11:42.565046+00:00",
+  "linkReal": "https://www.cnnbrasil.com.br/pop/ccxp-26-homem-aranha-ganha-poster-oficial-e-data-de-estreia-definitiva/",
+  "tags": [
+   "geek"
   ],
   "enviado": true
  }
