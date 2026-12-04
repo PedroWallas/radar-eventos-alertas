@@ -1,17 +1,5 @@
 [
  {
-  "id": "iron maiden anuncia tres shows no brasil em outubro com sao paulo e curitiba na ",
-  "titulo": "Iron Maiden anuncia três shows no Brasil em outubro, com São Paulo e Curitiba na rota",
-  "fonte": "Folha de Curitiba",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWHdBTnVHQXdTUGFnZkhtUS1QRlE2d0Z2VHNLMVQwU0tXWFUtNzZLeHlQZ0YzcWdLQnA5T1NzLWhpYnpZQUFjSzFjNjdZSW4xbUZFb29HUEJaVXpYSmpudUhOSnVoSzMycWhZdWNVQkpKMzFWeUJjczNReXFvR1Y0TjN5TXpUcC1SWHNLWEtUXzl1bWtzdk1XanVzX2U1dUFXT09fU3J4U3VwSVhCY3A5Z0prU1B5UW8?oc=5",
-  "publicado": "2026-10-25T08:35:09+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show internacional em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-25T08:40:44.348898+00:00",
-  "enviado": true
- },
- {
   "id": "quer aprender mais sobre vinhos de um jeito divertido show em sao paulo combina ",
   "titulo": "Quer aprender mais sobre vinhos de um jeito divertido? Show em São Paulo combina stand-up e degustação",
   "fonte": "Alpha FM 101.7",
@@ -19462,6 +19450,20 @@
   "busca": "festival Campinas 2027",
   "detectadoEm": "2026-12-04T04:51:39.744266+00:00",
   "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "primavera sound confirma exibicao na tv mas nao preve encontro de isabela garcia",
+  "titulo": "Primavera Sound confirma exibição na TV, mas não prevê encontro de Isabela Garcia com Strokes: entenda a campanha",
+  "fonte": "Extra online",
+  "fonteUrl": "https://extra.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYTJheVBvZ3NoRWNzZnI0N3FOYU5tUnZaLVVTajN6Qk5vRmxobHozcHRfOVFMRzJTZG5iaFNSejhwT0pya0dOamN2N1NPUXBrZWNudkFPaTE1RmMxUXhzS21SMzJpRmlYTU9VVXlxZFE1Z2FnWEZjY1R0cXN1S0ZZeml6SDRPMjJYTC1nZFdrNE8ybTBQWHpaZHNkSmtmaVVTUWUxWnFhenBROXZFR0pRRUsweDcxOC1Za1FEdzdxNHIxaGZGd1QyQ3JKWjFFUHJTMmdsSzFWdFBkUDB2Uy1GYzZNODdKNTE2UExqNUEtUHppQnhDWnJnUnN4VUPSAYsCQVVfeXFMTmMtSVZzWkhmSHFFelFiODJUR3lhenZVUk1TM25wMWhrRmswa3JUMjlVQU5pWVpGM290UlU5Z0hlQ010VmRwS3h5eTZwa0J1R285bFoyQzRtb2ptTXJwMncybTNRTXhocjZXeFBnbnlQeC1NcG5DalR2NVNic0kzUWNObWh1Y2NYS1hZT0oycDRiemFVNmU5Qy10cW1LMmtlQThhYTlLRHNoWXhjWTlEdnEzSzlBWEY1UXYzN1J1TUtDSGVvQkJyMEh3WXJtZGdSVnhycExNZ2p0eS1kWWVhd2oxMUxKZXNhUDZkS0ZGODFQSlRxSjFZZ0kyeGc0VlZPY1MzeVFvbmpMaVJn?oc=5",
+  "publicado": "2026-12-04T07:15:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "data extra show São Paulo",
+  "detectadoEm": "2026-12-04T07:41:16.645602+00:00",
+  "linkReal": "https://extra.globo.com/blogs/telinha/post/2026/12/primavera-sound-confirma-exibicao-na-tv-mas-nao-preve-encontro-de-isabela-garcia-com-strokes-entenda-a-campanha.ghtml",
   "enviado": true
  }
 ]
