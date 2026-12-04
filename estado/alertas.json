@@ -1,17 +1,5 @@
 [
  {
-  "id": "santos anuncia venda de ingresso com preco popular para a partida contra o palme",
-  "titulo": "Santos anuncia venda de ingresso com preço popular para a partida contra o Palmeiras",
-  "fonte": "LANCE!",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSTVMN2xFRkZoMDk1NnFhVng4N1JwQUFFQ0F0VG1vdmFjMHhjMEFiUDBtbURfTXlRM2xOenpZMHh3QWxLeEZ1XzBGc3hTU3dGYnV0N096c1p6cXRsWlAwdTQxazZ2NFdERnFXdk5PSnFUUy1jdzZTcHVCLV9zVmtOLWowSHhLMGpYSDlsTnJaVVIwRU12MFNsN083QXctOFhOcVNBcDZDaUdVakNvaUM3SEx0UVU3bFVrbmx4ZUN3?oc=5",
-  "publicado": "2026-10-26T13:38:27+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-26T16:01:12.073604+00:00",
-  "enviado": true
- },
- {
   "id": "soiree apresenta felguk nostalgia sp ingressos e informacoes",
   "titulo": "Soirée Apresenta Felguk Nostalgia SP: ingressos e informações",
   "fonte": "topingressos.com.br",
@@ -19493,6 +19481,19 @@
   "busca": "anuncia turnê Brasil",
   "detectadoEm": "2026-12-04T14:50:45.820865+00:00",
   "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "primavera sound comeca nesta sexta 4 em sp saiba tudo sobre festival",
+  "titulo": "Primavera Sound começa nesta sexta (4) em SP; saiba tudo sobre festival",
+  "fonte": "CNN Brasil",
+  "fonteUrl": "https://www.cnnbrasil.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV1ZFeThyb2ZVdzRreXY1N1NZSWlxbDJMbGVZUGRGVExWZS1aZ0xhTUhzZHRRdnVkTWttUzhEbi1RVGs5eDZzQnFyckFOaHRrV3UyTGxsOGNWR2VCX1VNWjZkRFllRERJWmtKd1d2TmpIXzlZT2RYeG52czEyVjFQLUtlSFVrWFlGY2dQbkhtU2R5VDliLWdpelVBOWppSllaeTZtNnQ5RzNIWUtUVnc?oc=5",
+  "publicado": "2026-12-04T14:48:34+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival música eletrônica São Paulo 2027",
+  "detectadoEm": "2026-12-04T15:01:43.029204+00:00",
   "enviado": true
  }
 ]
