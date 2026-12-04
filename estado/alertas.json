@@ -1,53 +1,5 @@
 [
  {
-  "id": "informacoes sobre ingressos para bahia x sao paulo na fonte nova",
-  "titulo": "Informações sobre ingressos para Bahia x São Paulo na Fonte Nova",
-  "fonte": "Futebol Baiano",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN0hkVTZaeXZqNlpyWXcyeEJ6MExFVWdPaGoxdkdEbFFXZXMwVWZfZnNVMkhmZVJ0OGVQa1FxUHJpQm1VbWdTZmFEbXJPNVFmeF9nSEVHOEhqb2JuLS1Gdzh4SlZ0N1pLcVdGYXN5X0tTYkdDSU5ON1k0WURmeWpsajd4RmotXzNqZUllc1hiX3ZjbEhJTmJfVGlWZklfbW1mRkswclFFVmZZVWlf?oc=5",
-  "publicado": "2026-10-26T11:10:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-26T11:31:08.506502+00:00",
-  "enviado": true
- },
- {
-  "id": "fonte:ticketmaster.com.br/event/espetaculo-origens-associacao-fernanda-bianchini-bale-de-cegos-tokio-marine-hall",
-  "titulo": "Tokio Marine Hall: Espetaculo origens associacao fernanda bianchini bale de cegos tokio marine hall",
-  "fonte": "Tokio Marine Hall",
-  "link": "https://www.ticketmaster.com.br/event/espetaculo-origens-associacao-fernanda-bianchini-bale-de-cegos-tokio-marine-hall",
-  "publicado": "2026-10-26T12:51:26.559973+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: tokiomarine",
-  "detectadoEm": "2026-10-26T12:51:26.559973+00:00",
-  "enviado": false
- },
- {
-  "id": "dethklok estreia no brasil nesta terca feira com show em sao paulo",
-  "titulo": "Dethklok estreia no Brasil nesta terça-feira com show em São Paulo",
-  "fonte": "Rato de Show",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaHhXVmlFOFM4MXFHSms3U3NUcGsteWFKTXFhSldOVHpySWpaaEljLVc0TWxXZVQ1QTk2VDFlSzYzdkpRZmZDcU5lcmxDVjAydlNhdGN4UHRld1pVUHlJaVVXV0cyOEQ5TEhwak5hdUNZc0Z1QWJDQTkwMjBaQThjLU9SclRPTnRnNmJhQmJCSGREektsa0IyYm1HYk8?oc=5",
-  "publicado": "2026-10-26T12:03:26+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show no Brasil 2027",
-  "detectadoEm": "2026-10-26T12:50:44.181141+00:00",
-  "enviado": true
- },
- {
-  "id": "iron maiden fez show em sp durante apuracao do 2o turno saiba como publico reagi",
-  "titulo": "Iron Maiden fez show em SP durante apuração do 2º turno; saiba como público reagiu",
-  "fonte": "Rolling Stone Brasil",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3BJMkhwdWhRSGlFR29TRHB3Uks5U0V4SU9vQjdUQkFzZUZFQnBLN1doWnlwTlN5WG9RdkRBZHZNY2lJZUsyaF9od2owVkxvQUJ5UXkxUngtSDNRRlROUS0wWmwzaEVTVlk4OU9ZdG01V2Vsdkc0czZUS1VGV2dqWXYwcE0tTjlMVUkxSHY1ZTRHdWg0cW93QjhrYVNQV2wzUHJiMm1Zb18tM1dTSHRBajdDTGJwX0gy?oc=5",
-  "publicado": "2026-10-26T13:56:46+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-10-26T14:00:54.309086+00:00",
-  "enviado": true
- },
- {
   "id": "robot rock alive traz a sao paulo a recriacao ao vivo do show da piramide do daf",
   "titulo": "Robot Rock Alive traz a São Paulo a recriação ao vivo do show da pirâmide do Daft Punk",
   "fonte": "Tenho Mais Discos Que Amigos",
@@ -19484,6 +19436,61 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "festival Campinas 2027",
   "detectadoEm": "2026-12-04T14:01:34.006964+00:00",
+  "enviado": true
+ },
+ {
+  "id": "filme pernambucano inspirado em disco de martins e lancado em sao paulo com pock",
+  "titulo": "Filme pernambucano inspirado em disco de Martins é lançado em São Paulo com pocket show do artista",
+  "fonte": "THMais",
+  "fonteUrl": "https://thmais.com.br",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSV9aNWxBNk94ZERZbnJOZDVqWjhCZHY5NlV5eFZaZlN1RTJTelVGbWpZSGQxZzB5aWVGaDFlZEc5eWlrbDdpb3ZyUktCVWpaXzhQMklQMURuLVdLeG5NeXJlNjZqZGQzdzBLVkpsRGthdm04U0lMekptRUxYWWNibHVUQ2kwN01XWWphRnJfd3NGaFkxNUdmUXlwYWdPR3cyX2syMEh0T1ZDUERXSTllVklDdkVDZ3JodEtlUHRETzdMQTRqWGhwYUVkckU?oc=5",
+  "publicado": "2026-12-02T20:10:12+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-04T14:21:32.378725+00:00",
+  "enviado": true
+ },
+ {
+  "id": "jao e anunciado como atracao nacional do arvo festival 2027 veja data e valores ",
+  "titulo": "Jão é anunciado como atração nacional do Arvo Festival 2027; veja data e valores de ingressos",
+  "fonte": "ND Mais",
+  "fonteUrl": "https://ndmais.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNckY0Slp6RzZ5UW00LW1oSDIwYzI2dlk2Y2k4c0I0WHd4NVZ1TFVKb0R4Zm1sT0trdVFYOC00RDJheFhPU3VTZFFLTEdHQXRIOEcwWWIzN2RRNXZaQnJldmZtUG1FMmQwaVdHUW9mSVRRbUlvRVV0NlRDUndKZjZIREtFQjZma05TbHRxZkRCTFNleEFLbHdYdEFKMVJhM3NOcGNBeGZlSEhzUHJLR1NXR0wzMWRWekMxQjU3NmNnSFk?oc=5",
+  "publicado": "2026-12-04T14:13:20+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Jão\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-04T14:22:26.822051+00:00",
+  "artista": "Jão",
+  "enviado": true
+ },
+ {
+  "id": "sandy e junior esgotam seis shows em sp e ganham declaracao de pedro andrade",
+  "titulo": "Sandy e Junior esgotam seis shows em SP e ganham declaração de Pedro Andrade",
+  "fonte": "Estrelando",
+  "fonteUrl": "https://www.estrelando.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEJsQXBDMjFFSGVLRDNMbUxrQlp2N3V3STFuYWV1THlHbkZtZkZZaW1Hb2xCS0t2RWdqaE9qNDU1ZzBZcEticnhZbVQtcXVLanBxaGlQQTczQlI1endSWno4Q0hLQ1gwUjNRYUpaM1FzQnJ6S3puRVFmZm90bXlpdDN1MFFRT1JOOHZzQVNZdEtMcDRPSW90WG00NGVGOE5VaHF1cGdPMjhEN1RGLTR1aHhhd096N1VmNXZZZXp6d3BkWGs1NFZQR0hlbXRfc2QxMkE?oc=5",
+  "publicado": "2026-12-04T12:40:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-04T14:22:41.080705+00:00",
+  "artista": "Sandy e Junior",
+  "enviado": true
+ },
+ {
+  "id": "luan santana retorna a curitiba com a turne registro historico neste sabado 05",
+  "titulo": "Luan Santana retorna a Curitiba com a turnê “Registro Histórico” neste sábado (05)",
+  "fonte": "Curitiba Cult",
+  "fonteUrl": "https://curitibacult.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQU1NV1ZkRDNpXzUxY3BFZUZjd2Facno3Slh6Q1JjRzU4dzlSR3pqRmJ0cjdsbkJid2M3V2lUeVVOMzRzX2REOXh6VXh5T1BJQlhUV2JKVzhzUkh1bHNicWJ5RjNtNnM0blFJWUZ3akdEUlljbmRfQmVyak5vZUpWRGF4WmdGclVfTTVwaVY0MUVzdG1PNXpkZTVUNTE5RV9WMkhuS1FrbE1Sa0E?oc=5",
+  "publicado": "2026-12-04T13:49:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-04T14:23:02.260880+00:00",
+  "artista": "Luan Santana",
   "enviado": true
  }
 ]
