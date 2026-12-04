@@ -562,6 +562,11 @@
 "av dos imbes 52|campinas":{
 "x":"2026-12-03"
 },
+"av dr guilherme dumont vilares 282|sao paulo":{
+"b":"Ferreira",
+"lat":-23.61498,
+"lng":-46.74087
+},
 "av dr jose artur nova 2161|sao paulo":{
 "b":"Jardim Helena",
 "lat":-23.48368,
@@ -5337,6 +5342,11 @@
 "r jose de melo 180|santos":{
 "x":"2026-12-03"
 },
+"r lavradio 426|sao paulo":{
+"b":"Santa Cecília",
+"lat":-23.52863,
+"lng":-46.66008
+},
 "r libero badaro 39|sao paulo":{
 "b":"Glicério",
 "lat":-23.5491,
@@ -6070,6 +6080,9 @@
 },
 "sitio ouro branco|limeira":{
 "x":"2026-12-03"
+},
+"sitio santo expedito|itapecerica da serra":{
+"x":"2026-12-04"
 },
 "sitio vale verde|guarulhos":{
 "b":"Vila Rio",
@@ -6939,6 +6952,11 @@
 },
 "univesp ribeira|ribeira":{
 "x":"2026-12-03"
+},
+"upa rodoviaria|guaruja":{
+"b":"Santo Antônio",
+"lat":-23.9832,
+"lng":-46.2675
 },
 "urm|sao paulo":{
 "b":"Cerqueira César",
