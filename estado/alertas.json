@@ -1,17 +1,5 @@
 [
  {
-  "id": "pedro mizutani e alan bernardes fazem show na mesma noite em sp",
-  "titulo": "Pedro Mizutani e Alan Bernardes fazem show na mesma noite em SP",
-  "fonte": "VEJA SÃO PAULO",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOEZNQkdock9HOC1NQW9TX2EzY3JwMUFGeFVfUzYtTXpnSzVZaUNKZ3lFcmtUSTlseHhleEJxeGktMHJCMDBySVMtc3JoVURTdlhwenI1MWdiZVBKQzVnYlV4R2p4RzlLSW1ZSDdwVUplOVI5M1F1Z1pteGlfMzJuV0dZT0FWM0MxdWswUXBORXdnTzA?oc=5",
-  "publicado": "2026-10-24T19:00:15+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-25T01:10:41.995763+00:00",
-  "enviado": true
- },
- {
   "id": "gestao de ativos industriais mobiliza liderancas em sao paulo com a 41o cbmga e ",
   "titulo": "Gestão de ativos industriais mobiliza lideranças em São Paulo com a 41º CBMGA e feira EXPOMAN",
   "fonte": "Brasil Inovador",
@@ -19455,6 +19443,21 @@
   "detectadoEm": "2026-12-04T00:51:36.964042+00:00",
   "tipoAlerta": "ruptura",
   "linkReal": "https://www.bnewssaopaulo.com.br/noticias/politica/falha-em-trem-provoca-explosoes-fumaca-e-caos-nas-linhas-11-coral-e-12-safira.html",
+  "enviado": true
+ },
+ {
+  "id": "roberto carlos fara show no ginasio do corinthians confira como comprar ingresso",
+  "titulo": "Roberto Carlos fará show no Ginásio do Corinthians; confira como comprar ingressos",
+  "fonte": "VEJA SÃO PAULO",
+  "fonteUrl": "https://vejasp.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVlgtbWhNbTk3b3Rnc3ZrbmgxaW5NRkRuUUFqZEUwSWdoSUtSVG1FZG9FeDlLOEZ6ZFlOY2gxejFKX2NKY2lGT3hwSVZkVzJzTzdSMjBMbFctY2ZrWFIwZDNUWTQxQjYtTUtOcXBMalNuNGRKcEZZZ2t0b0hTdTgtd0VfZ0VIejFJcEE?oc=5",
+  "publicado": "2026-12-03T18:40:14+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "Eventim show São Paulo",
+  "detectadoEm": "2026-12-04T01:01:32.791431+00:00",
+  "anuncio": true,
+  "linkReal": "https://vejasp.abril.com.br/coluna/tudo-de-som/roberto-carlos-ginasio-corinthians/",
   "enviado": true
  }
 ]
