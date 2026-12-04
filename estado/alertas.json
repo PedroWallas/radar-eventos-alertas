@@ -1,17 +1,5 @@
 [
  {
-  "id": "lollapalooza brasil 2027 diretor revela bastidores do line up e co",
-  "titulo": "Lollapalooza Brasil 2027: diretor revela bastidores do line-up e co...",
-  "fonte": "Alpha FM 101.7",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRFdCMTItaWtFTUVQS202ZXByVC02UVJLcTBwQ3o2RzFsclgwTEtyZEc0LVFwMHI4TklrYVNzVjNRWjBrSkctUUNkLUtBTmdwWmFWNTV5UjRZYTVXNFZtVTcxWk5lQWdzUlBUYnpURWhMeV9may1QNmVuM3JpZjVQdHBVTm81TktybktvSzd4cnc4bGxIN25GVE4zWkNOZGtId0hvdHJ0MDMtcHh3RDJwdlczdG5STTM0WWJRM1hhcWg1RHF0WnBz?oc=5",
-  "publicado": "2026-10-27T19:35:07+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "festival Interlagos 2027",
-  "detectadoEm": "2026-10-27T22:00:57.450088+00:00",
-  "enviado": true
- },
- {
   "id": "bts faz shows nesta sexta e sabado no morumbis em sp",
   "titulo": "BTS faz shows nesta sexta e sábado no MorumBIS, em SP",
   "fonte": "www.correiodamanha.com.br",
@@ -19690,6 +19678,26 @@
   "linkReal": "https://www.cnnbrasil.com.br/pop/ccxp-26-homem-aranha-ganha-poster-oficial-e-data-de-estreia-definitiva/",
   "tags": [
    "geek"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "sandy e junior anunciam seis novas datas de shows da dupla em sao paulo",
+  "titulo": "Sandy e Junior anunciam seis novas datas de shows da dupla em São Paulo",
+  "fonte": "Gshow",
+  "fonteUrl": "https://gshow.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNVVwYlFLczRrWXo3VHg2TUhTdTBVaUszUjBVZDQ2b3NSaXo4LXBrODNHU2pZa0htLXNaT3M4TTRZeHl4dDhEd2EyaFNyTzh4aU00aFl5S3M4T0R4WldPb1lqVFFkcGdHOU1uUk5OSkZianZubDZIYWhQRjVIZ3hxVVh2V0NqdmtnLXc3elYxRDR6d2NNV05PczRNNDBZYkM0aTJ30gGyAUFVX3lxTE9JSlcxU1lnRGdqempYamh5S0hxSE1QY3dSeW56eklXUEU4T3VHRWlzamFQVkZtMmJGalNGcHdnR2o1UUtqdi1RWV95RW1TMmRtUkZQZlVXU3RsWmdwcXJQQWRTYnN0d3QzQnBWWUtIWndtTDZCRkFHbnpmQ0QtSWlUeGRqdFZadzh2RHhnbmM5LWhISnBWQUtiRzFRVGpvdEl0d2Ywd1N1UG9XVHZuTVpTaEE?oc=5",
+  "publicado": "2026-12-04T22:17:29+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-04T22:30:45.573431+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-extra",
+   "l-capital"
   ],
   "enviado": true
  }
