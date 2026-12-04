@@ -1,17 +1,5 @@
 [
  {
-  "id": "jorja smith faz show em sao paulo em outubro para apresentar album inedito no br",
-  "titulo": "Jorja Smith faz show em São Paulo em outubro para apresentar álbum inédito no Brasil",
-  "fonte": "Trambicast",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcDItNDJYTXEycW5MSFBUcDFkRTBSVzQyZkJGYlluZlRXa2VIN0pMd1Q3UkJrUkpMaVZrYndmNE1QZHRJVk5pUjlwWFhaSGcxTW9DbFJhckxZa1lNVnQxcDFEYXBZOU9na3JGMGVYeHlBMVpWUTZUT1czZHItV2NPZmZNQnpVQQ?oc=5",
-  "publicado": "2026-10-26T20:36:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-26T21:01:11.105694+00:00",
-  "enviado": true
- },
- {
   "id": "festival da truta do gomeral 2027 comeca a ser planejado em parceria com a prefe",
   "titulo": "Festival da Truta do Gomeral 2027 começa a ser planejado em parceria com a Prefeitura de Guaratinguetá, SP",
   "fonte": "A Gazeta RM",
@@ -19517,6 +19505,20 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "musical estreia São Paulo 2027",
   "detectadoEm": "2026-12-04T16:41:25.402718+00:00",
+  "enviado": true
+ },
+ {
+  "id": "sandy e junior esgotam shows em sao paulo e namorado da cantora celebra retorno ",
+  "titulo": "Sandy e Junior esgotam shows em São Paulo, e namorado da cantora celebra retorno da dupla",
+  "fonte": "Surgiu",
+  "fonteUrl": "https://surgiu.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV19ObndSd3VPTXJydGpMTDJSZ3AwWnB1ZHRRM1FpY3o0bE5PWEwyQjJRV1B6RFR6RkRlekVfLUFEdFRETEg0bW4xSGp5QVJfZlU4X2p1a2JCOTZPMGtCc3BXQ0VfRktYMlU0V3R1bDdvXzV5S2JXeVRyY2RVbXdxZkhWeGFpTzVra1lBWllaRW8wNU96a0duZmE4U09yQ1BYV0FKLXduY2lhQ0Z6ZlRScDV3YlVvaXVxSHBETVRwQQ?oc=5",
+  "publicado": "2026-12-04T11:26:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-04T16:52:36.270202+00:00",
+  "artista": "Sandy e Junior",
   "enviado": true
  }
 ]
