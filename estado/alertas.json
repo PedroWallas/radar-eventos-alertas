@@ -1,29 +1,5 @@
 [
  {
-  "id": "soiree apresenta felguk nostalgia sp ingressos e informacoes",
-  "titulo": "Soirée Apresenta Felguk Nostalgia SP: ingressos e informações",
-  "fonte": "topingressos.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ub0cyOGlqWUZFQmM4Zm82X0lBc2FybU5jOUd1d3BOTmw4QnJXZ2I2MUd0bldLSjFUMndvUkdxUTVuSGRCLVNCLTFnOHRrZnlkZWVNdHZ5OGNjVHQ5Y3ExUUs1bzFidw?oc=5",
-  "publicado": "2026-10-26T14:51:38+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-26T16:01:12.074305+00:00",
-  "enviado": true
- },
- {
-  "id": "marcos belutti levam turne maiores de 18 ao villa country com show gravado em sa",
-  "titulo": "Marcos & Belutti levam turnê “Maiores de 18” ao Villa Country com show gravado em São Paulo",
-  "fonte": "Trambicast",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTHg3Z0RSQmNORnJHc0FpOWFjYkV3eHhBblRoQzZtZWNXc0ZINWZ6TXhncWEtZkZuN2lJNmtXcVNwYUprU21CZk9GWmdaREFubVdodDNZTlFqU3JOMlRhNElvbW1wUnJRdWJrMnFpcXJrY3pabTNZc2NWWmppS29zSGJSZVZYNUE?oc=5",
-  "publicado": "2026-10-26T15:38:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-26T16:01:12.074670+00:00",
-  "enviado": true
- },
- {
   "id": "o jogo duro do amor estreia em sao paulo com comedia sobre dinheiro e relacionam",
   "titulo": "O JOGO (DURO) DO AMOR estreia em São Paulo com comédia sobre dinheiro e relacionamentos",
   "fonte": "Trambicast",
@@ -19494,6 +19470,34 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "festival música eletrônica São Paulo 2027",
   "detectadoEm": "2026-12-04T15:01:43.029204+00:00",
+  "enviado": true
+ },
+ {
+  "id": "lionel richie abre venda de ingressos para noite especial",
+  "titulo": "Lionel Richie abre venda de ingressos para noite especial",
+  "fonte": "Pretessências",
+  "fonteUrl": "https://www.pretessencias.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZ2YxNmJBZVEwUWFvc3MxZ24wNHc3SnV0R1RTX29aZXZpd0h4WnJybU9rUXl0T1lJek44bmFNWFJfbUd1djBVMFdfWkJVcEFXNmM1THkyNl82Vml6c2ZUWlNUNjYxWkhrdURRQV9CelkzTDlxbHJvaDlEU0kzblVOLTRPUGR1bkZVRlFqZmVSUExDNVQxUHllUVlEbm5mU1ZrLV82YUp0REl1cWpBVWNCWENrLXNESHlJM0JPTzlKVEVTeDE5bll0Y0JyMG9BVUppaEpzQzZUUDR3dDcycTY3WkZ6YUNhVTlPYUVNOV9YUVQ?oc=5",
+  "publicado": "2026-12-04T14:47:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Lionel Richie\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-04T15:11:42.718199+00:00",
+  "artista": "Lionel Richie",
+  "enviado": true
+ },
+ {
+  "id": "ingressos para sandy e junior pre venda comeca nesta terca saiba horario precos ",
+  "titulo": "Ingressos para Sandy e Junior: Pré-venda começa nesta terça; saiba horário, preços e como comprar",
+  "fonte": "Estadão",
+  "fonteUrl": "https://www.estadao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQejRCY295R3ZvY3pJYk12T2hNVDFDc012SWpBLXRvbDJBeTlYd1FxcUdCNUt2aUhzTnRJaWNZSDRTTklNZEZPRzNDajVpdzlmZTVkMGlfVU1BUk51b0ZUZmttMTQxUXEzeTUxd2trWUQ0SFJOdTFnX21MdFhReUdMckFPRGFVdkxHT3pyMmhQMjAwdl9EdDVVR3NCRWJWTjNiUy1tMUlEbFAzZHZFVXM5czM2dFZ1Wm43VDBndTZuZTBBM0VWMENoVkZjdF9IQ0RQZW9pQ2tiVGJiQnBiSG42UnlRNzA?oc=5",
+  "publicado": "2026-12-04T13:06:42+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-04T15:12:25.673732+00:00",
+  "artista": "Sandy e Junior",
   "enviado": true
  }
 ]
