@@ -1,17 +1,5 @@
 [
  {
-  "id": "maior festival de jogos de luta do mundo confirma primeira edicao em sao paulo",
-  "titulo": "Maior festival de jogos de luta do mundo confirma primeira edição em São Paulo",
-  "fonte": "VEJA",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRFJRbjdCSFJrQVhsU2FMM0J3aEdfOEFBWlB4aW5QUlJRY184OFB6NTZhUXROamN5U2tsRThRRmxwbnhtX3NwUTAyVmhjdG5LTTlLMEJrMHJDazN2dGZia3cwSnI3ekcxV1FYU3NEVGpYRDRrRGU1VUUyU3ExMFoxVEJodnY0S3d1T3h5ZEdsa0JpX0daUXFTOWVMTllxYlI4T1d0a3lpQWVnMUpHOXljbXBIbWFra0E?oc=5",
-  "publicado": "2026-10-27T15:30:38+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival São Paulo 2027",
-  "detectadoEm": "2026-10-27T15:31:26.579840+00:00",
-  "enviado": true
- },
- {
   "id": "vem ai um novo complexo de shows em sp produtora 30e compra mega sede da bayer",
   "titulo": "Vem aí um novo complexo de shows em SP: produtora 30e compra mega-sede da Bayer",
   "fonte": "O GLOBO",
@@ -19580,5 +19568,17 @@
    "outros"
   ],
   "enviado": true
+ },
+ {
+  "id": "fonte:ticket360.com.br/evento/705/ingressos-para-tattoo-week-sao-paulo-2027/composto",
+  "titulo": "Ticket360: 19 NOV – 21 NOV 4 datas Tattoo Week São Paulo 2027 Expo Center Norte São Paulo / SP",
+  "fonte": "Ticket360",
+  "link": "https://www.ticket360.com.br/evento/705/ingressos-para-tattoo-week-sao-paulo-2027/composto",
+  "publicado": "2026-12-04T20:13:01.654496+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: ticket360",
+  "detectadoEm": "2026-12-04T20:13:01.654496+00:00",
+  "enviado": false
  }
 ]
