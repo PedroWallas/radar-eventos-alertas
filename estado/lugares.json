@@ -2921,6 +2921,11 @@
 "fazenda churrascada agua branca|sao paulo":{
 "x":"2026-12-03"
 },
+"fazenda churrascada|sao paulo":{
+"b":"Morumbi",
+"lat":-23.61288,
+"lng":-46.71354
+},
 "fazenda das pedras itu|itu":{
 "b":"",
 "lat":-23.25843,
@@ -3349,6 +3354,11 @@
 "b":"Paraíso",
 "lat":-23.57437,
 "lng":-46.64336
+},
+"heart movement|sao paulo":{
+"b":"",
+"lat":-23.58245,
+"lng":-46.66776
 },
 "heartman house|sao paulo":{
 "x":"2026-12-03"
@@ -4421,6 +4431,11 @@
 "lat":-23.53195,
 "lng":-46.59651
 },
+"marte hall sao paulo|sao paulo":{
+"b":"Vila Mariana",
+"lat":-23.58021,
+"lng":-46.64022
+},
 "marte hall|sao paulo":{
 "b":"Vila Mariana",
 "lat":-23.58021,
@@ -5327,6 +5342,11 @@
 "b":"Jardim Estoril",
 "lat":-22.10119,
 "lng":-51.38835
+},
+"r capote valente 839|sao paulo":{
+"b":"",
+"lat":-23.55479,
+"lng":-46.67773
 },
 "r cel marcelino 44|paraibuna":{
 "b":"Centro",
@@ -7087,6 +7107,11 @@
 "b":"Vila Olímpia",
 "lat":-23.59475,
 "lng":-46.69117
+},
+"vila kairu|sao paulo":{
+"b":"Parque São Jorge",
+"lat":-23.52991,
+"lng":-46.57001
 },
 "villa beach|francisco morato":{
 "b":"Centro",
