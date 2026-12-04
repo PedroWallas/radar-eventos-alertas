@@ -1,17 +1,5 @@
 [
  {
-  "id": "lollapalooza brasil 2027 marcelo beraldo fala sobre line up diverso e o lugar do",
-  "titulo": "Lollapalooza Brasil 2027: Marcelo Beraldo fala sobre line-up diverso e o lugar do festival num calendário cada vez mais cheio",
-  "fonte": "Conexão POP",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa2lYSHhENlZPQTBJM3FQUHhRdElrZnF1N0dYVEZxUXZvekFsMDVFYnZ5U284dG80dkNOSl80NFI4c2llQ2hDeEozWklHaHRRaVJwc3JZa19ZQmd5TVpTWWxaTnhzWTd3OHJBVjA5QlFDUklyTnZROElhT1NCTTZZaTdWbUR1ZTJqVkY0RDhESHBZWkZXTk50ZHcwcGJzSS04Q0M0cDZWcW1jb242VlE?oc=5",
-  "publicado": "2026-10-27T17:44:43+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "festival Interlagos 2027",
-  "detectadoEm": "2026-10-27T19:30:59.046323+00:00",
-  "enviado": true
- },
- {
   "id": "charlotte wessels faz show extra em sao paulo antes do liberation festival",
   "titulo": "Charlotte Wessels faz show extra em São Paulo antes do Liberation Festival -",
   "fonte": "Sonoridade Underground",
@@ -19614,6 +19602,23 @@
    "kpop",
    "f-venda",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "pacaembu vai virar palco de grandes shows em acordo bilionario",
+  "titulo": "Pacaembu vai virar palco de grandes shows em acordo bilionário",
+  "fonte": "Pipoca Moderna",
+  "fonteUrl": "https://pipocamoderna.com.br",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wNEllQUNuU0FjMWVzQlZSM05EZ0RYWGk2RWhzTk45cVdLVUozODhUbEhnVmpHN0ZpaHZVbk1ySUNRLTE0dFNoMlh6V2IzZFhwSTZQVUZiT1ZxQ1d4ZHF2UURsOEF5S3pmMkRlMnhsdzNHaFU?oc=5",
+  "publicado": "2026-12-04T20:36:18+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "30e anuncia show",
+  "detectadoEm": "2026-12-04T21:01:24.978814+00:00",
+  "tags": [
+   "l-pacaembu",
+   "show-outros"
   ],
   "enviado": true
  }
