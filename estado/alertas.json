@@ -1,29 +1,5 @@
 [
  {
-  "id": "simple plan anuncia shows no rio de janeiro curitiba e sao paulo veja",
-  "titulo": "Simple Plan anuncia shows no Rio de Janeiro, Curitiba e São Paulo; veja",
-  "fonte": "CNN Brasil",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWt6WE9MZWZrb255ZXRtVHFNRDlRZ1dhVjlDR0N4eGlVUzctX2hPeGdBeFVreVhkR0EwUFVwNVIwM0NYS3E3eHJObUxvaF9lOXp6VzFaZ19lRjJhWXpBOVRHZjZZamJIZnhrel96UkpteGFlYVJfYU1UWVdQb2tmVUNqLUpvcjFoczAyeVkwRHY3RmhnUW9TOWwxS1FObE9saEZabEZxWnVvRjlJRWFR?oc=5",
-  "publicado": "2026-10-27T13:17:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-27T13:30:44.150917+00:00",
-  "enviado": true
- },
- {
-  "id": "mundo bita apresenta especial de natal em sao paulo com o show festa dos bichos",
-  "titulo": "Mundo Bita apresenta especial de Natal em São Paulo com o show Festa dos Bichos",
-  "fonte": "Portal Vipzinho",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHhpUktUTENnYjNmb1dvZEdFZzNhODVaU3hhQmFhc1BSM3hSS0tkaTItR2RHNjYzY3ZYVTFaS0FXb0xIclowV1ZkSnEtbUk5X3dSY2tzcDFmaklBZkw1Zk1CNDBsR09TT1NMREtkNHEtTHoyN29TU1lqdlByTVplaHIyS0N0MkYzOXI2dDZrcjNoSkVCSVJtNnZmbnQ2a2hnSVQ1MElyRQ?oc=5",
-  "publicado": "2026-10-27T13:17:27+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-27T13:31:10.005214+00:00",
-  "enviado": true
- },
- {
   "id": "marisa monte encerra turne phonica com show em sao paulo",
   "titulo": "Marisa Monte encerra turnê \"Phonica\" com show em São Paulo",
   "fonte": "Viva a Cidade",
@@ -19560,6 +19536,37 @@
    "f-guia",
    "l-interior",
    "festival-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "fonte:ticket360.com.br/evento/34626/ingressos-para-tattoo-week-sao-paulo-2027",
+  "titulo": "Ticket360: Domingo · 21 Novembro · 12h Tattoo Week São Paulo 2027 Expo Center Norte São Paulo / SP",
+  "fonte": "Ticket360",
+  "link": "https://www.ticket360.com.br/evento/34626/ingressos-para-tattoo-week-sao-paulo-2027",
+  "publicado": "2026-12-04T19:11:55.506826+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: ticket360",
+  "detectadoEm": "2026-12-04T19:11:55.506826+00:00",
+  "enviado": false
+ },
+ {
+  "id": "starship anuncia primeiro show no brasil com sucessos dos anos 1980 veja precos ",
+  "titulo": "Starship anuncia primeiro show no Brasil com sucessos dos anos 1980; veja preços dos ingressos",
+  "fonte": "96FM Bauru",
+  "fonteUrl": "https://96fmbauru.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaHdUd2dRajdDd25Cc3ltdTY1bUVrNDQteUQ4aVl4VjVmTy0teXJvdE1JRVE5cDNOTm1fOExkOUdZNkUtbHp6TmtfNXBJd09CODhUSEVJN0hSYXRET3NiNEozOW1FajItMkhwTFM3Nk5BYm5ibEp0c3FvOEVtMW5hMXZpQmxkVEd5Ty1zSE1yajFIWmRMRldCUjNOUDJkVkpHY1FwNjdZdVdLcXltY0U4S0hpNTd5ZGZZT0E?oc=5",
+  "publicado": "2026-12-04T19:00:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia turnê Brasil",
+  "detectadoEm": "2026-12-04T19:10:46.683179+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "f-venda",
+   "show-outros"
   ],
   "enviado": true
  }
