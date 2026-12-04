@@ -1,29 +1,5 @@
 [
  {
-  "id": "entrega logo o estadio u2 confirma 4o show no morumbi em 2027 e pode prejudicar ",
-  "titulo": "ENTREGA LOGO O ESTÁDIO! U2 confirma 4º show no Morumbi em 2027 e pode prejudicar o São Paulo em decisões",
-  "fonte": "Avante Meu Tricolor",
-  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSkNXMkxwYlljd1NtM2h4bW1EUnhOWFY2RUFhNEJoOVVubG56MUNBbTNwTUduMWlaNlllZ3EzZk82U2xfMTNSTm9OUjUwYmdDMWtlOU9WWUlWaGhtb3pia2ktOW1TRExfWldxQy1hVkRpSlgxSXVrcjFpeldxOFdyWDZ4ZXpIS2RRR293dW9qaXZNdkJGSEJBcjlhTDJaTXRtT2VTWmZJc3c0M1hKaEU5YmM0cU1LWEdDTmR0aWZURXI1TVh1aUduWVMwbHhWT0tLVmo5eWlESlJZMVFySTdEZVBfY2Y?oc=5",
-  "publicado": "2026-10-27T19:54:00+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "festival São Paulo 2027",
-  "detectadoEm": "2026-10-27T20:01:26.691298+00:00",
-  "enviado": true
- },
- {
-  "id": "pussycat dolls chegam ao brasil para show historico em sao paulo",
-  "titulo": "Pussycat Dolls chegam ao Brasil para show histórico em São Paulo",
-  "fonte": "bra1.com.br",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVVlVRGdqZHNORjh0SUFmWXhEOWJDTnhDTmVBQllUUGhHNXl1cHVLWG1ZVWhKX0ZFajQ5Zm13a25NWlkxM2c4MEwyazFXdVl3S2RQVXR3ekxhdVBzaWhRMUpvdDBJekkwdFBfOG0zQlFMLXZSNk5zbHRtY21ycmNKaGNMc3RpLXRuaWUzR2lBbGhRamM3QXViSVQ2ck5Vb3RIY2pabDFKTQ?oc=5",
-  "publicado": "2026-10-27T19:59:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-10-27T20:10:46.674933+00:00",
-  "enviado": true
- },
- {
   "id": "show do bts faz busca por hoteis em sao paulo aumentar 50",
   "titulo": "Show do BTS faz busca por hotéis em São Paulo aumentar 50%",
   "fonte": "www.bra1.com.br",
@@ -19634,6 +19610,45 @@
    "f-guia",
    "l-capital",
    "outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "chelsea wolfe anuncia show unico em sao paulo em fevereiro de 2027",
+  "titulo": "Chelsea Wolfe anuncia show único em São Paulo em fevereiro de 2027",
+  "fonte": "Agenda Metal",
+  "fonteUrl": "https://agendametal.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNlg5cHF2OTdHcE51VWQ4NGd4WlpEMTRRTFpFX3Y0TnNUalZiNEIya1hwNW1uYS1peVB5VmRUTzl5WGNzSmJQdXhxc012QXJfd0htd2x1UktGaTVUUS1GbVhuNkRmbEE4b2dWd0gwRUx1dENXck1ncl9EY1FhOXFKSWlWWnI2aDgzUXBNbW1ORjJqRXh0aTRlZmh3?oc=5",
+  "publicado": "2026-12-04T21:27:19+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-04T21:40:41.625708+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "crypta anuncia dois shows exclusivos no estado de sao paulo em janeiro de 2027",
+  "titulo": "Crypta anuncia dois shows exclusivos no estado de São Paulo em janeiro de 2027",
+  "fonte": "Cultura em Peso",
+  "fonteUrl": "https://culturaempeso.com",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVm93U0RsaEJjVHdYb2V1dzRPODBFZzVEQ2NCVFduZFBBS2pzS1JNczZkNjFsVUU3NmFydnVEQ09NdkF1R1dfM29Pc192bFgxeURHYWdNTUthYUNBN2pJdEZFTW41ZzlWMDNRdzVLTUU4T05qWkRuWW5MbmZWcXQ4dGp5U0VBYmFrVDMwRmRQVXhCNE81VjhNempqVXpoQVFtM2Fja1pjZy0?oc=5",
+  "publicado": "2026-12-04T14:00:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-04T21:40:42.940437+00:00",
+  "anuncio": true,
+  "linkReal": "https://culturaempeso.com/crypta-anuncia-dois-shows-exclusivos-no-estado-de-sao-paulo-em-janeiro-de-2027/",
+  "tags": [
+   "f-anuncio",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": true
  }
