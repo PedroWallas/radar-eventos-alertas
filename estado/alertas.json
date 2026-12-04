@@ -1,29 +1,5 @@
 [
  {
-  "id": "bts faz shows nesta sexta e sabado no morumbis em sp",
-  "titulo": "BTS faz shows nesta sexta e sábado no MorumBIS, em SP",
-  "fonte": "www.correiodamanha.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOamE5MnRQS1BZQlJZMGNJeGhsOFpWNlhZdVJOYUtGWjNxaElDZzBKY3VhbWhGenBNNzFRRjhfdVBJT05KaE5KOGRhanlUcXVETXlIS0NTS2xWR2RFVXZVNzRRN1l5UGhaVjdkUEFhLUhhX1FEVDlPaGo2MmxOUjUyY0NnZDhvaWozOGh4OXpDNEQ3UGVadjNQcHNyNGVYenoxSHpGQ2g0TDNtenA3bWg1elFXaDZGZHNLaWo4TTdod08yX00?oc=5",
-  "publicado": "2026-10-27T19:05:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-10-27T22:51:01.694107+00:00",
-  "enviado": true
- },
- {
-  "id": "defesa civil alerta para temporais em sao paulo com chuvas mais abrangentes na q",
-  "titulo": "Defesa Civil alerta para temporais em São Paulo, com chuvas mais abrangentes na quinta-feira (29)",
-  "fonte": "Diário de Suzano",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQnRSXzhaT2I4dVRPMGttVlFxbnlxc3YzbjZfaDlLbkQ2eG8tSlkzZVJIUE9WRXdXbk5Pb214ZDFMRTNmMm5aN3dORHI4NTcwV0FYUmlVdzlFb1NHSzVyVWh5UmtzNTh1ejlxdEIzTklOMkZDekZLQUE3RkZXYmFHN3ZfWG8xZldhS1FxdFZtRXlmbWxDUlBmM2Q1Y3d1M2d2OGVFZUhLUHVBbnp1ZHRNY1pjS0ZUak1fQW9ncFN3QmNTbk9MZENiekROOFJYck1KMUFET3VXMEg5N0M0SnlNN3dJd1J3dw?oc=5",
-  "publicado": "2026-10-27T22:46:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "feriado prolongado São Paulo 2027",
-  "detectadoEm": "2026-10-27T22:51:11.912172+00:00",
-  "enviado": true
- },
- {
   "id": "formula 1 em sp impulsiona o turismo e a rede hoteleira ate dezembro",
   "titulo": "Fórmula 1 em SP impulsiona o turismo e a rede hoteleira até dezembro",
   "fonte": "Informe Capixaba",
@@ -19697,6 +19673,47 @@
    "pop-br",
    "f-anuncio",
    "f-extra",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "confirmado sandy e junior anunciam shows extras em sao paulo apos ingressos esgo",
+  "titulo": "Confirmado! Sandy e Junior anunciam shows extras em São Paulo após ingressos esgotarem em tempo recorde",
+  "fonte": "Banda B",
+  "fonteUrl": "https://www.bandab.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRlhrTnk5RmliZC01X2hiZl9qUUlmdW9Wa25RN0FvVVMzT3lsUzVsOG03NzhGYzQ0Nk9TX2hLSXdZSVNBRlY5YlVkVGVJc1hNcEk3TVRJaEx5M2ZQTVc2RmNGVmk4TmdOVjBPVmJqYkp6elQ1Z3dRY1ZPYzJuTWt5bUhlTU94WE1oQl9Bdkx3QU9sVkN3RFppckFvblhlZFpnclpnVnR1R1A?oc=5",
+  "publicado": "2026-12-04T22:31:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show MorumBIS 2027",
+  "detectadoEm": "2026-12-04T22:41:00.597923+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.bandab.com.br/cultura/musica/sandy-e-junior-anunciam-shows-extras-em-sao-paulo-tempo-recorde/",
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-venda",
+   "f-esgotado",
+   "f-balanco",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "contagem regressiva parque tematico da cacau show em sp pode abrir um mes antes ",
+  "titulo": "Contagem regressiva! Parque temático da Cacau Show em SP pode abrir um mês antes do esperado",
+  "fonte": "Melhores Destinos",
+  "fonteUrl": "https://www.melhoresdestinos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JVVRpQlp0b05oeElnc1NLSzJFQktCVnpyV3JPT1hLZlRwaWl4UUk2QU9EMDZuMHh3ZmVYRUpIVnJFaU5xYmU3SmM4dk5HamhFRktDMHl2dGd6ZjlrQy1zMkJrLVJjZWpWSkwwRThUWkVKelhkaVc4dDhB?oc=5",
+  "publicado": "2026-12-04T15:37:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Allianz Parque 2027",
+  "detectadoEm": "2026-12-04T22:41:03.393366+00:00",
+  "tags": [
+   "parques",
+   "show-outros",
    "l-capital"
   ],
   "enviado": true
