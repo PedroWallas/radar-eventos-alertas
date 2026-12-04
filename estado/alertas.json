@@ -1,17 +1,5 @@
 [
  {
-  "id": "iron maiden inicia hoje shows no brasil com apresentacao esgotada em sao paulo c",
-  "titulo": "Iron Maiden inicia hoje shows no Brasil com apresentação esgotada em São Paulo; confira horários e detalhes da turnê",
-  "fonte": "Mundo Metal",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNX2NscGpxc3c1OGpNUDZDWC0yOXdnZ2sydnJmaFNNc3hjVVg2S0hSekVuVnRmSjJzNE1KY3BmS2Z1RFZnOWMzcUM3UjVfTDdjc2RMcHlPSjZoNlZON1NZMDFURGxPblQyMURpMEIxa01zdklDQ2tqN3V6WGV4UmlvQXN0SWhSWGVVZnpIaHgzZXE4OEgzUUtwVTNkYVJtSnhNczVDa2N1eGFhUGJpdFhYQUVDWDBFOGlfTWNTb3lEdUdzWjE1WE52UnlMMzZIcVo0MzQtWk1RcFF2LXlWN0HSAd4BQVVfeXFMTV9jbHBqcXN3NThqTVA2Q1gtMjl3Z2drMnZyZmhTTXN4Y1VYNktIUnpFblZ0ZkoyczRNSmNwZktmdURWZzljM3FDN1I1X0w3Y3NkTHB5T0o2aDZWTjdTWTAxVERsT25UMjFEaTBCMWtNc3ZJQ0Nrajd1elhleFJpb0FzdEloUlhlVWZ6SGh4M2VxODhIM1FLcFUzZGFSbUp4TXM1Q2tjdXhhYVBiaXRYWEFFQ1gwRThpX01jU295RHVHc1oxNVhOdlJ5TDM2SHFaNDM0LVpNUXBRdi15VjdB?oc=5",
-  "publicado": "2026-10-25T18:02:36+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show internacional em SP",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-10-25T18:30:50.792430+00:00",
-  "enviado": true
- },
- {
   "id": "tattoo week 2026 tem shows de matue fresno e dead fish em sp",
   "titulo": "Tattoo Week 2026 tem shows de Matuê, Fresno e Dead Fish em SP",
   "fonte": "VEJA SÃO PAULO",
@@ -19473,6 +19461,20 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "enchente alagamento São Paulo",
   "detectadoEm": "2026-12-04T10:50:53.928431+00:00",
+  "enviado": true
+ },
+ {
+  "id": "fa monta forca tarefa com 8 pessoas e garante ingressos para show de sandy e jun",
+  "titulo": "Fã monta 'força-tarefa' com 8 pessoas e garante ingressos para show de Sandy e Junior: ‘Estava enlouquecida’",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPeVUteXZQQl9pZ1YtdkdTVUtFTXJrVGJOMXUtcXFyQUdjNHVydW1BQmZBYjZrTDkxZVFJWjU1V2I2NDNpWXdOVXc1end2eUxWYzJoeHZMc0JRTjZVdWE2RWVRYjc3YTBxSS1leWVsR1Y2TjNQYzVPVmRkWC1ZNGpTWXI1eXpSeC00ajNnN3lUUU9KSjhRYmZ4Wk04U0hidkY3NVd0bnFHZENGbWFUX2RjUTJmUGNReEtCWkgwZHpZV2h1Ul9ubWtHcVd4dU5TYXdHQXRHdUg2ZFUwRTRWWi1rbDBtSlNSRUxvSHJJYmw4MGZZWmlWeUxhOTJkaG1vMEZMVWpLcGVvNGsydEVSUGfSAZwCQVVfeXFMTXZmMlZYcGhONEkxZXlUN3Q4UEs0YldvM0VpcnBLRmJZLXNkNlozalNmNFNmWHB6Q0RPYXBlc1VmU1ZaSDVrRTRlNlYwcHlDUTVSNnB4NXY3R21YMndPaXJ6MDE4ZFc1SUJVQ2plMGxtNVNtcTBVeGlNcTdHSnJkUmNjMGFlSDd4eEI0dy1kcmlOQ0QxcGtNLS1UVG5BNVIwbVFZaVRueVpHbXZtWHFWOTRQeFJzRkg0b3RkSjk2dThlYW1obWpiUlVTczRQeEppNmJjMW9tbUFMZ0Y4aUtfanJhYzZHVjJZOExkWl9WYnJfemZiWE44M1JqamVfMFdxVjJyWU5tS1AydDFWS3dhaklaUE0yLWd6eHdwM0Y?oc=5",
+  "publicado": "2026-12-04T10:13:51+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-04T11:02:19.125786+00:00",
+  "artista": "Sandy e Junior",
   "enviado": true
  }
 ]
