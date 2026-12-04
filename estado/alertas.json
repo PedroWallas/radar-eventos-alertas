@@ -1,17 +1,5 @@
 [
  {
-  "id": "por que o procon notificou a produtora dos shows do bts em sp",
-  "titulo": "Por que o Procon notificou a produtora dos shows do BTS em SP",
-  "fonte": "TV Sim Brasil",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUmstTWFtV1l2LWFpT2JXSjNxNlNMWUQwdkFrRjBsYnBqYWNDSXdkejVVUW5QU1VUOWh2Ylh5MGJiUWhHb1JTdGlyOGJNZFkxVXV6eHhWc1lvYUxtb3p3bmVPLW5wQWtVeFBhb0I3OE43QXRZOXNnS3dVWkhqMGNlcXBtdkRwd0Jhc21CYkF3NkJiZzNyVWdFWnI2VXFBVUk5UDVFZVdnMzNmQjk4NEdn?oc=5",
-  "publicado": "2026-10-25T09:24:37+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-25T13:31:10.605846+00:00",
-  "enviado": true
- },
- {
   "id": "true club sp 2026 no espaco usine ingressos e informacoes",
   "titulo": "True Club SP 2026 no Espaço Usine: ingressos e informações",
   "fonte": "topingressos.com.br",
@@ -19470,6 +19458,20 @@
   "rotulo": "🎫 Evento acompanhado pelo Radar",
   "busca": "CCXP 2027",
   "detectadoEm": "2026-12-04T08:41:15.475830+00:00",
+  "enviado": true
+ },
+ {
+  "id": "do tiktok ao lollapalooza quem sao as divas pop da geracao dos virais que domina",
+  "titulo": "Do TikTok ao Lollapalooza: quem são as divas pop da geração dos virais que dominam line-up",
+  "fonte": "Gshow",
+  "fonteUrl": "https://gshow.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQclJDYWVnWGZpSzRmNFZqUFdIQ1U3X0UxY1JZZ0YtaHpZSmE1b2dSU3V0M2hlMHZKb2NZaXRjWnYtMTQ3Nl90eVZCV293SUZ5MUd5a0JGQmdKc2pKSUw1TlF6c19HWFpBSTlJQV9pUmlCMElnbUp0MXFBcnlGeUJLTHNFZkdsVGQxUlV2cDdNT3YyeXR5WVN5ZF9QYjhHVVdRSXFfOEF6aXozbnN6ZldWNkpvcElfREU4YWhBT0gwRjhVWTVlQ0kyamJwNVJUd3duVGwxR00xamFuSkJZNF9BS1pJeFNsQ3pTZExV0gH6AUFVX3lxTFBRNFo0UDVpYkN4VDktVVg2MXpldFhNRVU3ZlMzb2ZoTDM1SWNCeHhKN2Ric0VNQ0YyRUhnaHRIekFZX3N0MnFuX3dLRU82SEdTQ0ZHRXppRkZPQXJ6WUZ0elFPVUpYSHJKeXFFTVdtWThNRi12eUNzMVgwV3BWVUZvYUdaN1EtTkpmZTZaZXNVN2ltOXA4bmtPQkdVUGFxR1JGWWt4VThIbVpweDlJYTRRcm5XNWozbVU2S3k5Y3FFUWVBRGVvRVNlLUh6S3NnUGFETDEyQlJleUdXX01rOXFnd0pNZUF5Q0FjVm5zUE5CTllRenV6eno0Snc?oc=5",
+  "publicado": "2026-12-03T11:35:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-04T10:20:49.209244+00:00",
+  "anuncio": true,
   "enviado": true
  }
 ]
