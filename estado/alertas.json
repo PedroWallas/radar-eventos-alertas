@@ -1,17 +1,5 @@
 [
  {
-  "id": "reggae sp mato seco e planta e raiz fazem shows gratis 1 11",
-  "titulo": "Reggae SP: Mato Seco e Planta e Raiz fazem shows grátis 1/11",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4ycmx4c2lyWXIwX2N0M2dtX0JVaXJhSmlDNlhKajA4bWdWcVhzWkM0ZjdhNEtkdzJlMUlFZUlFQVpON2VjcWxCYk1iSmwxZjBkdkUyeVZUR09JMzZyLS1MSXd4QXBUbS1PTnAwZ0pmMXNCcEhFZjYtUWJfRXktUQ?oc=5",
-  "publicado": "2026-10-25T17:30:35+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-10-25T19:50:39.810187+00:00",
-  "enviado": true
- },
- {
   "id": "atracao do lollapalooza brasil rawayana transforma sonho em turne mundial",
   "titulo": "Atração do Lollapalooza Brasil, Rawayana transforma sonho em turnê mundial",
   "fonte": "Billboard Brasil",
@@ -19476,6 +19464,20 @@
   "rotulo": "🎤 Evento anunciado em SP",
   "busca": "Live Nation Avenida Paulista",
   "detectadoEm": "2026-12-04T11:10:39.452262+00:00",
+  "enviado": true
+ },
+ {
+  "id": "sandy e junior esgotam seis shows em 1h e neymar pede convite a xororo",
+  "titulo": "Sandy e Junior esgotam seis shows em 1h e Neymar pede convite a Xororó",
+  "fonte": "O Dia",
+  "fonteUrl": "https://odia.ig.com.br",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX2d2RXktTXBqUkg1WWZDQ0M1QWdQbzJpckFKaVFLUm4zS0J4dkVkbXBfcW9XakRTZ2RGbm56QzBiOTJ2SVQxLUZFWFB4WDNOOGNSa0ZZWjZsUUl0c2JWemd2NWRNVTFZYlNoWklma0FPNno0cVM4cC1xUWk2R0V1Um1RSWk4ZXI0T1dGR1lGcS1qdzdrdUhIc1ZPVVRyWUFvYjVxalRqNjRFR3hIYkV1ZzUtMFo0RW5JUjZxTVZyZnJ0eEhJQTgta2liYnYtR2_SAdQBQVVfeXFMUG1NUXhMaXl5cVgyNlU2a2w0aVIyNG40Q21uZ0VDX3ZwR0M0X3Q0RWp1dDdLMFVvQlQtMjFjbVE3WG9QNFUwMFRDN0J2ZFRwLWhjbHFOaUJpTlNya2lMQVJGQjh3NUo4LVNrUFpkelpjVGJ1YVNCeWNZYU0tTGd2Z3kyeDFWM2otRUx0cmwzMzczR3RCSk5TUmQ2ZWdOc2hTS2hEUXhTM0l1QldlZl9OUVRqMUFhREF2MHU1Z0QydmlFRTMzdk1nd2ZkOGhBQmdWRVB3VGo?oc=5",
+  "publicado": "2026-12-04T11:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-04T11:52:26.018558+00:00",
+  "artista": "Sandy e Junior",
   "enviado": true
  }
 ]
