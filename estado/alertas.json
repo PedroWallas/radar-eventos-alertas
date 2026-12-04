@@ -1,17 +1,5 @@
 [
  {
-  "id": "sao paulo e anunciada cidade convidada de honra da bienal de arte y ciudad de bo",
-  "titulo": "São Paulo é anunciada cidade convidada de honra da Bienal de Arte y Ciudad de Bogotá 2027",
-  "fonte": "Prefeitura de São Paulo",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQm1KWXlRWkxZblhqS2ZseDc3VXBTQXRyVnBoN19uOEtZOGxkMzhSTGtBN2ZFeHpBcF9sY0xGczhlQ19hekx3Vl9BMzlqMjZRakFXRnpOMXhPVmpKYjU4c2hLZGVLcnVLOWhTRUgxYjVqNUEyZmJmcGpRLUlWNWtJdV82SHVmdTNwdElnOFlRUU91eXNUbXQ2bFZMMjNpWVNOVHJGaFlTZ2FNdzBLUGNZUzBBQ1NjbWN2YllkTzZWdnFNS3Z2SF80clE3TjcxTndxR0cwQkdZb1FKMEF1dDBBWA?oc=5",
-  "publicado": "2026-10-27T21:56:07+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-10-27T22:00:41.947805+00:00",
-  "enviado": true
- },
- {
   "id": "simple plan em sao paulo confira datas ingressos e local do show",
   "titulo": "Simple Plan em São Paulo: confira datas, ingressos e local do show",
   "fonte": "VEJA SÃO PAULO",
@@ -19672,6 +19660,24 @@
   "artista": "Sandy e Junior",
   "tags": [
    "pop-br"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "ceagesp anuncia resultado final do chamamento para expor na apas show 2027 ceage",
+  "titulo": "CEAGESP anuncia resultado final do chamamento para expor na APAS Show 2027 - - CEAGESP -",
+  "fonte": "- CEAGESP -",
+  "fonteUrl": "https://ceagesp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUzZZNUFEaXdWbEFBUHp0TkdSaTlvdlEyVTJObW5wbXhWN09JdWF0Y3FWa0xOWk4zQjZMU1dsS3ZvSFBTTmNZTExOM3h4elY4dnhKcXR4VXA2V3FZVENfT3VaSHMtX0JraGZpTG1valNRUDA5VVVlSGZaNmZySjlmeUxyQkx1Y3dLMzVCLUNMRmJKdjV5ekVqRFVZcDd3VV93ZTJoVHV6SGpsb0M2OE82ZEpUaUEzdw?oc=5",
+  "publicado": "2026-12-04T15:04:12+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "APAS Show 2027",
+  "detectadoEm": "2026-12-04T22:01:12.182528+00:00",
+  "anuncio": true,
+  "tags": [
+   "feira",
+   "f-anuncio"
   ],
   "enviado": true
  }
