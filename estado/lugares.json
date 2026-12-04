@@ -480,6 +480,11 @@
 "lat":-23.55714,
 "lng":-46.66133
 },
+"av sambaiatuba 226|sao vicente":{
+"b":"Esplanada dos Barreiros",
+"lat":-23.94454,
+"lng":-46.38958
+},
 "avenida caminho do sol 651|olimpia":{
 "x":"2026-12-03"
 },
@@ -1169,6 +1174,9 @@
 "b":"Vila Madalena",
 "lat":-23.56417,
 "lng":-46.69746
+},
+"centro comunitario|alvares florence":{
+"x":"2026-12-04"
 },
 "centro cultural banco do brasil|sao paulo":{
 "b":"Glicério",
@@ -4020,6 +4028,9 @@
 "lat":-23.55283,
 "lng":-46.45758
 },
+"morumbi portao 18|sao paulo":{
+"x":"2026-12-04"
+},
 "morumbi town shopping|sao paulo":{
 "b":"Comunidade Travinhas",
 "lat":-23.63166,
@@ -4923,6 +4934,11 @@
 "b":"Higienópolis",
 "lat":-23.54907,
 "lng":-46.64948
+},
+"rua padre meliton vigueira penillos|sao paulo":{
+"b":"Vila Leopoldina",
+"lat":-23.52854,
+"lng":-46.7323
 },
 "rua palestra italia|sao paulo":{
 "b":"Pompéia",
