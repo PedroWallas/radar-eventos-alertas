@@ -1,17 +1,5 @@
 [
  {
-  "id": "ferrugem e turma do pagode precos e detalhes do show em sp",
-  "titulo": "Ferrugem e Turma do Pagode: preços e detalhes do show em SP",
-  "fonte": "ingressomais.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GN0huTDNtTEdiQlBKNlRCdTNpTF9WZHNnTkV4QUlEUGJjQ0pSNkhtR0VjVVp0Vi1OeUdraU5CSW4yQU5fOWZfdFppZEF5bWYzY18zemVKUUsxNzktMGhFTFZKOXl4eW9Z?oc=5",
-  "publicado": "2026-10-23T21:10:18+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-24T21:01:09.919563+00:00",
-  "enviado": true
- },
- {
   "id": "ingressos para jogo contra vasco da gama no nubank parque pela semifinal da copa",
   "titulo": "Ingressos para jogo contra Vasco da Gama no Nubank Parque pela semifinal da Copa do Brasil",
   "fonte": "Palmeiras",
@@ -19450,6 +19438,20 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "show Campinas 2027",
   "detectadoEm": "2026-12-03T23:51:14.614122+00:00",
+  "enviado": true
+ },
+ {
+  "id": "shakira confirma quatro shows no brasil durante o verao veja datas e locais",
+  "titulo": "Shakira confirma quatro shows no Brasil durante o verão; veja datas e locais",
+  "fonte": "Tribuna do Planalto",
+  "fonteUrl": "https://tribunadoplanalto.com.br",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA0SjBuVl9MSDJxVF83NlVRX00zMjdqcDVNdjZPSDBuNXp6OTN1YXpldEJBS2RUNHZDRjA2clhsTktvaGdjUGM1emM3d2tpQjRnR1prME4wN2J4N1N4eWczbDhXSUQ0RGRkZzFaTkRJdzFScEQ5dnNiS21pdw?oc=5",
+  "publicado": "2026-12-03T11:44:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-04T00:00:48.834937+00:00",
+  "anuncio": true,
   "enviado": true
  }
 ]
