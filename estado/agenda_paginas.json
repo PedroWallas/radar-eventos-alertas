@@ -883,6 +883,14 @@
 ],
 "em":"2026-12-03"
 },
+"casa:magic city":{
+"e":[
+"Estrada do Pavoeiro, 8870 - Clube dos Oficiais",
+"Suzano",
+"SP"
+],
+"em":"2026-12-04"
+},
 "casa:manifesto":{
 "e":[
 "Rua Ramos Batista, 207 - Vila Olímpia",
@@ -28830,6 +28838,21 @@
 }
 ],
 "em":"2026-12-03"
+},
+"https://www.ticket360.com.br/evento/34670/ingressos-para-silvanno-das-antigas-com-devinho-novaes-e-tayrone":{
+"e":[
+{
+"cidade":"São Paulo",
+"endereco":"Rua Jacofer, 615",
+"fim":"2027-03-12",
+"inicio":"2027-03-12",
+"local":"CTN",
+"nome":"Silvanno das Antigas com Devinho Novaes e Tayrone",
+"uf":"SP",
+"url":"https://www.ticket360.com.br/evento/34670/ingressos-para-silvanno-das-antigas-com-devinho-novaes-e-tayrone"
+}
+],
+"em":"2026-12-04"
 },
 "https://www.ticket360.com.br/evento/661/ingressos-para-camarote-samba-2027/composto":{
 "e":[],
