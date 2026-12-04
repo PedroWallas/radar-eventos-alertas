@@ -27,6 +27,9 @@
 "lat":-23.57654,
 "lng":-46.72547
 },
+"a confirmar|a confirmar":{
+"x":"2026-12-03"
+},
 "a definir ribeirao preto|ribeirao preto":{
 "x":"2026-12-03"
 },
@@ -70,6 +73,9 @@
 "lat":-23.57851,
 "lng":-46.66068
 },
+"acirc|rio claro":{
+"x":"2026-12-03"
+},
 "acsp|sao paulo":{
 "b":"Glicério",
 "lat":-23.54729,
@@ -92,6 +98,15 @@
 "b":"Carandiru",
 "lat":-23.50937,
 "lng":-46.63934
+},
+"ai house brasil|sao paulo":{
+"x":"2026-12-03"
+},
+"alameda rio negro|sao paulo":{
+"x":"2026-12-03"
+},
+"aldeia outro mundo|lagoinha":{
+"x":"2026-12-03"
 },
 "alesp assembleia legislativa do estado de sao paulo|sao paulo":{
 "b":"Moema",
@@ -232,6 +247,14 @@
 "lat":-22.75064,
 "lng":-45.60453
 },
+"art house|ribeirao preto":{
+"b":"Jardim América",
+"lat":-21.18653,
+"lng":-47.81242
+},
+"assador|sao paulo":{
+"x":"2026-12-03"
+},
 "assembleia legislativa do estado de sao paulo|sao paulo":{
 "b":"Moema",
 "lat":-23.5804,
@@ -276,6 +299,9 @@
 "b":"Sumaré",
 "lat":-23.5391,
 "lng":-46.67155
+},
+"associacao cultural e assistencial mie kenjin do brasil|sao paulo":{
+"x":"2026-12-03"
 },
 "associacao dos advogados de sao paulo|sao paulo":{
 "b":"Cerqueira César",
@@ -327,6 +353,11 @@
 "lat":-23.52854,
 "lng":-46.66952
 },
+"auditorio aberje|sao paulo":{
+"b":"Vila Madalena",
+"lat":-23.55144,
+"lng":-46.67932
+},
 "auditorio banco bv|sao paulo":{
 "b":"Chácara Santo Antônio",
 "lat":-23.62045,
@@ -336,6 +367,9 @@
 "b":"Vila Buarque",
 "lat":-23.54083,
 "lng":-46.64562
+},
+"auditorio da associacao comercial e industrial de mogi guacu|mogi guacu":{
+"x":"2026-12-03"
 },
 "auditorio da distrital noroeste|sao paulo":{
 "b":"Piqueri",
@@ -382,10 +416,19 @@
 "lat":-23.56168,
 "lng":-46.65657
 },
+"auditorio dr luiz roberto musolino|sao paulo":{
+"x":"2026-12-03"
+},
 "auditorio folha de s paulo|sao paulo":{
 "b":"Campos Elísios",
 "lat":-23.53745,
 "lng":-46.64585
+},
+"auditorio nobre|sao paulo":{
+"x":"2026-12-03"
+},
+"auditorio paulo rodolfo leopoldo|botucatu":{
+"x":"2026-12-03"
 },
 "auditorio plaza centenario|sao paulo":{
 "b":"Vila Olímpia",
@@ -437,6 +480,34 @@
 "lat":-23.55714,
 "lng":-46.66133
 },
+"avenida caminho do sol 651|olimpia":{
+"x":"2026-12-03"
+},
+"avenida cassiano ricardo 1594|sao jose dos campos":{
+"b":"Jardim Alvorada",
+"lat":-23.22544,
+"lng":-45.91198
+},
+"avenida forca expedicionaria brasileira 75|ilhabela":{
+"b":"Vila",
+"lat":-23.77407,
+"lng":-45.35303
+},
+"avenida giovanni gronchi 5930|sao paulo":{
+"b":"Comunidade Travinhas",
+"lat":-23.63166,
+"lng":-46.73754
+},
+"avenida henry ford 485|sao paulo":{
+"b":"Parque da Mooca",
+"lat":-23.57067,
+"lng":-46.6004
+},
+"avenida miguel estefno 2435|guaruja":{
+"b":"",
+"lat":-23.99204,
+"lng":-46.20191
+},
 "avenida mofarrej 1505|sao paulo":{
 "b":"Vila Hamburguesa",
 "lat":-23.53523,
@@ -447,6 +518,16 @@
 "lat":-23.59698,
 "lng":-46.6097
 },
+"avenida nordestina 6352|sao paulo":{
+"b":"Jardim Etelvina",
+"lat":-23.53251,
+"lng":-46.41581
+},
+"avenida paulista 1000|sao paulo":{
+"b":"Morro dos Ingleses",
+"lat":-23.56489,
+"lng":-46.65192
+},
 "avenida paulista 967 9o andar bela vista sp|sao paulo":{
 "b":"Cerqueira César",
 "lat":-23.56599,
@@ -456,6 +537,29 @@
 "b":"Consolação",
 "lat":-23.55686,
 "lng":-46.66141
+},
+"avenida presidente castelo branco 1315|praia grande":{
+"b":"Mirim",
+"lat":-24.03265,
+"lng":-46.49017
+},
+"avenida prof fonseca rodrigues 1025|sao paulo":{
+"b":"Vila Hamburguesa",
+"lat":-23.53993,
+"lng":-46.72874
+},
+"avenida sport club corinthians paulista 1360|osasco":{
+"b":"Jardim das Flòres",
+"lat":-23.5348,
+"lng":-46.78769
+},
+"avenida tupiniquins 590|sao vicente":{
+"b":"Parque Bitaru",
+"lat":-23.97681,
+"lng":-46.38898
+},
+"avenue|sao paulo":{
+"x":"2026-12-03"
 },
 "aya hub|sao paulo":{
 "b":"Morro dos Ingleses",
@@ -500,6 +604,9 @@
 "lat":-23.59032,
 "lng":-46.68247
 },
+"bar da praia|sao sebastiao":{
+"x":"2026-12-03"
+},
 "bar do chico|sao paulo":{
 "b":"Canindé",
 "lat":-23.52642,
@@ -542,6 +649,11 @@
 },
 "bate fundo|sao paulo":{
 "x":"2026-12-03"
+},
+"benjamin rock bar|piracicaba":{
+"b":"São Dimas",
+"lat":-22.72343,
+"lng":-47.64513
 },
 "bernadette|sao paulo":{
 "b":"Consolação",
@@ -705,6 +817,11 @@
 "butteco caipira|salto":{
 "x":"2026-12-03"
 },
+"cacapava|cacapava":{
+"b":"",
+"lat":-23.0992,
+"lng":-45.70764
+},
 "cachacaria agua doce conde|barueri":{
 "x":"2026-12-03"
 },
@@ -717,6 +834,11 @@
 "b":"Bixiga",
 "lat":-23.55419,
 "lng":-46.64696
+},
+"caixa cultural sao paulo|sao paulo":{
+"b":"Glicério",
+"lat":-23.54922,
+"lng":-46.63272
 },
 "caixa cultural|sao paulo":{
 "b":"Glicério",
@@ -778,6 +900,9 @@
 "lat":-23.53189,
 "lng":-46.74166
 },
+"campus face a face|aracatuba":{
+"x":"2026-12-03"
+},
 "canopy sao paulo jardins|sao paulo":{
 "b":"Jardins",
 "lat":-23.5714,
@@ -822,6 +947,9 @@
 "b":"Jardim Europa",
 "lat":-23.56416,
 "lng":-46.6844
+},
+"casa catarino|sao carlos":{
+"x":"2026-12-03"
 },
 "casa cria eventos|sao paulo":{
 "b":"São Domingos",
@@ -883,10 +1011,18 @@
 "lat":-23.55807,
 "lng":-46.6371
 },
+"casa de retiro monte tabor|embu guacu":{
+"x":"2026-12-03"
+},
 "casa do sargento|sao paulo":{
 "b":"Aclimação",
 "lat":-23.56245,
 "lng":-46.62633
+},
+"casa eluar|sao paulo":{
+"b":"Bairro Siciliano",
+"lat":-23.53324,
+"lng":-46.69396
 },
 "casa giardini|sao paulo":{
 "b":"Brooklin Velho",
@@ -956,6 +1092,11 @@
 "lat":-23.59989,
 "lng":-46.67908
 },
+"casa|jundiai":{
+"b":"Hortolândia",
+"lat":-23.16933,
+"lng":-46.91752
+},
 "catedral anglicana santissima trindade|sao paulo":{
 "b":"Campos Elísios",
 "lat":-23.53432,
@@ -965,6 +1106,11 @@
 "b":"Glicério",
 "lat":-23.55039,
 "lng":-46.63308
+},
+"ccbb sao paulo|sao paulo":{
+"b":"Glicério",
+"lat":-23.54756,
+"lng":-46.63469
 },
 "ccbc camara de comercio brasil canada|sao paulo":{
 "b":"Vila Olímpia",
@@ -1094,6 +1240,9 @@
 "lat":-23.51512,
 "lng":-46.64076
 },
+"centro de convencoes do whyndham ibirapuera convention plaza|sao paulo":{
+"x":"2026-12-03"
+},
 "centro de convencoes frei caneca|sao paulo":{
 "b":"Consolação",
 "lat":-23.55418,
@@ -1219,6 +1368,9 @@
 "lat":-23.59736,
 "lng":-46.60919
 },
+"centro universitario unifunvic|pindamonhangaba":{
+"x":"2026-12-03"
+},
 "cepeusp|sao paulo":{
 "b":"Butantã",
 "lat":-23.55982,
@@ -1244,6 +1396,9 @@
 "lat":-23.6905,
 "lng":-46.61819
 },
+"chacara recanto da roca|guaira":{
+"x":"2026-12-03"
+},
 "chacara recanto dos pinheirais|franco da rocha":{
 "b":"Vila Palmares",
 "lat":-23.31359,
@@ -1261,6 +1416,20 @@
 "b":"Vila Campanela São Paulo",
 "lat":-23.54442,
 "lng":-46.46512
+},
+"chopp com escama|sao sebastiao":{
+"b":"Juqueí",
+"lat":-23.76803,
+"lng":-45.72076
+},
+"churrascaria e pizzaria goden grill pizza|sao paulo":{
+"x":"2026-12-03"
+},
+"churrascaria e pizzaria golden grill pizza|sao paulo":{
+"x":"2026-12-03"
+},
+"churrascaria golden grill e pizza|sao paulo":{
+"x":"2026-12-03"
 },
 "cidade universitaria usp|sao paulo":{
 "b":"Butantã",
@@ -1348,6 +1517,11 @@
 "lat":-23.62966,
 "lng":-46.70876
 },
+"clube 22 de agosto|araraquara":{
+"b":"Vila Santana",
+"lat":-21.78535,
+"lng":-48.19181
+},
 "clube athletico paulistano|sao paulo":{
 "b":"Jardins",
 "lat":-23.56801,
@@ -1403,10 +1577,18 @@
 "lat":-23.53649,
 "lng":-46.65473
 },
+"clube recreativa de campo|ribeirao preto":{
+"x":"2026-12-03"
+},
 "clube recreativo ceret|sao paulo":{
 "b":"Jardim Anália Franco",
 "lat":-23.55558,
 "lng":-46.55963
+},
+"clube sol sol|indaiatuba":{
+"b":"Santa Cruz",
+"lat":-23.09176,
+"lng":-47.2101
 },
 "cni|sao paulo":{
 "b":"Vila Olímpia",
@@ -1422,6 +1604,9 @@
 "b":"Belém",
 "lat":-23.5401,
 "lng":-46.58555
+},
+"colegio inspire|sao jose dos campos":{
+"x":"2026-12-03"
 },
 "colegio marista arquidiocesano|sao paulo":{
 "b":"Vila Mariana",
@@ -1462,6 +1647,9 @@
 "b":"Butantã",
 "lat":-23.55746,
 "lng":-46.72746
+},
+"comunidade batista videira|indaiatuba":{
+"x":"2026-12-03"
 },
 "comunidade do samba maria cursi|sao paulo":{
 "b":"São Mateus",
@@ -1532,6 +1720,11 @@
 "b":"Vila Olímpia",
 "lat":-23.59673,
 "lng":-46.68656
+},
+"curvao surf house|guaruja":{
+"b":"",
+"lat":-23.99204,
+"lng":-46.20191
 },
 "d edge|sao paulo":{
 "b":"Barra Funda",
@@ -1608,6 +1801,18 @@
 "lat":-23.5634,
 "lng":-46.67611
 },
+"divulgacao em breve|cotia":{
+"x":"2026-12-03"
+},
+"divulgacao em breve|sao carlos":{
+"x":"2026-12-03"
+},
+"divulgaremos em breve|sao paulo":{
+"x":"2026-12-03"
+},
+"doctor s saude e seguranca no trabalho|praia grande":{
+"x":"2026-12-03"
+},
 "dothub|sao paulo":{
 "b":"Chácara Santo Antônio",
 "lat":-23.62433,
@@ -1678,6 +1883,11 @@
 "lat":-23.55536,
 "lng":-46.63958
 },
+"eep|piracicaba":{
+"b":"Areião",
+"lat":-22.69892,
+"lng":-47.65098
+},
 "emei noemia ippolito|sao paulo":{
 "b":"Bairro Siciliano",
 "lat":-23.52814,
@@ -1728,6 +1938,9 @@
 "lat":-23.56887,
 "lng":-46.71331
 },
+"escola de artes ciencias e humanidades da universidade de sao paulo each usp|sao paulo":{
+"x":"2026-12-03"
+},
 "escola de artes ciencias e humanidades da usp|sao paulo":{
 "b":"Cangaíba",
 "lat":-23.48276,
@@ -1756,6 +1969,9 @@
 "escola de samba fruta noventa|sao paulo":{
 "x":"2026-12-03"
 },
+"escola estadual bento de abreu eeba|araraquara":{
+"x":"2026-12-03"
+},
 "escola paulista da magistratura|sao paulo":{
 "b":"Consolação",
 "lat":-23.55106,
@@ -1780,6 +1996,12 @@
 "b":"Vila Mariana",
 "lat":-23.58963,
 "lng":-46.64039
+},
+"escritorio da cora|sao paulo":{
+"x":"2026-12-03"
+},
+"escritorio da microsoft|sao paulo":{
+"x":"2026-12-03"
 },
 "espaco 3d|sao paulo":{
 "b":"Barra Funda",
@@ -1869,6 +2091,11 @@
 "espaco inter|guarulhos":{
 "x":"2026-12-03"
 },
+"espaco maria zelia|sao paulo":{
+"b":"Belém",
+"lat":-23.53086,
+"lng":-46.59738
+},
 "espaco mind sp|sao paulo":{
 "b":"Paraíso",
 "lat":-23.57551,
@@ -1884,6 +2111,11 @@
 "lat":-23.56672,
 "lng":-46.64813
 },
+"espaco oasis|sao paulo":{
+"b":"Vila Monumento",
+"lat":-23.58797,
+"lng":-46.61475
+},
 "espaco paulista|sao paulo":{
 "b":"Cerqueira César",
 "lat":-23.56649,
@@ -1898,6 +2130,9 @@
 "b":"Piraporinha",
 "lat":-23.69239,
 "lng":-46.58167
+},
+"espaco toque natural|osasco":{
+"x":"2026-12-03"
 },
 "espaco unimed|sao paulo":{
 "b":"Barra Funda",
@@ -1987,15 +2222,28 @@
 "lat":-23.59803,
 "lng":-46.71975
 },
+"estadio do morumbi|sao paulo":{
+"b":"Morumbi",
+"lat":-23.6001,
+"lng":-46.72013
+},
 "estadio do pacaembu|sao paulo":{
 "b":"Sumaré",
 "lat":-23.54328,
 "lng":-46.66571
 },
+"estadio morumbis|sao paulo":{
+"b":"Morumbi",
+"lat":-23.6001,
+"lng":-46.72013
+},
 "estadio municipal paulo machado de carvalho|sao paulo":{
 "b":"Sumaré",
 "lat":-23.54328,
 "lng":-46.66571
+},
+"estaleiro bar|ilhabela":{
+"x":"2026-12-03"
 },
 "estancia alto da serra|sao bernardo do campo":{
 "b":"Riacho Grande",
@@ -2017,10 +2265,26 @@
 "lat":-23.62997,
 "lng":-46.70671
 },
+"estrada do baygton|embu guacu":{
+"b":"",
+"lat":-23.89358,
+"lng":-46.86153
+},
+"estrada jose leme 115|sorocaba":{
+"b":"Parque Residencial Nakamura (proposto)",
+"lat":-23.36328,
+"lng":-47.49869
+},
+"estrada leopoldino bortolossi|itatiba":{
+"x":"2026-12-03"
+},
 "estudio lamina|sao paulo":{
 "b":"Glicério",
 "lat":-23.5448,
 "lng":-46.63566
+},
+"estudio|sao paulo":{
+"x":"2026-12-03"
 },
 "evolution gastrobar|sao paulo":{
 "b":"Jardim Ângela",
@@ -2137,6 +2401,9 @@
 "lat":-23.56219,
 "lng":-46.71619
 },
+"faculdade de educacao da usp|sao paulo":{
+"x":"2026-12-03"
+},
 "faculdade de filosofia letras e ciencias humanas da universidade de sao paulo|sao paulo":{
 "b":"Caxingui",
 "lat":-23.56263,
@@ -2232,6 +2499,9 @@
 "lat":-23.54564,
 "lng":-46.65344
 },
+"fazenda churrascada agua branca|sao paulo":{
+"x":"2026-12-03"
+},
 "fci consulting export|sao paulo":{
 "b":"Vila Hamburguesa",
 "lat":-23.54349,
@@ -2256,6 +2526,11 @@
 "b":"Liberdade",
 "lat":-23.55723,
 "lng":-46.63713
+},
+"fecomercio sp|sao paulo":{
+"b":"Jardim Europa",
+"lat":-23.57162,
+"lng":-46.69132
 },
 "fecomerciosp|sao paulo":{
 "b":"Jardim Europa",
@@ -2292,6 +2567,9 @@
 "lat":-23.55976,
 "lng":-46.65312
 },
+"fiap paulista|sao paulo":{
+"x":"2026-12-03"
+},
 "fiap|sao paulo":{
 "b":"Morro dos Ingleses",
 "lat":-23.56432,
@@ -2312,6 +2590,9 @@
 "lat":-23.57126,
 "lng":-46.64211
 },
+"fmusp sala do futuro 2o andar salas 2366 2368|sao paulo":{
+"x":"2026-12-03"
+},
 "fmusp|sao paulo":{
 "b":"Cerqueira César",
 "lat":-23.55467,
@@ -2322,10 +2603,23 @@
 "lat":-23.56054,
 "lng":-46.63813
 },
+"foglia restaurante|sao paulo":{
+"b":"Indianópolis",
+"lat":-23.59239,
+"lng":-46.66793
+},
+"force cars pista de arrancada|artur nogueira":{
+"x":"2026-12-03"
+},
 "forum trabalhista ruy barbosa|sao paulo":{
 "b":"Barra Funda",
 "lat":-23.51873,
 "lng":-46.67669
+},
+"freak house|sao paulo":{
+"b":"Vila Dom Pedro I",
+"lat":-23.5898,
+"lng":-46.6173
 },
 "fsp usp|sao paulo":{
 "b":"Vila Madalena",
@@ -2407,6 +2701,11 @@
 "lat":-23.52802,
 "lng":-46.66003
 },
+"galeria metropole|sao paulo":{
+"b":"",
+"lat":-23.54633,
+"lng":-46.64253
+},
 "galpao elza soares|sao paulo":{
 "b":"Campos Elísios",
 "lat":-23.53051,
@@ -2477,6 +2776,16 @@
 "lat":-23.55598,
 "lng":-46.68167
 },
+"google sao paulo|sao paulo":{
+"b":"Vila Olímpia",
+"lat":-23.58603,
+"lng":-46.68213
+},
+"google sao|sao paulo":{
+"b":"Sumaré",
+"lat":-23.53796,
+"lng":-46.67124
+},
 "gouvea foodservice|sao paulo":{
 "b":"Morro dos Ingleses",
 "lat":-23.56539,
@@ -2517,6 +2826,9 @@
 "lat":-23.59591,
 "lng":-46.68435
 },
+"green mond|sao paulo":{
+"x":"2026-12-03"
+},
 "green place flat ibirapuera|sao paulo":{
 "b":"Vila Clementino",
 "lat":-23.59556,
@@ -2526,6 +2838,11 @@
 "b":"Vila Municipal",
 "lat":-23.18381,
 "lng":-46.8863
+},
+"groove bar|sao paulo":{
+"b":"Vila Madalena",
+"lat":-23.56551,
+"lng":-46.69658
 },
 "growth machine|sao paulo":{
 "b":"Vila Olímpia",
@@ -2541,6 +2858,11 @@
 "b":"Jardim São Luís",
 "lat":-23.67104,
 "lng":-46.73451
+},
+"guaruja|guaruja":{
+"b":"",
+"lat":-23.99278,
+"lng":-46.25583
 },
 "hakka eventos|sao paulo":{
 "b":"Liberdade",
@@ -2577,6 +2899,9 @@
 "lat":-23.57437,
 "lng":-46.64336
 },
+"heartman house|sao paulo":{
+"x":"2026-12-03"
+},
 "hey hey club eventos|sao paulo":{
 "b":"Vila Buarque",
 "lat":-23.54376,
@@ -2596,6 +2921,9 @@
 "b":"Carandiru",
 "lat":-23.51664,
 "lng":-46.63876
+},
+"hopi hari|sao paulo":{
+"x":"2026-12-03"
 },
 "hospital a c camargo auditorio senador jose ermirio de moraes|sao paulo":{
 "b":"Liberdade",
@@ -2715,6 +3043,22 @@
 "lat":-23.54049,
 "lng":-46.63674
 },
+"hotel estancia nazare paulista sp|nazare paulista":{
+"b":"",
+"lat":-23.2399,
+"lng":-46.42276
+},
+"hotel estancia nazare paulista|guavirutuva":{
+"x":"2026-12-03"
+},
+"hotel estancia nazare paulista|nazare paulista":{
+"b":"",
+"lat":-23.2399,
+"lng":-46.42276
+},
+"hotel fazenda villa vitta|sao pedro":{
+"x":"2026-12-03"
+},
 "hotel intercity interative jardins|sao paulo":{
 "b":"Cerqueira César",
 "lat":-23.56873,
@@ -2745,6 +3089,11 @@
 "lat":-23.57656,
 "lng":-46.64552
 },
+"hotel majestic|aguas de lindoia":{
+"b":"Jardim Paraíso",
+"lat":-22.47694,
+"lng":-46.6235
+},
 "hotel massis|sao paulo":{
 "b":"Consolação",
 "lat":-23.55717,
@@ -2769,6 +3118,9 @@
 "b":"Barra Funda",
 "lat":-23.51912,
 "lng":-46.66791
+},
+"hotel pemimum campinas|campinas":{
+"x":"2026-12-03"
 },
 "hotel pestana sao paulo|sao paulo":{
 "b":"Paraíso",
@@ -2820,6 +3172,9 @@
 "lat":-23.5642,
 "lng":-46.70117
 },
+"hub green sampa|sao paulo":{
+"x":"2026-12-03"
+},
 "iab brasil|sao paulo":{
 "b":"Vila Madalena",
 "lat":-23.55474,
@@ -2860,6 +3215,17 @@
 "lat":-23.5597,
 "lng":-46.73443
 },
+"igreja amor e cuidado|aracatuba":{
+"b":"Lago Azul",
+"lat":-21.24193,
+"lng":-50.45511
+},
+"igreja batista da redencao aliancada de americana|americana":{
+"x":"2026-12-03"
+},
+"igreja batista da redencao de americana|americana":{
+"x":"2026-12-03"
+},
 "igreja batista do povo|sao paulo":{
 "b":"Vila Mariana",
 "lat":-23.58601,
@@ -2869,6 +3235,14 @@
 "b":"Campo Limpo",
 "lat":-23.64977,
 "lng":-46.76362
+},
+"igreja crista templo do louvor|americana":{
+"x":"2026-12-03"
+},
+"igreja da cidade de sao jose dos campos|sao jose dos campos":{
+"b":"Vila Betânia",
+"lat":-23.20643,
+"lng":-45.88764
 },
 "igreja da paz|sao paulo":{
 "b":"Santo Amaro",
@@ -3063,6 +3437,9 @@
 "lat":-23.55876,
 "lng":-46.72579
 },
+"instituto de psicologia da universidade de sao paulo|sao paulo":{
+"x":"2026-12-03"
+},
 "instituto de quimica da universidade de sao paulo|sao paulo":{
 "b":"Caxingui",
 "lat":-23.56455,
@@ -3093,6 +3470,11 @@
 "lat":-23.56538,
 "lng":-46.64629
 },
+"instituto freire|sao paulo":{
+"b":"Vila Madalena",
+"lat":-23.55342,
+"lng":-46.67681
+},
 "instituto internacional de projeciologia e conscienciologia|sao paulo":{
 "b":"Paraíso",
 "lat":-23.57585,
@@ -3102,6 +3484,9 @@
 "b":"Paraíso",
 "lat":-23.57045,
 "lng":-46.64603
+},
+"instituto maua de tecnologia|sao caetano do sul":{
+"x":"2026-12-03"
 },
 "instituto moreira salles paulista|sao paulo":{
 "b":"Morro dos Ingleses",
@@ -3188,10 +3573,20 @@
 "lat":-23.54427,
 "lng":-46.65834
 },
+"itau cultural|sao paulo":{
+"b":"Paraíso",
+"lat":-23.57045,
+"lng":-46.64603
+},
 "itc jardins|sao paulo":{
 "b":"Jardins",
 "lat":-23.56818,
 "lng":-46.65989
+},
+"itirapina sp sn|itirapina":{
+"b":"",
+"lat":-22.29167,
+"lng":-47.81367
 },
 "jai club|sao paulo":{
 "b":"Vila Mariana",
@@ -3218,6 +3613,11 @@
 "lat":-23.6512,
 "lng":-46.62057
 },
+"jazzb|sao paulo":{
+"b":"Vila Buarque",
+"lat":-23.54483,
+"lng":-46.64483
+},
 "joao dias chic bar|sao paulo":{
 "b":"Comunidade Travinhas",
 "lat":-23.64096,
@@ -3232,6 +3632,9 @@
 "b":"Cidade Jardim",
 "lat":-23.57889,
 "lng":-46.7017
+},
+"jolly roger burguer|sao paulo":{
+"x":"2026-12-03"
 },
 "justen pereira oliveira talamini advogados|sao paulo":{
 "b":"Vila Olímpia",
@@ -3343,6 +3746,11 @@
 "lat":-23.58198,
 "lng":-46.64532
 },
+"liberty music hall|sao carlos":{
+"b":"Jardim São Carlos",
+"lat":-22.01764,
+"lng":-47.89799
+},
 "limelight|sao paulo":{
 "b":"Vila Olímpia",
 "lat":-23.59739,
@@ -3368,6 +3776,9 @@
 "lat":-23.59017,
 "lng":-46.6821
 },
+"local a ser definido|sao paulo":{
+"x":"2026-12-03"
+},
 "local nao definido|sao paulo":{
 "x":"2026-12-03"
 },
@@ -3385,6 +3796,11 @@
 "b":"Parque São Jorge",
 "lat":-23.5354,
 "lng":-46.56052
+},
+"lucas de oliveira gouvea rocha|taubate":{
+"b":"2º Subdistrito",
+"lat":-23.02363,
+"lng":-45.55543
 },
 "m a r c institute|sao paulo":{
 "b":"Brooklin Velho",
@@ -3460,6 +3876,11 @@
 "b":"Jardim Imperador",
 "lat":-23.58427,
 "lng":-46.49204
+},
+"matilha cultural|sao paulo":{
+"b":"",
+"lat":-23.54675,
+"lng":-46.64675
 },
 "mattos filho advogados|sao paulo":{
 "b":"Vila Olímpia",
@@ -3549,10 +3970,19 @@
 "lat":-23.5986,
 "lng":-46.64804
 },
+"millenium festas eventos|nova odessa":{
+"x":"2026-12-03"
+},
+"ministerio yahweh gerando filhos|carapicuiba":{
+"x":"2026-12-03"
+},
 "mirage|limeira":{
 "b":"Jardim Nossa Senhora de Fátima",
 "lat":-22.5664,
 "lng":-47.43693
+},
+"mirante das galhetas|guaruja":{
+"x":"2026-12-03"
 },
 "mirante esperia|sao paulo":{
 "b":"Carandiru",
@@ -3573,6 +4003,9 @@
 "b":"Glicério",
 "lat":-23.55479,
 "lng":-46.62795
+},
+"mix hair therapy|campinas":{
+"x":"2026-12-03"
 },
 "miyashita consulting|sao paulo":{
 "b":"Cerqueira César",
@@ -3631,6 +4064,11 @@
 "b":"República",
 "lat":-23.54615,
 "lng":-46.64326
+},
+"museu da imagem e do som mis sao paulo|sao paulo":{
+"b":"",
+"lat":-23.57289,
+"lng":-46.67606
 },
 "museu da imagem e do som mis|sao paulo":{
 "b":"Jardim Europa",
@@ -3715,6 +4153,11 @@
 "lat":-23.48701,
 "lng":-46.64465
 },
+"nakka bar|sao paulo":{
+"b":"Vila Jacuí",
+"lat":-23.49945,
+"lng":-46.45048
+},
 "narua bar|sao paulo":{
 "b":"Imirim",
 "lat":-23.48701,
@@ -3785,6 +4228,11 @@
 "lat":-23.55268,
 "lng":-46.63811
 },
+"oab sp|sao paulo":{
+"b":"Glicério",
+"lat":-23.55151,
+"lng":-46.6341
+},
 "okayama kenjinkai|sao paulo":{
 "b":"Liberdade",
 "lat":-23.55962,
@@ -3795,6 +4243,11 @@
 "lat":-23.57306,
 "lng":-46.63917
 },
+"old barn pub 10 07|ribeirao preto":{
+"b":"Alto da Boa Vista",
+"lat":-21.18817,
+"lng":-47.8109
+},
 "omalleys bar|sao paulo":{
 "b":"Cerqueira César",
 "lat":-23.55826,
@@ -3804,6 +4257,9 @@
 "b":"Vila Madalena",
 "lat":-23.55814,
 "lng":-46.68157
+},
+"oracle do brasil sistemas|sao paulo":{
+"x":"2026-12-03"
 },
 "ordem advogados brasil|sao paulo":{
 "b":"Vila Mariana",
@@ -3864,6 +4320,11 @@
 "b":"Barra Funda",
 "lat":-23.52821,
 "lng":-46.67309
+},
+"parque da cidade de itapevi|itapevi":{
+"b":"Vitápolis",
+"lat":-23.53905,
+"lng":-46.93196
 },
 "parque da independencia|sao paulo":{
 "b":"Vila Dom Pedro I",
@@ -3928,10 +4389,19 @@
 "lat":-23.50883,
 "lng":-46.59513
 },
+"parque vila lobos|sao paulo":{
+"x":"2026-12-03"
+},
 "parque villa lobos|sao paulo":{
 "b":"Vila Ida",
 "lat":-23.55363,
 "lng":-46.70877
+},
+"passagem catorze da francisco loup 150|sao sebastiao":{
+"x":"2026-12-03"
+},
+"pat cubatao|cubatao":{
+"x":"2026-12-03"
 },
 "patio da basilica nossa senhora da penha|sao paulo":{
 "b":"Penha",
@@ -3943,6 +4413,9 @@
 "lat":-23.58809,
 "lng":-46.7143
 },
+"patio welucci|sao paulo":{
+"x":"2026-12-03"
+},
 "pavilhao da bienal parque ibirapuera|sao paulo":{
 "b":"Moema",
 "lat":-23.58224,
@@ -3952,6 +4425,11 @@
 "b":"Brooklin Velho",
 "lat":-23.61711,
 "lng":-46.67461
+},
+"peruibe|peruibe":{
+"b":"",
+"lat":-24.32181,
+"lng":-46.99775
 },
 "picles cardea|sao paulo":{
 "b":"Vila Madalena",
@@ -3986,10 +4464,25 @@
 "point lounge bar|diadema":{
 "x":"2026-12-03"
 },
+"pompeia|sao paulo":{
+"x":"2026-12-03"
+},
 "pontificia universidade catolica de sao paulo|sao paulo":{
 "b":"Higienópolis",
 "lat":-23.54907,
 "lng":-46.64948
+},
+"portao 15a|sao paulo":{
+"x":"2026-12-03"
+},
+"portao 15e|sao paulo":{
+"x":"2026-12-03"
+},
+"portao 15|sao paulo":{
+"x":"2026-12-03"
+},
+"portao b1|sao paulo":{
+"x":"2026-12-03"
 },
 "pra ti faria bar|sao paulo":{
 "b":"Jardim Europa",
@@ -4011,6 +4504,11 @@
 "lat":-23.53024,
 "lng":-46.63315
 },
+"praca da bandeira 137|sao paulo":{
+"b":"República",
+"lat":-23.55004,
+"lng":-46.63859
+},
 "praca da matriz tatui sp|tatui":{
 "b":"Jardim Rosa Garcia",
 "lat":-23.34873,
@@ -4020,6 +4518,11 @@
 "b":"Parque dos Príncipes",
 "lat":-23.55996,
 "lng":-46.75113
+},
+"praca do meio|sao paulo":{
+"b":"Vila Madalena",
+"lat":-23.55729,
+"lng":-46.68781
 },
 "praca do patriarca|sao paulo":{
 "b":"Glicério",
@@ -4055,6 +4558,9 @@
 "b":"Vila Marieta",
 "lat":-23.5139,
 "lng":-46.52346
+},
+"praia verde|guaruja":{
+"x":"2026-12-03"
 },
 "presidenta bar e espaco cultural|sao paulo":{
 "b":"Higienópolis",
@@ -4099,6 +4605,11 @@
 "lat":-23.59613,
 "lng":-46.68659
 },
+"quadra da aguia de ouro sao paulo|sao paulo":{
+"b":"Canindé",
+"lat":-23.52414,
+"lng":-46.60954
+},
 "quadra da mancha verde|sao paulo":{
 "x":"2026-12-03"
 },
@@ -4122,6 +4633,11 @@
 "lat":-23.4936,
 "lng":-46.54687
 },
+"quintal da atipa|sao paulo":{
+"b":"Jardim Helena",
+"lat":-23.48503,
+"lng":-46.42812
+},
 "quintal da city|sao paulo":{
 "b":"São Domingos",
 "lat":-23.49773,
@@ -4131,6 +4647,11 @@
 "b":"Vila Carrão",
 "lat":-23.54049,
 "lng":-46.55088
+},
+"quintal do espeto|sao paulo":{
+"b":"Indianópolis",
+"lat":-23.61451,
+"lng":-46.66565
 },
 "quintal do leo|sao paulo":{
 "b":"Socorro",
@@ -4147,12 +4668,25 @@
 "lat":-23.49001,
 "lng":-46.71001
 },
+"r cincinato braga 37|sao paulo":{
+"b":"Morro dos Ingleses",
+"lat":-23.57014,
+"lng":-46.64415
+},
 "r dos pinheiros 624|sao paulo":{
 "b":"Jardim Europa",
 "lat":-23.56798,
 "lng":-46.69173
 },
+"r dr cesario mota junior 462|sao paulo":{
+"b":"",
+"lat":-23.54596,
+"lng":-46.64907
+},
 "r jose de melo 180|santos":{
+"x":"2026-12-03"
+},
+"racle|sao paulo":{
 "x":"2026-12-03"
 },
 "radisson blu sao paulo|sao paulo":{
@@ -4182,6 +4716,11 @@
 },
 "rancho itaqua|sao paulo":{
 "x":"2026-12-03"
+},
+"recra campo|ribeirao preto":{
+"b":"Condomínio Balneário Recreativa",
+"lat":-21.09418,
+"lng":-47.78265
 },
 "red star studios|sao paulo":{
 "b":"Vila Madalena",
@@ -4218,6 +4757,11 @@
 "lat":-23.56544,
 "lng":-46.6512
 },
+"reserva rooftop|sao paulo":{
+"b":"Barra Funda",
+"lat":-23.51945,
+"lng":-46.68165
+},
 "restaurante baby beef jardim|santo andre":{
 "b":"Jardim",
 "lat":-23.65449,
@@ -4232,6 +4776,19 @@
 "b":"Brooklin Novo",
 "lat":-23.61728,
 "lng":-46.69746
+},
+"rocket sea club|sao vicente":{
+"b":"Parque Bitaru",
+"lat":-23.97681,
+"lng":-46.38898
+},
+"rodovia sp 258|capao bonito":{
+"b":"Jardim da Amizade",
+"lat":-23.97171,
+"lng":-48.37777
+},
+"roma sign|sao paulo":{
+"x":"2026-12-03"
 },
 "rooftop city|sao paulo":{
 "b":"São Domingos",
@@ -4278,20 +4835,69 @@
 "lat":-23.63341,
 "lng":-46.7759
 },
+"rua augusta 2203|sao paulo":{
+"b":"Cerqueira César",
+"lat":-23.56129,
+"lng":-46.66343
+},
 "rua boa vista 51 centro sao paulo sp brasil 9o andar evento hibrido com opcao presencial e virtual|sao paulo":{
 "b":"Glicério",
 "lat":-23.54729,
 "lng":-46.6334
+},
+"rua carlos marcondes 501|sao jose dos campos":{
+"b":"Rio Comprido",
+"lat":-23.24861,
+"lng":-45.94263
+},
+"rua conego cardoso|sao paulo":{
+"x":"2026-12-03"
+},
+"rua dom jose de barros 253|sao paulo":{
+"b":"República",
+"lat":-23.54374,
+"lng":-46.63994
 },
 "rua dos estudantes|sao paulo":{
 "b":"Glicério",
 "lat":-23.55534,
 "lng":-46.63133
 },
+"rua dr almeida lima|sao paulo":{
+"b":"Brás",
+"lat":-23.55097,
+"lng":-46.61089
+},
+"rua eliseu guilherme 354|ribeirao preto":{
+"b":"Jardim América",
+"lat":-21.18653,
+"lng":-47.81242
+},
+"rua episcopal 1575|sao paulo":{
+"x":"2026-12-03"
+},
+"rua felix guizard 596|pereque acu":{
+"x":"2026-12-03"
+},
+"rua general francisco glicerio 1407|suzano":{
+"b":"Centro",
+"lat":-23.53931,
+"lng":-46.30996
+},
 "rua general osorio|sao paulo":{
 "b":"Santa Ifigênia",
 "lat":-23.5365,
 "lng":-46.64024
+},
+"rua humaita 195|sao jose dos campos":{
+"b":"Centro",
+"lat":-23.18977,
+"lng":-45.88692
+},
+"rua jose felix de oliveira 1564|cotia":{
+"b":"Vila Santo Antônio",
+"lat":-23.58025,
+"lng":-46.83875
 },
 "rua libero badaro|sao paulo":{
 "b":"Glicério",
@@ -4308,10 +4914,25 @@
 "lat":-23.59132,
 "lng":-46.60253
 },
+"rua marechal leitao de carvalho 51|sao paulo":{
+"b":"Carandiru",
+"lat":-23.51606,
+"lng":-46.6322
+},
+"rua marques de paranagua|sao paulo":{
+"b":"Higienópolis",
+"lat":-23.54907,
+"lng":-46.64948
+},
 "rua palestra italia|sao paulo":{
 "b":"Pompéia",
 "lat":-23.52525,
 "lng":-46.68252
+},
+"rua tres rios 32|sao paulo":{
+"b":"Bairro da Luz",
+"lat":-23.52979,
+"lng":-46.63448
 },
 "s7 eventos universitarios|sao paulo":{
 "b":"Parque São Jorge",
@@ -4323,10 +4944,19 @@
 "lat":-23.58731,
 "lng":-46.64308
 },
+"sala bm f|piracicaba":{
+"x":"2026-12-03"
+},
+"sala maracana|sao paulo":{
+"x":"2026-12-03"
+},
 "sala sao paulo|sao paulo":{
 "b":"Campos Elísios",
 "lat":-23.53422,
 "lng":-46.63983
+},
+"salao da associacao comercial|sao vicente":{
+"x":"2026-12-03"
 },
 "salao de eventos lar sao vicente de paula|sorocaba":{
 "b":"Jardim Betânia",
@@ -4363,6 +4993,11 @@
 "lat":-23.54217,
 "lng":-46.63579
 },
+"santa helena eventos e lazer|mairipora":{
+"b":"Marmelo",
+"lat":-23.33454,
+"lng":-46.4546
+},
 "santana hall zona norte|sao paulo":{
 "b":"Santana",
 "lat":-23.50661,
@@ -4378,10 +5013,18 @@
 "lat":-23.65375,
 "lng":-46.81517
 },
+"sao judas|santos":{
+"x":"2026-12-03"
+},
 "sao paulo expo exhibition convention center|sao paulo":{
 "b":"Cidade Vargas",
 "lat":-23.64396,
 "lng":-46.62962
+},
+"sao paulo sp|sao paulo":{
+"b":"",
+"lat":-23.59741,
+"lng":-46.686
 },
 "sao paulo tatuape affiliated by melia|sao paulo":{
 "b":"Vila Azevedo",
@@ -4403,6 +5046,11 @@
 "lat":-23.59731,
 "lng":-46.68732
 },
+"sebrae sao paulo|sao paulo":{
+"b":"Santo Amaro",
+"lat":-23.64721,
+"lng":-46.70167
+},
 "sebrae|sao paulo":{
 "b":"Paraíso",
 "lat":-23.57207,
@@ -4422,6 +5070,17 @@
 "b":"Bela Vista",
 "lat":-23.57274,
 "lng":-46.64189
+},
+"sede oab sp r maria paula 35|sao paulo":{
+"x":"2026-12-03"
+},
+"sena madureira n 151 vila mariana|sao paulo":{
+"b":"Vila Clementino",
+"lat":-23.59271,
+"lng":-46.64812
+},
+"senac aclimacao|sao paulo":{
+"x":"2026-12-03"
 },
 "senac|sao paulo":{
 "b":"Santo Amaro",
@@ -4563,6 +5222,9 @@
 "lat":-23.5737,
 "lng":-46.69589
 },
+"shopping iguatemi esplanada|sorocaba":{
+"x":"2026-12-03"
+},
 "shopping itaquera|sao paulo":{
 "b":"Cidade Antônio Estêvão de Carvalho",
 "lat":-23.5445,
@@ -4701,6 +5363,11 @@
 "lat":-23.54144,
 "lng":-46.73427
 },
+"stay xperience|sao paulo":{
+"b":"Alto de Santana",
+"lat":-23.49326,
+"lng":-46.63301
+},
 "studio stage|sao paulo":{
 "b":"Água Branca",
 "lat":-23.51183,
@@ -4715,6 +5382,9 @@
 "b":"Cerqueira César",
 "lat":-23.55946,
 "lng":-46.66162
+},
+"tao valley|sao paulo":{
+"x":"2026-12-03"
 },
 "tardezinha do broonks|guarulhos":{
 "b":"Pimentas",
@@ -4910,6 +5580,9 @@
 "b":"Centro",
 "lat":-23.66608,
 "lng":-46.46669
+},
+"teatro municipal de sao jose dos campos|sao jose dos campos":{
+"x":"2026-12-03"
 },
 "teatro municipal gloria giglio|osasco":{
 "b":"Presidente Altino",
@@ -5132,6 +5805,11 @@
 "lat":-23.59439,
 "lng":-46.69074
 },
+"toka club|sao jose dos campos":{
+"b":"Rio Comprido",
+"lat":-23.24861,
+"lng":-45.94263
+},
 "tokio marine hall|sao paulo":{
 "b":"Granja Julieta",
 "lat":-23.63821,
@@ -5151,6 +5829,11 @@
 "b":"Vila Olímpia",
 "lat":-23.58739,
 "lng":-46.68203
+},
+"trance in gru|guarulhos":{
+"b":"Macedo",
+"lat":-23.46409,
+"lng":-46.52672
 },
 "transamerica berrini|sao paulo":{
 "b":"Vila Olímpia",
@@ -5201,6 +5884,11 @@
 "b":"Caxingui",
 "lat":-23.58506,
 "lng":-46.72037
+},
+"unaerp|ribeirao preto":{
+"b":"Ribeirânia",
+"lat":-21.20096,
+"lng":-47.77919
 },
 "unesp|sao paulo":{
 "b":"Vila Clementino",
@@ -5267,6 +5955,11 @@
 "lat":-23.58184,
 "lng":-46.66711
 },
+"unisa campus i|sao paulo":{
+"b":"Cidade Dutra",
+"lat":-23.73024,
+"lng":-46.71178
+},
 "universidade anhembi morumbi mooca|sao paulo":{
 "b":"Brás",
 "lat":-23.55097,
@@ -5307,6 +6000,9 @@
 "lat":-23.548,
 "lng":-46.65288
 },
+"universidade municipal sao caetano do sul|itapetininga":{
+"x":"2026-12-03"
+},
 "universidade paulista|sao paulo":{
 "b":"Mirandópolis",
 "lat":-23.60031,
@@ -5332,10 +6028,16 @@
 "lat":-23.56544,
 "lng":-46.65236
 },
+"usp pte da cidade universitaria|sao paulo":{
+"x":"2026-12-03"
+},
 "usp|sao paulo":{
 "b":"Butantã",
 "lat":-23.5597,
 "lng":-46.73443
+},
+"vale das grutas|altinopolis":{
+"x":"2026-12-03"
 },
 "vale do anhangabau|sao paulo":{
 "b":"Sé",
@@ -5400,6 +6102,9 @@
 "lat":-23.52588,
 "lng":-46.73856
 },
+"vila glam|sao paulo":{
+"x":"2026-12-03"
+},
 "vila jk|sao paulo":{
 "b":"Vila Olímpia",
 "lat":-23.59475,
@@ -5430,10 +6135,26 @@
 "lat":-23.52817,
 "lng":-46.67019
 },
+"villa di phoenix praia|sao paulo":{
+"b":"Vila do Bosque",
+"lat":-23.62531,
+"lng":-46.62903
+},
+"villa harmonia|nova odessa":{
+"x":"2026-12-03"
+},
 "vip station|sao paulo":{
 "b":"Granja Julieta",
 "lat":-23.64818,
 "lng":-46.71611
+},
+"viver church|matao":{
+"x":"2026-12-03"
+},
+"vks beer house|sao paulo":{
+"b":"Vila Mariana",
+"lat":-23.58727,
+"lng":-46.64463
 },
 "w sao paulo|sao paulo":{
 "b":"Vila Olímpia",
@@ -5445,10 +6166,18 @@
 "lat":-23.10181,
 "lng":-47.00974
 },
+"wework sala comercial coworking|sao paulo":{
+"x":"2026-12-03"
+},
 "white case llp|sao paulo":{
 "b":"Vila Olímpia",
 "lat":-23.58739,
 "lng":-46.68203
+},
+"whyndham ibirapuera|sao paulo":{
+"b":"Indianópolis",
+"lat":-23.60888,
+"lng":-46.66642
 },
 "wtc events center|sao paulo":{
 "b":"Chácara Santo Antônio",
@@ -5502,5 +6231,13 @@
 "b":"Cursino",
 "lat":-23.65269,
 "lng":-46.61639
+},
+"zucker|ribeirao preto sp":{
+"x":"2026-12-03"
+},
+"zup it innovation|sao paulo":{
+"b":"",
+"lat":-23.61704,
+"lng":-46.68736
 }
 }

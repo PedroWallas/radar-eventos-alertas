@@ -18,13 +18,16 @@ import urllib.parse
 from datetime import date, datetime, timedelta, timezone
 
 import agenda_fontes as F
+import agenda_pequenos as P
 from agenda_fontes import HOJE, carregar, norm
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 E = lambda n: os.path.join(AQUI, "estado", n)  # noqa: E731
 AGENDA, LUGARES, PAGINAS, NOVOS = E("agenda.json"), E("lugares.json"), E("agenda_paginas.json"), E("agenda_novos.json")
 UA = "FaroRadar/1.0 (agenda de eventos do estado de Sao Paulo)"
-MAX_PAGINAS, MAX_GEO = 70, 60  # por rodada: o resto fica para a próxima
+MAX_PAGINAS, MAX_GEO = 70, 90  # por rodada: o resto fica para a próxima
+FONTES = F.FONTES + P.FONTES
+SILENCIOSAS = {fid for fid, *_ in P.FONTES}  # eventos pequenos, de empresa e de tecnologia: entram no mapa e na agenda do Faro, nunca no WhatsApp (pedido de Pedro, 03/12/2026)
 PUBLICO_GRANDE = 3000
 # Casas e recintos que enchem: evento novo aqui vai para o WhatsApp
 GRANDES = ["allianz", "nubank parque", "morumbi", "pacaembu", "neo quimica", "interlagos", "anhembi", "sambodromo", "sao paulo expo",
@@ -143,6 +146,9 @@ def localizar(e, lugares, orcamento):
         return False
     if not e.get("cidade") and not e.get("endereco"):
         return False  # só o nome da casa, sem cidade: o mapa chutaria ("Audio" caiu em Araras)
+    pos = e.pop("pos", None)  # a própria fonte deu a coordenada
+    if pos and k not in lugares and not k.startswith("|"):
+        lugares[k] = {"lat": round(float(pos[0]), 5), "lng": round(float(pos[1]), 5), "b": ""}
     if k not in lugares and not k.startswith("|") and orcamento[0] > 0:
         cid, achou = (e["cidade"] if mun else f"{e.get('cidade') or ''}, São Paulo".strip(", ")), None  # alguns sites põem o bairro no lugar da cidade
         r = rua(e.get("endereco"))
@@ -238,6 +244,8 @@ def arrumar(e):
 
 
 def grande(e):
+    if set(e["fontes"]) <= SILENCIOSAS:
+        return False
     t = norm(f"{e.get('local') or ''} {e['nome']}")
     return (e.get("publico") or 0) >= PUBLICO_GRANDE or any(g in t for g in GRANDES) or bool({"ticketmaster", "rodeios", "nfeiras"} & set(e["fontes"]))
 
@@ -248,7 +256,7 @@ def main():
     orc, F.paginas.resta = [10 ** 6 if tudo else MAX_GEO], 10 ** 4 if tudo else MAX_PAGINAS
     agora = datetime.now(timezone.utc).isoformat(timespec="seconds")
     brutos, rel = [], []
-    for fid, nome, ler_fonte in F.FONTES:
+    for fid, nome, ler_fonte in FONTES:
         ant = next((x for x in velha.get("fontes", []) if x["id"] == fid), {})
         try:
             its = [dict(e, fonte=fid) for e in ler_fonte(cache, tudo) if e]
@@ -272,6 +280,7 @@ def main():
             e["endereco"], e["cidade"] = end, cid
     # fonte que falhou (ou que só lê as páginas novas) não perde o que já tinha trazido
     guardados = [dict(e) for e in velha["eventos"] if e["fim"] >= HOJE]
+    calados = {e["id"] for e in guardados if set(e["fontes"]) <= SILENCIOSAS}
     futuro = sorted((e for e in brutos if e["fim"] >= HOJE), key=lambda e: (e["inicio"], -len(e)))
     final = temporadas(juntar(guardados + [e for e in futuro if localizar(e, lugares, orc)]))
     novos = []
@@ -279,10 +288,12 @@ def main():
         if not e.get("id"):
             e["id"], e["visto"] = norm(f"{e['nome']} {e['inicio']} {e['m']}").replace(" ", "-")[:110], agora[:10]
             novos.append(e)
+        elif e["id"] in calados and not set(e["fontes"]) <= SILENCIOSAS:
+            novos.append(e)  # só fonte pequena tinha; agora saiu em bilheteria ou calendário e pode avisar
     final = list({e["id"]: e for e in final}.values())
-    nomes = {fid: nome for fid, nome, _ in F.FONTES}
+    nomes = {fid: nome for fid, nome, _ in FONTES}
     campos = ("id", "nome", "inicio", "fim", "dias", "local", "cidade", "m", "publico", "url", "tipo", "fontes")
-    fila = carregar(NOVOS, []) + [{**{k: e[k] for k in campos if e.get(k)}, "fonteNome": nomes.get(e["fonte"], "Agenda"), "em": agora, **({} if velha["eventos"] else {"carga": 1})} for e in novos if grande(e)]
+    fila = carregar(NOVOS, []) + [{**{k: e[k] for k in campos if e.get(k)}, "fonteNome": nomes.get(next((f for f in e["fontes"] if f not in SILENCIOSAS), e["fonte"]), "Agenda"), "em": agora, **({} if velha["eventos"] else {"carga": 1})} for e in novos if grande(e)]
     salvar(NOVOS, fila[-400:])
     salvar(AGENDA, {"geradoEm": agora, "fontes": rel, "eventos": sorted(final, key=lambda e: (e["inicio"], e["id"]))}, linhas=True)
     limite = (date.fromisoformat(HOJE) - timedelta(days=30)).isoformat()
