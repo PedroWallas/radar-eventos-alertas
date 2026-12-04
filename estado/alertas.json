@@ -1,29 +1,5 @@
 [
  {
-  "id": "cica estreia turne com show teatral e casa lotada em sao paulo",
-  "titulo": "Ciça estreia turnê com show teatral e casa lotada em São Paulo",
-  "fonte": "Agora Litoral",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVjJpSHh0UDhwQWZmMWFnYlBoalp0SUVYLWtxcXNncEtQNEYtLU5ZejlTQ1NNaWVuTkFENHVNZFNZdEpMNlRSbktTVTBITzA2aFdMR3g3Z00wZTZuMmtTYXFMaTgwSzJzQXpvLXVBLVMwdFZWLUU4WG5fYmF0WWtmazk1OEZqNnd5c1dLbWhSa19sT2RXMkxPdkRlS29DV19PcllPaQ?oc=5",
-  "publicado": "2026-10-26T14:16:52+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-27T03:10:43.023901+00:00",
-  "enviado": true
- },
- {
-  "id": "em novo festival de graffiti artistas negras ocupam muros da periferia de sao pa",
-  "titulo": "Em novo festival de graffiti, artistas negras ocupam muros da periferia de São Paulo com memória e identidade",
-  "fonte": "Noticia Preta",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZlIteVBnT21JYk1hUVdFOFpMQ2VfQlg3Q01SeWt1alpFWWNrdVpsUm92WU0waDRfSlptbUVDaHFsMlR4QnNWOHpuOUdsV1BBUXA1RC1kSmgxeWlVT3RfMmVHT3JPNEtWOUwwMU9KVEFEdjk2MlZidjlfYTFjZzRpNDJLUXZoTVRIYTd3a2ZtZ25WdXZsZG5Hc0RIWVo0WV82UlFCTEtVT0o1bUlvdWxzbENpMlZGZW1SQWYzVFRNUGF1THhPal9OdW9QMVc0U3NoWkdZ?oc=5",
-  "publicado": "2026-10-25T20:00:29+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival São Paulo 2027",
-  "detectadoEm": "2026-10-27T04:01:24.735094+00:00",
-  "enviado": true
- },
- {
   "id": "governo de sp reforca ajuda humanitaria a municipios e mantem alerta para chuvas",
   "titulo": "Governo de SP reforça ajuda humanitária a municípios e mantém alerta para chuvas intensas nesta segunda-feira",
   "fonte": "BOM DIA SOROCABA",
@@ -19532,6 +19508,33 @@
   "busca": "show único no Brasil São Paulo",
   "detectadoEm": "2026-12-04T17:50:46.958807+00:00",
   "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "paulo miklos anuncia show em sao paulo veja precos e datas",
+  "titulo": "Paulo Miklos anuncia show em São Paulo; veja preços e datas",
+  "fonte": "Billboard Brasil",
+  "fonteUrl": "https://billboard.com.br",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZUTJSLTZEOUcyT3Y1TzNQVVAzb2RSeHRSRG11WHppWVJDdDRkN1hjQ2liUENWV3lpYU1YeU1rRFRGREVyb2k3TjlDMmFYcXg4Q05LVUU2WGJ4NENoTUFyYlQycUJzOFNKUlRJLTRNejcyQQ?oc=5",
+  "publicado": "2026-12-04T18:09:08+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-04T18:10:41.481731+00:00",
+  "anuncio": true,
+  "enviado": true
+ },
+ {
+  "id": "bom prato movel de sao jose dos campos passa a atender em novo endereco a partir",
+  "titulo": "Bom Prato Móvel de São José dos Campos passa a atender em novo endereço a partir de segunda-feira (7)",
+  "fonte": "Notícias em Rede",
+  "fonteUrl": "https://noticiasemrede.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNekpRUENJSXhPSlFnMk42V0RXa0RndzdWVFNkOUZsQm9BdVBWendZbDA0b0hiNVRYVmgzWjVKQkoyZk9lRllRS09QU21tX0xVZFp3d2ZqTk54b2ZxUjNVcTJoTG1WTnpsVkVZb0F1aUNjOTN1U1haTlVFQng0aURjYmhzVjQ2RzY5eV9VUHdTZVc2STNqOEYtX1hGLXVKa2JETW5VcjRNSUMzVFNRd1Z1QjJHQVRVaUVBQmtGaldQbzNISnIzMjZTNW53MHpvWEVfQjRtM0RQaUdfTmdD?oc=5",
+  "publicado": "2026-12-04T16:42:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José dos Campos 2027",
+  "detectadoEm": "2026-12-04T18:11:21.808832+00:00",
   "enviado": true
  }
 ]
