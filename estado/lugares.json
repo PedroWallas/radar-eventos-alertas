@@ -559,6 +559,11 @@
 "av campos sales 1173|jose bonifacio":{
 "x":"2026-12-03"
 },
+"av dos autonomistas 896|osasco":{
+"b":"Jardim das Flòres",
+"lat":-23.53141,
+"lng":-46.78584
+},
 "av dos imbes 52|campinas":{
 "x":"2026-12-03"
 },
@@ -5359,6 +5364,11 @@
 },
 "r maj jose inacio 1661|sao carlos":{
 "x":"2026-12-03"
+},
+"r manoel da nobrega 521|diadema":{
+"b":"Centro",
+"lat":-23.68957,
+"lng":-46.6228
 },
 "r nicolina nogueira silva 113|carapicuiba":{
 "b":"Parque José Alexandre",
