@@ -219,7 +219,7 @@ OUTRO_LUGAR = [
 ]
 # Notícias que não interessam
 EXCLUIR = [
-    "morre", "morte", "assassin", "assalto", "preso", "policia", "acidente",
+    "morre", "morte", "assassin", "assalto", "preso", "policia", "acidente", "suspeit", "mpsp", "faccao",
     "horoscopo", "receita de", " ato ", "manifestacao", "protesto", "bolsonaro",
     " lula ", "sem brasil", "super bowl", "eleicao", "candidato", "emociona",
     "arrasta", "relembre", "como foi", "como assistir", "saiba como assistir", "review",

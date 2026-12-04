@@ -36,11 +36,16 @@ from email.utils import parsedate_to_datetime
 from buscas import (ARTISTAS, VENDA, BUSCAS, COMERCIAL, CRITICO, EVENTO, EXCLUIR, PAVILHOES, EVENTOS_SP, DEMANDA, OUTRO_LUGAR, NOVIDADE,
                     GRANDES_LOCAIS, HOTELARIA, SAO_PAULO, INTERIOR, GRANDE_INTERIOR, GUIA, ANUNCIO, ANUNCIO_FORTE, GENERICAS, RUPTURA_FATO, RUPTURA_ALVO, RUPTURA_ALVO_SP, RUPTURA_RUIDO)
 
+import tags as tags_mod
+
 AQUI = os.path.dirname(os.path.abspath(__file__))
 ESTADO = os.path.join(AQUI, "estado")
 VISTOS = os.path.join(ESTADO, "vistos.json")
 ALERTAS = os.path.join(ESTADO, "alertas.json")
 AGENDA_NOVOS = os.path.join(ESTADO, "agenda_novos.json")
+CIDADE = os.path.join(ESTADO, "cidade.json")
+MAX_POR_TAG = 15          # notícias por rodada que só chegam porque a tag está em "tudo": o resto fica no Faro
+MAX_BUSCAS_TAG = 12       # buscas por rodada das tags que o time criou
 SP_TZ = timezone(timedelta(hours=-3))
 JANELA_H = 48           # só notícias publicadas nas últimas 48 horas
 MAX_VISTOS = 5000
@@ -256,7 +261,50 @@ def fala_da_venda(titulo, artista):
     return limpo(artista) in limpo(t) and tem(norm(t), VENDA)
 
 
-ORDEM = ["CRITICO", "FONTE", "ALTO", "COMERCIAL+", "COMERCIAL", "EVENTO", "REGISTRO"]
+ORDEM = ["CRITICO", "FONTE", "ALTO", "COMERCIAL+", "COMERCIAL", "EVENTO", "TAG", "REGISTRO"]
+
+
+def aplicar_tags(novos, t):
+    """As tags ligadas no Faro decidem o que vai para o WhatsApp. Só marca: quem não passa continua no arquivo e no painel.
+
+    "importante" é a prioridade de sempre (qualquer uma menos REGISTRO). Tag em "tudo" leva também o registro, com a prioridade TAG.
+    """
+    if not t:
+        return novos
+    por_tag = 0
+    for x in novos:
+        x["tags"] = t.de(x["titulo"])
+        importante = x["prioridade"] != "REGISTRO"
+        quem = t.passa(x["tags"], importante)
+        if importante and not quem:
+            x["silenciada"] = True
+        elif quem and not importante and por_tag < MAX_POR_TAG:
+            por_tag += 1
+            x.update(prioridade="TAG", rotulo=f"🏷️ {t.por_id[quem]['nome']}")
+    return novos
+
+
+def da_cidade(vistos, recentes, conhecidas, t):
+    """Notícias da coleta da cidade (cidade.py) que o time quer por tag. Ela não manda mensagem: quem manda é o monitor."""
+    c = carregar(CIDADE, {"itens": []})
+    ate = vistos.get("cidadeAte")
+    vistos["cidadeAte"] = max([x["d"] for x in c["itens"] if x.get("d")] + [ate or ""])
+    if not t or ate is None:
+        return []  # primeira vez: começa a contar daqui, sem mandar o que já estava guardado
+    out = []
+    for x in c["itens"]:
+        k = chave(x["t"])
+        if x.get("d", "") <= ate or k in conhecidas or not t.passa(t.de(x["t"]), False):
+            continue
+        a = assunto(x["t"])
+        if any(mesma_noticia(a, r) for r in recentes):
+            continue
+        conhecidas.add(k)
+        vistos["chaves"].append(k)
+        recentes.append(a)
+        out.append({"id": k[:80], "titulo": x["t"], "fonte": x["f"], "fonteUrl": "", "link": x["u"], "publicado": x["p"] + "+00:00", "prioridade": "REGISTRO", "rotulo": "Registro (sem aviso)",
+                    "busca": "notícias da cidade", "detectadoEm": datetime.now(timezone.utc).isoformat()})
+    return out
 
 
 def _get(url, data=None):
@@ -363,8 +411,8 @@ def enviar(texto):
 
 
 # Criticidade dita pela Hárpia: fonte oficial e grande evento pesam mais que notícia comercial ou de agenda.
-CRITICIDADE = {"FONTE": "alta", "ALTO": "alta", "COMERCIAL+": "alta", "COMERCIAL": "média", "EVENTO": "baixa"}
-ICONE_PRI = {"FONTE": "🔴", "COMERCIAL+": "🟠", "ALTO": "🟡", "COMERCIAL": "🔵", "EVENTO": "⚪"}
+CRITICIDADE = {"FONTE": "alta", "ALTO": "alta", "COMERCIAL+": "alta", "COMERCIAL": "média", "EVENTO": "baixa", "TAG": "baixa"}
+ICONE_PRI = {"FONTE": "🔴", "COMERCIAL+": "🟠", "ALTO": "🟡", "COMERCIAL": "🔵", "EVENTO": "⚪", "TAG": "🟣"}
 
 
 def periodo_do_voo(hora):
@@ -390,6 +438,7 @@ def chamada(itens):
 def montar_mensagens(novos, agora_dt=None):
     agora_dt = agora_dt or datetime.now(SP_TZ)
     agora, periodo = agora_dt.strftime("%d/%m %H:%M"), periodo_do_voo(agora_dt.hour)
+    novos = [x for x in novos if not x.get("silenciada")]  # tag desligada no Faro
     msgs = []
     for n in [x for x in novos if x["prioridade"] == "CRITICO"]:
         msgs.append(f"🚨 {chamada([n])}\n*Faro · ALERTA CRÍTICO* · {agora}\n\nNo meu voo da {periodo} vi algo urgente.\n{n['fonte']}\n{n['link']}\n\n"
@@ -406,7 +455,7 @@ def montar_mensagens(novos, agora_dt=None):
         for n in bloco:
             if n["rotulo"] != grupo:
                 grupo = n["rotulo"]
-                linhas.append(f"\n{ICONE_PRI.get(n['prioridade'], '•')} *{n['rotulo'].lstrip('🎫🎤🏨💼🆕 ')}*")
+                linhas.append(f"\n{ICONE_PRI.get(n['prioridade'], '•')} *{n['rotulo'].lstrip('🎫🎤🏨💼🆕🏷️ ')}*")
             linhas.append(f"• {n['titulo']}\n  {n['link']}")
         msgs.append("\n".join(linhas))
     return msgs
@@ -442,7 +491,13 @@ def main():
     grupo = os.environ.get("GRUPO") or ["a", "b", "c", "d", "e"][(int(time.time() // 600)) % 5]
     # As buscas por artista vêm por último: o que as buscas gerais avisariam no celular já foi avisado antes de virar registro.
     artistas = {consulta_artista(n): n for n in ARTISTAS} if grupo == "a" else {}
-    consultas = BUSCAS["sempre"] + BUSCAS[grupo] + list(artistas)
+    tags = tags_mod.carregar()
+    das_tags = tags.buscas() if tags else {}
+    vez = list(das_tags)
+    if len(vez) > MAX_BUSCAS_TAG:  # muitas tags próprias: revezam
+        i = int(time.time() // 600) * MAX_BUSCAS_TAG % len(vez)
+        vez = (vez + vez)[i:i + MAX_BUSCAS_TAG]
+    consultas = BUSCAS["sempre"] + BUSCAS[grupo] + vez + list(artistas)
     limite = datetime.now(timezone.utc) - timedelta(hours=JANELA_H)
     novos, erros, buscas_link = [], 0, 0
     # Registro de artista não conta como "já avisado" para as buscas gerais
@@ -470,6 +525,8 @@ def main():
             conhecidas.add(k)
             vistos["chaves"].append(k)
             cl = ("REGISTRO", "Ingressos e turnê") if artista else classificar(it)
+            if not cl and tags and any(i.startswith("p-") for i in tags.de(it["titulo"])):
+                cl = ("REGISTRO", "Registro (sem aviso)")  # o filtro de sempre descartaria, mas o time criou uma tag para isto
             if not cl:
                 continue
             pw, assun = palavras(it["titulo"]), assunto(re.sub(r"\s+-\s+[^-]+$", "", it["titulo"]))
@@ -515,6 +572,8 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"Fontes oficiais: falhou ({e})")
     da_agenda(vistos, novos, recentes, alertas)
+    novos.extend(da_cidade(vistos, recentes, conhecidas, tags))
+    aplicar_tags(novos, tags)
     if os.environ.get("ENVIAR_TESTE") == "1":
         enviar("✅ *Teste do Faro.* Se você recebeu esta mensagem, este canal está funcionando.")
     if primeira and not TESTE:
@@ -530,7 +589,7 @@ def main():
         msgs = montar_mensagens(novos)
         ok = all(enviar(m) for m in msgs) if msgs else True
         for n in novos:
-            n["enviado"] = ok
+            n["enviado"] = ok and not n.get("silenciada")
         alertas.extend(novos)
         if not ok:
             print("Atenção: alguma mensagem não foi enviada.")

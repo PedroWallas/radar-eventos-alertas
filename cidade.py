@@ -168,7 +168,7 @@ def main():
         if not a:
             continue
         novos += 1
-        x = {"t": html.unescape(t)[:200], "u": u, "f": fonte, "p": pub.astimezone(timezone.utc).isoformat()[:19], "a": a[:3]}
+        x = {"t": html.unescape(t)[:200], "u": u, "f": fonte, "p": pub.astimezone(timezone.utc).isoformat()[:19], "d": agora.isoformat()[:19], "a": a[:3]}  # d: quando chegou, para o monitor saber o que é novo
         l = lugar(t)
         if l:
             x["l"] = l

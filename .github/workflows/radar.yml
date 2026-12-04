@@ -64,3 +64,14 @@ jobs:
           sys.exit(0 if (datetime.now(timezone.utc) - datetime.fromisoformat(em)).total_seconds() > 3 * 3600 else 1)
           PY
           gh workflow run agenda.yml || true
+      - name: Pedir as notícias da cidade a cada hora (mesmo motivo)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY' || exit 0
+          import json, sys
+          from datetime import datetime, timezone
+          em = json.load(open("estado/cidade.json", encoding="utf-8"))["geradoEm"]
+          sys.exit(0 if (datetime.now(timezone.utc) - datetime.fromisoformat(em)).total_seconds() > 55 * 60 else 1)
+          PY
+          gh workflow run cidade.yml || true
