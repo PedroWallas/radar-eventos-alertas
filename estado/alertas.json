@@ -1,29 +1,5 @@
 [
  {
-  "id": "centimillimental faz show em sao paulo em maio de 2027",
-  "titulo": "Centimillimental faz show em São Paulo em maio de 2027",
-  "fonte": "Crunchyroll",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQTJjVldSZk5TT29IamdMVTBQOFVvbGNvNGE0OEVrT3ZDMUJqb3lUUkhSQnRrdmVmOW9zWDRBZW5RLTlDc25wN1VHb3p5NXIwekJ0QmdpV08zeVBfcXp2M2MzbUJXNTVsbXdzbkRyT2Y4emQzY3hqbV9NcVV6WG9sSzR3S2lUVXJUNlRYRmh5YlN2akJB?oc=5",
-  "publicado": "2026-10-26T16:13:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Anime Friends 2027",
-  "detectadoEm": "2026-10-26T22:21:23.244500+00:00",
-  "enviado": true
- },
- {
-  "id": "mpsp nega urgencia em acao sobre shows do bts apos confirmacao de mapa sem setor",
-  "titulo": "MPSP nega urgência em ação sobre shows do BTS após confirmação de mapa sem setores \"PIT 1\" e \"PIT 2\"",
-  "fonte": "BNews SP",
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcjJNQWVwOUhhTjVNVXJJR2ZtcjNabkljUmtSNm43bUg5bmVEdXRyM25CelpxMVhsSTFXZDFFRlpqYUZES093UkZFclNUMlNOLVV4S0xRMUpFM3BWT0dhT2tlbjM2UDM4Zk9WYTJkckl4cHViN09jdDBySzk0ZmF5TnotcjNVcDdaZGdfSnk4dWkxMzYzU1ktRTN0VXlnQklDSnBJRkVCZTFuYks0X3A3a0pKenpTSURiM3lhVUVlXzM0aHl4UnVFTUV6TFpZOElhWnRLVmtYQ1hvNXlWSm1lUUJyMmFDS2fSAewBQVVfeXFMUGJUWEZvRG1xUWtNOWViYW5YMENKVS1pR3VDbm9OZl9PQWxRNFl6TUtxY25GdjNIbkVqWVY3VHJ5T0k2b0JIbjZQYmRCWmtvQ1pUSk9tRXhoZWgyNVM3SVgtU20wa0hZRDN0RTJHUF91SnN4Y09VaVRmcmlWOHpyRHF6TEllYnp6dmxWMFRFdk16YVNHTzRpZmZRbVNScUtLbTBmVWp5MTR4Ukk2ZzQ4Q1lWUmtUZHI4Q1pKeGN6TW9Wak9qbzNDSmlGN2NtZTdURXVtSDlfTXdGU3EwdlNMNkFzRWpqTktWZEtOXzg?oc=5",
-  "publicado": "2026-10-26T21:33:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-26T22:31:10.321588+00:00",
-  "enviado": true
- },
- {
   "id": "graacc celebra 35 anos com festival gratuito de musica em sao paulo",
   "titulo": "GRAACC celebra 35 anos com festival gratuito de música em São Paulo...",
   "fonte": "Alpha FM 101.7",
@@ -19523,6 +19499,35 @@
   "busca": "show São José do Rio Preto 2027",
   "detectadoEm": "2026-12-04T17:21:18.544052+00:00",
   "linkReal": "https://www.metropoles.com/sao-paulo/mpsp-mira-grupo-de-sp-suspeito-de-movimentar-r-270-milhoes-e-elo-com-cv",
+  "enviado": true
+ },
+ {
+  "id": "cara delevingne cancela shows na argentina e chile e desembarca em guarulhos",
+  "titulo": "Cara Delevingne cancela shows na Argentina e Chile e desembarca em Guarulhos",
+  "fonte": "Metropolitana",
+  "fonteUrl": "https://www.metropolitana.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU1V1akxGM2wwUjdZVTJJRUdhbENtUzRucnVJLUpaR3FHWnZGMGNMaGgwX0Y1dHU3N1RfUFJDTXBtUlFNLWppc2RCM0E1MTl2OThyWWh2OTFBUTY3V1pELUFfNlhCdUNwX05yRkFjS0dBRzZOUnl2TkV4cnFtWTk5OHFoMWVHVkZ3OExRcGhtSS0tc2s5OGhyN0VyWnNGd09mRGFHbGtLOFlqeklxTGFmckQtUTlyMm9iZ05XYWkzWWlUcVpDem5Z?oc=5",
+  "publicado": "2026-12-04T17:32:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-04T17:40:51.230550+00:00",
+  "tipoAlerta": "mudanca-data",
+  "linkReal": "https://www.metropolitana.com.br/noticias-da-musica/cara-delevingne-cancela-shows-na-argentina-e-chile-e-desembarca-em-guarulhos",
+  "enviado": true
+ },
+ {
+  "id": "greve no metro decisao sobre paralisacao sai nesta terca feira",
+  "titulo": "Greve no Metrô: decisão sobre paralisação sai nesta terça-feira",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaDJlcnRFX3ZkSXUxck9Kbk1CRzJZU09GV3lDc1o0a3NWMFA1NDhRM09WLWpwUUtRcTRDV2ZuSkoxcG11MEpiZEdKeEVYR0VkaUVsc3J6WlpkOExBbGhsRlpFRzJPMl9yTmp3VVEyVVgtRlhEdEYzb1BqODZYQmR1TllKWHNZREtjbTdkV0ZHV3FOM1k5VVZhcXJ2QkhTLTg?oc=5",
+  "publicado": "2026-12-04T16:40:34+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve metrô São Paulo",
+  "detectadoEm": "2026-12-04T17:40:54.060819+00:00",
+  "tipoAlerta": "ruptura",
   "enviado": true
  }
 ]
