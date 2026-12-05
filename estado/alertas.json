@@ -1,17 +1,5 @@
 [
  {
-  "id": "primavera sound sao paulo nomes do line up ligados a moda",
-  "titulo": "Primavera Sound São Paulo: nomes do line-up ligados à moda",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52UGttbG5VbTI0MGZyYUJfLWVUWUd1NlJLLWRsZWx2b3BJLW1VckNrVmRYWThBSktZWlA2ZUtOYlV2WnN5S19Ed1JkTjJjN3haa1plSHJSYTFUek9UcU5lWTN6UmI1Uk5TSzF0a1pR?oc=5",
-  "publicado": "2026-10-29T16:37:31+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "Primavera Sound São Paulo 2027",
-  "detectadoEm": "2026-10-29T17:01:29.949651+00:00",
-  "enviado": true
- },
- {
   "id": "show do bts em sp faz linha 4 amarela bater recorde com mais de 816 mil passagei",
   "titulo": "Show do BTS em SP faz linha 4-Amarela bater recorde com mais de 816 mil passageiros em um único dia desde a pandemia",
   "fonte": "Gazeta de São Paulo",
@@ -20126,6 +20114,26 @@
   "tags": [
    "f-anuncio",
    "outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "apos esgotar seis shows sandy e junior anunciam mais seis apresentacoes em sao p",
+  "titulo": "Após esgotar seis shows, Sandy e Junior anunciam mais seis apresentações em São Paulo",
+  "fonte": "Por Dentro de Tudo",
+  "fonteUrl": "https://pordentrodetudo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSEN3MGlPemFGNm1oZERDNy1FSTJNV21zLVc5VDhPUWhkZE9yeHZjdEJSWXJ4TkNfWEZvMXJuVEprZlREUGt0YTQ1RkhDUUFXVXVFNXVQVXMtYzREb2Z1c3EwTi1icG04bk1CWlEtMThVODVUUDJaNUVrV1djWVoyOGIxN2F6TTRxcHdHVEVIYWpjdHhiMWM1OV9Cd2kwZ2tlVjhFY01aNGN2ZTNmeHhxZVBOZTYxTVE?oc=5",
+  "publicado": "2026-12-05T16:30:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-05T20:22:35.331660+00:00",
+  "artista": "Sandy e Junior",
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-esgotado",
+   "l-capital"
   ],
   "enviado": true
  }
