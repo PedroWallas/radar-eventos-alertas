@@ -1,17 +1,5 @@
 [
  {
-  "id": "pitbull voz de hits como time of our lives e timber anuncia show em sao paulo em",
-  "titulo": "Pitbull, voz de hits como 'Time of Our Lives' e 'Timber', anuncia show em São Paulo em 2027",
-  "fonte": "Guia Folha",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTGxrbFlPekhjczJzX1RqWGoyMkRVMFdnTjNBalducGRrdXRJbnJacWVQZWh4dG05bWtlU2xEYWtXZE01T0R3NElSYUV0LVBDOWNmTldwM2tFWkUtRzNRRl9ockxJU0tDUUIzTUJRcVFNT2tSbkQ2YXdObEd2TFVmQVJzNm52TkhSYUs4akhGTUp3SzlEcXVZVXUxbC1MMzFTNHhveXlLZWJ3V3BmUHBtTlVaYjBGOFl3QnUyUlRlNGRHNVQ1dHdHNUlfeGt0ZVNF?oc=5",
-  "publicado": "2026-10-28T17:02:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-28T17:10:44.936902+00:00",
-  "enviado": true
- },
- {
   "id": "loulu gilberto filha de joao gilberto faz show em sp",
   "titulo": "Loulu Gilberto, filha de João Gilberto, faz show em SP",
   "fonte": "Billboard Brasil",
@@ -19871,6 +19859,24 @@
    "parques",
    "abertura-loja",
    "l-interior"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "ccxp26 apresenta mapa oficial e convida publico a explorar experiencias atracoes",
+  "titulo": "CCXP26 apresenta mapa oficial e convida público a explorar experiências, atrações e espaços do festival",
+  "fonte": "CCXP",
+  "fonteUrl": "https://ccxp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtVlo1S2c0Y1hNV1RCX1Ruc1locGpCV0tiallUTWhsSWFqeXRlMVAzOWVONXdkN2sxSTR4ZnJLZmRQMmJEbDRfMDJLQlpkYTU1UHYtSg?oc=5",
+  "publicado": "2026-12-04T02:57:05+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "festival gastronômico São Paulo 2027",
+  "detectadoEm": "2026-12-05T03:31:37.598482+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-atracoes",
+   "festival-outros"
   ],
   "enviado": true
  }
