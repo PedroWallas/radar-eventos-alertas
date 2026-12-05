@@ -1,17 +1,5 @@
 [
  {
-  "id": "fas do bts nao puderam entrar em show no morumbi mesmo com ingressos",
-  "titulo": "Fãs do BTS não puderam entrar em show no Morumbi mesmo com ingressos",
-  "fonte": "Metrópoles",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOUVWcHkzUGU4OXFMTjFXMktvc2VQbGpkWVVPdUhRbDNYdFBTd1pFVmRVV25FMHZMS0FZakdfMklRMnRSWU9XRWNCMFVDcmNvX1c1cjRRdVlkNkZOOGZQR2d0OFVqcFZMUDEycFN2UnlEejZwdV8zQU9wNFBvQjBUZlpaOFBSOFNkNVNjOUZ3el9hdVNaZ0JPdDJn?oc=5",
-  "publicado": "2026-10-29T03:18:00+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "Live Nation Avenida Paulista",
-  "detectadoEm": "2026-10-29T03:30:42.413161+00:00",
-  "enviado": true
- },
- {
   "id": "iron maiden brinda fas com classicos em show de 50 anos de carreira em sp",
   "titulo": "Iron Maiden brinda fãs com clássicos em show de 50 anos de carreira em SP",
   "fonte": "Portal Lineup",
@@ -20034,6 +20022,26 @@
   "tags": [
    "primavera",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "the town anuncia novas modalidades de ingresso publico podera escolher entre pis",
+  "titulo": "The Town anuncia novas modalidades de ingresso: público poderá escolher entre Pista, Área VIP e Pista Premium",
+  "fonte": "concertsinbrazil.com",
+  "fonteUrl": "https://concertsinbrazil.com",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS1YyMTFja0xtZUN5YXBZajdVX3pJX19kbk1hZU1wLTF6UTRqVk8xbno1bjl6Ynd6S2pSUjl6T0s1NWFSYnpQaDlKcl84eGVvQVZHMGdsVFNzT3NDQmNLM0V2NjNPaVU3UnlvQm45RGN3eFlXNkt0RlUxVmFNWEZsckpEc2hHSGtRX0hWakxqa3lNM3FHMlhtOVhNX1kwd2pfOWo3NkFsR1hSVjA0OTlOLWZPTDNFWXBEUTUwU3BjUkR1dTIzWl9QUl82Ujg0U3JqU2NBQ1BRQjNUS3JxclhZV0Vn?oc=5",
+  "publicado": "2026-12-04T13:26:47+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-05T15:40:49.152488+00:00",
+  "anuncio": true,
+  "linkReal": "https://concertsinbrazil.com/2026/12/04/the-town-anuncia-novas-modalidades-de-ingresso-publico-podera-escolher-entre-pista-area-vip-e-pista-premium/",
+  "tags": [
+   "the-town",
+   "f-anuncio",
+   "f-venda"
   ],
   "enviado": true
  }
