@@ -1,17 +1,5 @@
 [
  {
-  "id": "h2o se apresenta em sao paulo neste sabado com turne que celebra seus dois prime",
-  "titulo": "H2O se apresenta em São Paulo neste sábado com turnê que celebra seus dois primeiros álbuns",
-  "fonte": "Rato de Show",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMzhMY1lBcGd1b3I5c3B4akNyamJwdXZWRTcwWG1oMk5jUUwzQmd6d3dkLTlrUGlPSzV6V1BMYlJHWElvM0NFZU1KZEZzV1RHTUlrS2JhYUZsM3BEM2ZVRUJJbW1qX2RpaDFSLUFCN1NFNVMxZ2hjVnFObjNmdnhwZjhtOHBNWF85bVp2OWZwQTBaU3Rpb3hNZHBfSi01bEs2a3QzQjlBTkw3dmlEUGUzVnluLUtKaDJ5M2FpeHZ3?oc=5",
-  "publicado": "2026-10-28T12:40:19+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-10-28T12:50:46.367596+00:00",
-  "enviado": true
- },
- {
   "id": "bts faz tres shows no morumbis com capacidade de 84 458 pessoas por noite",
   "titulo": "BTS faz três shows no MorumBIS com capacidade de 84.458 pessoas por noite",
   "fonte": "Mix Vale",
@@ -19808,6 +19796,24 @@
    "f-esgotado",
    "f-extra",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "mongagua comemora 67 anos com shows gratuitos veja programacao",
+  "titulo": "Mongaguá comemora 67 anos com shows gratuitos; veja programação",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYUZlQjg1MWxOY0pURTFBOG9fQ2FhNzR0SVJCT0hvZUItVGtwcGpQSnZrNjM1OWJ4cW03YUpIRDFmWEJCREJKQ3ZSOXQ4dHF1ZE8zN1p2NTgzODlkREltTnR6S1N4SlREbzM2UFIyemFzb0pGMGg3ajFOcWxQVmxHQzZTWnVCNWZkaUVkYWZ6VzY5YnBXR0ZNZlhkSWVITXNfZ1UtTHZrMEF5VHVuNHM5eVFZNmRlT2JyZEttZUxvckdGSklVRjU3VkxtZ3RCVEFqaWfSAdIBQVVfeXFMTWFGZUI4NTFsTmNKVEUxQThvX0NhYTc0dElSQk9Ib2VCLVRrcHBqUEp2azYzNTlieHFtN2FKSEQxZlhCQkRCSkN2Ujl0OHRxdWRPMzdadjU4Mzg5ZERJbU50ektTeEpURG8zNlBSMnphc29KRjBoN2oxTnFsUFZsR0M2U1p1QjVmZGlFZGFmelc2OWJwV0dGTWZYZEllSE1zX2dVLUx2azBBeVR1bjRzOXlRWTZkZU9icmRLbWVMb3JHRkpJVUY1N1ZMbWd0QlRBamln?oc=5",
+  "publicado": "2026-12-04T23:30:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-05T00:30:36.018366+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "f-guia"
   ],
   "enviado": true
  }
