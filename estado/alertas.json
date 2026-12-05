@@ -1,18 +1,5 @@
 [
  {
-  "id": "show de ivete sangalo em sao paulo e adiado para 2027 veja nova data",
-  "titulo": "Show de Ivete Sangalo em São Paulo é adiado para 2027; veja nova data",
-  "fonte": "POPLine",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYnZCd1ZuSm9ySndvRmZ4RXQ5T3dKRDN4a3N4SkNPWC10VkpZVkV2SmZmRGNtbTlpMHdSbFVtRU5oUERmYWRWRVFPZjF5RnAxLUhrNEhvN1c5VkZoY2QxM05UbmNoVG1Tc2Y1YW1fR3NmR3VGc211TXJTangyT3M4SXlTYXBsOW1Xd1E?oc=5",
-  "publicado": "2026-10-28T20:50:43+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "festival São Paulo 2027",
-  "detectadoEm": "2026-10-28T21:01:27.025272+00:00",
-  "tipoAlerta": "mudanca-data",
-  "enviado": true
- },
- {
   "id": "gp de sao paulo de formula 1 e motogp no brasil terao fernando julianelli como d",
   "titulo": "GP de São Paulo de Fórmula 1 e MotoGP no Brasil terão Fernando Julianelli como diretor comercial",
   "fonte": "Máquina do Esporte",
@@ -19931,6 +19918,28 @@
    "sertanejo",
    "saude",
    "l-interior"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "festival da raia manta tem shows oficinas e teatro infantil gratuitos em santos ",
+  "titulo": "Festival da Raia-Manta tem shows, oficinas e teatro infantil gratuitos em Santos; veja programação",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORnllQWdCLU96OWgwTjVhMHJoeHA0clE3NHJhQ1dud1ZzUFZVTFlhbGdtWkRoMUd5U1NwRC1GMWhMcXdwN0lrMEZOczNncV9NLXNEdlZ0R1pWVFZyQmFVQ1JvRzZ2MlducGNta2Y3YkdHcF9JaUFlaGFRNW9rNzFIVm9PY0ZFZ2VRdVdXMlVYQjk5VXVlZFhVd0NCZHlyZ19Ic0RfTHdEdzFZWlNHUkZZVV8teHVKemhxRm40aFhHQjM0MHZYZEpHMVNJeGdCOEFKZzlUaEs0cy1HZHZJUjhaNDR0TXZsTUhZcElna2dLYnp3cUVfeUxvWC11d2tLakZwWkNCOXRLLXZ2QlpRNVHSAZwCQVVfeXFMTzFJZ3lTTTB4Y0t6Y2pqdjdUamJZekp0MWJpUHhrY1FTa3dkSGN2Ykx6dktYVGFuY2syblUwekVCWW1aTGtrOFc3Y2xSZUx5cHJoRlM1eklQdTVKOEFLZUxnckZFbWVWeTcwNVQ2a2Y4RjAyTk9zeDQta3NUbFFTNXItSFJTcFZYSEVQbTUtclM3TXFpdE5Ld3NEOWIxOGxRdzN4WUthRDM2NWdFYmRISDZYWVEwVnU4dk1IbVdpelRGM2t4NVQ4UDZmWUlJMzc3UG9vZ3JDOWdVcTItNGZUSUh5VW1vZ01Sc0JQQ21hSXJSVUtUWDBocjF6QTNLbEdtV1hyTXNoOUlpelRwMVRqeHZ1RFZONllTX09BWmc?oc=5",
+  "publicado": "2026-12-05T11:31:42+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-05T11:50:34.035212+00:00",
+  "tags": [
+   "show-gratis",
+   "festival-musica",
+   "teatro",
+   "infantil",
+   "gratuito",
+   "f-guia",
+   "l-santos"
   ],
   "enviado": true
  }
