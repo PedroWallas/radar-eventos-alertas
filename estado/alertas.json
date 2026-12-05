@@ -1,17 +1,5 @@
 [
  {
-  "id": "carnaval de sp 2027 tem ingressos na bilheteria fisica com nova forma de pagamen",
-  "titulo": "Carnaval de SP 2027 tem ingressos na bilheteria física com nova forma de pagamento e alerta sobre golpes",
-  "fonte": "Gazeta de São Paulo",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbGdlMUhaXzRZakF6ZEVCM2NnckFwZXpNMGRubE05MzdaR01zREVEMTI1WkYxWENqNjRLYV9lYzNCN0VWY1kxWng2dV9wQWJkMEd4NmhOTWQ2ek56cWxSeXRBODVER21jZ1B6UUx4WnF1aXl6MjVQY3o1YnU2U1Axd1VTYnBiZXNYdkdIZndoRy1HT0hXckV2b1ExQ2x2dzJaaWREc1VuZl9OVnpZOGNsNFBsZWZVX1UtSnhYRldTQWxmdWh0RkN6allham9BcmR2MTdTUnNGWkN2cWFMMVlnWmJn?oc=5",
-  "publicado": "2026-10-28T23:02:21+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-28T23:31:08.715976+00:00",
-  "enviado": true
- },
- {
   "id": "ex chefe da stock car assume area comercial da formula 1 em sao paulo",
   "titulo": "Ex-chefe da Stock Car assume área comercial da Fórmula 1 em São Paulo",
   "fonte": "ncnews.com.br",
@@ -19991,6 +19979,23 @@
    "f-atracoes",
    "f-guia",
    "l-paulista"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "santos elege cidadao e cidada samba 2027 nesta terca feira",
+  "titulo": "Santos elege Cidadão e Cidadã Samba 2027 nesta terça-feira",
+  "fonte": "Prefeitura de Santos |",
+  "fonteUrl": "https://www.santos.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWDlQZ2RzOXQwejJtWkk1TXg4YVB3SGs2dUE2YU9QWGtESWxVRkhrVkZRMll4UlpIRHZIbDl2aXdmOGFMZWNlMVQ5VHh3LUF4WWZvbUlxWnRSLVJ2XzZPX3Z0THJPdVZJVHlSZ3Y1amFrYlYxMTBWejVsMy1oLTNUUEJxVEpoS0pxMGkxRkJ4VGJyT0VPRGxYX3dTdzNBQlE?oc=5",
+  "publicado": "2026-12-05T12:32:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-05T13:21:19.329294+00:00",
+  "tags": [
+   "samba",
+   "l-santos"
   ],
   "enviado": true
  }
