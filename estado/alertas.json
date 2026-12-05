@@ -1,17 +1,5 @@
 [
  {
-  "id": "coletiva de imprensa da formula 1 2026 e inauguracao do mural nos somos sao paul",
-  "titulo": "Coletiva de Imprensa da Fórmula 1 2026 e Inauguração do Mural “Nós Somos São Paulo”, de Eduardo Kobra",
-  "fonte": "Prefeitura de São Paulo",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZRHZ1SkFiTjRBRVBYYnRZT2tDd2lLWFRLRk5sck9SNldBS2FiM2ZDMUJZQjRpUWNTSXJWTTZhVGc2MURzdm5tZGhKTHNCVy1WUHdHcVJSOUhtbTlPbHMzN2g5S1hhTEhoWGx2YQ?oc=5",
-  "publicado": "2026-10-29T13:29:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-10-29T15:30:43.780363+00:00",
-  "enviado": true
- },
- {
   "id": "loulu gilberto confirma shows no rio e em sao paulo em novembro",
   "titulo": "Loulu Gilberto confirma shows no Rio e em São Paulo em novembro",
   "fonte": "93 Notícias",
@@ -20093,6 +20081,25 @@
   "tags": [
    "f-venda",
    "show-outros",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "encontro entre joao fonseca e roger federer em sao paulo sera gratuito veja como",
+  "titulo": "Encontro entre João Fonseca e Roger Federer em São Paulo será gratuito; veja como resgatar ingressos",
+  "fonte": "Terra",
+  "fonteUrl": "https://www.terra.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNenZJYXFtcUFRamtUVE1ONm9NS1p1RnJPakxMcFFzN01sdjBWN3Q5SDRTTnlRWHZoSUtKMFpjMVJiS3IxZ0xSSk51a2liNXB5WUM4c2p3dzRuMkIzd0ljb0VFTjdGVWxkN05yaFJHZXZKR2xtN0pFQmhYNHRKYjFjbWhCRDF3bUdDcy00THdlN2hvVUdKc3lGQlNwOHVQQk1lSEZQWm1JaTdlQkc0UUlXVGdmSW54RjZQanpyVXEySGNveGhwMnFUUTNXeVlrLThZQ0EzOER1WFowSURRZU1Iai1sb0lVZDVaMWZTLTgzZUVGNTAtWmZIMmVoRVJOVG5nMWNNbDB1Z2l5aVlkZzhmbXNoQQ?oc=5",
+  "publicado": "2026-12-05T15:07:49+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-05T17:51:20.254982+00:00",
+  "anuncio": true,
+  "tags": [
+   "gratuito",
+   "f-venda",
    "l-capital"
   ],
   "enviado": true
