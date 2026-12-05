@@ -1,29 +1,5 @@
 [
  {
-  "id": "metro e onibus terao operacao especial para shows do bts em sp",
-  "titulo": "Metrô e ônibus terão operação especial para shows do BTS em SP",
-  "fonte": "Korean Magazine BR",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaM0RBUnRaUFp1SmFaWGVodmlleHBoNVFNLU1Kemo0cGNHUlRrQmoxdmFPWU1oSGZrUTBoamFiU0x4RUVIcXJnZUgzclhibmFneXp4RVBrbFZPd1ptVlZwTHpTRzRtNmMyQ0tWcVR5UWhUU3ByalRfX01qVVZSZw?oc=5",
-  "publicado": "2026-10-27T18:57:12+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-10-28T11:00:40.306360+00:00",
-  "enviado": true
- },
- {
-  "id": "festa do imigrante festival literario concerto dedicado a mpb veja destaques cul",
-  "titulo": "Festa do Imigrante, Festival Literário, concerto dedicado à MPB: veja destaques culturais da semana em SP",
-  "fonte": "agenciasp.sp.gov.br",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTVg2THRWVUh4M1FMVGNJTVlneGRXdjRhZGxSZG9FUmR4aW1PZGwtNDM0UjEzdUhmcHNydy1MaFduWTBsSkE2a1RTOW1tUDdkVTY0UGYtamN5bHRLcVJtS09ZbkdHN2E2bUJRTk1MSWhpd21Mem9zX2N0SVRSY28?oc=5",
-  "publicado": "2026-10-28T12:04:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-10-28T12:21:01.096102+00:00",
-  "enviado": true
- },
- {
   "id": "the rasmus retorna ao brasil neste fim de semana apos oito anos para show unico ",
   "titulo": "The Rasmus retorna ao Brasil neste fim de semana após oito anos para show único em São Paulo",
   "fonte": "Rato de Show",
@@ -19788,6 +19764,40 @@
   "tags": [
    "pop-br",
    "l-sul"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "agenda esportiva de atibaia tem jogos gratuitos de 4 a 9 de dezembro",
+  "titulo": "Agenda esportiva de Atibaia tem jogos gratuitos de 4 a 9 de dezembro",
+  "fonte": "Atibaia.com.br",
+  "fonteUrl": "https://www.atibaia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcHBKS05sTUFWakZlNEpQd2FsZWswdFNBaEhFZXFqR3BjVktJMF9ZcF9LRmNXMlkyZ1F5UUh3enZfLXJpV0JwN1RxbGRvTVJrWDNKMDVkdVd5bVlzUVNzTThYSUJaV05RV0NSNDNpbjlKQ2szb3V1bjFSM3pDdDlObm40WDRlZXlkVldCUXFCbjc2U3M3cXRlbWFYaDF4bHZjblozQ3ZR?oc=5",
+  "publicado": "2026-12-03T19:30:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-05T00:00:46.539513+00:00",
+  "tags": [
+   "gratuito",
+   "esporte-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "estadio do sao paulo tera 4 shows de sandy e junior em 2027 e deve tirar time de",
+  "titulo": "Estádio do São Paulo terá 4 shows de Sandy e Junior em 2027 e deve tirar time de casa",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://www.abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPZ3JoenUyOTVDZHVVRlhYRDRFUG5nSy1NcG5UQVRPbGVpRm5VbVpkYlc4VVdxWnNRZC1oUEpsWTNwNnZxcFdfcmt2akhIY3BwQ1h3dV9oYV82bUtxSWxfemdHeTBLV1JKUzRZekF5WnFjYXl1MGNkOEFDQQ?oc=5",
+  "publicado": "2026-12-04T23:23:33+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2026-12-05T00:01:21.849697+00:00",
+  "tags": [
+   "pop-br",
+   "l-capital"
   ],
   "enviado": true
  }
