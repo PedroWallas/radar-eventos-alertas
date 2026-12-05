@@ -1,17 +1,5 @@
 [
  {
-  "id": "ex chefe da stock car assume area comercial da formula 1 em sao paulo",
-  "titulo": "Ex-chefe da Stock Car assume área comercial da Fórmula 1 em São Paulo",
-  "fonte": "ncnews.com.br",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91VlQ1QmREV1FXX0pZUHhpWTRhNTZCblVCX0N2NV9rY0s3YmZpR2drNi1yNmJURTI3MXhCU1k2UFpCcXIyVHZrU3RETXQxOHJyX1FrUlZWQkRkYmlJWm5FVjFoWHRHbWcwTUdDSGhVV2htaDlBRWNsR09LUEc?oc=5",
-  "publicado": "2026-10-28T17:27:23+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "feira de negócios São Paulo 2027",
-  "detectadoEm": "2026-10-28T23:40:56.707913+00:00",
-  "enviado": true
- },
- {
   "id": "previsao do tempo para quinta feira 29 em sp tempo instavel",
   "titulo": "Previsão do tempo para quinta-feira (29), em SP: tempo instável",
   "fonte": "Notícias em Rede",
@@ -19996,6 +19984,26 @@
   "tags": [
    "samba",
    "l-santos"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "apos ingressos esgotados sandy e junior abrem mais seis shows em sao paulo",
+  "titulo": "Após ingressos esgotados, Sandy e Junior abrem mais seis shows em São Paulo",
+  "fonte": "BHAZ",
+  "fonteUrl": "https://bhaz.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZTRIYjNvOWdlNWtnVTlsTDR1algwbGQ4QzRMSk5RbHhWYW02YmpmaXdZVFh5RllrVWNzVXhyRW5idFFUZ00ySWhSeGR6T1BjTmRHamQzdWxEeTROV0g0a2xUVUZKNDhmQlNXai1HZmZuQTR6QkhCVTFPSE5yT20yYXE3ZUtoWGJpV2xZQWlXekV5M0U?oc=5",
+  "publicado": "2026-12-05T13:10:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-05T13:42:26.329489+00:00",
+  "artista": "Sandy e Junior",
+  "tags": [
+   "pop-br",
+   "f-venda",
+   "f-esgotado",
+   "l-capital"
   ],
   "enviado": true
  }
