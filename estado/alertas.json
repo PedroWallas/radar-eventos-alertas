@@ -1,17 +1,5 @@
 [
  {
-  "id": "fas do acre realizam sonho de assistir show do bts em sao paulo",
-  "titulo": "Fãs do Acre realizam sonho de assistir show do BTS em São Paulo",
-  "fonte": "Agazeta.net",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbThDYVNDX09LRlBkQkhEMGt6azYtUHpqTVFaNDJjc2pJNVg0bk5zSlg2dk9xUXV5cWVvcUFTWUQ2NUtqTmpfYnJ0YXpCY1RrRWg5YWE1M3BHM3JUa1kwTmM1TEdpelgzTDBZeWJ2UHVxcklxd3pMcXJhcHZMS2lzVU1SOTBwcVhkcGpweg?oc=5",
-  "publicado": "2026-10-29T17:27:22+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-29T18:01:12.343196+00:00",
-  "enviado": true
- },
- {
   "id": "polemica em show do bts em sao paulo acende alerta da senacon",
   "titulo": "Polêmica em show do BTS em São Paulo acende alerta da Senacon",
   "fonte": "Consumidor Moderno",
@@ -20147,6 +20135,24 @@
   "tags": [
    "f-anuncio",
    "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "leticia spiller reencontra xuxa confirma presenca em turne e se emociona",
+  "titulo": "Letícia Spiller reencontra Xuxa, confirma presença em turnê e se emociona",
+  "fonte": "NaTelinha",
+  "fonteUrl": "https://natelinha.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeVcyYVAxOURWU2JBaVpNRzlFampqYk9iMlBRY0czakI3MU9DdV94eHlBNkhTUnhlWnlfUTU2X213eW5sQzZJdWxDTUxFeWh6SUlISjc0VGZtNkJwdmY1cXRST2NxVzJ4SnRNSDVRazZSLWV6eTczanNOVWs0MFpGMEtERk9yZEk5OXgzN1k0TWZLRzRQSVYwLTdHMkNCVUJqMWIwM1VJZWg5TndfTkJuckpSOG1rRmFyck4tek9BaDI2RHpUOFBqVjVYTdIB0AFBVV95cUxPSDZPeFc1WXZQNGpfSWFLbFpfUEVuV083V19DcHdaNGFpblUwbFZVTmNmUS1EVkRsOFdlSFA0d2Rtbjk0U00tdjRkZThobGwtYlJQa2diUDctVlRYWUNXZWgwekxES253UDJMU1AyY0RrNFVKY2szR3NLaGFuR2RFMkluajB3MlFtVVRidm43Q1AwZUtlS1VHSEtMZFgyNC1QdUsxd01FSTZRR3pYcW5Tb1otVXlRLVljb01nSERSWEljb055a2hnUFoxUXBCZ2F1?oc=5",
+  "publicado": "2026-12-05T21:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-05T21:12:11.878044+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-anuncio"
   ],
   "enviado": true
  }
