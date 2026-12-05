@@ -1,17 +1,5 @@
 [
  {
-  "id": "fas do bts enfrentam fila de 1 km e recebem noticia frustrante no primeiro show ",
-  "titulo": "Fãs do BTS enfrentam fila de 1 km e recebem notícia frustrante no primeiro show em SP",
-  "fonte": "BNews SP",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNd3BWLWwwanFaNHJoVHBYMTI3U3Fya1F2Mk1ieTMyQlJqaXdsWFo5emcxM3pMYk1PREhzbjNkWGswNHJ0MWhXcnZHOXAyWXJOWmZxU2xqdm9rZC1oRllHSkVzb2hrenFWX0lnT2pTT21tYVdIU2EyVUdRN0lEcnBibDRtdXFuVlE5Zk50XzBzZzh0eklJR0c4dnRoR0o2SXZURUdDS0hweXJQSjJ5TVozaXc1ZEs0Y2k5VENQaGhkdDdNdHJZNHRTV3p4VFQ1MDdZeVJlZV9wUS1OZWc4M3EyLXdfVUIwUdIB5gFBVV95cUxNd3BWLWwwanFaNHJoVHBYMTI3U3Fya1F2Mk1ieTMyQlJqaXdsWFo5emcxM3pMYk1PREhzbjNkWGswNHJ0MWhXcnZHOXAyWXJOWmZxU2xqdm9rZC1oRllHSkVzb2hrenFWX0lnT2pTT21tYVdIU2EyVUdRN0lEcnBibDRtdXFuVlE5Zk50XzBzZzh0eklJR0c4dnRoR0o2SXZURUdDS0hweXJQSjJ5TVozaXc1ZEs0Y2k5VENQaGhkdDdNdHJZNHRTV3p4VFQ1MDdZeVJlZV9wUS1OZWc4M3EyLXdfVUIwUQ?oc=5",
-  "publicado": "2026-10-29T01:40:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Live Nation Brasil anuncia",
-  "detectadoEm": "2026-10-29T15:01:19.285840+00:00",
-  "enviado": true
- },
- {
   "id": "coletiva de imprensa da formula 1 2026 e inauguracao do mural nos somos sao paul",
   "titulo": "Coletiva de Imprensa da Fórmula 1 2026 e Inauguração do Mural “Nós Somos São Paulo”, de Eduardo Kobra",
   "fonte": "Prefeitura de São Paulo",
@@ -20087,6 +20075,25 @@
    "interdicao",
    "chuva",
    "l-interior"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "sui no brasil show de em sao paulo abre venda de ingressos neste domingo 6",
+  "titulo": "SUI no Brasil | Show de em São Paulo abre venda de ingressos neste domingo (6)",
+  "fonte": "jwave.com.br",
+  "fonteUrl": "https://www.jwave.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYVZTSy1NYy1rT3Jwd0wxNTRjVUg4RFBJNnFSVEZKR09ubEkyTXI2V2s4MUktTE92OHF1WDZqYnRzLWVkSUFEUjVXOHVQeTBiUUNyUkdaU0xjUmRZenZweTBGckhvZ1RmdXlORjdMSy1HS2ZOOGdsU0dGMHdvOTZTUXpyWFYzcF9jTHI1aEhyWnpzb0NyRWRGSldYTHpwUXJLNXViMzhMd0lEak81?oc=5",
+  "publicado": "2026-12-05T17:30:04+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "festival gastronômico São Paulo 2027",
+  "detectadoEm": "2026-12-05T17:41:33.119397+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": true
  }
