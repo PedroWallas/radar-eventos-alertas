@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticketmaster.com.br/event/pitbull",
-  "titulo": "Live Nation Brasil: Pitbull I'm Back Pré-Venda Artista: 29/10 | Venda Geral: 30/10",
-  "fonte": "Live Nation Brasil",
-  "link": "https://www.ticketmaster.com.br/event/pitbull",
-  "publicado": "2026-10-28T16:11:15.795877+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: livenation",
-  "detectadoEm": "2026-10-28T16:11:15.795877+00:00",
-  "enviado": true
- },
- {
   "id": "shows do bts interditam ruas no morumbi e restringem acesso ao entorno do estadi",
   "titulo": "Shows do BTS interditam ruas no Morumbi e restringem acesso ao entorno do estádio durante três dias de apresentações em São Paulo",
   "fonte": "Gazeta de São Paulo",
@@ -19859,6 +19847,23 @@
    "gratuito",
    "natal",
    "l-grandesp"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "primavera sound sao paulo comeca neste sabado festival tera strokes gorillaz e l",
+  "titulo": "Primavera Sound São Paulo começa neste sábado; festival terá Strokes, Gorillaz e Lily Allen",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNGlLbkhMQndFYVVYNENWbUY3dy1rSk5pUVUzWjViWktjeFp6aWszMEJDTTdrQy1ETHhCTlV0M1BRajJuV1ZSbWZaZGRjUFA4RFJwSXJOZW45SUl5Vmd0SVl4a0t6ZEg2dzgwZldDRk5BNXprNjdiamJxVXNKLXRLVmdzS3gxWE1Hd1BlbjBla2ZOSEk0MHRSUF9WNXZmYnRhWnRpbkMtckFQMTBEenhsZVU3U0tZV1dLZElfOEFYTXFXRnFjRXdpc2Q3b0dfY0lldUxYQkprR0pCM3FMUmcyU01CMnZRUdIB9AFBVV95cUxQVnhYMGp1WTQ4Wkh6a1pBTnJYN3RXaklJR2hjQjAtRm9GX3RfdW5JS1VkUHVhdVJsamJBcHdTODdsWEJTSzA4bnFWOWpvTWtfOHZGcnpldHNyOVM3RTBQWVVNWUotc3RMUXhZb1lIcFpDQkxLQW5sWnh4ZThDRjBpbkhFVy0tVXd5b1JYSFhuQVlfNXFKSWh3UFp6NUp3RWVWMXMtdVYxM2tfR1pnbFJ6THFpV3IzVmNaOWtCdnRoSXlPbzB5cEFlOVk3NFZfWlllQnloLUlWcWdwb1NIaXpTbjRYTWtiRmFyVFhGVndMdzRRMjFW?oc=5",
+  "publicado": "2026-12-05T03:01:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-05T03:10:50.830502+00:00",
+  "tags": [
+   "primavera",
+   "l-capital"
   ],
   "enviado": true
  }
