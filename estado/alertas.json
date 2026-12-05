@@ -1,29 +1,5 @@
 [
  {
-  "id": "loulu gilberto confirma shows no rio e em sao paulo em novembro",
-  "titulo": "Loulu Gilberto confirma shows no Rio e em São Paulo em novembro",
-  "fonte": "93 Notícias",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVEhDWEVzN29tRUNrSGVkak9xQXNqN3Z3TUJjYTdnTVoxUXZuVXprYUN6S3NWX2dZaFV6c1JlSm16UHVuQXg1NTR3ZDI2UEVVVTVkNzdwaXRhT1ZYUU9idll0elpWNlBid2FPMXJiUDBiWUpfdmNNTkk0RGNfS0RqQV9mSGxtUTlI?oc=5",
-  "publicado": "2026-10-29T15:06:07+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-29T15:31:18.592106+00:00",
-  "enviado": true
- },
- {
-  "id": "sao paulo tera fiesta de los muertos com shows gratuitos e gastronomia mexicana ",
-  "titulo": "São Paulo terá Fiesta de Los Muertos com shows gratuitos e gastronomia mexicana no Centro Histórico",
-  "fonte": "Jornal Turismo & Eventos",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWFZpY21mUU9YMEg2OFVKZkJTT1g4SENVdzNoY001aWVyNnRzQzl5THN1S25aUEFWYzgzVkhtejFBOHh1ZnhBVTAxWDFiaWhORGZQQnFCSldYa01LU1BvOHBCWnBMRW1DRlh0ckZMVE5iZHR5aUt5UWpZd2N2NkZhQ0VFS08zeVJ6UDFCbVplSQ?oc=5",
-  "publicado": "2026-10-29T15:00:29+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-10-29T15:50:41.718355+00:00",
-  "enviado": true
- },
- {
   "id": "bts grava com cazetv em sao paulo e movimenta turismo na cidade com shows no mor",
   "titulo": "BTS grava com CazéTV em São Paulo e movimenta turismo na cidade com shows no MorumBIS",
   "fonte": "POPLine",
@@ -20101,6 +20077,43 @@
    "gratuito",
    "f-venda",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "sandy e junior estendem residencia de nada e por acaso com seis datas extras sai",
+  "titulo": "Sandy e Junior estendem residência de “Nada É Por Acaso” com seis datas extras; saiba mais",
+  "fonte": "Omelete",
+  "fonteUrl": "https://www.omelete.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ0RnX3puLTQtSVRsbEF0RU9fYWVLSDNnU3VFQkpuQlhZTlpha3g2UldydzRvNDMzSjdjNTllOUljbHNqOVJaRHpDR0FxTEQ0Vm9fVFhMYjRsb1ZaMTJKclVxT29jN3k2ZXJuNk9zMm1Mdl8wbG5tYmFfajc4MlVlaVJpUDJEQ0VvNTNvY3RQbEF5WWs1ZzE5cHFJVG14dFhZY1E?oc=5",
+  "publicado": "2026-12-05T15:14:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-05T19:32:26.835614+00:00",
+  "artista": "Sandy e Junior",
+  "tags": [
+   "pop-br",
+   "f-extra"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "djavan retorna a sao paulo com turne de 50 anos de carreira no pacaembu",
+  "titulo": "Djavan retorna a São Paulo com turnê de 50 anos de carreira no Pacaembu",
+  "fonte": "Fato Paulista",
+  "fonteUrl": "https://fatopaulista.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRlRMUkNaWkpORHJnS0dpdUttY0lwSUMtd1FGYnhScGFxXzVGdUU1aEZoQkZTZUlSN3JnaVVMZkhOQzB2ZnRfbGRMOWJZVnktZXdScmdZX1V0aUtRd29HbVFGbF9vaW5qS1Z1Ni1wWktFTm9FeWVROEZTSW9VWl80bW9pNXlud2l2QmVGM1NJVEV1Zw?oc=5",
+  "publicado": "2026-12-05T19:13:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Djavan\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-05T19:32:49.516393+00:00",
+  "artista": "Djavan",
+  "tags": [
+   "pop-br",
+   "rh",
+   "l-pacaembu"
   ],
   "enviado": true
  }
