@@ -1,29 +1,5 @@
 [
  {
-  "id": "polemica em show do bts em sao paulo acende alerta da senacon",
-  "titulo": "Polêmica em show do BTS em São Paulo acende alerta da Senacon",
-  "fonte": "Consumidor Moderno",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02SEJlZFhjQXVTeUpXVWNaWnF3WEI0ZWxuVTJEZDhQVEFrS3VNdVBnUjZvNmJ5Y2xBRWtZcDZXZS1NTGQ2M0FJR09BWGpRc2RIZFNwbUZ3aV9GUjhFaS1RbEtuc1pPR2EtLTZjQXVjbU5WZ1RxOHNZYk56VQ?oc=5",
-  "publicado": "2026-10-29T16:35:18+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Live Nation Brasil anuncia",
-  "detectadoEm": "2026-10-29T18:01:20.148110+00:00",
-  "enviado": true
- },
- {
-  "id": "claudia leitte anuncia show inedito em sao paulo",
-  "titulo": "Claudia Leitte anuncia show inédito em São Paulo",
-  "fonte": "VEJA SÃO PAULO",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbTlkUmVmV1RCVjJvLVRCbDZTREczT2VmcVU2OVNFcmw4dUdoMnFHTWNYaDh2cUNUbUVfRlZ6SVluc21QbDF2YnBySXhVeWhKczhkdEtiT3dpaDVnR1NTNTdrajdtMkRnVnJfdktEdVZOamF3czJDY2RBbW1FZXIzN0pDck9acW5JNUZwNUdTLTNBYWJQT3JObFNubXp1Y25VZTd3WWZn?oc=5",
-  "publicado": "2026-10-29T18:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-29T18:10:49.140870+00:00",
-  "enviado": true
- },
- {
   "id": "azul realiza 3a edicao do roadshow azul onboard capacitando parceiros em sao pau",
   "titulo": "Azul realiza 3ª edição do roadshow Azul Onboard, capacitando parceiros em São Paulo",
   "fonte": "Panrotas",
@@ -20153,6 +20129,41 @@
   "tags": [
    "pop-br",
    "f-anuncio"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "rock na concha faz edicao especial de natal em campinas",
+  "titulo": "Rock na Concha faz edição especial de Natal em Campinas",
+  "fonte": "Rato de Show",
+  "fonteUrl": "https://www.ratodeshow.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWmVyX0Mta0pPS1N2ZmFsVDBUcFhaVDJjSTFhcTNaXzRNWVZEMVp6OWV3eUxIemFMeG5mSXZYaTJaVUFYUUMzSzVFNHVuVW85VlJfQmR3el9UWDlKRWI1Y1hGSVEzemsyYTVfbUFDTGhXRWRDWERTVDhvWkczODVTQWNibXV6WGtCS01nUVZR?oc=5",
+  "publicado": "2026-12-05T14:38:01+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Avenida Paulista evento 2027",
+  "detectadoEm": "2026-12-05T21:31:12.053443+00:00",
+  "tags": [
+   "rock",
+   "natal",
+   "l-interior"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "ccxp divulga data do festival em 2027",
+  "titulo": "CCXP divulga data do festival em 2027",
+  "fonte": "Gshow",
+  "fonteUrl": "https://gshow.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYW11U3dXQmhrZ1hOekNlX01GdXVwUWVYekN3bE5GcXVpUy1pdzR5Uzl5eEtCdk9lZjAzZkhMQVpiY3BuVGNyNHE1bzhWNm5XOUY5d1htUldrU0J5OUhMVjdnWkhsTGdGOE5SN05Hb1dqVE9sQTd2UnZfZzhWT3JCYXdjT2FWSHEzLURZUTBoc1bSAZ8BQVVfeXFMT0ZVNmdQU3NpNXRud2MzczNzaW1lbjN1TkJtMmh5UlRqQ09pVnFTbUR4NEpSb1FaRTF1d1duT2Qzc3BBMFMzb3BiNnF1d0lHRmRPdUpaeTc4R0hNc2JtQnJWc0VnOFQxWXA2TEFrVXRLaWtFOVdLV2lzS2VLdTEyME5LRnQ2a1BJd1NzVGZ0YWN4QTI4V2piOEpSZmFkN0pr?oc=5",
+  "publicado": "2026-12-05T21:25:13+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "CCXP 2027 datas",
+  "detectadoEm": "2026-12-05T21:31:26.607636+00:00",
+  "tags": [
+   "geek",
+   "festival-outros"
   ],
   "enviado": true
  }
