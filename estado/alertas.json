@@ -1,17 +1,5 @@
 [
  {
-  "id": "the rasmus retorna ao brasil neste fim de semana apos oito anos para show unico ",
-  "titulo": "The Rasmus retorna ao Brasil neste fim de semana após oito anos para show único em São Paulo",
-  "fonte": "Rato de Show",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQVktRTdtSXBQdjE3dG8xbkdyUWpOeG42QmdpU1RfYzNZVWFnSWlyM0pRYWp3cnFYMkNFX3M0NHZFOEs5NnRwU1hQVERXS3lKVjNudGxWQlg3Vjg4RXpJWDQycXZoVDhxcThkemhaTVY0WmNnSzZ1QmZwZHpJemVON2hEMi1WZndJOEJpQ0dwSTJjUk5kRVQyRlJuQWdUa2loT2xQbmFZSnFkYmRSaEFYbkxmQnZBaUZESjZmMEFiYw?oc=5",
-  "publicado": "2026-10-28T12:46:23+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show internacional em SP",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-10-28T12:50:46.366866+00:00",
-  "enviado": true
- },
- {
   "id": "h2o se apresenta em sao paulo neste sabado com turne que celebra seus dois prime",
   "titulo": "H2O se apresenta em São Paulo neste sábado com turnê que celebra seus dois primeiros álbuns",
   "fonte": "Rato de Show",
@@ -19797,6 +19785,28 @@
   "detectadoEm": "2026-12-05T00:01:21.849697+00:00",
   "tags": [
    "pop-br",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "sandy junior anuncia novas datas em sp apos ingressos esgotados confira",
+  "titulo": "Sandy & Junior anuncia novas datas em SP após ingressos esgotados. Confira",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEdMb0tVR2lQMHBXSm5XbDhwMDROekZJd045b0lFMnpfUkZuRThPWFpfaU04RFcxX0tPdDJHYllCOGV1QTZ2eXctTVNpWnFvWGlncDQ1OER4ZUFaN2RIbDQ4MlBheEZwYkNTWFdzMk1UX2JqazgtYi04MUdMd0FDNUZZeUxvUi0wQkJ1MkRzaXc2aUF1LW1URU1kcmd5WVQ1c0h2RGpZTTVPWHFhTHFXSEJQWQ?oc=5",
+  "publicado": "2026-12-04T23:49:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-05T00:22:32.538723+00:00",
+  "artista": "Sandy e Junior",
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-venda",
+   "f-esgotado",
+   "f-extra",
    "l-capital"
   ],
   "enviado": true
