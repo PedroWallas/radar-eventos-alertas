@@ -1,17 +1,5 @@
 [
  {
-  "id": "bts em sao paulo veja fotos do primeiro show da turne arirang",
-  "titulo": "BTS em São Paulo: veja fotos do primeiro show da turnê ‘ARIRANG’",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pejJicDhWUmFIc1Q5SFF0czQwVEJLVVFlajg3YnZHN1BSRnNlSVRnNDNqSE9jbUtmNU1WalBiQTRqT0h3MmNtdkZkcE5xN0RXd2g0WERJd2tZamdMUnNNcWJ0ZDU?oc=5",
-  "publicado": "2026-10-29T17:23:51+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Primavera Sound São Paulo 2027",
-  "detectadoEm": "2026-10-29T17:31:24.457173+00:00",
-  "enviado": true
- },
- {
   "id": "fas do acre realizam sonho de assistir show do bts em sao paulo",
   "titulo": "Fãs do Acre realizam sonho de assistir show do BTS em São Paulo",
   "fonte": "Agazeta.net",
@@ -20140,6 +20128,25 @@
   "tags": [
    "geek",
    "f-anuncio"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "starship de we built this city anuncia o primeiro show no brasil",
+  "titulo": "Starship, de \"We Built This City\", anuncia o primeiro show no Brasil",
+  "fonte": "Conexão POP",
+  "fonteUrl": "https://conexaopop.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOXZZc29lSGpMTzVzaGM0Y0QyeHk3aXhVOXFSb1NtMjEweElzZzFKQ1JtcjREb0Y3SURRTkhWRE01V0kxRnEzYjlPV3d5bGxub1dvb1B1R1lVM0xfYnBBa0dzRWQ5ODZBNU9Jc0JaQWJGZ3NwV1ZFMFRSaWlNcGQ5b1g3bEJVSHh3c3F5ZFpyejlPMU9NQkE?oc=5",
+  "publicado": "2026-12-05T19:56:47+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-05T20:40:41.313011+00:00",
+  "anuncio": true,
+  "linkReal": "https://conexaopop.com.br/starship-de-we-built-this-city-anuncia-o-primeiro-show-no-brasil/",
+  "tags": [
+   "f-anuncio",
+   "show-outros"
   ],
   "enviado": true
  }
