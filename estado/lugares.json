@@ -5893,6 +5893,9 @@
 "lat":-23.59731,
 "lng":-46.68732
 },
+"sea club ilhabela|ilhabela":{
+"x":"2026-12-04"
+},
 "sebrae sao paulo|sao paulo":{
 "b":"Santo Amaro",
 "lat":-23.64721,
@@ -6496,6 +6499,11 @@
 "lat":-22.44832,
 "lng":-47.58714
 },
+"teatro paulo autran|americana":{
+"b":"Jardim Nossa Senhora de Fátima.",
+"lat":-22.73786,
+"lng":-47.31227
+},
 "teatro popular joao caetano|sao paulo":{
 "b":"Vila Clementino",
 "lat":-23.5969,
@@ -6505,6 +6513,11 @@
 "b":"Campos Elísios",
 "lat":-23.53443,
 "lng":-46.6426
+},
+"teatro procopio ferreira|tatui":{
+"b":"Centro",
+"lat":-23.35208,
+"lng":-47.84199
 },
 "teatro renaissance|sao paulo":{
 "b":"Cerqueira César",

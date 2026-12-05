@@ -1451,6 +1451,14 @@
 ],
 "em":"2026-12-03"
 },
+"casa:teatro paulo autran":{
+"e":[
+"Rua Belém, 233 - Jardim Nossa Senhora de Fátima",
+"Americana",
+"SP"
+],
+"em":"2026-12-04"
+},
 "casa:teatro pedra do reino":{
 "e":[
 "Rod. PB-008, Km 5, s/n , S/N - Pólo Turístico Cabo Branco",
@@ -1458,6 +1466,14 @@
 "PB"
 ],
 "em":"2026-12-03"
+},
+"casa:teatro procopio ferreira":{
+"e":[
+"Rua São Bento, 415 - Centro",
+"Tatuí",
+"SP"
+],
+"em":"2026-12-04"
 },
 "casa:teatro regina vogue":{
 "e":[
@@ -28866,6 +28882,21 @@
 "nome":"Silvanno das Antigas com Devinho Novaes e Tayrone",
 "uf":"SP",
 "url":"https://www.ticket360.com.br/evento/34670/ingressos-para-silvanno-das-antigas-com-devinho-novaes-e-tayrone"
+}
+],
+"em":"2026-12-04"
+},
+"https://www.ticket360.com.br/evento/34673/ingressos-para-la-festa-sunset-com-pixote":{
+"e":[
+{
+"cidade":"Ilhabela",
+"endereco":"Av. Pedro de Paula Moraes, 616",
+"fim":"2026-12-29",
+"inicio":"2026-12-29",
+"local":"Sea Club Ilhabela",
+"nome":"La Festa Sunset com Pixote",
+"uf":"SP",
+"url":"https://www.ticket360.com.br/evento/34673/ingressos-para-la-festa-sunset-com-pixote"
 }
 ],
 "em":"2026-12-04"
