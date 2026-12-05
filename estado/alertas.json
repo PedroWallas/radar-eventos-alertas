@@ -1,17 +1,5 @@
 [
  {
-  "id": "muito bom resgate ingressos para o gp sao paulo 2026 com pontos na revolut",
-  "titulo": "Muito bom! Resgate ingressos para o GP São Paulo 2026 com pontos na Revolut",
-  "fonte": "Passageiro de Primeira",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUNjWkhMREF4WXUxNlpUME9hS21sVWFnazRGWHByRzRObHFDRi1QRnBCNmdvRS10aDFLc2VhdExEOVhZV2h2eUJmeXlzMGw3eUktQU5hMXIyRzJqOFhLMjBOcThRb1RqcDk3WFF2SmZVeEo3Y2dIZlllY0NKdS1oQTVjUEplb3hsN3Uyc1hYR25BT3pJbFllMzdGMjMxWkFxcHZrWU9YZGpkTERQ?oc=5",
-  "publicado": "2026-10-28T15:00:09+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-29T17:01:15.930577+00:00",
-  "enviado": true
- },
- {
   "id": "primavera sound sao paulo nomes do line up ligados a moda",
   "titulo": "Primavera Sound São Paulo: nomes do line-up ligados à moda",
   "fonte": "Billboard Brasil",
@@ -20121,6 +20109,23 @@
    "f-anuncio",
    "l-pacaembu",
    "festival-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "ccxp26 rent anuncia thales cesar como tom collins na montagem brasileira de 2027",
+  "titulo": "CCXP26 | RENT anuncia Thales Cesar como Tom Collins na montagem brasileira de 2027",
+  "fonte": "www.jwave.com.br",
+  "fonteUrl": "https://www.jwave.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa3JrMkkyZUZlZ1dtc2QzYlFENzRqV2NsUXBsZ3lOUVFpcjF2ZFU4cktnQi16Q2dsaHFOMVRjMmhVbGk5WnJ4R25aNEU2VjVhbXFKNl9SM3l6ZnN1bjI2SmhBR0VEZy1rb0g1RTIzU2c5TWRLOEh5T1dkU1FmaHhDUmNTMnFvZDE3S1dRMXo4VFZPLUJXSDR2ejB1Q3k2eGVRaEdYWEJxU2ROa1JPbm5uN25XNEE?oc=5",
+  "publicado": "2026-12-05T19:57:41+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "musical estreia São Paulo 2027",
+  "detectadoEm": "2026-12-05T20:11:23.199104+00:00",
+  "tags": [
+   "f-anuncio",
+   "outros"
   ],
   "enviado": true
  }
