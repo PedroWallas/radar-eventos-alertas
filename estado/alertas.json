@@ -1,17 +1,5 @@
 [
  {
-  "id": "festival do cinema brasileiro tem ingressos a partir de r 12",
-  "titulo": "Festival do Cinema Brasileiro tem ingressos a partir de R$ 12",
-  "fonte": "São Paulo para crianças",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iMzBpUFEtUENsVjdnZUtKWlJXM09DaXd2aHc0c1JRazNmbGYxb3dBLUpmVzAwb3lWWWNQd1JPbWU2SU01bDRhTm52RGV5ZXJRaERuenRfSndsWkVBMm1iTW84RFJtbGVBdGlFOWlIMXpnNkZy?oc=5",
-  "publicado": "2026-10-28T19:14:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-28T19:31:10.481140+00:00",
-  "enviado": true
- },
- {
   "id": "corrida maluca da red bull transforma a avenida pompeia em pista no feriado veja",
   "titulo": "“Corrida maluca” da Red Bull transforma a Avenida Pompeia em pista no feriado: veja como retirar hoje seu ingresso gratuito para ver 39 carrinhos geek sem motor",
   "fonte": "São Paulo Secreto",
@@ -19900,6 +19888,25 @@
   "tags": [
    "futebol",
    "l-santos"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "greve do metro de sp pode parar 4 linhas nesta quarta veja quais",
+  "titulo": "Greve do Metrô de SP pode parar 4 linhas nesta quarta; veja quais",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWWJlS1VFemdhSEhGN2pJVVN3MWlhOGVqNVVjVkd4QjVBX2NmeHFKWG5GdFhJdXZYLVBPUkRSM1dobWdnS3U0cm8wQkVZSGUwMjdJWTAwLUhhZkNjTjFldmhtSlgybHlVSlpLNWhqS2NJcGM2ek5zdndmdmJ1YzJuei1obldPVXNqYTcwOGtOQkpfVjRRSWk3X0RrenQwM1FrV0E?oc=5",
+  "publicado": "2026-12-04T22:28:59+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve metrô São Paulo",
+  "detectadoEm": "2026-12-05T07:10:50.212436+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "metro",
+   "greve",
+   "l-capital"
   ],
   "enviado": true
  }
