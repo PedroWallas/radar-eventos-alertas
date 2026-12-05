@@ -5395,6 +5395,11 @@
 "r jose de melo 180|santos":{
 "x":"2026-12-03"
 },
+"r jose de melo 180|sao paulo":{
+"b":"Jardim Imperador (Zona Sul)",
+"lat":-23.64626,
+"lng":-46.60587
+},
 "r lavradio 426|sao paulo":{
 "b":"Santa Cecília",
 "lat":-23.52863,
