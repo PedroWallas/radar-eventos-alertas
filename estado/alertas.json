@@ -1,17 +1,5 @@
 [
  {
-  "id": "previsao do tempo para quinta feira 29 em sp tempo instavel",
-  "titulo": "Previsão do tempo para quinta-feira (29), em SP: tempo instável",
-  "fonte": "Notícias em Rede",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOHlTaWJuSmcxLVpCcWEyOGFjNnFkNmRPSlZGaUt5dlpvVnhQMEZfQTJ1c1p1Rk9SamlSNHBLVmZMbE5nY1pfbkZiYllDRE9RdmdyUDlMOWJHS0U3T3pGdHhkdERuMnRWV2xtWlpxM0hfQ2taaXlKNU8tbExEd3ZYZXRZRDhLMHg5TFdBclIySVgwUC13RU0zamZUWEtsaHNRWUlsZlB3?oc=5",
-  "publicado": "2026-10-28T20:18:04+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-10-29T00:10:48.098389+00:00",
-  "enviado": true
- },
- {
   "id": "com shows do bts sao paulo e a cidade mais buscada no pais para viagens no feria",
   "titulo": "Com shows do BTS, São Paulo é a cidade mais buscada no país para viagens no feriado de Finados",
   "fonte": "Portal Revista Kdea 360",
@@ -20004,6 +19992,26 @@
    "f-venda",
    "f-esgotado",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "prefeito dr gilberto e frei santos anunciam show catolico com thiago brado em ur",
+  "titulo": "Prefeito Dr. Gilberto e Frei Santos anunciam show católico com Thiago Brado em Uruçuí",
+  "fonte": "Cidadesnanet.com",
+  "fonteUrl": "https://cidadesnanet.com",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQlZMTjlJZWloLUxONXU1TmFyY2d1UnN0WW9yRmVxVnI4MU1ucUJaTmhPMDlNcDFfcGVZa1ZzNkFsYVpxc25mVUJ5UE5wU3pYaEdNRWNueC1iOG1rbHlBRmFHdFZkOXNYVnVNRmV2VUFtd19hal9uNEYwYm1tQXhQSUg0ZDdXeGRWbWZBamo0UDhYa1ZoN0RGYkY4WkI4RDF5dFdhYy1yWnIwQUx4Z1Q2dzM2akZ6eHJGYlNqNTIyb2JKdw?oc=5",
+  "publicado": "2026-12-05T11:48:06+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-05T14:11:21.049612+00:00",
+  "anuncio": true,
+  "tags": [
+   "religioso",
+   "f-anuncio",
+   "l-santos",
+   "show-outros"
   ],
   "enviado": true
  }
