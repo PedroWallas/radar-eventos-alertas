@@ -1,29 +1,5 @@
 [
  {
-  "id": "loulu gilberto filha de joao gilberto faz show em sp",
-  "titulo": "Loulu Gilberto, filha de João Gilberto, faz show em SP",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ3B3YVZibWYxMTl6TExsbDdUSFVPaHc3XzByTS1fcGM2UWxtZlM0X2FYNFZRd08zcmxrZXJYdkhkSW9oN1ozTkd4UGFpSkM3Z1RhaUtQZHU1Vmd6WTZBdEJxVWNLSzdWZV91bmdUeGxvaWVaR01pdEh2bnRDdkRCVA?oc=5",
-  "publicado": "2026-10-28T17:24:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-28T17:31:10.589487+00:00",
-  "enviado": true
- },
- {
-  "id": "pitbull anuncia show em sao paulo com pedro sampaio convidado especial",
-  "titulo": "Pitbull anuncia show em São Paulo, com Pedro Sampaio convidado especial",
-  "fonte": "Agitossp",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3VtZTlxWnJ5X2xab0VuRnVUaFI4VjkycloxWEh3bkhLUTlqWEJWVTBzVkVVdkhpVnRGSkJGbVIzT0ZYbTEwdUFfSEwzY0hISk5KeEhKVEhwc0VoMmpWOHRKV0FXSVRuUHlpT2FZYjRjRFItZ3lqR3F1aXZUVlpPenhEYmFFZkpkSEhfUXpHanBtSld2QVl2SVhmbzU3NXM2?oc=5",
-  "publicado": "2026-10-28T17:26:52+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-28T17:50:43.231678+00:00",
-  "enviado": true
- },
- {
   "id": "pitbull em sp 2027 data precos e ingressos do show",
   "titulo": "Pitbull em SP 2027: data, preços e ingressos do show",
   "fonte": "ncnews.com.br",
@@ -19877,6 +19853,42 @@
   "tags": [
    "f-atracoes",
    "festival-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "shows para curtir em sao paulo em dezembro",
+  "titulo": "Shows para curtir em São Paulo em dezembro",
+  "fonte": "Estadão",
+  "fonteUrl": "https://www.estadao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSkNicEQ5amNVOFBqRUxacFl4NjFNRFk2RTNMOGY0dVJSY1lVSkV4Tk5VLUhyaVBlUkMzQ3ZJMHhuenY0NW9Rc1cxbmVwbFVuUWlGZGtybWxXUEJ2SUFxTXJlMHZCbkc3RHcwejhTREpteVpZbGpVWXM4TWppcGdRLWwtQ1lzcG9wU0hBS3JfcUhOZUdWRUtlVFNNN0pOZEZYV1ptLVBvVHVPUGtNc1ZvNEtGNkhhVGJ4T3VvbXVIRQ?oc=5",
+  "publicado": "2026-12-04T14:04:20+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Nubank Parque",
+  "detectadoEm": "2026-12-05T03:41:01.386806+00:00",
+  "tags": [
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "novas datas sandy e junior anunciam mais seis shows em dois estadios diferentes",
+  "titulo": "Novas datas: Sandy e Junior anunciam mais seis shows, em dois estádios diferentes",
+  "fonte": "A Redação",
+  "fonteUrl": "https://aredacao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNkMtX3FBS05wZEI0cGx3Vk1hRlRJS0NVRXg1OFJzQk1NVFFNZVJhS3hRSnBCWXBjd0pFNV9ScVhNVkliUFAwSEdTZGo5TmE5OFk1Y18tbXVCUmFCWEI3eWdYalA0dDl3YWVyakhtWlh3SThKNzRTelhrNkJJc2xlWmtDV2FJeTEydXc3LW43N21hWkQtaWFpbGhnVmVVX0Fyd1hnYmE3V0c1SG9ISlBOdUs3WnhNZw?oc=5",
+  "publicado": "2026-12-05T00:47:11+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-05T03:42:28.174555+00:00",
+  "artista": "Sandy e Junior",
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-extra"
   ],
   "enviado": true
  }
