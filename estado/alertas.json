@@ -1,17 +1,5 @@
 [
  {
-  "id": "oneus adia show em sao paulo e turne full moon na america latina",
-  "titulo": "ONEUS adia show em São Paulo e turnê ‘Full Moon’ na América Latina",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IcjNndGxaUmctRFg0bktVU3FMcTJwVUp0emo4UGpJcHVONXlrdVU2b3BNeFV2bmlHa3l6TE1WTUNyNG5WVi1Va01DZExLTzIwQ1R3cUItTEZuOEZ4MUtSZGY3SWwzWXZCNEVsS053Y01DYTNHUlQ0MGg4WGw?oc=5",
-  "publicado": "2026-10-28T18:49:22+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Primavera Sound São Paulo 2027",
-  "detectadoEm": "2026-10-28T19:01:24.377945+00:00",
-  "enviado": true
- },
- {
   "id": "festival do cinema brasileiro tem ingressos a partir de r 12",
   "titulo": "Festival do Cinema Brasileiro tem ingressos a partir de R$ 12",
   "fonte": "São Paulo para crianças",
@@ -19895,6 +19883,23 @@
    "pop-br",
    "corrida",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "como era o mundo na ultima vez que o santos jogou a libertadores",
+  "titulo": "Como era o mundo na última vez que o Santos jogou a Libertadores?",
+  "fonte": "Jornal da Orla",
+  "fonteUrl": "https://jornaldaorla.com.br",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VRERzVUY2Wm1KVl9xQ0lpLWtfb2d6ZkZtMURaMFdrVnE0RWk2RGdzUTBDSGpCSmtRQ1NCODgwcGZFTFh2ejFhazFRekUzc3NNdHFzVWtyTEg5andlTFdOSF9KOWs1OEFEck5uOHdhU2FVX2o3ZlQw?oc=5",
+  "publicado": "2026-12-03T16:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-05T05:51:22.885693+00:00",
+  "tags": [
+   "futebol",
+   "l-santos"
   ],
   "enviado": true
  }
