@@ -1,17 +1,5 @@
 [
  {
-  "id": "corrida maluca da red bull transforma a avenida pompeia em pista no feriado veja",
-  "titulo": "“Corrida maluca” da Red Bull transforma a Avenida Pompeia em pista no feriado: veja como retirar hoje seu ingresso gratuito para ver 39 carrinhos geek sem motor",
-  "fonte": "São Paulo Secreto",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLXp3QVZqMTRIVFEwR19QRFRFaWtKdFlRT2RNUmd1SG04dmxPWDFDRU1UQnpVYUV3Y3hTU3ZoVFJHUzBsMXV5R3BIdnB3VWpBVlJ0WXN3TDcxb1I4TDdBTm85NlZWM2xWLVFkNTBzQlV6WHNSMmx2a3lBSlhocDdCMi1QOWNreE1LX3otdlVNZ2FERnNoNndtZXhSR0w4NTdiTG1lWmJoZUI?oc=5",
-  "publicado": "2026-10-28T14:49:19+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-10-28T19:40:38.361613+00:00",
-  "enviado": true
- },
- {
   "id": "suhai music hall recebe super show de natal kidzhouse com enaldinho e atracao in",
   "titulo": "Suhai Music Hall Recebe Super Show De Natal Kidzhouse Com Enaldinho E Atração Infantil",
   "fonte": "ABC Agora",
@@ -19907,6 +19895,24 @@
    "metro",
    "greve",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "sabesp atribui a falhas na coleta nove registros de bacteria e coli na agua de s",
+  "titulo": "Sabesp atribui a falhas na coleta nove registros de bactéria E. coli na água de São José dos Campos",
+  "fonte": "MEON",
+  "fonteUrl": "https://www.meon.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTmZ2Y204V0hRM3Bzcm1EQlp2Q1Q0amIzYXN4OU9XQkZMZVhqSFZ6cUdLNnBoV1M0ODdSUkpTbkVYNWpTS3pmWXZtOEg3N2JtTWhDMHFCWE5TdWtEWk80Y0RqMnNUSjAwWjBMUWR2ejNlLTZ5akpqYW94OE5LczUzWGl6RzliNjdBNG9BOVVWMndSNUlwTXQ2NnFrcGhmTWpTRlBUVUdUaXBXU19ZcERTNFMwRmxuUm1OUzFtYUo3ZWczeVl0LUE?oc=5",
+  "publicado": "2026-12-05T08:59:27+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "show São José dos Campos 2027",
+  "detectadoEm": "2026-12-05T09:11:20.615424+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "agua",
+   "l-interior"
   ],
   "enviado": true
  }
