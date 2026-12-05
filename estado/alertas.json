@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:suhaimusichall.com.br/evento/victor-leo",
-  "titulo": "Suhai Music Hall: dom 20 dez Victor & Leo VENDAS: 29/10 às 18h.",
-  "fonte": "Suhai Music Hall",
-  "link": "https://suhaimusichall.com.br/evento/victor-leo/",
-  "publicado": "2026-10-28T21:01:29.767996+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: suhai",
-  "detectadoEm": "2026-10-28T21:01:29.767996+00:00",
-  "enviado": false
- },
- {
   "id": "show de ivete sangalo em sao paulo e adiado para 2027 veja nova data",
   "titulo": "Show de Ivete Sangalo em São Paulo é adiado para 2027; veja nova data",
   "fonte": "POPLine",
@@ -19925,6 +19913,24 @@
    "reveillon",
    "f-guia",
    "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "farma conde arena recebe show do cantor daniel em sao jose dos campos na sexta f",
+  "titulo": "Farma Conde Arena recebe show do cantor Daniel em São José dos Campos na sexta-feira (11)",
+  "fonte": "MEON",
+  "fonteUrl": "https://www.meon.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNd0kwTzhhS1FWeHluZEdwaktDOXJkT2F2U0cwdVVhNUYzUjBBeW5NRnZLS3o4UFQ4eDBKTUxQaGtiVkdLODg0cVpHcTJGNkM2SHprSXNEeGxvU1JIVzFXMTltZmxWbGdIRHVFYmtUT0YtaHJlVjlYcUpDQWZJRjQzT3hXUHpndy1oOXhUR0NmY016aTdTaDZ6SWhKN0prb2hOemJ3Tmg5Q0hFb2NfdTRRM05lN0VYZkgtdndnbnNIc29DeGM1dUY4cy1sMVZSTXN3aXBjTVl6NWhEX1lWc05SWU40b3N3MWRfa2JoYUhVX2FXZXcwMHB3?oc=5",
+  "publicado": "2026-12-05T11:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José dos Campos 2027",
+  "detectadoEm": "2026-12-05T11:41:19.013939+00:00",
+  "tags": [
+   "sertanejo",
+   "saude",
+   "l-interior"
   ],
   "enviado": true
  }
