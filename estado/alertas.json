@@ -1,17 +1,5 @@
 [
  {
-  "id": "um unico manifestante bolsonarista foi flagrado na noite desta terca feira 27 em",
-  "titulo": "Um único manifestante bolsonarista foi flagrado na noite desta terça-feira (27) em frente à sede do Comando Militar do Sudeste, próximo ao parque do Ibirapuera, na Zona Sul de São Paulo. O homem trajava roupa camuflada e marchava na entrada do prédi",
-  "fonte": "Instagram",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uZFJDN29BT3hTN3N4QUxDZnhGSloydUtrQ2M0NzFDR2x5aldib254RXp4bVJqcndmNDNRZC0tZWRZcFZHTXFsU21GQVBYUUU4dzZQT21B?oc=5",
-  "publicado": "2026-10-28T14:40:09+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-10-28T15:40:48.828564+00:00",
-  "enviado": true
- },
- {
   "id": "fonte:ticketmaster.com.br/event/pitbull",
   "titulo": "Live Nation Brasil: Pitbull I'm Back Pré-Venda Artista: 29/10 | Venda Geral: 30/10",
   "fonte": "Live Nation Brasil",
@@ -19851,6 +19839,26 @@
   "detectadoEm": "2026-12-05T02:01:24.444370+00:00",
   "tags": [
    "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "jao abre o natal encantado de barueri com show gratuito no sabado 5",
+  "titulo": "Jão abre o Natal Encantado de Barueri com show gratuito no sábado (5)",
+  "fonte": "jornaldebarueri.com.br",
+  "fonteUrl": "https://jornaldebarueri.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTkNiSjIzbW11VnFuQVlpcndnREpjVERoRHQ5N3pIQmlRU3U2eDRxWGhHeG5KMVNXWFZQbjgzLUFHalVHeXpySENvV1BpTy1fZ19EM3h5S2ZqR0ltVDA5b3h6Z3E4SzBObUx0TkRCZzcySDd0ZVBCLW82TW1FdlBQc0NRTklKMEJwSVgwanJRZDV4anoyX3A5OUNQUUpUY1VORlhiYmxPcXVuUQ?oc=5",
+  "publicado": "2026-12-03T15:58:51+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-05T02:20:35.975283+00:00",
+  "tags": [
+   "pop-br",
+   "show-gratis",
+   "gratuito",
+   "natal",
+   "l-grandesp"
   ],
   "enviado": true
  }
