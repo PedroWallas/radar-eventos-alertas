@@ -1,17 +1,5 @@
 [
  {
-  "id": "motionless in white anuncia show em sao paulo com turne latino americana em 2027",
-  "titulo": "Motionless In White anuncia show em São Paulo com turnê latino-americana em 2027 - 89FM",
-  "fonte": "89FM - A Rádio Rock",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZi1CTEhrMFZ2X0hILTc3WkNsUldkQ3VhcjhZdTh1bTdwUnJpd0FMY1hZdjFpT2hxbFZMYW1CMWZrNk1hdmlBa1JKTklHNWNGYUc5U0s3cnFVaVpQY1czdUhkRFZOVUp3T0E0Wjl6d0I0UllUOE1Gb2pmSktZQkxIQ0FNdXRvT2F4TjllY2xPNEtBTktEWUh3OUtwc0Q5eEFqZDdEcHB1cm8wd0hnWGpjMmZSX0lQaHJXeXc?oc=5",
-  "publicado": "2026-10-27T14:00:15+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-28T15:30:43.551769+00:00",
-  "enviado": true
- },
- {
   "id": "um unico manifestante bolsonarista foi flagrado na noite desta terca feira 27 em",
   "titulo": "Um único manifestante bolsonarista foi flagrado na noite desta terça-feira (27) em frente à sede do Comando Militar do Sudeste, próximo ao parque do Ibirapuera, na Zona Sul de São Paulo. O homem trajava roupa camuflada e marchava na entrada do prédi",
   "fonte": "Instagram",
@@ -19847,6 +19835,22 @@
    "pop-br",
    "f-venda",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "show de magicas do barto",
+  "titulo": "Show de Mágicas do Bartô",
+  "fonte": "Sesc São Paulo",
+  "fonteUrl": "https://www.sescsp.org.br",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zb1RSZ3JYV2hGRVc2dnFQMFdnMnpuZE9sMzFBY29iOEl0c1M1MG5IWDlJWmVlZ201OFBObkMybXNQWldtd1ZpRDhLVVFVeDhsQ3R3MnVmZk9MenRLSklQVlJ2X0NyeW51OWNFTDJBdm0?oc=5",
+  "publicado": "2026-12-05T01:20:01+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "data extra show São Paulo",
+  "detectadoEm": "2026-12-05T02:01:24.444370+00:00",
+  "tags": [
+   "show-outros"
   ],
   "enviado": true
  }
