@@ -1,17 +1,5 @@
 [
  {
-  "id": "pelo menos fatura alto sao paulo deve receber quase 15 milhoes por shows do bts",
-  "titulo": "Pelo menos fatura alto? São Paulo deve receber quase 15 milhões por shows do BTS",
-  "fonte": "SPFC.net",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTlNfYnhDYi03bDNtNVdyUjJqQmkwTnpjYU5EbUJSeXpOQnVrQ1hUVkpVVTh2ZzNvTFdkdHBJWU4xdVd0ZE1vdExCcVF3dktWVDRhYXFkOTh4djYwcF9zRHoyZ3BhMUo1cW5sZDRFNEI3M2hQQ3V5cHpxQWF5ZWdfckJyaXlQSzcxaldQcUIwQTA1c1FXSXVETDd2OEx6X0IxUU5UM3dmWDQ2d1JFWk9Yb3FZUQ?oc=5",
-  "publicado": "2026-10-29T21:56:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-29T23:01:10.443680+00:00",
-  "enviado": true
- },
- {
   "id": "ana castela vai cantar hino nacional no gp de sao paulo de formula 1",
   "titulo": "Ana Castela vai cantar Hino Nacional no GP de São Paulo de Fórmula 1",
   "fonte": "Billboard Brasil",
@@ -20247,6 +20235,23 @@
    "pop-inter",
    "f-atracoes",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "panini expande universos e anuncia nova fase dos vingadores na ccxp26",
+  "titulo": "Panini expande universos e anuncia nova fase dos Vingadores na CCXP26",
+  "fonte": "CCXP",
+  "fonteUrl": "https://ccxp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83elY2dHB4ejBIZk1MdDd5Nlg2aVJmeF9OV0JpcEFwTEo5N195bG10WXZJUm56Z1VyYkM5dUk5aXM5aGwwOTktdmJaelVNWllFTXJwbg?oc=5",
+  "publicado": "2026-12-06T01:30:21+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "feira São Paulo Expo 2027",
+  "detectadoEm": "2026-12-06T02:20:59.004224+00:00",
+  "tags": [
+   "f-anuncio",
+   "outros"
   ],
   "enviado": true
  }
