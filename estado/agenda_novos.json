@@ -1839,5 +1839,20 @@
 "m":"3550308",
 "nome":"Menos é Mais",
 "url":"https://www.ticket360.com.br/evento/34592/ingressos-para-menos-e-mais"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-06T08:42:27+00:00",
+"fim":"2027-06-05",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"capital-inicial-2027-06-05-3550308",
+"inicio":"2027-06-05",
+"local":"Nubank Parque",
+"m":"3550308",
+"nome":"Capital Inicial",
+"url":"https://www.ticketmaster.com.br/event/capital-inicial"
 }
 ]
