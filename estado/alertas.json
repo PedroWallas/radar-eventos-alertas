@@ -1,17 +1,5 @@
 [
  {
-  "id": "fas clubes suspendem atividades apos ivete adiar show em sp",
-  "titulo": "Fãs clubes suspendem atividades após Ivete adiar show em SP",
-  "fonte": "Repórter PB",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeklWSEdNTFhTUENlamlTNXZsdnFYelNjLVZhLTdoalNOTXFNaHJGb0FuZTZ5djhrb0JYbjZEbkFhVGduWDhjdjlfZGgzYTNUdnBwaHdEZnY2T3FDeGgxQVBCV3dxWlg0cVdXVzFfOG5xSGhMN0hPNnJIVFl1WnF6Y3FaMVB1aWRzWm9taTJWVjVRZnVacWk5anJqWllIaG5BSEViVlNZazNxX2Vwa2NsUFF5ZE90YjVnUkNlajVsREhPUU9m?oc=5",
-  "publicado": "2026-10-30T08:45:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "data extra show São Paulo",
-  "detectadoEm": "2026-10-30T09:01:07.336559+00:00",
-  "enviado": true
- },
- {
   "id": "ronnie wood abre o jogo sobre saude e rolling stones enfrentei o cancer duas vez",
   "titulo": "Ronnie Wood abre o jogo sobre saúde e Rolling Stones: “Enfrentei o câncer duas vezes”",
   "fonte": "VEJA SÃO PAULO",
@@ -20313,6 +20301,24 @@
   "tags": [
    "geek",
    "f-anuncio"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "yung lean faz show unico no brasil neste domingo em interlagos",
+  "titulo": "Yung Lean faz show único no Brasil neste domingo, em Interlagos",
+  "fonte": "Espaço do Povo",
+  "fonteUrl": "https://espacodopovo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUFZBUjVLaVlrOGk3RWFlWlh1aXJiYmF0TXZVa19sYWZxdkhkSGZ1NUt4ZFdXYWJWS2ZDcmREN3NhTWlVeW90elVXU2RVTDB2Ujl6ajRMd1Y4SGJqaUs3ZU0ybUo2OUhqTmMwNTBDM3diQzNtNjVldW5VY2MyYXdhQw?oc=5",
+  "publicado": "2026-12-06T10:13:09+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-06T10:20:49.047322+00:00",
+  "anuncio": true,
+  "tags": [
+   "l-interlagos",
+   "show-outros"
   ],
   "enviado": true
  }
