@@ -1,17 +1,5 @@
 [
  {
-  "id": "show rap plus size",
-  "titulo": "Show – Rap Plus Size",
-  "fonte": "Sesc São Paulo",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03QkZkM1VRaUpLdkltWDIxOXdvRmo0a21Yc2wxdERvWkJTcFFfLXhRNVdtcXM2SjhObENreG9Ka0xjRGs5N0dvc1BDbWhtVjF0aV9uUDdob0IyYS1XeUtVVFNpTmhLcGRE?oc=5",
-  "publicado": "2026-10-31T00:04:26+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "data extra show São Paulo",
-  "detectadoEm": "2026-10-31T00:31:09.103350+00:00",
-  "enviado": true
- },
- {
   "id": "sao paulo tera festival gratuito de dia de los muertos no feriado de finados",
   "titulo": "São Paulo terá festival gratuito de Día de los Muertos no feriado de Finados",
   "fonte": "VEJA SÃO PAULO",
@@ -20460,6 +20448,24 @@
   "artista": "Djavan",
   "tags": [
    "pop-br"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "ccxp anuncia datas de 2027 e confirma primeiro convidado da proxima edicao confi",
+  "titulo": "CCXP anuncia datas de 2027 e confirma primeiro convidado da próxima edição; confira",
+  "fonte": "O GLOBO",
+  "fonteUrl": "https://oglobo.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZzRUbDBOY3JreDZzeWxIQ1BJbmVkQm9qVzRKaFJ4ck1Sdzk4a2hXM0V1ZjhhUFZFSXJ2NEh3UW44bTNxejEzcmVfVUR3WFhZUVhBMnZxSEQ0OFFBRkN6bUV0WWY2RXNEUGxiV2RWRWRoUHpsempnTFJiZUJMUkdnczlGMGpHRDZ4elRuU1dKMm5pZHluU3dGU1UzOVQtRmF1ckRDYThjQUNuM1FhR1ZkdTdEdHNHYXJSQ0IybTkzY1hoTlZDOXJwNEZmelAxbUx4TUxOZkc4RdIB5gFBVV95cUxOSlhwY195Q1g1a2dkUXI0TTQwUjB1T19CYzRmclhPaG9KRnB4eFpPSnZDaE1ERWx0a0wtZ2pwZUh3UHdwc0lybVZCUFRpVThVVlNPUW1SRm55R1JGQTdlejEtTmRVLTBxV0s4c093OVZ3T2lFOWFOcFdVNzNzX0d5WExLR3FsTWpSUDViU2Q1R2VRdUtTUGV4cWVRMWpXWklhZVZqcUVQXzQ3Tzl1ei0wX0tMX3k3VVM2RFNudlh0TDUxaTE3ZUZmOFBnYS1TRUxQYnhiRFF2Y2diNThVRkF3TjZaZWYwUQ?oc=5",
+  "publicado": "2026-12-06T21:16:21+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-06T21:30:57.686664+00:00",
+  "linkReal": "https://oglobo.globo.com/cultura/noticia/2026/12/06/ccxp-anuncia-datas-de-2027-e-confirma-primeiro-convidado-da-proxima-edicao-confira.ghtml",
+  "tags": [
+   "geek",
+   "f-anuncio"
   ],
   "enviado": true
  }
