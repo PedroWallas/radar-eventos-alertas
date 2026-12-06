@@ -1,17 +1,5 @@
 [
  {
-  "id": "corrida no ibirapuera pode garantir vaga em festival com marshmello em sao paulo",
-  "titulo": "Corrida no Ibirapuera pode garantir vaga em festival com Marshmello em São Paulo",
-  "fonte": "Alpha FM 101.7",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNjNjemhkRjhYaXQyUjNFSW9Zci1fNHRfVjFBTmVsOExPUlFQT2Jiby1wMVRCTm16aE5XTW1VNUlzd280aEY4SzBVWHJGQzZHUzB0ZDBrSmFkVTJQd1VkMmVrX2NmbEw2OTFDaXZxLUx6NF9IQ21rb25lb2RQbFJhRGoybm1wc25YTWQwODdROUZZd1g2RGdHN29qR05WUjBjUU9sazFvNllBekw2c0hpWg?oc=5",
-  "publicado": "2026-10-30T16:59:29+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Mercado Livre Arena Pacaembu",
-  "detectadoEm": "2026-10-30T19:31:07.898715+00:00",
-  "enviado": true
- },
- {
   "id": "simple plan 2027 ingressos a venda e precos por setor no rio curitiba e sp",
   "titulo": "Simple Plan 2027: ingressos à venda e preços por setor no Rio, Curitiba e SP",
   "fonte": "Game Overdrive",
@@ -20407,6 +20395,25 @@
   "tags": [
    "f-anuncio",
    "outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "monte mor confirma datas da festa do peao 2026 e anuncia shows jornal mais expre",
+  "titulo": "Monte Mor confirma datas da Festa do Peão 2026 e anuncia shows - Jornal Mais Expressão",
+  "fonte": "Jornal Mais Expressão - Indaiatuba",
+  "fonteUrl": "https://maisexpressao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYzFUa00yS2hHUTljY3lRLTdIMTR2bDFiZnYyZDJCRFhmV1dCdVNBWXJZQVdVcHpBRmZEdG5mSkxjNnN2UmtLZlpza1JxUEt1NmhrWkFJRFoyZ3J3a3JpVnFkY3RQSVdLWUpENHN1al94eXBJakNHV0VTVEFRUUg2TVJoZ2FkN0llVWlFNnNza09jd3JrcVRjYkhpUll6UFdZcTNkbVJUVFVvVXdYbkZN?oc=5",
+  "publicado": "2026-12-05T17:05:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "📍 Evento no interior e litoral",
+  "busca": "festa do peão 2027 shows anuncia",
+  "detectadoEm": "2026-12-06T17:41:02.157895+00:00",
+  "anuncio": true,
+  "tags": [
+   "agro",
+   "f-anuncio",
+   "show-outros"
   ],
   "enviado": true
  }
