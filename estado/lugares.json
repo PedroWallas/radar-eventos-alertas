@@ -735,6 +735,9 @@
 "avenue|sao paulo":{
 "x":"2026-12-03"
 },
+"aws builder loft sao paulo|sao paulo":{
+"x":"2026-12-06"
+},
 "aya hub|sao paulo":{
 "b":"Morro dos Ingleses",
 "lat":-23.56119,
@@ -2828,6 +2831,9 @@
 "lat":-23.53016,
 "lng":-46.6323
 },
+"faculdade de tecnologia de sao roque|sao roque":{
+"x":"2026-12-06"
+},
 "faculdade de tecnologia do estado de sao paulo|sao paulo":{
 "b":"Vila Gomes Cardim",
 "lat":-23.53718,
@@ -3182,6 +3188,11 @@
 "b":"Macedo",
 "lat":-23.46459,
 "lng":-46.52584
+},
+"garoa hacker clube|sao paulo":{
+"b":"Vila Madalena",
+"lat":-23.56501,
+"lng":-46.69914
 },
 "gd arena show|sao paulo":{
 "b":"Jardim Santo Amaro",
@@ -4614,6 +4625,9 @@
 "b":"Fazenda Nossa Senhora do Carmo",
 "lat":-23.55283,
 "lng":-46.45758
+},
+"monkey tech|sao paulo":{
+"x":"2026-12-06"
 },
 "morumbi portao 18|sao paulo":{
 "x":"2026-12-03"
@@ -6657,6 +6671,9 @@
 "b":"Parque da Mooca",
 "lat":-23.57067,
 "lng":-46.6004
+},
+"templo restaurar|birigui":{
+"x":"2026-12-06"
 },
 "tenis clube sbc|sao bernardo do campo":{
 "x":"2026-12-03"
