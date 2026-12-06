@@ -1,17 +1,5 @@
 [
  {
-  "id": "budah abre show de jorja smith em sao paulo nesta sexta 30",
-  "titulo": "BUDAH abre show de Jorja Smith em São Paulo nesta sexta (30)",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3Zl95MVdEOXFMdjhfRHRHZ1hycUc0bVZkczRqTkFGTEJJRGl6MTZZclI0cG9pQWY3aFd3Q0ZhUHNHXzg0cXExX3otb3ZTUWo3bTRMUzl4MnUtZVk3dGNoX2hkaWxBd2JCZkYxSVVR?oc=5",
-  "publicado": "2026-10-29T19:57:56+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "shows internacionais 2027 agenda Brasil",
-  "detectadoEm": "2026-10-29T20:31:26.449424+00:00",
-  "enviado": true
- },
- {
   "id": "gian e giovani estreiam nova turne com grandes sucessos em sao paulo",
   "titulo": "Gian e Giovani estreiam nova turnê com grandes sucessos em São Paulo",
   "fonte": "Billboard Brasil",
@@ -20212,6 +20200,25 @@
    "natal",
    "f-atracoes",
    "l-centro"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "informacoes sobre ingressos para vasco x sao paulo",
+  "titulo": "Informações sobre ingressos para Vasco x São Paulo",
+  "fonte": "SuperVasco",
+  "fonteUrl": "https://www.supervasco.com",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNmlqTEtqdG1IVWhZVEhmQ0FTM2wxdkZVcVlyeF9HOUdWTGNNNGROM1pQYmxVakxtazBOTUYzNVJ3YXNnSW5fY0xTOFVpYTduSDItcnpWR25NVGJpY2FOeGdDUFBNUVNIbUZHZ2J3NUlOVnRXXzRZRXJmV0ozbGJDNDl1cU5SRTRoemlyWGdZOExhZzE3ZkdRR1g2bUluMlg3NUHSAaQBQVVfeXFMUE1YUVIyeFR2X1BmbWdnSXNuNkFubXBIQTdON19sRVY2ZmloYmJ0MWx6N3pVS1N0dWJ2YThDOWhWYTBadW5jalYwTThsNmp5aWt2WkdQN25sQ1NlQWlkR004TWpUTlJtcXRkdVFuMHVFRzIwLXpqcDl4UTlyTlo3bmtUN3NXaTJXWU9IMFdZdHNGN19fZm04V1Q1TFktcEUtV3RpeXM?oc=5",
+  "publicado": "2026-12-04T21:09:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-06T00:31:29.319486+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "l-capital",
+   "outros"
   ],
   "enviado": true
  }
