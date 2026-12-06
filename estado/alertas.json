@@ -1,17 +1,5 @@
 [
  {
-  "id": "lauana prado iza e jota pe jorja smith e festival cultura de boteco atracoes em ",
-  "titulo": "Lauana Prado, Iza e Jota.pê, Jorja Smith e Festival Cultura de Boteco: atrações em SP - PAIPEE -",
-  "fonte": "PAIPEE -",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQalNUaHpGMmxYWXFWYVQtUEZxTEc5bHl4YjVCOUdvZGlrSG00VjktTHItaTFuMFdIQ0Z4emJuUVNOWnNvbEpreWxXTWlQV1NjMjRHWlhLbXh3SlUwYVJtMTl4SWpCdG5NcXpheTNRSWJDbkxfYzJHa0Jlc1pMNWVUdEV4ckJiNlJpczZ5X1pITFJzX2NfMTNMSTFWeHVKZ0tuZkRSYU0zaGZjejltcFJWcHZjLS1UZDg?oc=5",
-  "publicado": "2026-10-30T07:11:35+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-10-30T07:20:37.187670+00:00",
-  "enviado": true
- },
- {
   "id": "paixao pelo bts leva 41 fas de rondonia a viajar quase 3 mil km de onibus para s",
   "titulo": "Paixão pelo BTS leva 41 fãs de Rondônia a viajar quase 3 mil km de ônibus para show em SP: 'Um sonho'",
   "fonte": "G1",
@@ -20296,6 +20284,30 @@
   "tags": [
    "pop-inter",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "agenda:capital-inicial-2027-06-05-3550308",
+  "titulo": "Capital Inicial · 05/06/2027 · Nubank Parque, São Paulo",
+  "fonte": "Ticketmaster",
+  "link": "https://www.ticketmaster.com.br/event/capital-inicial",
+  "publicado": "2026-12-06T08:42:27+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Evento novo na agenda",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-06T08:53:24.525868+00:00",
+  "evento": {
+   "nome": "Capital Inicial",
+   "inicio": "2027-06-05",
+   "fim": "2027-06-05",
+   "local": "Nubank Parque",
+   "tipo": ""
+  },
+  "tags": [
+   "rock",
+   "parques",
+   "l-allianz"
   ],
   "enviado": true
  }
