@@ -1,17 +1,5 @@
 [
  {
-  "id": "prefeitura de sao paulo busca renovacao com a formula 1 em interlagos ate 2035",
-  "titulo": "Prefeitura de São Paulo busca renovação com a Fórmula 1 em Interlagos até 2035",
-  "fonte": "Times Brasil | CNBC",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMW9KN0J1dS0wTUlpd045ekE3Yzk5Ny1BMTdCT1ZNVjFEQXdpOWVOTTlVLWRBbDVCci1WeHF5QTFZWjBSZmswN3pCcnpMd3pubkhvd2FDN2g4ZGJ5M1JFLTVyMXd1aHlkUVpKWi1mb3NnekpncE1yRnNfMFNyZldEMUlrRE15TXJXai1FOGVBSHI2TWRqX2FXd3dJYlA5UW5STHBLTHlHS1ozMkwyekNRdDk2V3pmUQ?oc=5",
-  "publicado": "2026-10-30T21:28:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-10-30T21:50:40.462415+00:00",
-  "enviado": true
- },
- {
   "id": "moradores reclamam de cadastro privado e autorizacao de acesso apenas 2 vezes po",
   "titulo": "Moradores reclamam de cadastro privado e autorização de acesso apenas 2 vezes por dia nas próprias casas durante shows do BTS no estádio do Morumbi, em SP",
   "fonte": "G1",
@@ -20437,6 +20425,26 @@
   "tags": [
    "f-anuncio",
    "outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "chuva em sao paulo veja como reduzir riscos em casa e no transito",
+  "titulo": "Chuva em São Paulo: veja como reduzir riscos em casa e no trânsito",
+  "fonte": "Jornal Diário do Povo",
+  "fonteUrl": "https://diario.dopovo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWEhWTU10RklkQTV2N0hxaWpTTzZXdllEbnRHM3RDdGxzUVBieVprdFlDRDhQa25WZDlSemdLMExaY09FVTRmN0NnOXBreExZem1YZFZNNEplczZhWXlpWi1FRnduREo2YVM0YkdBZU1LSHowOUYyR2M0TGo4Yld6NlBycXRVdlY1NDZtM0JoOGtqOUtpOTlCNnllU2tCMnoySEIyRHhTaUwwQQ?oc=5",
+  "publicado": "2026-12-06T15:35:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-06T19:30:55.372404+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://diario.dopovo.com.br/2026/12/06/chuva-em-sao-paulo-veja-como-reduzir-riscos-em-casa-e-no-transito/",
+  "tags": [
+   "transito",
+   "chuva",
+   "l-capital"
   ],
   "enviado": true
  }
