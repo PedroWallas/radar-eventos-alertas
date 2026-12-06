@@ -1,29 +1,5 @@
 [
  {
-  "id": "ricardo nunes destaca impacto bilionario da formula 1 e anuncia melhorias em int",
-  "titulo": "Ricardo Nunes destaca impacto bilionário da Fórmula 1 e anuncia melhorias em Interlagos",
-  "fonte": "ncnews.com.br",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0UTBVNTF0NHc3anU3SnJzbkVXZjc5OTlwQWtWdk1fNUdZZm9WcjJVdl9zUmlzTGV4bE43R0dkemVlUlNoUU1CYVBJQWo1MHV0c0ZaVWR0THpRejAxU2tNM1ItWnRMaF9oOGVrekFtLWlIb0lBRTBF?oc=5",
-  "publicado": "2026-10-29T18:59:03+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-30T01:10:43.722685+00:00",
-  "enviado": true
- },
- {
-  "id": "com efeitos visuais ainda mais impactantes iron maiden comemora 50 anos com show",
-  "titulo": "Com efeitos visuais ainda mais impactantes, Iron Maiden comemora 50 anos com show grandioso em SP",
-  "fonte": "Roque Reverso",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcVVGQXd3ckpjS2wxVkRmdHpTOGxQanJFRVhuMk1RT0ViOUZ6ZldwM1hFX0R5REJ0alA5bG9IM2dRMFY5aTl5N1l6SEhKcVdsSV9FMlI5dU5iUFdVeWIzYnFsdkZSemd0LXRIX1Y5QzR5RXp5MDFrdjFyclgtNF9OTjhhQ0xpdzB1N21vZEdHWHppN216VTBUNlhqeFBSdEhYcTdZcTVud2ZCZDNpSjlNOGppSWtqaFUwMVBETkNTZFlrZDF2ZGtwbTFYdUxjdw?oc=5",
-  "publicado": "2026-10-30T02:25:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-10-30T02:30:51.972776+00:00",
-  "enviado": true
- },
- {
   "id": "american express ativa patrocinio a formula 1 com cafeteria personalizada em sp",
   "titulo": "American Express ativa patrocínio à Fórmula 1 com cafeteria personalizada em SP",
   "fonte": "Máquina do Esporte",
@@ -20278,6 +20254,43 @@
   "tags": [
    "sertanejo",
    "rh"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "acelino popo freitas mostrou que vale por dois e derrotou os influenciadores wat",
+  "titulo": "Acelino \"Popó\" Freitas mostrou que vale por dois e derrotou os influenciadores Watson e Willou na luta principal do Fight Music Show, realizada neste sábado (5), em Guarulhos (SP). O tetracampeão mundial de boxe enfrentou os irmãos, inclusive os dois si",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6THh0Y01oYmVrQUNYU05qakgwU1drUE9lVjMwWmhFM3QxTnR4cDNqYWE2Qm9XZ1RyVWFpdlU5SjRCWjdjYmozWXpQQjdmVDFOUk1UVC1R?oc=5",
+  "publicado": "2026-12-06T04:47:24+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Fight Music Show São Paulo",
+  "detectadoEm": "2026-12-06T05:21:02.177924+00:00",
+  "tags": [
+   "luta",
+   "marketing",
+   "l-grandesp",
+   "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "sim sao paulo encerra edicao de 2026 e articula associacao de casas de shows",
+  "titulo": "SIM São Paulo encerra edição de 2026 e articula associação de casas de shows",
+  "fonte": "Brasil Inovador",
+  "fonteUrl": "https://brasilinovador.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUDdOcnF5Y0hRa1FUd1BPRXpURGlkNlVfb0FYeGlsNUY4TWpqay1hYzR0dVFJcy0zYVR6QTNfRThZaG9pRGZjZ2kzV0Q2dURIUUJzUXF2eGNXYWg0QUlXUTZBbUEtWnBpUWxPdm1qOWNRWWtiN3hvckFzQUdFZGRBRFJBRUhlM0FQZWpvb1BCcDdGQVFyeVI4VHoya0oweHlSbHA5S3p0UDZNWUk?oc=5",
+  "publicado": "2026-12-06T04:35:06+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Fórmula E São Paulo 2027",
+  "detectadoEm": "2026-12-06T05:21:22.381342+00:00",
+  "tags": [
+   "f-balanco",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": true
  }
