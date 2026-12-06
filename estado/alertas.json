@@ -1,29 +1,5 @@
 [
  {
-  "id": "bts anuncia transmissao ao vivo em cinemas de show com ingressos esgotados em sa",
-  "titulo": "BTS anuncia transmissão ao vivo em cinemas de show com ingressos esgotados em São Paulo",
-  "fonte": "Terra",
-  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMTNTR0NvcVhMQnJUTlo5WEpLTnh1elpqSTVndGlVWnJRU0ExNnBNeVo5WFB0OXRRT29La1BQXzNnMG4wbDZLbEk2NXJjR05GWkhGMnptZGZhU29hbjI4VHJvNGUyV2trMlBUWTNvdFRIR19IYVRhdmZsUWRJTGd3M2hoZEx6Y1QxUk1kMGhzNGJTTEZlNWxyX3VnRHBzd2t2NE91WnJqVjVWYnBab0otM24yemxUUjRMM0dpY2d3MHZuQ2FFS09QSl8zSzdyWVJXWmlGd0c0aXd3YldTMUd6c21Jd01uVTJKNzdpLUh2REZ5TjJqcndtMUJTTQ?oc=5",
-  "publicado": "2026-10-30T02:17:15+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-30T12:30:44.876634+00:00",
-  "enviado": true
- },
- {
-  "id": "feriado de 2 de novembro em sao paulo 22 atracoes para o fim de semana prolongad",
-  "titulo": "Feriado de 2 de novembro em São Paulo: 22 atrações para o fim de semana prolongado com ingressos a partir de R$ 12 e opções gratuitas",
-  "fonte": "São Paulo Secreto",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UNmhnVXNnN1NsYTR1V1BsQnVOR01CUzMyTlI5VlRwWnc5NzZwSDlYQWRPb1FYeTN3Znhab0pOb2VOQTVvNmVEcDYzVXNNbTM2OV8yZUpDNHN3Wk9MYmtobk9jdDhwSmdi?oc=5",
-  "publicado": "2026-10-28T19:50:20+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-10-30T12:45:08.277230+00:00",
-  "enviado": true
- },
- {
   "id": "fonte:ticketmaster.com.br/event/calema-tokio-marine-hall",
   "titulo": "Tokio Marine Hall: Calema tokio marine hall",
   "fonte": "Tokio Marine Hall",
@@ -20339,6 +20315,43 @@
   "tags": [
    "cinema",
    "f-anuncio"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "sao paulo x palmeiras veja como garantir ingresso gratis para a semifinal do pau",
+  "titulo": "São Paulo x Palmeiras: veja como garantir ingresso grátis para a semifinal do Paulistão Feminino 2026",
+  "fonte": "Arquibancada Tricolor",
+  "fonteUrl": "https://www.arqtricolor.com",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN3d3cVUxY0h0Wk5udXBzbFR6VU42YzFQVXN5WTF3SkhjYnQ2TTNYWGV6RXdtTTl3YUsxU1NNWktVTlFTSXhvckpRTEdGTDRYa1hpRXNMeFpvb2ZScDExSlRJUGhsTjBiRTFUaXp2dFU1N0xORHE4M0J0cm82RmFFc1dLbUdpbmFKUERDTks5Z1ZoMk9TZlE?oc=5",
+  "publicado": "2026-12-06T12:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "final campeonato São Paulo 2027 ingressos",
+  "detectadoEm": "2026-12-06T12:51:14.148927+00:00",
+  "tags": [
+   "futebol",
+   "gratuito",
+   "f-venda",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "vogue funk retorna a sao paulo no festival em cena 2026",
+  "titulo": "\"Vogue Funk\" retorna a São Paulo no Festival Em Cena 2026",
+  "fonte": "Soda Pop",
+  "fonteUrl": "https://www.sodapop.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV3VmZlB4UnpoN3l4VmwzWVJvREZxVkFrck5nNjlTYlluaXgxNFRyU3dpUXBNMVFRY2RJN2lrSkVSb3ZxbWgycFlpUW9iSzRLZjdOdnVJTjFFcXpBX28tTjRId3lkckVONEF5MUc4X19YQnZxT2I0dVVBUzVOYjZGTGVVZG9pR0ZvRVlB?oc=5",
+  "publicado": "2026-12-05T22:53:56+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "musical estreia São Paulo 2027",
+  "detectadoEm": "2026-12-06T12:51:24.684083+00:00",
+  "tags": [
+   "funk",
+   "festival-outros",
+   "l-capital"
   ],
   "enviado": true
  }
