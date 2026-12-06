@@ -1,17 +1,5 @@
 [
  {
-  "id": "como usar metro e onibus para ir ao show do bts no morumbis",
-  "titulo": "Como usar metrô e ônibus para ir ao show do BTS no MorumBIS",
-  "fonte": "Metrô CPTM",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZlctRHlIM0VueTgxa0h5bnJhd1dIR2RTbTBLNkRBblVXUEtBWVZIeE5SQ3Nfb19nZTlKNXVpV2NfYVA4SUtrcEFDTkIyU2xEUEMxeVpibVJTamItNjVlMEJQeDNmR3p3N3ZOeE54cUF5ZzFJT1lEQm5yZ21zUHFaaUoxelJlbjVralFkTEdvQkpTeWs?oc=5",
-  "publicado": "2026-10-28T15:32:30+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-10-30T12:21:00.312948+00:00",
-  "enviado": true
- },
- {
   "id": "bts anuncia transmissao ao vivo em cinemas de show com ingressos esgotados em sa",
   "titulo": "BTS anuncia transmissão ao vivo em cinemas de show com ingressos esgotados em São Paulo",
   "fonte": "Terra",
@@ -20333,6 +20321,24 @@
    "sertanejo",
    "festival-comida",
    "l-interior"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "ccxp26 sato company anuncia filmes japoneses e chineses para 2027 incluindo novo",
+  "titulo": "CCXP26 | Sato Company anuncia filmes japoneses e chineses para 2027, incluindo novo longa de Jackie Chan",
+  "fonte": "www.jwave.com.br",
+  "fonteUrl": "https://www.jwave.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaFQyZVl3QTk1bWJhemlPZldHMy1mZnZiX2ZOU2xrSU9nbksxQzd6NFJ2YkhROERnYy1zZlB4TGxURmROSGR6RXRIWTE1dDJWckJwcTRORXdRZW1YSDkzeExoRG1jS2xqTHJxM3VFc1UzUVM4VVBxRlRhSVFTdjhFOHo4RUhySjIzZHJRUjNLUkRJb2ZfdWJCVmVTZmRZeU9FeHFhcEJqX2pMc3hhQWo1WmZUTUMxTkN6T19jY0lPS1FDZ3hfWVAwWG1OTkVKTTBE?oc=5",
+  "publicado": "2026-12-06T11:30:32+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "evento de turismo São Paulo 2027",
+  "detectadoEm": "2026-12-06T12:31:15.289187+00:00",
+  "linkReal": "https://www.jwave.com.br/2026/12/ccxp26-sato-company-anuncia-filmes-japoneses-e-chineses-para-2027-incluindo-novo-longa-de-jackie-chan/",
+  "tags": [
+   "cinema",
+   "f-anuncio"
   ],
   "enviado": true
  }
