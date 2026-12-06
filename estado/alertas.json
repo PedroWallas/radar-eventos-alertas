@@ -1,29 +1,5 @@
 [
  {
-  "id": "gian e giovani estreiam nova turne com grandes sucessos em sao paulo",
-  "titulo": "Gian e Giovani estreiam nova turnê com grandes sucessos em São Paulo",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wMFZCLWhoQWF4dnJVV3NVRDdJTDVWOVdQbmQ1aGM3ZmtSX0gyRm90UWVQWDdzTDdpcmVtN05VUVJVZ2kyMXlPYUNTWVczcjlhUFNwVkFIOHdRTXVTNGpRYWNzUjEwRUhxX0NCQjctcTlBcXo4NGhn?oc=5",
-  "publicado": "2026-10-27T23:10:11+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Vibra São Paulo 2027",
-  "detectadoEm": "2026-10-29T21:00:58.773108+00:00",
-  "enviado": true
- },
- {
-  "id": "prefeitura de sao paulo apresenta circuito festival consciencia negra em novembr",
-  "titulo": "Prefeitura de São Paulo apresenta Circuito Festival Consciência Negra em novembro",
-  "fonte": "Prefeitura de São Paulo",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd0xIX09aTzhidW4tb2RxczFuMFhzYnBxbXY4cnpWcEtiS1E4bkR3dHNPbUlYVWZ0UkJvSXEwSTJiWmg1UF9nVzl4OHJsT2pEYTVvQXRwam5XUlptTmFVcjJOT3NDYWUxSEh4bWJzbU1fbEVFNUZrMjNPOFk0blF1dGlnNVptUy1PUldfdjNpUGxpeVFiVHViNmF0YkhBWnllTHpSNFBCSXp1YXBJOGZNWV84VzE4T3UzNHdLU1ZJOGt1eHBmbUdoaEg1OXBTdHc?oc=5",
-  "publicado": "2026-10-29T21:02:58+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-10-29T21:10:41.253422+00:00",
-  "enviado": true
- },
- {
   "id": "baco exu do blues anuncia shows em sp e rj para janeiro de 2027",
   "titulo": "Baco Exu do Blues anuncia shows em SP e RJ para janeiro de 2027",
   "fonte": "Terra",
@@ -20219,6 +20195,40 @@
    "f-venda",
    "l-capital",
    "outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "cantor daniel apresentara show um novo tempo em sao jose dos campos na proxima s",
+  "titulo": "Cantor Daniel apresentará show \"Um Novo Tempo\" em São José dos Campos na próxima sexta (11)",
+  "fonte": "Revista Urbanova",
+  "fonteUrl": "https://revistaurbanova.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM25XS0lUM3E1YmZzUG95X2hSSmxJVkRfZlREbWdGblNTQzdyUXFJWlJVN3c0WjE2OENBWGxKQ1VEakk2cXFwMXY0QWd0b2Q4TldXelAzY1gteGVNVjlMY3YyZFJvTlpKaVJUVTN3eDFpWWRidmVDeUtpREREY21yQ2Y5dWF4bHJsbFdOWTlzYjQzZENUcXE5MGp3MGg0MlJRU3BNV3gwb2V5c2l6M05nRlFUSDBkVHNza2RpUnUyYWN0NTjSAcMBQVVfeXFMTzNuV0tJVDNxNWJmc1BveV9oUkpsSVZEX2ZURG1nRm5TU0M3clFxSVpSVTd3NFoxNjhDQVhsSkNVRGpJNnFxcDF2NEFndG9kOE5XV3pQM2NYLXhlTVY5TGN2MmRSb05aSmlSVFUzd3gxaVlkYnZlQ3lLaURERGNtckNmOXVheGxybGxXTlk5c2I0M2RDVHFxOTBqdzBoNDJSUVNwTVd4MG9leXNpejNOZ0ZRVEgwZFRzc2tkaVJ1MmFjdDU4?oc=5",
+  "publicado": "2026-12-05T21:14:52+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José dos Campos 2027",
+  "detectadoEm": "2026-12-06T01:51:19.207439+00:00",
+  "tags": [
+   "sertanejo",
+   "l-interior"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "brasil corinthians santos e palmeiras em campo veja os jogos deste sabado arede",
+  "titulo": "Brasil, Corinthians, Santos e Palmeiras em campo: veja os jogos deste sábado - aRede",
+  "fonte": "aRede",
+  "fonteUrl": "https://arede.info",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdVAtWnk2dFBtaUstSjlPUndzcDB4RVo4UmVqV21NSC1abV9hZmVDdXBKaFYwUGdvR1lqSHFTbmVNRnFCUG9qWTg4SFRUemVwUWt0S3Ruc3ZmS2RPZHp4dExEdk5YclVkTTRibnZXX1d5SXhWTlNOeEZmdWNPQVZJbkZESm9GVEJjSzE4dVZiakZweVd5clc5TDVualJiaWZORkVsUGRlcFM4TGfSAbMBQVVfeXFMT3hOTG45alMzOG1KMFlad092NEx2U3pHR0RpTUFfNm5mU19yTi04RTBLbG5Hek5SaWo3RWtfV0dKaWpUajlUQUJoS0s5VjR0a0w5ekhfSFZoVFdBeGxYSXRTQ1BLTXZ4RnA2NnAtTFZET2R5UUtKOTFSOUtxc2EtcEVYNUZ1Z040RGpQZXRlQVpXTEZ3S0pWUmVaWk03VGZIbU81V1htRURtcVA2Q1QtYUNDMlE?oc=5",
+  "publicado": "2026-12-05T11:31:36+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-06T01:51:20.779417+00:00",
+  "tags": [
+   "futebol",
+   "l-santos"
   ],
   "enviado": true
  }
