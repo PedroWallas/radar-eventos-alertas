@@ -1,17 +1,5 @@
 [
  {
-  "id": "show do chinese football em sp muda para domingo na burning house",
-  "titulo": "Show do Chinese Football em SP muda para domingo, na Burning House",
-  "fonte": "onstage.mus.br",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGVxV2lqSk9Zd3YzT3Y5RC1qQTNhUHhxRWdCLWtmaHJsOXdYbFAtcnVuMjdKNWxlY0dhNVhBV3hhVGUxb2RCbVg4TWYzanZfQ2Qzd3JidEFrbmo3bFFOYlNNX2JXZTlNVEJQU3FEUmRKcy1UTFpBdWVEeUk0R2ZlUHlGeDdGNC1lWHgwWFgwdXNMZDQzTjlTemZKV2l4QQ?oc=5",
-  "publicado": "2026-10-30T18:12:47+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Tokio Marine Hall",
-  "detectadoEm": "2026-10-30T18:31:03.650806+00:00",
-  "enviado": true
- },
- {
   "id": "corrida no ibirapuera pode garantir vaga em festival com marshmello em sao paulo",
   "titulo": "Corrida no Ibirapuera pode garantir vaga em festival com Marshmello em São Paulo",
   "fonte": "Alpha FM 101.7",
@@ -20402,6 +20390,23 @@
    "f-anuncio",
    "f-venda",
    "f-esgotado"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "ccxp27 ja tem datas e primeiro artista anunciado",
+  "titulo": "CCXP27 já tem datas e primeiro artista anunciado",
+  "fonte": "Trambicast",
+  "fonteUrl": "https://www.trambicast.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzFmRDQ5Y01KaFF4ZkNWZklTeTNTbDdfQ1FxLWZSaUpHQUFSbXhhM2c5UzhOSTRhQXBpV25pRHEtQy0yWlNSR3I2ZE1DZWtTVnRLTFp4bG9CbzZIdmxpYlc4QXE5ZEZwbDhsZUZQWi1UX2Y3eXh3Y1UtdXhzMEtDcGI2eGF1NWFLZzZ0Uk9SVm4?oc=5",
+  "publicado": "2026-12-06T17:18:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "CCXP 2027 datas",
+  "detectadoEm": "2026-12-06T17:31:34.127279+00:00",
+  "tags": [
+   "f-anuncio",
+   "outros"
   ],
   "enviado": true
  }
