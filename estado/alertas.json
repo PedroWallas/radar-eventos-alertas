@@ -1,29 +1,5 @@
 [
  {
-  "id": "ccxp26 anuncia estreia mundial do primeiro episodio de free fire daybreak e show",
-  "titulo": "CCXP26 anuncia estreia mundial do primeiro episódio de Free Fire: Daybreak e show de Alok",
-  "fonte": "Tô Na Fama!",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOemY5MnpES1YwNkQtTG9NdElYN0ZiZ1FCcXpPVjJDekdaODlxV3ZUMXZxeU1LRHBzRDR0WU91ckswb2o0QURKbHlhSzNURURsM1N4eWhMWUxVRzBoTmt4RDlBTkhyY2R6NzZSSGdQbnZ5TUMtWWVLSTVTMnJGLVN3RkRPRm5hZVVCd2NsM0pKZ3h3UmI1U29LdndxWG13QURsbnJsZW9YS3JJYllHWE9rN1hlcFdxb28?oc=5",
-  "publicado": "2026-10-30T15:33:49+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "CCXP 2027",
-  "detectadoEm": "2026-10-30T16:41:07.449931+00:00",
-  "enviado": true
- },
- {
-  "id": "spotify superfans experience chega a sao paulo com lineup de peso",
-  "titulo": "Spotify Superfans Experience chega a São Paulo com lineup de peso",
-  "fonte": "Terra",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNblNpaHVsSk5zSV92Zy1xSGIyNDlJOUJMYzRaSzRUNGdrckZYdE1ST3dHWU5lQmNVc2xhdEF4enRua0Y1cmgyZmkzQ2NSekJpSjU3ZmxvR1BwMVc2cjFLUmVSd3dBNXU1Wk9hbTYxYjFqUWpTUXBoUGswWDB2WkQwZVI2LTBNS2VKXzBiWFFSX0tHTFhILXRYVXVLTExoVThHVTZfR0o0cVBuNThOVmx2VFZPbEw5QXRjdVUxRkRsYVRFVmJNWjVDWDBpUUU5Q0xqWHFNYVhmanFWNFVEVHc?oc=5",
-  "publicado": "2026-10-30T16:46:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-30T17:01:09.705198+00:00",
-  "enviado": true
- },
- {
   "id": "show do chinese football em sp muda para domingo na burning house",
   "titulo": "Show do Chinese Football em SP muda para domingo, na Burning House",
   "fonte": "onstage.mus.br",
@@ -20389,6 +20365,43 @@
    "primavera",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "feira sem gluten de sao paulo realiza edicao especial de natal",
+  "titulo": "Feira Sem Glúten de São Paulo realiza edição especial de Natal",
+  "fonte": "Band",
+  "fonteUrl": "https://www.band.com.br",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzVTcHJ2T0JKT09YeVhVbFNUSFYzOHNZX2VwT3J4UjVJdnRzblFNbllEajZVNzRQSU1OMmIwNlltRHo2TzB6c1lQWkd2M2hjXzNtNjZsbmt2RzR5Z1RNSVVFcUhmTWJ3NWVpZG91R3VKM21YQlN4dHFtZVlXTFc4YW05cjNwbVV2ZEl4dUdqb2s4bngyaHZkWHU5OUtOTjg?oc=5",
+  "publicado": "2026-12-06T11:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-06T17:11:20.327548+00:00",
+  "tags": [
+   "natal",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "mesmo com boicote sandy junior anunciam novos shows apos ingressos esgotarem",
+  "titulo": "Mesmo com boicote, Sandy & Junior anunciam novos shows após ingressos esgotarem",
+  "fonte": "TV Pop",
+  "fonteUrl": "https://www.tvpop.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV2xRNGVaWWVnNU5vQnAzWWJuWUJvM1poMjdUMlR2ZVp3YkxsMGp4ZUV1RlQ3bkZuZzdDQUR6WnUtMzRsdmtIc1lRZnJJWTlDSGFsVTY1MFF6a0ZsTllHWnhWSmZjSTZTZVp3Y0xhRENHemRhVFF4OG9tVGFRQ0NBWjNTem9OOEl5SjJEeDNZc3pSbWIzR0xsX09QVWxGX05TbXB0VGpaaXp6TlFhaEE?oc=5",
+  "publicado": "2026-12-06T16:14:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-06T17:12:28.562655+00:00",
+  "artista": "Sandy e Junior",
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-venda",
+   "f-esgotado"
   ],
   "enviado": true
  }
