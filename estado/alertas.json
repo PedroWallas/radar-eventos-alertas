@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/33514/ingressos-para-reggae-live-station-com-edson-gomes-groundation-e-lees-de-israel",
-  "titulo": "Ticket360: Domingo · 29 Novembro · 18h Reggae Live Station com Edson Gomes, Groundation e Leões de…",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/33514/ingressos-para-reggae-live-station-com-edson-gomes-groundation-e-lees-de-israel",
-  "publicado": "2026-10-30T23:11:15.659228+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-10-30T23:11:15.659228+00:00",
-  "enviado": false
- },
- {
   "id": "nb steak sera a carne oficial do camarote da formula 1 em sao paulo pelo sexto a",
   "titulo": "NB Steak será a carne oficial do camarote da Fórmula 1 em São Paulo pelo sexto ano consecutivo",
   "fonte": "Esporte News Mundo",
@@ -20451,6 +20439,22 @@
    "pop-br",
    "rh",
    "l-pacaembu"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "quem sao os dez parlamentares que sao cobrados pela uniao em r 311 milhoes em di",
+  "titulo": "Quem são os dez parlamentares que são cobrados pela União em R$ 311 milhões em dívidas e estarão no Congresso em 2027",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNd1lVQ0xLRkN2SmFrcnY4NllpTHlId21ONTJrRVNCQ3RBS3lRRDhsQ3pEbnV4Z29pa0V5MW9mdTFzMmxpZVM4NU9HZUVpU01jTE5zSFpRU280WHVnZmZ6WFZTamw4SVFTdjhOZXRKWVpHWnJzcDF1c09yR2NiWDFrc0QxbG54Umw0dTRseDZqVV9BRC1zTUtEVURjWjhZMm0tMllMa1lmWmloLTFrMk5VUHEyWXRuTU1zM0s2VVBCYUtLQmFaZnVCSDlMMU9wcDk4aFFDYzJ3aFhIcWttc2syeEhBQlJyOFpsUWc?oc=5",
+  "publicado": "2026-12-05T00:30:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "evento de turismo São Paulo 2027",
+  "detectadoEm": "2026-12-06T20:51:10.568462+00:00",
+  "tags": [
+   "outros"
   ],
   "enviado": true
  }
