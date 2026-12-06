@@ -1,17 +1,5 @@
 [
  {
-  "id": "quanto o sao paulo esta faturando com os shows do bts no morumbis",
-  "titulo": "Quanto o São Paulo está faturando com os shows do BTS no MorumBIS",
-  "fonte": "VEJA",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOEpNMFExZVJaU0dkendnR0NjVm9iejVhM0QyWDU5YkRpWXhreFVjOF9IN3VOY3BKVG8tejluUWdZVDZWZVpQVmpDRkJzU2F2U0ViU0xtYURITjl3QnEyR1hFdDFDckUta1hjblp5dk9WNHZxdUhIVE5NYlJVeF90a1BSQ3lvcUdnY1Q5X1c0eUlDZjF3NXEtMGliMHJOa1F5T0N3?oc=5",
-  "publicado": "2026-10-29T17:00:31+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-10-30T01:01:09.146399+00:00",
-  "enviado": true
- },
- {
   "id": "ricardo nunes destaca impacto bilionario da formula 1 e anuncia melhorias em int",
   "titulo": "Ricardo Nunes destaca impacto bilionário da Fórmula 1 e anuncia melhorias em Interlagos",
   "fonte": "ncnews.com.br",
@@ -20272,6 +20260,24 @@
    "passeios",
    "trem",
    "f-venda"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "luan santana lota couto pereira com turne que revisita 19 anos de carreira",
+  "titulo": "Luan Santana lota Couto Pereira com turnê que revisita 19 anos de carreira",
+  "fonte": "Folha de Curitiba",
+  "fonteUrl": "https://folhadecuritiba.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbU0yTnpUUHN6NGlUMm5remVEenNBQ3R6OHlRbzdScld2SEF2MG5YTnZ3bER1QXN5eHV1TWVBOFNnYnNRaGJTR3dGcHFRVDRfeElwMkZKaFZXY2tvVExLdE1pZFlWb2lsVFNBb1V5M0cyN1dmakxRLXd3Y3VvSEJKLTNiMGVHbG81RjBOSDNkdndIaC1fY2xEQVNuZEx4S0N1M1NRY0FRY2c3dw?oc=5",
+  "publicado": "2026-12-06T03:55:12+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-06T04:42:54.202387+00:00",
+  "artista": "Luan Santana",
+  "tags": [
+   "sertanejo",
+   "rh"
   ],
   "enviado": true
  }
