@@ -1,17 +1,5 @@
 [
  {
-  "id": "nubank parque supera 2 milhoes de pessoas em 2026 com jogos e shows",
-  "titulo": "Nubank Parque supera 2 milhões de pessoas em 2026 com jogos e shows",
-  "fonte": "Gazeta Esportiva",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM2pONXpXY0l0YVBBdW1KT09GNE1ySEJOd3B5RDgtZnFXSV96ZmpMdVF5aF9nUi03LWxzU0d5SEgzSGx5NllJQkRkZkIzdVFpYzFxWXZUSUZtdHlTaE4yYlhreVB6VlFSVnBGUF9VS0NPdExQTHJjbGFRMXVOa3FndllKNEpEQzBLb1J2X0ZEclNMcDljVTlnME9ENNIBoAFBVV95cUxPS091bk9EU3poSEVlSDJoa2kwODItQ0JVZ0tscjJ1Qm83Sk9NZXlrU0g5aGE2dnJHS29ZOE1PMXBZbE05MEpkTkRMYk5qWGs1X2puWUVFaFVmelJZOXJLekM3Z3Zxc0JDNUU0czI3T2l5b3dwRm85c2ZlZWI4eWtKRWhoTV9TbEFiNkwzLTgwSmJ6aHJZNk5UOUhiaTZSTEdV?oc=5",
-  "publicado": "2026-10-29T22:11:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-10-29T22:30:51.323311+00:00",
-  "enviado": true
- },
- {
   "id": "pelo menos fatura alto sao paulo deve receber quase 15 milhoes por shows do bts",
   "titulo": "Pelo menos fatura alto? São Paulo deve receber quase 15 milhões por shows do BTS",
   "fonte": "SPFC.net",
@@ -20240,6 +20228,25 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "show de ed sheeran em sao paulo sp abre agenda neste sabado 5 apos crise com atr",
+  "titulo": "Show de Ed Sheeran em São Paulo (SP) abre agenda neste sábado (5) após crise com atrações na turnê",
+  "fonte": "Mix Vale",
+  "fonteUrl": "https://www.mixvale.com.br",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYmlTSzYteVV5cEhnY3JuMkEybmFid0ZMUlRidmJxLVdZcThicDd6ZmZ4dW1LRXhJSkFhYkFkd2k5ZG01dEJ0V2FNUTFzOGNVUVhBVllhaXBVR0g4bVdfNURYYTJDMHdXbVNWbFhaNDBDOHBqR201SVRjR1Jtbzcwa1MzRTF0N194eHFuVDltUHJBVkxMMWo1UVpGTHBoemVYNUdBLWdxeUpCVkhCLTJ6WVQ0d0VfNTdPaUZJMzkzNW9qR21yS05QT1FfcmVEd9IB0wFBVV95cUxObUh5XzNJMUUxRkhUWmNoUjltQUdvejBkSWQ1WVctTzJoM3JiTExYVDNnc1FxSmV3dHlYdWM5SjBGdll6T3pPcmpKVktjWGxmV1VGLS1BTHNDVkYzbGJpN0RnUHZBTDVLd0trN29hMERHR0VVdUljYy1PQi1FQlAwQktveGVGZzktVmNxdjU1SkROdVY3aEQ1WjVmYUNwYTktWWFDQzhIamc0UXZqXzJ1NVdvN2l1V1Z6RFduc2JSSm1lMmxVcTNJU01XcWdXTEkxa3Nn?oc=5",
+  "publicado": "2026-12-05T20:27:52+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Ed Sheeran\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-06T02:11:42.470778+00:00",
+  "artista": "Ed Sheeran",
+  "tags": [
+   "pop-inter",
+   "f-atracoes",
+   "l-capital"
   ],
   "enviado": true
  }
