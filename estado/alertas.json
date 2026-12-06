@@ -1,17 +1,5 @@
 [
  {
-  "id": "bts em sao paulo metro tera embarque ate 0h30 durante shows",
-  "titulo": "BTS em São Paulo: Metrô terá embarque até 0h30 durante shows",
-  "fonte": "BNews SP",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZjV4TGx4cDFrdFBWTDdQbmphLXZIVnVmU2pkMDFJZTVwVFVRRkJNd1ZfZ0swZnY0aGtoSkVwX2s1eXRTUnJzdk5sOXRvZTU5OEtpaDJMTVFGaVNhS1BjNERiTlloUnJiWllCaVJJQUhsZC1JTjB3VHRwN2l2QVJfSzFuZlhaRS1IZldxc0FTREcxdHVISlpST2FINHczSF9faGxWdGtMNjAxRDFEbDltSFdBU1lvX19Za1U1OU5R0gHDAUFVX3lxTE1CN3psWEdmWEVvbkRFdVIwcGNwODU0ZHo3UWlNRU5YOHpsT2Y4ZTlyV0xTZDhlS3JzTEFjWTYzQmZlbFVfamY0Mk9ZaW05MmNabHJadExiTzhNM2FpSkxFNkFYaVQtUmEzUHdGV01rdnMwb2J2d3Qtd3NDWjJ6T3JsQnZuNjhPMGI2Q2ZTbURybmFKYnhsbDZOSGRuVUhLZFlTWHlZN3RQYkVXYWxUb3NhY09tdDBWcTdZMHNqSTVZd0tGZw?oc=5",
-  "publicado": "2026-10-27T22:50:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show MorumBIS 2027",
-  "detectadoEm": "2026-10-29T20:30:47.702093+00:00",
-  "enviado": true
- },
- {
   "id": "budah abre show de jorja smith em sao paulo nesta sexta 30",
   "titulo": "BUDAH abre show de Jorja Smith em São Paulo nesta sexta (30)",
   "fonte": "Billboard Brasil",
@@ -20202,6 +20190,28 @@
   "linkReal": "https://www.jwave.com.br/2026/12/ccxp26-amora-serie-de-juliana-rojas-sobre-relacoes-entre-mulheres-ganha-data-de-estreia-no-canal-brasil/",
   "tags": [
    "outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "natal iluminado 2026 transforma o centro de sao paulo com shows cortejos circo e",
+  "titulo": "Natal Iluminado 2026 transforma o Centro de São Paulo com shows, cortejos, circo e patinação no gelo em um fim de semana de atrações gratuitas para todas as idades",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQZ1ZCVXhNQk5LLVA3XzJaOHdxYzdPSjNnMDBzU2NHdDVqV3JHS3hzWjgzNnJLWjQ2VDNnd2tNb1RWRGtLMHlPT19hUG5nZHRVSlRqbmoxWnBxT2xCNGE2UzFqUTQxd1hTVTYxX2kza3dXcElmN1N5MTRzQ0hyenRxV3otYWdNc3BJSE94ekFTUE5FOUFSRWpPVUs0c3ZnYmNwZHo3blZqNjlWLS16dUJIRkIzbkd3dVlOR1d1RGlTaDc1WXNlb1VjNGxHYXR4YUFHR0Q3R2RHTURNaEtSLXFVYTZ5enVyaEpUcFJFLTQ2U3pNeEVpZ0FoeWI0RnFHN1g2SUQzNXQtM0JXRlBGQ2hjVGw4VWlEbzc1OVBadWFWemJfa3M?oc=5",
+  "publicado": "2026-12-06T00:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-06T00:10:36.867629+00:00",
+  "anuncio": true,
+  "tags": [
+   "show-gratis",
+   "circo",
+   "gratuito",
+   "natal",
+   "f-atracoes",
+   "l-centro"
   ],
   "enviado": true
  }
