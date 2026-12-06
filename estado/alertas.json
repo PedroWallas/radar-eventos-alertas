@@ -1,17 +1,5 @@
 [
  {
-  "id": "tudo que voce precisa saber sobre o show das pussycat dolls em sao paulo neste s",
-  "titulo": "Tudo que você precisa saber sobre o show das Pussycat Dolls em São Paulo neste sábado (30)",
-  "fonte": "Alpha FM 101.7",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaUppS0ZZd2thSUsyLXBPRlhySmF4cjBjNjk3NkRvMGtqZ05uamVrQlBWdTVwclVxc19JQ3hGNHJHajA3UWlIc3hDRG1xc2V4RGsyaDRrSHJVMW9xZkxYV2NJX0pkaUs3MHFrc3pZWGM4UkwxdnYtZ1ktcHl4WEl5Z1M0OXF6YlVhaWxhY0FjZkRmZDhXTHFkRzcyM2FoamdySTU2NHQ4bVpZRFFvNWtTX0dwSTBiYVpNZ0ZqUmJZWGU?oc=5",
-  "publicado": "2026-10-30T18:46:43+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-10-30T20:00:52.462717+00:00",
-  "enviado": true
- },
- {
   "id": "com ingressos a venda sao paulo inicia treinamentos visando o classico",
   "titulo": "Com ingressos à venda, São Paulo inicia treinamentos visando o clássico",
   "fonte": "Blog São Paulo Sempre | Daniel Perrone",
@@ -20420,6 +20408,25 @@
    "luta",
    "l-grandesp",
    "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "coldplay anuncia serie de shows no brasil em 2027 datas e locais ainda serao div",
+  "titulo": "Coldplay anuncia série de shows no Brasil em 2027; datas e locais ainda serão divulgados",
+  "fonte": "Impactto News",
+  "fonteUrl": "https://portalimpactto.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNakdZNE1oVzNRYlp6R2FQWjBkbTJ6SnI0b050cFBfY01sVnI1LW5QMzZybjh1dGxFU29YeHEtZFlSRDU0MkhxZTljSGJEM1VsTlliMXRBcGRsdEdUay1rVS1zS3I4YktvVGJqVjRQTmdNOTBfY1hiRTgweVhPdEVqZ3R0dGc3eFJuU1dxMWJqRjJob21RdVpxTmFMT2hUZl83TTk4MFNwMk1Fa1B2SHFyVTluVHBiSnZHc3puVQ?oc=5",
+  "publicado": "2026-12-06T15:16:12+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia show no Brasil 2027",
+  "detectadoEm": "2026-12-06T18:20:44.624295+00:00",
+  "anuncio": true,
+  "linkReal": "https://portalimpactto.com.br/noticia/19853/coldplay-anuncia-serie-de-shows-no-brasil-em-2027-belem-pode-entrar-na-turne",
+  "tags": [
+   "pop-inter",
+   "f-anuncio"
   ],
   "enviado": true
  }
