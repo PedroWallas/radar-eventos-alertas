@@ -1,17 +1,5 @@
 [
  {
-  "id": "ronnie wood abre o jogo sobre saude e rolling stones enfrentei o cancer duas vez",
-  "titulo": "Ronnie Wood abre o jogo sobre saúde e Rolling Stones: “Enfrentei o câncer duas vezes”",
-  "fonte": "VEJA SÃO PAULO",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkIwV1VrY0RTWWtJXzV5M0NWR0ctWllmX0FSTXE5TXA2MEc3M3hXN2d2LWFHdGtHRC1SZ294TDJnOU5ROFFwQklRUzd3TmRENzQwNlpTMVF1R0dkVjAwVjhySFJBdVA1aHpmVm1pYmppVHBWX0pkY1FvQ0RpOE5ZSFdTRWJvTlIzQ19DMVhTdF8?oc=5",
-  "publicado": "2026-10-30T10:00:59+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-10-30T10:30:47.142210+00:00",
-  "enviado": true
- },
- {
   "id": "ivete sangalo explica adiamento de show em sp e desabafa estou consternada ibahi",
   "titulo": "Ivete Sangalo explica adiamento de show em SP e desabafa: 'Estou consternada' - iBahia",
   "fonte": "iBahia",
@@ -20319,6 +20307,26 @@
   "tags": [
    "l-interlagos",
    "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "com ingressos esgotados jensen ackles leva multidao a ccxp",
+  "titulo": "Com ingressos esgotados, Jensen Ackles leva multidão à CCXP",
+  "fonte": "SBT News",
+  "fonteUrl": "https://sbtnews.sbt.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa1BEc1M5a1laSTY5bDBjLUFWUDF2OFE0NDV5SHliLUVDeFRUYW9GWFdoVlNFLUFZTkFjMzJTUWVSZS13RTZ0dHpsSzRaanhzV3dJTHp1dHRVekM0Ykw2Zk51VE9EcUtrV3REbjM3Z09tV1NPTnZDdThWNWx1QjJURHFka2dmRG5wM2syVktjWDNaU2U4UmN1R1lkTGJUQ2V6U0E?oc=5",
+  "publicado": "2026-12-06T01:41:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "CCXP 2027",
+  "detectadoEm": "2026-12-06T10:41:12.681763+00:00",
+  "anuncio": true,
+  "linkReal": "https://sbtnews.sbt.com.br/noticia/brasil/com-ingressos-esgotados-jensen-ackles-leva-multidao-a-ccxp",
+  "tags": [
+   "geek",
+   "f-venda",
+   "f-esgotado"
   ],
   "enviado": true
  }
