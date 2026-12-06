@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticketmaster.com.br/event/calema-tokio-marine-hall",
-  "titulo": "Tokio Marine Hall: Calema tokio marine hall",
-  "fonte": "Tokio Marine Hall",
-  "link": "https://www.ticketmaster.com.br/event/calema-tokio-marine-hall",
-  "publicado": "2026-10-30T13:21:30.473770+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: tokiomarine",
-  "detectadoEm": "2026-10-30T13:21:30.473770+00:00",
-  "enviado": false
- },
- {
   "id": "senacon da 24 horas para live nation e ticketmaster explicarem caos em show do b",
   "titulo": "Senacon dá 24 horas para Live Nation e Ticketmaster explicarem caos em show do BTS em São Paulo",
   "fonte": "ncnews.com.br",
@@ -20352,6 +20340,22 @@
    "funk",
    "festival-outros",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "deolane bezerra tera audiencia na justica em 2027 apos delegado entrar com acao ",
+  "titulo": "Deolane Bezerra terá audiência na Justiça em 2027 após delegado entrar com ação e pedir R$ 81 mil por declarações feitas pela influenciadora",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOOWFRc2Y3NUo1MjBlNF9fcGZ0QlVjQ21KQzFtZzBjSDF5VUVnWlFFN1lXbHJFSXUzUmh0c3VJZ2pTRmpHVzlWWWl5SGJUTGs5ZGZQOVpwdUl4TE9yMDNkVGJCc0FfOGtUYTRucmtxMlNnMUlJcFFmRXVUVTQ3T2ZVd0k1V2o5OVU2MmVYWDhwRkJoZUtrbE5NQ2dDclhRSjBDYW5hQ3RMZGQ4R0NldXQ0SVlralFQaWdRTngxcVh3V0ZlMERPLWgxS2NMWnRNTFFDXzdpbE1UczJxUUVJUWM5R0VFOGRXYXNvbUs3U0t0WDdtYlUzU29qZHV3aHdFLUNmQVJJdE5B?oc=5",
+  "publicado": "2026-12-04T20:06:48+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "evento de turismo São Paulo 2027",
+  "detectadoEm": "2026-12-06T13:21:11.957144+00:00",
+  "tags": [
+   "marketing"
   ],
   "enviado": true
  }
