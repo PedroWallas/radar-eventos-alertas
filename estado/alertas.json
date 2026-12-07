@@ -1,17 +1,5 @@
 [
  {
-  "id": "o cpf ja ta na mao depois de dois shows lotados o bts esta realizando a terceira",
-  "titulo": "O CPF já tá na mão! 🇧🇷 Depois de dois shows lotados, o BTS está realizando a terceira e última apresentação em São Paulo neste sábado (31). Nossos reizinhos ainda surpreenderam o B-ARMY ao conversar com a plateia em português. OMG! Daqui a pou",
-  "fonte": "Instagram",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DOEJOekpUT3FpVU4tcGhHQm5KWTJlaGl6cFhaYXRVb2wxdnh4NGhqcHpSOU5UVzYxQnBMbDk3Q2Z5RHFNcGJBSDJpY2dFcndtNkwyRGxB?oc=5",
-  "publicado": "2026-11-01T00:02:49+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-11-01T12:40:46.174676+00:00",
-  "enviado": true
- },
- {
   "id": "bts lota morumbis no 2o show senacon cobra explicacoes",
   "titulo": "BTS lota Morumbis no 2º show; Senacon cobra explicações",
   "fonte": "SpaceMoney",
@@ -20668,6 +20656,25 @@
   "tags": [
    "protesto",
    "agua"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "falta de energia em congonhas faz aeroporto operar com geradores",
+  "titulo": "Falta de energia em Congonhas faz aeroporto operar com geradores",
+  "fonte": "Folha Vitória",
+  "fonteUrl": "https://www.folhavitoria.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNms5eFpwcjU2bUw4YlBRSHRRdHNuclBGQUM2b0p4VUVYOG9KdHVXZ1N1cTVBRlBxVUI3bF9DUHdEdmZsSVc3dEQzVDU1eUkweW04T2VOY0NTNFZXMXRqci1Jb0s1VGNYUXdGdjBZQVp5UG8xNUNIeU1KX0M4SXIzX3dOdENTRWJWZ2VkdjZ1UlA3ak9seXZySFhoVi1oQXZIeUU3MWlKQldXcVE?oc=5",
+  "publicado": "2026-12-07T14:03:03+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve aeroporto Guarulhos Congonhas",
+  "detectadoEm": "2026-12-07T14:10:59.337202+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/aeroporto-de-congonhas-opera-com-geradores-apos-falta-de-energia-em-sp",
+  "tags": [
+   "aeroporto",
+   "energia"
   ],
   "enviado": true
  }
