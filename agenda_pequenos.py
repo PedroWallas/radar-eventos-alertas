@@ -269,6 +269,7 @@ def pagina_sesc(u, h):
     return presencial(nome.group(1), dias[0], dias[-1], local=f"Sesc {unidade}", cidade=cidade, uf="SP", tipo=tipo, url=u)
 
 
+# Fora de FONTES: em 07/12/2026 o Sesc respondeu 403 ao servidor do GitHub (só abria de internet comum). Não contornar o bloqueio; religar só com autorização do Sesc ou outra fonte permitida.
 def sesc(cache, tudo):
     """Sesc São Paulo: atividades de todas as unidades, lidas das páginas listadas no mapa do site (o robots.txt permite; a busca interna recusa robô e não é usada)."""
     ua = "Mozilla/5.0 (RadarEventosApe/1.0; +https://github.com)"
@@ -293,7 +294,7 @@ def sesc(cache, tudo):
 
 
 FONTES = [("cafebugado", "Café Bugado", cafebugado), ("luma", "Luma", luma), ("doity", "Doity", doity), ("even3", "Even3", even3), ("devevents", "dev.events", devevents),
-          ("entidades", "Entidades e câmaras de comércio", entidades), ("cultura", "Centros culturais", cultura), ("zig", "Zig Tickets", zig), ("sesc", "Sesc São Paulo", sesc)]
+          ("entidades", "Entidades e câmaras de comércio", entidades), ("cultura", "Centros culturais", cultura), ("zig", "Zig Tickets", zig)]
 
 if __name__ == "__main__":  # confere os leitores um a um: python agenda_pequenos.py [id]
     import sys
