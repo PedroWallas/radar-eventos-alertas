@@ -1,17 +1,5 @@
 [
  {
-  "id": "domingo aereo afa abre 4o lote com 20 mil ingressos gratuitos no interior de sp",
-  "titulo": "Domingo Aéreo: AFA abre 4º lote com 20 mil ingressos gratuitos no interior de SP",
-  "fonte": "G1",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbHMwcTZrV3ZEYXp5WjdJcGVsVXlvdnlzTUZGSGhmaE5qOF9nLXo0WGgxOC1MaHM4dU9DNDBidFRFaEpTMzU5S3Z6ZnlTMFZ4M05QRFgwbDFiN3J1RWdqZkRxSm9zcDZMVExsemQ5bEYwbUY1WHJoTFExUUhVZU9HSjJZc0VBa3NWYU9yQzNPV2NLQkpOZGVidFVTc0ZhWDN2M0k3bVZBUm13UzVkTjUtVXM5NE56UGtLZ0VHbHF3WjFwdmV2cDhPcFJhV1FxdXdFOUNYdGdiaUdvYW5mS3ZR0gHuAUFVX3lxTE55VkpLQnVHb25KN21OUEhrUmJiVWU1eEY5TEx2aDlmRXIxQVNhMGV4NnNnOHJ3c3hJS0x0MWh5eVk4Ry1nekI3MVdtemtjdlpJd1h0RkFoMll2OWZjOUFSSlhudFpxYVhoVl9oVXpxa21admRpbXlQdC1nQnRKSFdvZ1MxLW9xNFhBTnlyYmhiRlllbEVldEdBYVlna0h6YkpZOXVfWl9nOXVLRndwbHJ2bjFJVmZVaDJqb1BoS2RFRHVXOWgxQTZRRVNGVVBMRFRJbmtGVW5paWxFMFZ1Sm5TdE1ZRVFmUDh2aWQtX1E?oc=5",
-  "publicado": "2026-10-30T15:45:34+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-01T02:31:08.397176+00:00",
-  "enviado": true
- },
- {
   "id": "sao paulo esfrega as maos de olho em bolada com shows de astros coreanos veja qu",
   "titulo": "São Paulo esfrega as mãos de olho em bolada com shows de astros coreanos: veja quanto clube deve faturar",
   "fonte": "Avante Meu Tricolor",
@@ -20619,6 +20607,24 @@
    "chuva",
    "energia",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "em turne de 50 anos de carreira djavan transforma show em noite de amor e emocao",
+  "titulo": "Em turnê de 50 anos de carreira, Djavan transforma show em noite de amor e emoção em Maceió",
+  "fonte": "Já é Notícia",
+  "fonteUrl": "https://www.jaenoticia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa3V1ZUNBUWNVamNHRXJ6bFdYVExKX3VqRlFub2xEckpaOGdGVHpLdVdXakJfVmJMMG9GMW0xc3BzcERTVjBDTEJrb09ObGpRSElwQXFXVXpBNk1KMS0wSmxIT0tUNDEwaUNfMGVJZDVuajlQLVNWa3lrY09WcHh1UG9EQ1F6WlBjelduY1ZFUlU2Y0NZRkRLLXlhbFBGSTJRU2hXX1BZX1VqRkYtTHVLTnNaSzVNOGVUMTJrMmdYRmlUSDdFYl84NjZIYl9PRG1LSm1vYTNORXNHZE1sRkpkdA?oc=5",
+  "publicado": "2026-12-06T18:03:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Djavan\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-07T10:42:53.205583+00:00",
+  "artista": "Djavan",
+  "tags": [
+   "pop-br",
+   "rh"
   ],
   "enviado": true
  }
