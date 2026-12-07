@@ -1,17 +1,5 @@
 [
  {
-  "id": "gp sao paulo de f1 tera shows de iza joao gomes matue e paralamas na fanzone de ",
-  "titulo": "GP São Paulo de F1 terá shows de IZA, João Gomes, Matuê e Paralamas na Fanzone de Interlagos",
-  "fonte": "Gazeta Esportiva",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR1Qtd2g2MTVxV09zMHFxY2FFMVVRODFpSGowOVc0MGp6cHZRcnpNcHNrOWcwRXQteFVRNFg3V0ZPN3dSREZsNHBsdnQxV2dzVEdpRU5pRG9tT01WeFRUZFBqU3JfeVhwNnhoZklsVHFuaHFaY1ZEM2dnR1hZcmNQVnJLbWhaTWNSTllxQ3F3YVlUMHhHNUliYVFsSXZib1JHUHNvQnlrNW1lODJRMjJreXE1d2F5VVXSAbwBQVVfeXFMUFc5SWt0RkZnQngxWVhRajEwMjgtLUxGMF80UjdIb0R5MnhhLXUxV0RZeThUTFVVYUdaWjdhOWxHVG1oX2hacWplRnFYNnZwWndOT2U4RE9mS1JKR1A3MkkxY3k0MFQtb28yLVd6bHR4cEZhZUJNbklnN0k4UlRJTEttdzFkSUE5aUJVdWtyLS1iSmU1WWs1ckFRT19FQ0kyYUNmc0o3bGJxLUxqX3lCQ0J5c0p1R2pUWjNlN1Y?oc=5",
-  "publicado": "2026-11-02T14:35:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-02T16:20:45.183951+00:00",
-  "enviado": true
- },
- {
   "id": "the jacksons antigo grupo de michael jackson anuncia show em sp",
   "titulo": "The Jacksons, antigo grupo de Michael Jackson, anuncia show em SP",
   "fonte": "Times Brasil | CNBC",
@@ -20855,6 +20843,25 @@
   "detectadoEm": "2026-12-07T17:11:24.219849+00:00",
   "tags": [
    "f1"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "apagao atinge aeroporto de congonhas e provoca atrasos e cancelamento de voos",
+  "titulo": "Apagão atinge aeroporto de Congonhas e provoca atrasos e cancelamento de voos",
+  "fonte": "Diário da Manhã",
+  "fonteUrl": "https://www.dm.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYlo4c2FaM0k5aFhtMng4Vm1NanlWQ21CRms5dUtXa0VQRXJRWXhCOWU1dW5pN1lnbkQzZEhnUHRIanRsTVV5ZHFXSWdnX0tvMm4ycFpKQ1dIc3YzN09YTEplR2RWZXVhb2FPNkFqSzItd3ZnRzEyeEZndE55YnRFX0R4dnJMaDEwc0RhMlBwVmVLSXhIQkRXTFlYeXpCbEx4Q0h3YUpIc2d4X0k?oc=5",
+  "publicado": "2026-12-07T17:09:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-07T17:21:00.070144+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "aeroporto",
+   "energia",
+   "f-cancel"
   ],
   "enviado": true
  }
