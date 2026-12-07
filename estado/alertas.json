@@ -1,29 +1,5 @@
 [
  {
-  "id": "musical sobre gilberto gil entra nas ultimas 30 sessoes em sao paulo",
-  "titulo": "Musical sobre Gilberto Gil entra nas últimas 30 sessões em São Paulo",
-  "fonte": "Rato de Show",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeEdna0E5R0tJdEZMMVd3ZEJxMjVVRGdmdS1UdDFMX0YwU3NXcnlGZl9zUFFGVWNXN2w2RWZYOEQxbU5xVHAwYWFZcFhiZ0Y4RVdqQ2trTmJlNTdZYkdxSEE5SGhOWG92Y1hfVXlBUHJRZ3RXMHV5S1NuV0MtVXpGajBrWkNsN1lwNzA0emJaQ3NmN055eURuWUZXRjdfc2c?oc=5",
-  "publicado": "2026-10-31T14:24:33+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-01T22:31:08.929900+00:00",
-  "enviado": true
- },
- {
-  "id": "geek festival asiatico 2026 tera entrada gratuita e army day em sao paulo",
-  "titulo": "Geek Festival Asiático 2026 terá entrada gratuita e ARMY DAY em São Paulo",
-  "fonte": "Portal G",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wZ1g2RHZhX0FEY2NySkJrNnFHTzlMRjBZb2VWMlZHNjcwdXBvdUhXOEI0eHF3ZzN5LTRTY0lRTGFPXzNpYV95a3NnN18xMzJRY2I0NVBfeTB3eFpuRmVrcE5wOVJmanFBNnJMMk5n?oc=5",
-  "publicado": "2026-11-01T22:07:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-02T00:01:09.336735+00:00",
-  "enviado": true
- },
- {
   "id": "andre juca participa como palestrante de congresso internacional de retina e vit",
   "titulo": "André Jucá participa como palestrante de congresso internacional de retina e vítreo em São Paulo",
   "fonte": "Márcia Travessoni",
@@ -20790,6 +20766,44 @@
   "detectadoEm": "2026-12-07T16:20:50.709573+00:00",
   "tags": [
    "lolla"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "jota pe fara show exclusivo no deezer live 2027 em sp",
+  "titulo": "Jota.pê fará show exclusivo no Deezer Live 2027 em SP",
+  "fonte": "Billboard Brasil",
+  "fonteUrl": "https://billboard.com.br",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BZ0tkS2hHNFhJcVY3SC0ycWM2RnhsV0FjMVRHWURfc3ZXVTRScjVkZXk1c1lYdlJFeDdUMHdUS09YM1NCdEQ5U3YtM2dGbUUxLWtOZS1JaUg3MF9XSGFfRDMzS3FtSGdiT0VRcDliU2hQZ3M?oc=5",
+  "publicado": "2026-12-07T16:20:25+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-07T16:30:56.470420+00:00",
+  "tags": [
+   "f-anuncio",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "sandy junior esgotam residencia e anunciam seis shows extras ao morumbis",
+  "titulo": "Sandy & Junior esgotam residência e anunciam seis shows extras ao MorumBIS",
+  "fonte": "Rádio Independente",
+  "fonteUrl": "https://www.independente.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHg2SFhQUG51NnhSYURHdGtQWFZSZ2ZXamxOZEpGN3FrYjFHRWZtbEVjRmZkV3pSOWhjemZERVUtbTljM2xBRTJIdjNIVUF2WlpCNkRRVXdtU1pqLUdiNnJ0WXF2eUk2LThaV0d1STBsakJKbmQwY0RDczExNDFLMTR4dkFUNFpTS0FXSlc3V3M2Q2J4OXFSWHhHdF9CeHhicWFxeTY4eXdnbDV5QmFXMA?oc=5",
+  "publicado": "2026-12-07T16:29:40+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-07T16:32:28.680095+00:00",
+  "artista": "Sandy e Junior",
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-esgotado",
+   "l-morumbis"
   ],
   "enviado": true
  }
