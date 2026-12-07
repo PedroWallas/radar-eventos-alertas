@@ -1,29 +1,5 @@
 [
  {
-  "id": "primavera sound sao paulo 2026 4 atracoes que representam a musi",
-  "titulo": "Primavera Sound São Paulo 2026: 4 atrações que representam a músi",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwaG1KTF85MkNZa2Z2Zi1CSkVhUmtjYVlvUldKUmptREMzSzFoelVIR2tzWDB1RjQ3NjdVNkNYQjA3SHJnWks3Skt5eGNuRmQyVUFMYVFSc2pjQWw3VXZHT3pCYzBpOUJMWTZGZFByYnp6MWsxWGI0ZDN3?oc=5",
-  "publicado": "2026-10-31T13:00:08+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "Primavera Sound São Paulo 2027",
-  "detectadoEm": "2026-10-31T13:31:23.245131+00:00",
-  "enviado": true
- },
- {
-  "id": "norte cartel retorna a sao paulo apos turne europeia de 16 shows em seis paises",
-  "titulo": "Norte Cartel retorna a São Paulo após turnê europeia de 16 shows em seis países",
-  "fonte": "Rato de Show",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT1dFVFpVZVRiZ1RoTEVYTWN2R1pGeWVRRDZmVDByMHZPaVludjBMSUpCNmV5SmhZakRRbDZKOUcwamR4V1BxQUlPYlZkLXJ5RXBQcUdlWEltV215dlZfM3B5OHUyZ1dkbEowdGhJTzdCUkd4U0d3cnZzdE9SUEJTSG83Zlc4aExveTIydE1QZFhhN29uZ2FOWEhEOWJZWEtaWlZfN29VY0hTVnBfYVE?oc=5",
-  "publicado": "2026-10-31T13:44:26+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-10-31T13:49:47.314849+00:00",
-  "enviado": true
- },
- {
   "id": "diva acessivel nicole scherzinger atende fas do the pussycat dolls apos show em ",
   "titulo": "Diva acessível! Nicole Scherzinger atende fãs do The Pussycat Dolls após show em São Paulo",
   "fonte": "Gshow",
@@ -20535,6 +20511,43 @@
   "tags": [
    "rock",
    "festival-musica",
+   "f-venda"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "ccxp 2027 confirma datas e abre venda de ingressos",
+  "titulo": "CCXP 2027 confirma datas e abre venda de ingressos",
+  "fonte": "Real News",
+  "fonteUrl": "https://realnews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNM2NUSDFlR2tOZ2JuOXNKMXBMY0JmMzF2b2VKcDdOVmhIYkRZTFJ5QmlaeGdFck14RHZFdzNSdUJRU2Y5R3ZrRFZjRkdfMG5XUUs3dVVaSlpjRTdFeUd5VUExN3lhOXJWQ0tzbm9R?oc=5",
+  "publicado": "2026-12-07T02:02:57+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-07T02:10:49.565724+00:00",
+  "anuncio": true,
+  "tags": [
+   "geek",
+   "f-anuncio",
+   "f-venda"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "the town abre vendas de ingressos em dezembro com tres modalidades de entrada",
+  "titulo": "The Town abre vendas de ingressos em dezembro, com três modalidades de entrada",
+  "fonte": "Guia Folha",
+  "fonteUrl": "https://guia.folha.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONldBa3dlNjk0M1hHUTdCaWZzdUVsR3hHdlU1VTFMUmdIQWVYLUdnamR6VWY3OFdRcXdTVXlqRkJwT3oyR004ZHN0dVN2eEZ2SGExZ2hPdEYxa2N0UlpvNXBjMVplYkZUN05oM0RSdXMwY2RNTExGT1FUOE1od1ZzZllZY0JHcEd0bWJRaHZFNnFtelZBWVZWSThHRlJRb2kyX1EtMk16dHhNSmhpbFFvSGxBUXk5bzVhVllXOTQzdlpBbGRuZlE?oc=5",
+  "publicado": "2026-12-07T02:00:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "festival gastronômico São Paulo 2027",
+  "detectadoEm": "2026-12-07T02:11:39.479571+00:00",
+  "anuncio": true,
+  "tags": [
+   "the-town",
    "f-venda"
   ],
   "enviado": true
