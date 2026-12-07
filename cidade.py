@@ -26,7 +26,7 @@ from monitor import buscar, chave, tem
 AQUI = os.path.dirname(os.path.abspath(__file__))
 SAIDA = os.path.join(AQUI, "estado", "cidade.json")
 DIAS, MAX = 30, 6000
-POR_RODADA = 30  # buscas no Google Notícias por rodada; o resto fica para a próxima hora
+POR_RODADA = 40  # buscas no Google Notícias por rodada; o resto fica para a próxima hora (209 buscas: volta a cada ~5 rodadas)
 
 # Recusam o servidor do GitHub (chegam pelo Google Notícias): Metrô CPTM, Repórter Diário, Mercado & Eventos, IT Forum e Webrun.
 # (nome, endereço do RSS, é jornal da cidade?). No jornal da cidade a manchete não precisa dizer "São Paulo".
@@ -54,6 +54,8 @@ CONSULTAS = [f"{t} São Paulo" for t in (
     "roda de samba", "festa eletrônica", "baile funk festa", "bloco de carnaval ensaio", "ensaio escola de samba", "festa de rua", "feira livre cultural", "mercado de Natal", "iluminação de Natal", "corrida de rua domingo", "passeio ciclístico", "campeonato", "torneio", "evento gospel conferência",
     "encontro de carros antigos", "encontro geek cosplay", "evento gamer", "parque programação fim de semana", "interdição de vias evento", "CET evento bloqueio", "operação especial metrô evento", "ocupação hoteleira", "turistas esperados", "protesto manifestação avenida", "greve")]
 CONSULTAS += [f"evento {b} São Paulo" for b in _BAIRROS]
+# Os 96 distritos da capital (pedido de Pedro, 07/12/2026: achar o evento pequeno em cada lugar, Tucuruvi, Tremembé...). Os que já têm busca acima não repetem.
+CONSULTAS += [f"evento {n} São Paulo" for _, n, *_ in A.DIST if not any(F.norm(n) == F.norm(b) for b in _BAIRROS)]
 CONSULTAS += ["evento Santos litoral", "Santos Convention Center", "feira Santos", "show Santos Blue Med", "evento Guarulhos", "evento Barueri Alphaville", "evento Santo André São Bernardo", "evento Campinas feira congresso", "evento Osasco", "Expo Center Norte evento", "Distrito Anhembi evento",
               "São Paulo Expo evento", "Transamerica Expo evento", "Pro Magno evento", "Centro de Convenções Frei Caneca", "WTC Events Center São Paulo", "Villa Blue Tree evento", "Casa Petra evento", "Teatro B32", "Memorial da América Latina evento", "Parque Ibirapuera evento", "Bienal do Ibirapuera evento", "Parque Villa-Lobos evento",
               "Vale do Anhangabaú evento", "Cubo Itaú evento", "Arca Vila Leopoldina evento", "Komplexo Tempo evento", "Casa das Caldeiras evento", "Jockey Club São Paulo evento", "Cidade Matarazzo evento"]
@@ -146,7 +148,7 @@ def main():
             rel.append({"nome": nome, "lidos": len(its or []), **({"erro": erro} if erro else {})})
             brutos += its or []
     n = len(CONSULTAS)
-    ini = (int(time.time() // 3600) * POR_RODADA) % n  # reveza: cada busca volta a cada ~4 horas
+    ini = int(velho.get("prox") or 0) % n  # reveza guardando onde parou: se o GitHub atrasar ou pular uma rodada, nenhuma busca fica sem vez
     falhas = 0
     for c in (CONSULTAS * 2)[ini:ini + min(POR_RODADA, n)]:
         try:
@@ -183,7 +185,7 @@ def main():
             print(x["p"][5:16], ",".join(x["a"]).ljust(18), (x.get("l") or "").ljust(18), x["t"][:110], "|", x["f"])
         return
     with open(SAIDA, "w", encoding="utf-8", newline="\n") as f:  # uma notícia por linha: o Git guarda só o que mudou
-        f.write('{"geradoEm":' + json.dumps(agora.isoformat(timespec="seconds")) + ',"fontes":' + json.dumps(rel, ensure_ascii=False) + ',"itens":[\n')
+        f.write('{"geradoEm":' + json.dumps(agora.isoformat(timespec="seconds")) + ',"prox":' + str((ini + POR_RODADA) % n) + ',"fontes":' + json.dumps(rel, ensure_ascii=False) + ',"itens":[\n')
         f.write(",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in itens[:MAX]) + "\n]}\n")
 
 
