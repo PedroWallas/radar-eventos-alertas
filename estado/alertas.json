@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/33543/ingressos-para-mauricio-manieri-classics-tour-inesquecivel",
-  "titulo": "Ticket360: Domingo · 6 Dezembro · 20h Maurício Manieri Classics Tour Inesquecível Espaço Unimed São…",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/33543/ingressos-para-mauricio-manieri-classics-tour-inesquecivel",
-  "publicado": "2026-11-01T01:01:28.106277+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-11-01T01:01:28.106277+00:00",
-  "enviado": false
- },
- {
   "id": "neymar leva familia ao show do bts no morumbis e registros viralizam veja",
   "titulo": "Neymar leva família ao show do BTS no MorumBIS e registros viralizam; veja",
   "fonte": "Terra",
@@ -20606,6 +20594,23 @@
    "aeroporto",
    "chuva",
    "energia",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "sao paulo segue em alerta para tempestades nesta segunda feira veja regioes afet",
+  "titulo": "São Paulo segue em alerta para tempestades nesta segunda-feira; veja regiões afetadas",
+  "fonte": "Perfil Brasil",
+  "fonteUrl": "https://brasil.perfil.com",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1FsNU1XUXh0eGd0T1VNX0xVZGc0X1R6MGpuemlqa1VXOFZQd1hMSHhybHFwVE41dHphVWIyWHh4YlYzSUtwQUxRc2paSkd0ZEFGZkZhY0MwQ3BaVWZEVWFULTdlMUtNMmQwQjVHTkVnX05paWpfMlJ0TjBzZTk1LWRoV24xT1NWQTRnbW50X3hPZFNOSFRONk0yUW82N3RmZEpXbkUxYk9lMDg?oc=5",
+  "publicado": "2026-12-07T10:02:32+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-07T10:20:54.175187+00:00",
+  "tags": [
+   "chuva",
    "l-capital"
   ],
   "enviado": true
