@@ -1,29 +1,5 @@
 [
  {
-  "id": "equipe de bortoleto lanca macacao especial para o gp de sao paulo de formula 1",
-  "titulo": "Equipe de Bortoleto lança macacão especial para o GP de São Paulo de Fórmula 1",
-  "fonte": "GZH",
-  "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOajNUeEF2c2pDUjEySG9CSFVRQ09GeHpGNF9HeXItSnJzb1MteXVISHJfVlpJUW4yNllZckhCMFBydXpua1VVUGloS2xUczFRM080aXFQQUN3ZkRZSXZSY1p0bEdYMWR2NWFfUmZ4anFvTU9weFRjYkpaNE0td3V0SWhYQnlrcjhsTlJMMW1ZUEo3Skh3YnVRWTItenNXNWZ0MEVXS2J3WUJwSndWN042WDNvUjFDQ2c0UmZVMjlhMU5zemIzeEE4UTlTUi1wbEVZSWhhR2xmYURMM190RzJnMEFBNHd1SlprRXJLbUpKNlFlMXEzdS11LVZKeXBBTU1PSmNOb1hGMnBTSHBu?oc=5",
-  "publicado": "2026-11-02T17:47:26+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-11-02T23:50:48.485092+00:00",
-  "enviado": true
- },
- {
-  "id": "ronnie wood faz grande show e entrega hits do rolling stones e musicas solo em s",
-  "titulo": "Ronnie Wood faz grande show e entrega hits do Rolling Stones e músicas solo em SP",
-  "fonte": "Portal Lineup",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRlAxM1V1MnlaY0R3NkVkeGM5dUY1TmQ1a2ZITEczTVZwOVl3NlhnMmJDODlZdE1pX3JkbnhjalRNTzYyNDZVbEtPWHdYWW00ZXNUMDlyQmtMMWVQeW0wTm5uWXl5N184ZDJqNkVyRE82ZHYwM2wya0UwVUhVYlo2TE5Ib3JjMHY4c1R3eTVtOWF0QmVXMDRwRFAydTloZ25Ed0xMMW9XLXlfQkppcXFOTm1BVGRsZlZUVE1VaUJ6ZzMwekJt?oc=5",
-  "publicado": "2026-11-03T02:16:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-03T02:30:43.025955+00:00",
-  "enviado": true
- },
- {
   "id": "iza e matue reforcam programacao da f1 fanzone do gp sao paulo",
   "titulo": "IZA e Matuê reforçam programação da F1 Fanzone do GP São Paulo",
   "fonte": "Os Garotos de Liverpool",
@@ -20903,6 +20879,45 @@
    "construcao",
    "energia",
    "l-grandesp"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "apos pre venda esgotada turne entretempos que marca a despedida de chitaozinho x",
+  "titulo": "Após pré-venda esgotada, Turnê Entretempos, que marca a despedida de Chitãozinho & Xororó e o retorno de Jorge & Mateus, inicia venda geral de ingressos - Jbarretos-eventos",
+  "fonte": "Jbarretos-eventos",
+  "fonteUrl": "https://www.jbarretoseventos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQd1NwRTdBaHpsajhjT0tvSTZkU2VKMm15dTR1OWdJTGpPY0pvQmZnc05qakQ3Z2J1bXgtLWJoVHNobldLdHB5aGV5RDNSd2tiQnA4T1ZTSDZzX015Q0RrM1VCMENHTm00VlM4eUxOWk5sRUJKLWxXeEN0QnJ1VkZIMG5YR3hSZFh0NkhWVXBiOWs5S19jbTYtM1V1X0VmNWx6VnNTMVF0LTBpRmJSX1hwa1FQbmZfemc4MFB5Yy1SRndoLWxFTXdEY0RJS2lxaDlSelpLUThiM1cwNGZhOERMTmltLWx3cDdyMWJqc1VkM0djZjdhSG1DTnFFc1Q4dDlNbExYZF9TbnlVSlZueG1VM3pR?oc=5",
+  "publicado": "2026-12-07T17:54:14+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "📍 Evento no interior e litoral",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2026-12-07T18:41:18.092665+00:00",
+  "anuncio": true,
+  "tags": [
+   "sertanejo",
+   "f-venda",
+   "f-esgotado"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "com ana castela alok ivete sangalo e outros gigantes da musica festival de verao",
+  "titulo": "Com Ana Castela, Alok, Ivete Sangalo e outros gigantes da música, festival de verão celebra 10 anos em Praia Grande com 10 dias de shows",
+  "fonte": "Diário do Litoral",
+  "fonteUrl": "https://www.diariodolitoral.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNOTl5cnFjZG9HenljQlQzZC1XYVB5Z1F3WnJCM3hZa2hkMnh3R1dSSmJFRC0zMnUySWtrSGgzRUE1QVBsU0MwWldtYUd3QmdwSEV4M0laTDVLdFpOeE9hQVotNklmVzRqRk95OE9RVmNpSVVQV0ZsRHJ3cXFvTzRhbXBHUlp6VEJ3VHhEeHIzTDhmR3Z5TXN6M0hZMk1LMlV3TkRQN3B2LVhhU2hfRnMtMlNTWnRHUlNRN3Q4RFdRdEllTFhHWmllcHphMHQxU3hhVjcwZU9URjdoNDlXS21NYzNkYjhpaUtjeUhMcEUxVzViLTNNZ1pRVm1LcTRFM2RyQXJGQnFTOWZyd20zS2thOTR3?oc=5",
+  "publicado": "2026-12-07T18:33:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Guarujá Praia Grande show verão",
+  "detectadoEm": "2026-12-07T18:41:54.544369+00:00",
+  "tags": [
+   "pop-br",
+   "sertanejo",
+   "eletronica",
+   "festival-musica",
+   "l-santos"
   ],
   "enviado": true
  }
