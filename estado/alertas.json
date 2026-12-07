@@ -1,17 +1,5 @@
 [
  {
-  "id": "alex skolnick guitarrista do testament apresenta workshow em sao paulo",
-  "titulo": "ALEX SKOLNICK, guitarrista do TESTAMENT, apresenta workshow em São Paulo",
-  "fonte": "Roadie Crew",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRnExbzJXNGpmSnlsZTRLRzg3b3dsT240SjVRb3h0VWlVYllZeWRWanRpOTJzZEkyNHVHN2l1djYtRVlvSUhKY2hYZU50dmEyRmM4UTktQU5YLWp2M0Nqc2dEMHg3T3ZzbFB0ZlVka3NFcEo3dEtLRG1sQVZvZExzeWNrYkhQZVZDM0VnNHF0Rm9wa3daMTktOV93?oc=5",
-  "publicado": "2026-11-01T19:22:34+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-01T19:31:07.846081+00:00",
-  "enviado": true
- },
- {
   "id": "ivete lamenta adiamento de show em sp e cita seguranca",
   "titulo": "Ivete lamenta adiamento de show em SP e cita segurança",
   "fonte": "SpaceMoney",
@@ -20769,6 +20757,22 @@
    "aeroporto",
    "energia",
    "l-interior"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "vestibular unesp 2027 divulga nesta segunda feira 7 o resultado da primeira fase",
+  "titulo": "Vestibular Unesp 2027 divulga nesta segunda-feira (7) o resultado da primeira fase",
+  "fonte": "BOM DIA SOROCABA",
+  "fonteUrl": "https://bomdiasorocaba.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQemZIdUtTYWh4SlE0NVZnejJXQmFrOUR0MVlYZFBMclZMNDN3WFhINHRHMzlzaTEzSGpUWmFsc25ETzF1TGRFQ0hKaWFiWUtpLXJZR1BoVXNKRVZHOFlGb09TSWZIaTRmdWV4ck1LTVhIQW1Yal9LaWM4UlFtVDN4VW52emtYT29tYVp6TVFMLUV1MDFwaWpMYURIR0dJZ2NNdHN6QXR4dThOUGpqMXpiRW4zTEdwYldwejdIOU5VcFB5ZzQ?oc=5",
+  "publicado": "2026-12-07T15:03:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "evento de turismo São Paulo 2027",
+  "detectadoEm": "2026-12-07T16:01:12.141937+00:00",
+  "tags": [
+   "prova"
   ],
   "enviado": true
  }
