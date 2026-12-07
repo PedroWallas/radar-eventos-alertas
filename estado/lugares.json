@@ -516,6 +516,11 @@
 "lat":-23.50819,
 "lng":-46.65122
 },
+"auditorio|sao paulo":{
+"b":"Vila Sônia",
+"lat":-23.6042,
+"lng":-46.72798
+},
 "augusta hi fi antigo studio sp|sao paulo":{
 "b":"Higienópolis",
 "lat":-23.55185,
@@ -563,6 +568,11 @@
 },
 "av campos sales 1173|jose bonifacio":{
 "x":"2026-12-03"
+},
+"av das nacoes unidas|sao paulo":{
+"b":"Brooklin Novo",
+"lat":-23.61142,
+"lng":-46.69803
 },
 "av dos autonomistas 896|osasco":{
 "b":"Jardim das Flòres",
@@ -640,6 +650,11 @@
 "b":"Vila São João",
 "lat":-23.51097,
 "lng":-46.88282
+},
+"avenida brigadeiro luis antonio|sao paulo":{
+"b":"Moema",
+"lat":-23.5832,
+"lng":-46.66842
 },
 "avenida caminho do sol 651|olimpia":{
 "x":"2026-12-03"
