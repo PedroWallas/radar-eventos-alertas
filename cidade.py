@@ -55,7 +55,8 @@ CONSULTAS = [f"{t} São Paulo" for t in (
     "encontro de carros antigos", "encontro geek cosplay", "evento gamer", "parque programação fim de semana", "interdição de vias evento", "CET evento bloqueio", "operação especial metrô evento", "ocupação hoteleira", "turistas esperados", "protesto manifestação avenida", "greve")]
 CONSULTAS += [f"evento {b} São Paulo" for b in _BAIRROS]
 # Os 96 distritos da capital (pedido de Pedro, 07/12/2026: achar o evento pequeno em cada lugar, Tucuruvi, Tremembé...). Os que já têm busca acima não repetem.
-CONSULTAS += [f"evento {n} São Paulo" for _, n, *_ in A.DIST if not any(F.norm(n) == F.norm(b) for b in _BAIRROS)]
+_NA_BUSCA = {"Tremembé": "Tremembé zona norte", "São Miguel": "São Miguel Paulista"}  # sem isso vêm a série sobre a cidade de Tremembé e a ilha de São Miguel
+CONSULTAS += [f"evento {_NA_BUSCA.get(n, n)} São Paulo" for _, n, *_ in A.DIST if not any(F.norm(n) == F.norm(b) for b in _BAIRROS)]
 CONSULTAS += ["evento Santos litoral", "Santos Convention Center", "feira Santos", "show Santos Blue Med", "evento Guarulhos", "evento Barueri Alphaville", "evento Santo André São Bernardo", "evento Campinas feira congresso", "evento Osasco", "Expo Center Norte evento", "Distrito Anhembi evento",
               "São Paulo Expo evento", "Transamerica Expo evento", "Pro Magno evento", "Centro de Convenções Frei Caneca", "WTC Events Center São Paulo", "Villa Blue Tree evento", "Casa Petra evento", "Teatro B32", "Memorial da América Latina evento", "Parque Ibirapuera evento", "Bienal do Ibirapuera evento", "Parque Villa-Lobos evento",
               "Vale do Anhangabaú evento", "Cubo Itaú evento", "Arca Vila Leopoldina evento", "Komplexo Tempo evento", "Casa das Caldeiras evento", "Jockey Club São Paulo evento", "Cidade Matarazzo evento"]
