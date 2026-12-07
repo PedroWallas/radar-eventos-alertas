@@ -1,17 +1,5 @@
 [
  {
-  "id": "kim kataguiri missao foi eleito deputado federal por sao paulo",
-  "titulo": "Kim Kataguiri (MISSÃO) foi eleito deputado federal por São Paulo",
-  "fonte": "Congresso em Foco",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMDFRMUR0VVlJRVBuVGtULWNFUVJMNEhLVjhreWpxZUxBaFdDLW9fd1N4Y0hFbmo2M08yYXYxMFNsQVdvVzRzQk5TRmxrbU1hbWxCMlRHR2VOU2xGbmhwS0pWQ3k3MmhaZGpGcW1kWDJkd0dpVXA4MFVlNDdtdmFJZlE2YzBQQlFxdjF2dzRCeVFpWGNUamVqb3dsWWNGZFdDZmhkZ0k2WmdUSGM5ZW5nU2txYjZaSEU?oc=5",
-  "publicado": "2026-10-31T03:14:26+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-11-01T20:40:47.078704+00:00",
-  "enviado": true
- },
- {
   "id": "musical sobre gilberto gil entra nas ultimas 30 sessoes em sao paulo",
   "titulo": "Musical sobre Gilberto Gil entra nas últimas 30 sessões em São Paulo",
   "fonte": "Rato de Show",
@@ -20786,6 +20774,22 @@
    "natal",
    "f-cancel",
    "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "sideshows do lollapalooza brasil 2027 geese vai tocar no cine joia",
+  "titulo": "Sideshows do Lollapalooza Brasil 2027: Geese vai tocar no Cine Joia",
+  "fonte": "VEJA SÃO PAULO",
+  "fonteUrl": "https://vejasp.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVVjQ2dtU2xPWHNjSnRhN1NpQnNxM2VjanFXMmtObDdFbklOcE5ZX0wwekQ4QkNpZWZSNjRKX2Y5Sk4tTVljOWt5ak5Oam84ckxIZUxLejFlMHR6WVR5RXBYUmZNOTZYWm0wc0ZjRXVqVkt5NGFVY0tIZGhFMFhmRlNWNUhBOHhM?oc=5",
+  "publicado": "2026-12-07T16:16:03+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-07T16:20:50.709573+00:00",
+  "tags": [
+   "lolla"
   ],
   "enviado": true
  }
