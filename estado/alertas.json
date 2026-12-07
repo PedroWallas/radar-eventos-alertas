@@ -1,17 +1,5 @@
 [
  {
-  "id": "festival de primavera de boipeba encerra e morro de sao paulo se prepara para re",
-  "titulo": "Festival de Primavera de Boipeba encerra e Morro de São Paulo se prepara para receber o evento",
-  "fonte": "Muita Informação",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYWR4RzV3TjNhYncxNWtNLUVwNzdaV1I1X0lwUlo2anRkRlBwNWlIWG1XSDF1dm8yckNKME9RYzAwbklydW0wWUdGcm5XV3N0b1Vjald3RkRtRHdXdkdDdjlqUUZmN0dURTZuOWtiRFBjbXRIT0pmalBZU29EcmptZUpzQjIwUWp0aVVoSlE2NWs1WjhQUldIMXFDQlVUanp3RTN5cV9IWklVRlZNckFQc3IzSTFIVlZvUl9INkFGdlk?oc=5",
-  "publicado": "2026-11-02T18:20:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival São Paulo 2027",
-  "detectadoEm": "2026-11-02T18:31:24.929005+00:00",
-  "enviado": true
- },
- {
   "id": "eme retorna a formula 1 e assina a trilha sonora do gp de sao paulo 2026",
   "titulo": "EME retorna à Fórmula 1 e assina a trilha sonora do GP de São Paulo 2026",
   "fonte": "Grupo Jota Sidney",
@@ -20879,6 +20867,22 @@
   "tags": [
    "energia",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "feira agrishow 2027 data 26 a 30 de abril de 2027",
+  "titulo": "Feira: “Agrishow 2027” Data: 26 a 30 de abril de 2027",
+  "fonte": "Revista Attalea Agronegócios",
+  "fonteUrl": "https://revistadeagronegocios.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTVVGYVJxbnl3V1E5bkU1Q2xtT2lqaVA4REQySEdsQlVObHdfQ19jMFI0aWx1dk5lN2NMRUVKaV9Bd05HdmJjelBJM0xqUTNZMk5KTGlRUGhYN3ozaDI2YWRxTmpHTy1ONmFDM0FianRrTWVHWm9kenRlY1d1YkFzWnBTYi1DZi1Cem5xRGh3QTk?oc=5",
+  "publicado": "2026-12-07T17:40:12+00:00",
+  "prioridade": "COMERCIAL",
+  "rotulo": "💼 Feira / congresso em SP",
+  "busca": "Agrishow 2027",
+  "detectadoEm": "2026-12-07T17:51:10.917754+00:00",
+  "tags": [
+   "agro"
   ],
   "enviado": true
  }
