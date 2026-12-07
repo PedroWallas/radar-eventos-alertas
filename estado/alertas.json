@@ -1,29 +1,5 @@
 [
  {
-  "id": "rupaul anuncia show unico em sp apos 20 anos longe do brasil saiba mais",
-  "titulo": "RuPaul anuncia show único em SP após 20 anos longe do Brasil; saiba mais",
-  "fonte": "CNN Brasil",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOajhNRHMwOHdncDdWamlIV09tN1FVZ3dmM2xRQVE4dnA1a1pfcTluNlBQbXlvNVhyVDJPQzNwb25WQjVyM3ZiWjdfZU8ySWJhdm4wUThaenZReUxoRjVBNm1CSl9mMnFPYTFBMEltN000ZVpndjJjR0N3LXE5bUJlcnRLUFltUjhUYi1FV01qZlN4UzBhTDJLRmlKZll1NThhVHNYVVBaVWY1VE14UEtXVGVR?oc=5",
-  "publicado": "2026-11-03T16:52:50+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show internacional em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-03T17:00:45.083701+00:00",
-  "enviado": true
- },
- {
-  "id": "isaac slade abre shows de ed sheeran em sao paulo em dezembro",
-  "titulo": "Isaac Slade abre shows de Ed Sheeran em São Paulo em dezembro",
-  "fonte": "Caderno Pop",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTUxYbndTalZrSlZmNTFDQ0RhYWJaUU9Eemk4TXdfVnNNZE1ReEdTckFXUUl3RTV4OGktbnpiaFlFYnF0UVVrcGR5TDhfd2lqMllvXzJfTWh0YWlBNkFGVzZLbDh0VmNKZGVadnF1S1l2WVZ6ZjVFS3k2eWpVZ1JqdURUVThvOGRUb3FRVUI3YWQ3QQ?oc=5",
-  "publicado": "2026-11-03T17:19:52+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-11-03T17:30:51.656056+00:00",
-  "enviado": true
- },
- {
   "id": "rupaul confirma apresentacao unica em sp com dj set inedito",
   "titulo": "RuPaul confirma apresentação única em SP com DJ set inédito",
   "fonte": "VEJA SÃO PAULO",
@@ -21011,6 +20987,35 @@
    "pop-inter",
    "f-venda",
    "l-municipal"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "fonte:suhaimusichall.com.br/evento/babymonster",
+  "titulo": "Suhai Music Hall: qui 18 mar BabyMonster",
+  "fonte": "Suhai Music Hall",
+  "link": "https://suhaimusichall.com.br/evento/babymonster/",
+  "publicado": "2026-12-07T20:21:51.931658+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: suhai",
+  "detectadoEm": "2026-12-07T20:21:51.931658+00:00",
+  "enviado": false
+ },
+ {
+  "id": "campos do jordao define empresa que vai operar estacionamento rotativo nesta ter",
+  "titulo": "Campos do Jordão define empresa que vai operar estacionamento rotativo nesta terça-feira (8)",
+  "fonte": "AgoraVale",
+  "fonteUrl": "https://agoravale.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS1BYX0czT3ZDcDZxRFRGWUVVVmFPY1RkOXNsOE83SnI2TUFINFZJdTkxNlBZUGhBdkZaWlhzV1lZS3V4V3ZWVXhWUFZqREFfbmx3dmZrTkUxTWZKREgtbmxzcHZfZFMxM0hZTUFkaHdxVnNWUUJSd3dybEpoV0xQYjNuOWQwLXhod2NaV0VROUhqMnJXRjkxQWUweEJxWkt6U1dlUW9ZVXBKaFNCUi1lS2c3ejF2ay1mMkxlbnNoT0hvWWhUWlZGcTNSbGpuNWY0X0E?oc=5",
+  "publicado": "2026-12-07T19:35:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Campos do Jordão evento 2027",
+  "detectadoEm": "2026-12-07T20:21:38.956594+00:00",
+  "tags": [
+   "l-interior",
+   "outros"
   ],
   "enviado": true
  }
