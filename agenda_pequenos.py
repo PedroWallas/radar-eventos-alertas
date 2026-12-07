@@ -5,6 +5,7 @@ Só entra o que é presencial. Mesmas regras de agenda_fontes.py: página públi
 Sympla (robots.txt responde 503), Meetup e GDG (proíbem a busca), Resident Advisor, 10times, AllEvents e Shotgun (recusam leitura automática).
 """
 import json
+import os
 import re
 import time
 from datetime import date, timedelta
@@ -269,7 +270,7 @@ def pagina_sesc(u, h):
     return presencial(nome.group(1), dias[0], dias[-1], local=f"Sesc {unidade}", cidade=cidade, uf="SP", tipo=tipo, url=u)
 
 
-# Fora de FONTES: em 07/12/2026 o Sesc respondeu 403 ao servidor do GitHub (só abria de internet comum). Não contornar o bloqueio; religar só com autorização do Sesc ou outra fonte permitida.
+# O Sesc responde 403 ao servidor do GitHub: quem roda este leitor é o computador de Pedro (leitor_local.py, decisão de 07/12/2026). Se recusar lá também, parar; não disfarçar.
 def sesc(cache, tudo):
     """Sesc São Paulo: atividades de todas as unidades, lidas das páginas listadas no mapa do site (o robots.txt permite; a busca interna recusa robô e não é usada)."""
     ua = "Mozilla/5.0 (RadarEventosApe/1.0; +https://github.com)"
@@ -277,7 +278,7 @@ def sesc(cache, tudo):
     urls = []
     for m in mapas[-2:]:  # o site ordena pela última mudança: os dois últimos têm o que está sendo publicado
         urls += re.findall(r"<loc>(https://www\.sescsp\.org\.br/programacao/[^<]+)</loc>\s*<lastmod>([^<]+)<", ler(m, ua))
-    out, resta, velho = [], 10 ** 5 if tudo else 150, (date.fromisoformat(HOJE) - timedelta(days=14)).isoformat()
+    out, resta, velho = [], 10 ** 5 if tudo else 100, (date.fromisoformat(HOJE) - timedelta(days=14)).isoformat()
     for u, _ in sorted(urls, key=lambda x: x[1], reverse=True):
         k = "sesc:" + u.rstrip("/").split("/")[-1]
         c = cache.get(k)
@@ -288,13 +289,23 @@ def sesc(cache, tudo):
                 c = cache[k] = {"em": HOJE, "e": [e] if e else []}
             except Exception as err:  # noqa: BLE001 - uma página fora do ar não derruba as outras
                 print("  sesc", u[-60:], str(err)[:50])
-            time.sleep(0.4)
+                if getattr(err, "code", 0) in (403, 429):  # o site mandou parar
+                    resta = 0
+            time.sleep(1)
         out += [dict(e) for e in (c or {}).get("e") or []]
     return out
 
 
+def sesc_do_arquivo(_, __):
+    """O que o computador de Pedro leu do Sesc (estado/sesc.json). Parado há mais de 3 dias vira erro, para aparecer na tela de fontes."""
+    d = F.carregar(os.path.join(os.path.dirname(os.path.abspath(__file__)), "estado", "sesc.json"), {})
+    if d.get("geradoEm", "") < (date.fromisoformat(HOJE) - timedelta(days=3)).isoformat():
+        raise RuntimeError("leitor do computador parado")
+    return d["eventos"]
+
+
 FONTES = [("cafebugado", "Café Bugado", cafebugado), ("luma", "Luma", luma), ("doity", "Doity", doity), ("even3", "Even3", even3), ("devevents", "dev.events", devevents),
-          ("entidades", "Entidades e câmaras de comércio", entidades), ("cultura", "Centros culturais", cultura), ("zig", "Zig Tickets", zig)]
+          ("entidades", "Entidades e câmaras de comércio", entidades), ("cultura", "Centros culturais", cultura), ("zig", "Zig Tickets", zig), ("sesc", "Sesc São Paulo", sesc_do_arquivo)]
 
 if __name__ == "__main__":  # confere os leitores um a um: python agenda_pequenos.py [id]
     import sys
