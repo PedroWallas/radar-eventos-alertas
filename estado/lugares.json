@@ -1962,6 +1962,11 @@
 "lat":-23.53189,
 "lng":-46.74166
 },
+"comodoro steak bar e restaurante|mairipora":{
+"b":"Mato Dentro",
+"lat":-23.27772,
+"lng":-46.61499
+},
 "comodoro steak bar|guarulhos":{
 "b":"Ponte Grande",
 "lat":-23.49258,
@@ -5894,6 +5899,11 @@
 "b":"Taquaral",
 "lat":-22.87704,
 "lng":-47.04836
+},
+"santonofre|sao jose dos campos":{
+"b":"Jardim Alvorada",
+"lat":-23.22544,
+"lng":-45.91198
 },
 "santuario frei galvao|guaratingueta":{
 "b":"Chácaras Agrícolas Jardim do Vale",
