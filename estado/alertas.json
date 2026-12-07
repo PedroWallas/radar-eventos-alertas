@@ -1,29 +1,5 @@
 [
  {
-  "id": "bts sao paulo recebe turne mas nao e o estado brasileiro que mais tem pesquisado",
-  "titulo": "BTS: São Paulo recebe turnê, mas não é o estado brasileiro que mais tem pesquisado pelo grupo no Google",
-  "fonte": "Mundo da Música",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XMkJkTlhvQzJ0eV9MVFdyU0ZWYlRoUlJ0cUZ0SnJqaVB4NnhFeTl2YTctUThsSVJLYnY2OVkzZFlUbnpsNC1ZWTdzUEhNNEhmM09sLWxZMlFoZmhNamdHLW5kTFlfbWROUTRVblNFTGx6MHNLbmYySw?oc=5",
-  "publicado": "2026-11-01T15:30:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-01T19:01:07.443479+00:00",
-  "enviado": true
- },
- {
-  "id": "hayley williams estreia carreira solo no brasil com shows em sp",
-  "titulo": "Hayley Williams estreia carreira solo no Brasil com shows em SP",
-  "fonte": "tmc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcWVYY0dRYTZpSVdJbzBrSk16TmNrT0JyMk10N0JKX2QxVEpSdzJybDc0ZnFzSW81cGEzOEZ6OGo2dXNnQ1BsSWR2ZnZ6UFV1ZzltVjBRR1F0TW43VmNtTXFDTGxQQ1ZQZGY0UjgtWTh0WnVzdTh3ZnVMVnVvOUl2blhrS1N6eGZCRVd6RA?oc=5",
-  "publicado": "2026-11-01T18:49:22+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Eventim show São Paulo",
-  "detectadoEm": "2026-11-01T19:01:11.835494+00:00",
-  "enviado": true
- },
- {
   "id": "nubank parque mobiliza 500 profissionais para receber palmeiras x vasco apos sho",
   "titulo": "Nubank Parque mobiliza 500 profissionais para receber Palmeiras x Vasco após show",
   "fonte": "Gazeta Esportiva",
@@ -20747,6 +20723,44 @@
    "natal",
    "l-interior",
    "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "lollapalooza brasil 2027 anuncia cinco sideshows em sao paulo",
+  "titulo": "Lollapalooza Brasil 2027 anuncia cinco sideshows em São Paulo",
+  "fonte": "Terra",
+  "fonteUrl": "https://www.terra.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWl9kcEV0Z2RIM1JQSGhFVkxTdy1zNEZEZGhtQjJCRXNhUzdkZ0V5YkRPVHdLSVJJV093VFBucmZ2dnRQNzFBSXlUZGhTampvVWJBLVhJLTVfenNiMWM3aDNLVzBYTGExSkEtTEVFbUdkWjhOTVRWSVZPNm5tbGhZVGp3bms4a1NyNFYxNXNJVGJuUFo3eWNValJiemJ2THgzX0dOckN0QW1YUnMwTkxTN2p1Z21qOWJVYzVyWGxGckxyN29BdTNYdnhuRFdtWVgtOUdrRjNsdWl5NUhRT2ZMRDhXTVJTMlZIdWN5NGhPOUNkNnM?oc=5",
+  "publicado": "2026-12-07T15:30:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-07T15:40:43.517845+00:00",
+  "anuncio": true,
+  "tags": [
+   "lolla",
+   "f-anuncio",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "ed sheeran transforma show em espetaculo solo e faz publico de sao paulo cantar ",
+  "titulo": "ED SHEERAN TRANSFORMA SHOW EM ESPETÁCULO SOLO E FAZ PÚBLICO DE SÃO PAULO CANTAR EM CORO",
+  "fonte": "www.eldoradofm.com.br",
+  "fonteUrl": "https://www.eldoradofm.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY1JWRDVhZVdYMjJ6RFFTMHlCbV9nLTB0RTZIV1A0REg1dXVXTDR0VzhZSFZtMFg4eGo3ZHdLQVZkVThGaFFISW1VeWpNQXptUHZpN0xiWGhTdmJuUHJoVmQ0cWI2UThiMGdFX0dJYmNfek5JeldNVkdlR2xnNW01TG1yZ3FVNi1Pai1nOFlkS21VM0VYaVRrNGc0N3daM0V3eV9UVUwybGIxTmRjLVBXengyZGY1eUpPTGxWbi1OcFJvYzRGYW5zTw?oc=5",
+  "publicado": "2026-12-07T12:20:22+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Nubank Parque",
+  "detectadoEm": "2026-12-07T15:41:06.410937+00:00",
+  "tags": [
+   "pop-inter",
+   "teatro",
+   "f-balanco",
+   "l-capital"
   ],
   "enviado": true
  }
