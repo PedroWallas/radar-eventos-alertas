@@ -1,17 +1,5 @@
 [
  {
-  "id": "iza e matue reforcam programacao da f1 fanzone do gp sao paulo",
-  "titulo": "IZA e Matuê reforçam programação da F1 Fanzone do GP São Paulo",
-  "fonte": "Os Garotos de Liverpool",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZF9fbk5HVGZGalduTmRCMzU0ZWJZVGwwSmNKczJ2cTJ1THR4Yi1fVnF2b1U2cHpuUllyQ3AtMmE1MFdOM2hOUTJRbndkUXF0YnlHbHlDb3kzQzZTamFCdVgxOGowR1lvX29vQS11R1plY2YwZ0xHV0hBUFU1WEdLRkdHZWExSmdwWnRPanBRdmh5czdXNFE?oc=5",
-  "publicado": "2026-11-03T03:00:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "Eventim show São Paulo",
-  "detectadoEm": "2026-11-03T03:31:13.032185+00:00",
-  "enviado": true
- },
- {
   "id": "pussycat dolls canta buttons e chama fas para dancar no palco em sp",
   "titulo": "Pussycat Dolls canta ‘Buttons’ e chama fãs para dançar no palco em SP",
   "fonte": "Portal Lineup",
@@ -20918,6 +20906,25 @@
    "eletronica",
    "festival-musica",
    "l-santos"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "joao fonseca sente dor no joelho e cancela jogo contra alcaraz em sao paulo",
+  "titulo": "João Fonseca sente dor no joelho e cancela jogo contra Alcaraz em São Paulo",
+  "fonte": "MT HOJE",
+  "fonteUrl": "https://www.mthoje.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0FoQUFvMXlUWlJhUC1PRG5YODZ1UVM5bWpRbHJXOVZvSlBnU2xFVGMxdENqem1STHpyM3JQMUZVUHpoNVJPVVl5U2pfX1MyalFSTmtHdHZzbUJGMjAwenV6RmU5dUYxNWdhUklJbDlDcDhRSGdQb3FjS0t6U0tQZWF2M0hwckRNaEdUc2F2bi1BNHNTcll1RkEtNU9OeWp2VjRDU3pRWnRuOXd1YktDS2ZoSnE4VlI0?oc=5",
+  "publicado": "2026-12-07T18:40:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "tênis torneio São Paulo 2027",
+  "detectadoEm": "2026-12-07T18:51:19.812362+00:00",
+  "tipoAlerta": "mudanca-data",
+  "tags": [
+   "f-cancel",
+   "l-capital",
+   "outros"
   ],
   "enviado": true
  }
