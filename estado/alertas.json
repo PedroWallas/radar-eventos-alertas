@@ -1,17 +1,5 @@
 [
  {
-  "id": "the rasmus adia show em sao paulo apos vocalista lauri ylonen adoecer",
-  "titulo": "The Rasmus adia show em São Paulo após vocalista Lauri Ylönen adoecer",
-  "fonte": "Wikimetal",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zX3RQdF9zX1piOTRoVWY4QW9rcjh6Z0ZESUsxY2tYV3FRVFVZb1NGYWZ2UVFEcndSNjE1M3AtNFdETXNSd3VHLUtqSy1BNmlOYXZZdE1oOUZ4S1RudWo0NEdvazFCUXR1eEJSUNIBckFVX3lxTE1fN0VUcUg2QVBoMERBSkRUa0tVNjVVTm5JRkFwbzZQdnkxWTFkbkFnSmYtSV9YcGRoOHVpeXB1VjFtN29yV3FmSjZiY0dyRlVSeWZTWGRiZlJjR2stT04xRm1KUV9Hd2ViSjAxRjZUM0oxZw?oc=5",
-  "publicado": "2026-10-31T19:14:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-10-31T19:20:46.199564+00:00",
-  "enviado": true
- },
- {
   "id": "the rasmus transfere show desta noite em sao paulo",
   "titulo": "The Rasmus transfere show desta noite em São Paulo",
   "fonte": "Rolling Stone Brasil",
@@ -20578,6 +20566,24 @@
   "tags": [
    "festival-outros",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "ingressos para semifinal ferroviaria x bragantino a venda",
+  "titulo": "Ingressos para semifinal Ferroviária x Bragantino à venda",
+  "fonte": "Araraquara Agora",
+  "fonteUrl": "https://araraquaraagora.com",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR1MxWm9OSG5uQU9vOG9panZWYTZ5ZnBzc2NRZmdQd0p4bHhvMVIyZWtwUUdHblRiTlZwSkp4NUx3MjZ4b2VoNWE4SXlab2xxRi05SU8yNC1YLXduT2V0QlAySVc4aUFiTTlHZUlWUXNpVFFYa2p4VUx5UV9MZ2lmTmd3bTBOY0p5eU12dE81aEpXemR4Q3MxS2R3VTM4eW5aWHZSd0lzRGJ3RFBxTnhMZmhuQkI5NWc?oc=5",
+  "publicado": "2026-12-05T18:07:37+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-07T07:21:21.530899+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "outros"
   ],
   "enviado": true
  }
