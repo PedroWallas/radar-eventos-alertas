@@ -100,7 +100,8 @@ def dentro(malha, lat, lng):
 def rua(endereco):
     """Tira do endereço o que atrapalha a busca (complemento, bairro, CEP): fica 'Alameda Lorena 1501'."""
     e = re.sub(r"\b\d{5}-?\d{3}\b|\(.*?\)", " ", str(endereco or "")).strip()
-    m = re.match(r"((?:r\.|rua|av\.?|avenida|al\.?|alameda|pra[çc]a|p[çc]a\.?|rod\.?|rodovia|largo|estrada|travessa|viaduto|via)\s[^,\d-]*)[ ,nº°.-]*(\d{1,2}\.\d{3}|\d{1,5})?", e, re.I)
+    # o nome do lugar às vezes vem colado antes ("Avenue Rua Maria Carolina, 624"): a busca começa onde começa a rua
+    m = re.search(r"(?<!\w)((?:r\.|rua|av\.?|avenida|al\.?|alameda|pra[çc]a|p[çc]a\.?|rod\.?|rodovia|largo|estrada|travessa|viaduto|via)\s[^,\d-]*)[ ,nº°.-]*(\d{1,2}\.\d{3}|\d{1,5})?", e, re.I)
     if not m:
         return re.sub(r"\s+", " ", e)[:90]
     tipo = re.sub(r"^r\.\s*", "Rua ", re.sub(r"^av\.?\s", "Avenida ", re.sub(r"^al\.?\s", "Alameda ", m.group(1), flags=re.I), flags=re.I), flags=re.I)
@@ -149,7 +150,8 @@ def localizar(e, lugares, orcamento):
     pos = e.pop("pos", None)  # a própria fonte deu a coordenada
     if pos and k not in lugares and not k.startswith("|"):
         lugares[k] = {"lat": round(float(pos[0]), 5), "lng": round(float(pos[1]), 5), "b": ""}
-    if k not in lugares and not k.startswith("|") and orcamento[0] > 0:
+    falhou_antes = "x" in lugares.get(k, {}) and lugares[k].get("v") != 2  # falha gravada antes de a leitura da rua melhorar (07/12/2026): tenta mais uma vez
+    if (k not in lugares or falhou_antes) and not k.startswith("|") and orcamento[0] > 0:
         cid, achou = (e["cidade"] if mun else f"{e.get('cidade') or ''}, São Paulo".strip(", ")), None  # alguns sites põem o bairro no lugar da cidade
         r = rua(e.get("endereco"))
         for q in dict.fromkeys(x for x in (r and f"{r}, {cid}", e.get("local") and f"{e['local']}, {cid}", r and f"{re.sub(r' [0-9]+$', '', r)}, {cid}") if x):
@@ -164,7 +166,7 @@ def localizar(e, lugares, orcamento):
             if m and (not mun or m == mun):
                 break
             achou = None
-        lugares[k] = {"lat": round(achou[0], 5), "lng": round(achou[1], 5), "b": achou[2]} if achou else {"x": HOJE}
+        lugares[k] = {"lat": round(achou[0], 5), "lng": round(achou[1], 5), "b": achou[2]} if achou else {"x": HOJE, "v": 2}
     l = lugares.get(k) or {}
     m = dentro(MUN, l["lat"], l["lng"]) if "lat" in l else None
     if not m:
