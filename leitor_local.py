@@ -13,7 +13,7 @@ import sys
 from datetime import datetime, timezone
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-FORA = os.path.join(os.environ.get("LOCALAPPDATA") or os.path.expanduser("~"), "FaroLeitor")  # cache e registro ficam fora do repositório
+FORA = os.path.join(os.path.expanduser("~"), ".faro-leitor")  # cache e registro fora do repositório (o Python da loja desvia o AppData)
 
 
 def git(*args):
