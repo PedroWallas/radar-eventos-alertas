@@ -1,17 +1,5 @@
 [
  {
-  "id": "nubank parque mobiliza 500 profissionais para receber palmeiras x vasco apos sho",
-  "titulo": "Nubank Parque mobiliza 500 profissionais para receber Palmeiras x Vasco após show",
-  "fonte": "Gazeta Esportiva",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjJtZDRSZllvZmpPSHcwQ3VGcWs5SzBndzQ1LVdZV0tXUWFrSV9iejBTZXRsUnJrWlZZOTRaNm9XSkE1NF84VkU1UU14aTUwZlFXZXlUY0VHbUlJWjNiR09hY25kRFFpbTVlZjRwUEc4N09adGVTNnZWVXd0cUtsX1JXcFBtVzNnZEZ2UUFLWjhRVFRtc2kxTkFBbjRvNDRtSFlkd0NweVJqd9IBrwFBVV95cUxNOE9MQ0k0aHNwbVNfWWJZd0VBTnh3NnpVRWNWWGRWMTR3UllhZHQ1eGN5aldfRDV3N2JPZ1M1WDhxVERkRmRyeHJsajg2QzBnajcxOHpsSWM5V3VBTkM0LTNRbHFYelI3RFJpbDJ3QjdJNUtvdUc3YXVidmhhcWlOVXJLNkRRWWk1OW03NUhRQlAzYW1kU2p4cTBrdW9FcWZTUWQ2dmlLWTYtTDlLeU00?oc=5",
-  "publicado": "2026-11-01T18:58:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-11-01T19:30:50.284113+00:00",
-  "enviado": true
- },
- {
   "id": "alex skolnick guitarrista do testament apresenta workshow em sao paulo",
   "titulo": "ALEX SKOLNICK, guitarrista do TESTAMENT, apresenta workshow em São Paulo",
   "fonte": "Roadie Crew",
@@ -20761,6 +20749,26 @@
    "teatro",
    "f-balanco",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "voo e alternado para ribeirao preto sp apos apagao em congonhas",
+  "titulo": "Voo é alternado para Ribeirão Preto, SP, após apagão em Congonhas",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQd0hFWjFqbDlIeFlDaXh2ZFdWNG1Rb01QakE5MUtKeDBId2E2SWsxVmhTRnk5X1lhSUI2R01HNGpSd3BYUTZiOXdwYkdyRVN3WWV5VDRSd0luTkx6dmtqdGhEaHZnLUp6S0hIS1M2Wlg4ZXEwQ09ORDdhYXNvMW9PdThDRmM3YkdxU3RKYURRZ01HLUc2eDZrTHhuVmJ5RndnS2wyYmpGRUdCajdiejh3Mktuam96UFd6akxCbFlpd0dNNjFQTEZ2emdsYW93X01yQUZoNVZ6T01jcUVCR2fSAd4BQVVfeXFMUHdIRVoxamw5SHhZQ2l4dmRXVjRtUW9NUGpBOTFLSngwSHdhNklrMVZoU0Z5OV9ZYUlCNkdNRzRqUndwWFE2Yjl3cGJHckVTd1lleVQ0UndJbk5MenZranRoRGh2Zy1KektISEtTNlpYOGVxMENPTkQ3YWFzbzFvT3U4Q0ZjN2JHcVN0SmFEUWdNRy1HNng2a0x4blZieUZ3Z0tsMmJqRkVHQmo3Yno4dzJLbmpvelBXempMQmxZaXdHTTYxUExGdnpnbGFvd19NckFGaDVWek9NY3FFQkdn?oc=5",
+  "publicado": "2026-12-07T14:50:08+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-07T15:50:56.101840+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/07/voo-e-alternado-para-ribeirao-preto-sp-apos-apagao-em-congonhas.ghtml",
+  "tags": [
+   "aeroporto",
+   "energia",
+   "l-interior"
   ],
   "enviado": true
  }
