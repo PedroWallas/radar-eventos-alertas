@@ -569,6 +569,11 @@
 "av campos sales 1173|jose bonifacio":{
 "x":"2026-12-03"
 },
+"av da liberdade 532|sao paulo":{
+"b":"Liberdade",
+"lat":-23.55723,
+"lng":-46.63713
+},
 "av das nacoes unidas|sao paulo":{
 "b":"Brooklin Novo",
 "lat":-23.61142,
@@ -1990,6 +1995,11 @@
 },
 "conexao primeira batista primeira igreja batista de santo andre|santo andre":{
 "x":"2026-12-03"
+},
+"conjunto hospitalar do mandaqui|sao paulo":{
+"b":"Alto de Santana",
+"lat":-23.48498,
+"lng":-46.63144
 },
 "conselho de secretarias municipais de saude do estado de sao paulo|sao paulo":{
 "b":"Consolação",

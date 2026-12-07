@@ -3873,6 +3873,21 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:CSCA-791720":{
+"e":[
+{
+"cidade":"São Paulo",
+"fim":"2027-09-01",
+"inicio":"2027-08-29",
+"local":"Av. da Liberdade, 532",
+"nome":"X Conferência Sulamericana de Contabilidade Ambiental",
+"tipo":"Curso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/CSCA-791720/"
+}
+],
+"em":"2026-12-07"
+},
 "e3:CanalDoDeII-263899":{
 "e":[],
 "em":"2026-12-03"
@@ -3993,6 +4008,10 @@
 "e3:II-seminario-internacional-do-grupo-de-pesquisa-em-didatica-da-matematica-gpdm-uepbcnpq-732606":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:IICLINIVALE-815650":{
+"e":[],
+"em":"2026-12-07"
 },
 "e3:IICNIEPPC-791187":{
 "e":[],
@@ -5085,6 +5104,10 @@
 "em":"2026-12-06"
 },
 "e3:amigo-secreto-816208":{
+"e":[],
+"em":"2026-12-07"
+},
+"e3:amigo-secreto-ano-novo-816200":{
 "e":[],
 "em":"2026-12-07"
 },
@@ -6683,6 +6706,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:baile-de-gala-bianca-noronha-816201":{
+"e":[],
+"em":"2026-12-07"
+},
 "e3:baile-de-kizomba-sao-paulo-813495":{
 "e":[],
 "em":"2026-12-03"
@@ -6870,6 +6897,10 @@
 "e3:bday-excursao-lagoa-de-arituba-785294":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:beach-tennis-dos-amigos-da-serra-816199":{
+"e":[],
+"em":"2026-12-07"
 },
 "e3:beauty-summit-814658":{
 "e":[],
@@ -16087,6 +16118,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:harmonie-813955":{
+"e":[],
+"em":"2026-12-07"
+},
 "e3:hellen-brenda-vera-de-souza-814965":{
 "e":[],
 "em":"2026-12-03"
@@ -16614,6 +16649,21 @@
 "e3:i-jornada-de-imersao-astronomica-da-lec-814473":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:i-jornada-de-puericultura-conjunto-hospitalar-do-mandaqui-813803":{
+"e":[
+{
+"cidade":"São Paulo",
+"fim":"2027-01-29",
+"inicio":"2027-01-28",
+"local":"Conjunto Hospitalar do Mandaqui",
+"nome":"I Jornada de Puericultura - Conjunto Hospitalar do Mandaqui",
+"tipo":"Congresso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/i-jornada-de-puericultura-conjunto-hospitalar-do-mandaqui-813803/"
+}
+],
+"em":"2026-12-07"
 },
 "e3:i-jornada-dezembro-vermelho-807699":{
 "e":[],
@@ -18648,6 +18698,10 @@
 "e3:iscai-kids-812226":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:isepaifpacampusvigia-816022":{
+"e":[],
+"em":"2026-12-07"
 },
 "e3:isis-4-anos-816107":{
 "e":[],
@@ -22945,6 +22999,10 @@
 "e3:projeto-816162":{
 "e":[],
 "em":"2026-12-06"
+},
+"e3:projeto-816202":{
+"e":[],
+"em":"2026-12-07"
 },
 "e3:projeto-816203":{
 "e":[],
