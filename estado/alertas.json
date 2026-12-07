@@ -1,17 +1,5 @@
 [
  {
-  "id": "iron maiden mostra como foram os shows da run for your lives tour em sao paulo",
-  "titulo": "Iron Maiden mostra como foram os shows da Run For Your Lives Tour em São Paulo",
-  "fonte": "RockBizz",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRHROM1otemUzT2pobkV1d0NzeDdzM2FMSGdlMXUxMHIzSjRPUllwQzZ6ZTdSWGxKbWRKX0ZVU3hxZXRoSE1uOFcyYXFibWoyRTR1UkNnQkVpcWNEX2k1SmRteGNKNWpyX1NVeDMzbF9XRkQwSENLMTFrb3ZqZ2JDbzVBYmFPNHR0Ukc2aENPQ2tSTkRjX3BCVklKa1RHTWZJX2R6MzFzY245Tms?oc=5",
-  "publicado": "2026-10-31T23:03:37+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-11-01T04:00:52.784104+00:00",
-  "enviado": true
- },
- {
   "id": "morumbis em ritmo de bts o estadio do tricolor recebeu mais uma apresentacao do ",
   "titulo": "MORUMBIS EM RITMO DE BTS! O estádio do Tricolor recebeu mais uma apresentação do grupo sul-coreano na sexta-feira (30). E tem mais: o BTS volta ao palco do MorumBIS neste sábado (31) para outro show! 📸: @willkhalifaman",
   "fonte": "Instagram",
@@ -20641,6 +20629,24 @@
   "tags": [
    "l-santos",
    "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "sleeping with sirens show unico em sao paulo no dia 13 de dezembro",
+  "titulo": "Sleeping With Sirens : show único em São Paulo no dia 13 de dezembro",
+  "fonte": "Cultura em Peso",
+  "fonteUrl": "https://culturaempeso.com",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcHJFWjJwWU91OS14ZkJOdWNzbzRjY1pYeXN4Q1B5SDRJR0l1LWdpMU1zUnVFSk5FVzlaYVd2ZDJRRmJUUFkyMWs1M3phdDV0WGJhRm5Wb0RtVWFQd29FSng0MTRicE1sWUdldkdqTEh2dU03dTFsbS1vZ0psMUtaQTJDcmtSVGIxNlhRbjNBdVAzYWN2TTliNQ?oc=5",
+  "publicado": "2026-12-07T13:15:55+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-07T13:30:44.756948+00:00",
+  "anuncio": true,
+  "tags": [
+   "show-outros",
+   "l-capital"
   ],
   "enviado": true
  }
