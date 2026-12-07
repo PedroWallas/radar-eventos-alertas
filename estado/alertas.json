@@ -1,17 +1,5 @@
 [
  {
-  "id": "neymar leva familia ao show do bts no morumbis e registros viralizam veja",
-  "titulo": "Neymar leva família ao show do BTS no MorumBIS e registros viralizam; veja",
-  "fonte": "Terra",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU3JJVk50VzYzOVM2ZkhCVGpnRDB2QWVHWFJ1Q05wZGcxU000SV9qOEh1dHpoWEF1bmJxWFRjTG1sbnBsRzZyNk9KanF3RmJKMHp5bU5fRmNrd2RfUVR3WlBCQ3ZzNEo2Q2pYZHU3VGh3bmpWVThXbUs2cUk2U1dCTklXc0N3UXh3RV9MNmI3WWJydm5qQ0oxbVBWMlRmZlB6VldFNWJYOHdGUXAyV3k1SVF0cl9mdHNQazRIcHVlRTMxQTJNSlhjb3k2VnZDZzFkdGcxblVtdGFjNjFERHJwQkhqYlJucC1u?oc=5",
-  "publicado": "2026-10-31T23:31:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "NBA jogo Brasil São Paulo",
-  "detectadoEm": "2026-11-01T01:11:11.842215+00:00",
-  "enviado": true
- },
- {
   "id": "domingo aereo afa abre 4o lote com 20 mil ingressos gratuitos no interior de sp",
   "titulo": "Domingo Aéreo: AFA abre 4º lote com 20 mil ingressos gratuitos no interior de SP",
   "fonte": "G1",
@@ -20611,6 +20599,25 @@
   "detectadoEm": "2026-12-07T10:20:54.175187+00:00",
   "tags": [
    "chuva",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "chuva e ventania deixam 302 mil sem luz em sp veja video",
+  "titulo": "Chuva e ventania deixam 302 mil sem luz em SP Veja vídeo",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa1FYREx6cVhveU0yQzF3WUxMdkVWdmYycVpSb05BTHhYM1dnWUVkLXhxSURMQ2NQOEx6SFZSVV9rWjE2T1d1OGZQblpad0pmV3hGWFF1MGFyeEVYUE5XeTE1cGtQWV8ta1R2WGRHOG9lQzQxLW5EVGxMWllrTmc5ZXhCMXVRTUE1aTVaM3JTY3JSbk0zMU5FbE9RaEJxR1hkUWt4cw?oc=5",
+  "publicado": "2026-12-07T09:27:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-07T10:30:55.197526+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "chuva",
+   "energia",
    "l-capital"
   ],
   "enviado": true
