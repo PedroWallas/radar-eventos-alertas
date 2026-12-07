@@ -14,7 +14,7 @@ from agenda_fontes import HOJE, MESES, com_ano, datas_texto, ev, fim_ld, iso, ld
 
 ONLINE = re.compile(r"\bon-?line\b|\bwebinar|\bwebin[aá]rio|\bead\b|\bao vivo no youtube|\bzoom\b|\btransmiss[aã]o\b|\b[aà] dist[aâ]ncia\b|\bremoto\b|\bvirtual\b", re.I)
 LONGO = timedelta(days=200)  # inscrição aberta o ano todo, e-book e loja não são evento com data
-NAO = re.compile(r"semana de provas|(t[eé]cnico|fiscal) (e|de) (fiscal|base|prova)|processo seletivo|^provas?|exame presencial|avalia[cç][aã]o (presencial|substitutiva)|polo unip|visita (guiada )?([aà] )?maternidade|free walking tour", re.I)
+NAO = re.compile(r"semana de provas|\b(t[eé]cnico|fiscal) (e|de) (fiscal|base|prova)|processo seletivo|^provas?\b|exame presencial|avalia[cç][aã]o (presencial|substitutiva)|\bpolo unip\b|visita (guiada )?([aà] )?maternidade|free walking tour", re.I)
 
 
 def presencial(nome, ini, fim, **k):
@@ -221,7 +221,7 @@ def cultura(_, __):
         return out
 
     def jazzb():
-        t = pedacos(re.sub(r"<(script|style)[\s\S]*?</>", " ", ler("https://jazznosfundos.net/")))
+        t = pedacos(re.sub(r"<(script|style)\b[\s\S]*?</>", " ", ler("https://jazznosfundos.net/")))
         return [presencial(t[i - 1].title(), d[0], None, local="JazzB", endereco="Rua General Jardim, 43", cidade="São Paulo", tipo="Show", url="https://jazznosfundos.net/") for i, d in ((i, datas_texto(x)) for i, x in enumerate(t) if i and re.fullmatch(r"\d{1,2} de \w+ de 20\d\d", x)) if d]
 
     tudo = []
@@ -246,8 +246,54 @@ def zig(_, __):
     return out
 
 
+# Unidades do Sesc na capital; as outras levam o nome da cidade (Bauru, Santos, Osasco...)
+SESC_CAPITAL = {"14 bis", "24 de maio", "avenida paulista", "belenzinho", "bom retiro", "campo limpo", "carmo", "casa verde", "cinesesc", "consolacao", "florencio de abreu",
+                "interlagos", "ipiranga", "itaquera", "parque dom pedro ii", "pinheiros", "pompeia", "santana", "santo amaro", "sao bento", "vila mariana", "centro de pesquisa e formacao"}
+
+
+def pagina_sesc(u, h):
+    """Página pública de uma atividade do Sesc: nome, unidade, tipo e dias."""
+    corpo = txt(re.sub(r"<script.*?</script>|<style.*?</style>", " ", h, flags=re.S))
+    nome, onde = re.search(r'<meta property="og:title" content="([^"]*)"', h), re.search(r"Home \| ([^|]{2,40}?) \| ([^|]{3,40}?) \|", corpo)
+    quando = re.search(r"Datas? e hor\S+rios?(.{0,1500}?)(?:Foto:|Compartilhe|$)", corpo)
+    if not nome or not onde or not quando or re.search(r"atividade (on-?line|a dist)", corpo):
+        return None
+    dias = sorted(d for d in (com_ano(m, d) for d, m in re.findall(r"\b(\d\d)/(\d\d)\b", quando.group(1))) if d)
+    if not dias:
+        return None
+    unidade, tipo = onde.group(1).strip(), onde.group(2).strip()
+    if norm(unidade) in SESC_CAPITAL:
+        cidade = "São Paulo"
+    else:
+        cidade = {"rio preto": "São José do Rio Preto", "sao caetano": "São Caetano do Sul", "thermas de presidente prudente": "Presidente Prudente"}.get(norm(unidade), unidade)
+    return presencial(nome.group(1), dias[0], dias[-1], local=f"Sesc {unidade}", cidade=cidade, uf="SP", tipo=tipo, url=u)
+
+
+def sesc(cache, tudo):
+    """Sesc São Paulo: atividades de todas as unidades, lidas das páginas listadas no mapa do site (o robots.txt permite; a busca interna recusa robô e não é usada)."""
+    ua = "Mozilla/5.0 (RadarEventosApe/1.0; +https://github.com)"
+    mapas = re.findall(r"https://www\.sescsp\.org\.br/sesc-eventos-sitemap\d*\.xml", ler("https://www.sescsp.org.br/sitemap_index.xml", ua))
+    urls = []
+    for m in mapas[-2:]:  # o site ordena pela última mudança: os dois últimos têm o que está sendo publicado
+        urls += re.findall(r"<loc>(https://www\.sescsp\.org\.br/programacao/[^<]+)</loc>\s*<lastmod>([^<]+)<", ler(m, ua))
+    out, resta, velho = [], 10 ** 5 if tudo else 150, (date.fromisoformat(HOJE) - timedelta(days=14)).isoformat()
+    for u, _ in sorted(urls, key=lambda x: x[1], reverse=True):
+        k = "sesc:" + u.rstrip("/").split("/")[-1]
+        c = cache.get(k)
+        if (not c or c["em"] < velho) and resta > 0:
+            resta -= 1
+            try:
+                e = pagina_sesc(u, ler(u, ua))
+                c = cache[k] = {"em": HOJE, "e": [e] if e else []}
+            except Exception as err:  # noqa: BLE001 - uma página fora do ar não derruba as outras
+                print("  sesc", u[-60:], str(err)[:50])
+            time.sleep(0.4)
+        out += [dict(e) for e in (c or {}).get("e") or []]
+    return out
+
+
 FONTES = [("cafebugado", "Café Bugado", cafebugado), ("luma", "Luma", luma), ("doity", "Doity", doity), ("even3", "Even3", even3), ("devevents", "dev.events", devevents),
-          ("entidades", "Entidades e câmaras de comércio", entidades), ("cultura", "Centros culturais", cultura), ("zig", "Zig Tickets", zig)]
+          ("entidades", "Entidades e câmaras de comércio", entidades), ("cultura", "Centros culturais", cultura), ("zig", "Zig Tickets", zig), ("sesc", "Sesc São Paulo", sesc)]
 
 if __name__ == "__main__":  # confere os leitores um a um: python agenda_pequenos.py [id]
     import sys
