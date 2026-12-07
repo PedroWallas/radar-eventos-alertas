@@ -267,7 +267,8 @@ def pagina_sesc(u, h):
         cidade = "São Paulo"
     else:
         cidade = {"rio preto": "São José do Rio Preto", "sao caetano": "São Caetano do Sul", "thermas de presidente prudente": "Presidente Prudente"}.get(norm(unidade), unidade)
-    return presencial(nome.group(1), dias[0], dias[-1], local=f"Sesc {unidade}", cidade=cidade, uf="SP", tipo=tipo, url=u)
+    gratis = re.search(r"atividade presencial Gr[aá]tis(?! para)", corpo)  # só o selo do topo: "grátis para até 12 anos" é pago
+    return presencial(nome.group(1), dias[0], dias[-1], local=f"Sesc {unidade}", cidade=cidade, uf="SP", tipo=tipo, url=u, segmento="Gratuito" if gratis else None)
 
 
 # O Sesc responde 403 ao servidor do GitHub: quem roda este leitor é o computador de Pedro (leitor_local.py, decisão de 07/12/2026). Se recusar lá também, parar; não disfarçar.
