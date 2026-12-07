@@ -488,6 +488,9 @@
 "auditorio dr luiz roberto musolino|sao paulo":{
 "x":"2026-12-03"
 },
+"auditorio essente|sao paulo":{
+"x":"2026-12-07"
+},
 "auditorio folha de s paulo|sao paulo":{
 "b":"Campos Elísios",
 "lat":-23.53745,
@@ -6066,6 +6069,14 @@
 "lat":-23.54411,
 "lng":-46.58451
 },
+"sesc bertioga|bertioga":{
+"b":"Rio da Praia",
+"lat":-23.82618,
+"lng":-46.11154
+},
+"sesc birigui|birigui":{
+"x":"2026-12-07"
+},
 "sesc bom retiro|sao paulo":{
 "b":"Campos Elísios",
 "lat":-23.53106,
@@ -6086,6 +6097,16 @@
 "lat":-23.54607,
 "lng":-46.65013
 },
+"sesc franca|franca":{
+"b":"Vila de Santa Tereza",
+"lat":-20.53648,
+"lng":-47.38506
+},
+"sesc guarulhos|guarulhos":{
+"b":"São Roque",
+"lat":-23.45864,
+"lng":-46.50244
+},
 "sesc interlagos|sao paulo":{
 "b":"Cidade Dutra",
 "lat":-23.72573,
@@ -6096,20 +6117,73 @@
 "lat":-23.58414,
 "lng":-46.60801
 },
+"sesc marilia|marilia":{
+"x":"2026-12-07"
+},
+"sesc mogi das cruzes|mogi das cruzes":{
+"b":"Socorro",
+"lat":-23.51575,
+"lng":-46.17535
+},
+"sesc osasco|osasco":{
+"b":"Jardim das Flòres",
+"lat":-23.53536,
+"lng":-46.78889
+},
 "sesc pinheiros|sao paulo":{
 "b":"Vila Madalena",
 "lat":-23.56793,
 "lng":-46.69791
+},
+"sesc piracicaba|piracicaba":{
+"b":"São Dimas",
+"lat":-22.72665,
+"lng":-47.65647
 },
 "sesc pompeia|sao paulo":{
 "b":"Pompéia",
 "lat":-23.52581,
 "lng":-46.6835
 },
+"sesc registro|registro":{
+"b":"Centro Histórico",
+"lat":-24.4879,
+"lng":-47.83974
+},
 "sesc santana|sao paulo":{
 "b":"Parada Inglesa",
 "lat":-23.49186,
 "lng":-46.61096
+},
+"sesc santo amaro|sao paulo":{
+"b":"Santo Amaro",
+"lat":-23.65345,
+"lng":-46.71269
+},
+"sesc santo andre|santo andre":{
+"b":"Vila Guiomar",
+"lat":-23.65401,
+"lng":-46.54768
+},
+"sesc sao bento|sao paulo":{
+"b":"Casa Verde",
+"lat":-23.50143,
+"lng":-46.64712
+},
+"sesc sao carlos|sao carlos":{
+"b":"Jardim Gibertoni",
+"lat":-22.01693,
+"lng":-47.90561
+},
+"sesc sao jose dos campos|sao jose dos campos":{
+"b":"Jardim São Dimas",
+"lat":-23.20117,
+"lng":-45.89218
+},
+"sesc sorocaba|sorocaba":{
+"b":"Jardim Emília",
+"lat":-23.51412,
+"lng":-47.46068
 },
 "sesc vila mariana|sao paulo":{
 "b":"Paraíso",
