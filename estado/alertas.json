@@ -1,17 +1,5 @@
 [
  {
-  "id": "salvador boat show tera passeios gratuitos de canoa havaiana e veleiro pela baia",
-  "titulo": "Salvador Boat Show terá passeios gratuitos de canoa havaiana e veleiro pela Baía de Todos-os-Santos",
-  "fonte": "RCWTV",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZjFhSWJTdFVkVnZraWt3U3FnbjczU2ZkWWJoZFoyeW1wd3ZsZlM2Xzc1b2hJWWptTi04cmlWUnA2b3JsV1RHdVJYTnZFaGNYaVdRS2k5YmpBejNYckQyNEVDczMyX1lyZTA5bU9UMlhtT0FxWXBtWmhudHFWd0V6ODRHaERCUC1jVGdvT1ExRDI1aU4zMXVYVmdVejZNZU5LWEJMTFpLNnFsMTNxSjB1S09wWUtYNWV0RFBUX04zcHV4b19kdnBvUExjNlQ?oc=5",
-  "publicado": "2026-11-03T14:13:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-11-03T14:21:02.175313+00:00",
-  "enviado": true
- },
- {
   "id": "agenda funarte sp espetaculo harlem a ultima noite faz apresentacao unica em sao",
   "titulo": "[Agenda Funarte SP] Espetáculo “Harlem, a última noite” faz apresentação única em São Paulo",
   "fonte": "GOV.BR",
@@ -20973,5 +20961,25 @@
    "f-atracoes"
   ],
   "enviado": true
+ },
+ {
+  "id": "thiaguinho anuncia show de 25 anos de carreira em sao paulo com gravacao de audi",
+  "titulo": "Thiaguinho anuncia show de 25 anos de carreira em São Paulo com gravação de audiovisual",
+  "fonte": "africanizeoficial.com.br",
+  "fonteUrl": "https://africanizeoficial.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSmVxejJOMFBBblNzQy0wM01NUGt4SnRBWllaWVotS0hoV0J5LTM2N3JBdkxLYmpTWERETEltMnI2YTVqRHFvcURlRTYtR3VHUGFYN1EtT1l4cnpEVnhMOXZXd1BPUlJ2QVVGd2xtaFBISVhkd0JaLVExQWx1OUwybGNkYURhbjlFSGhqMTZaMEh6d1hvVER5SFRITHlzb1NtMTRVNEVwSUFxZC1iMGlrZlJ1ZnhZRm42azRoTQ?oc=5",
+  "publicado": "2026-12-07T19:05:43+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-07T19:10:52.153683+00:00",
+  "anuncio": true,
+  "tags": [
+   "samba",
+   "rh",
+   "f-anuncio",
+   "l-capital"
+  ],
+  "enviado": false
  }
 ]
