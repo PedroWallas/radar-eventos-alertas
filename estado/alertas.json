@@ -1,17 +1,5 @@
 [
  {
-  "id": "sao paulo enfrenta o panambi em jogo unico valendo a vaga para as semifinais",
-  "titulo": "São Paulo enfrenta o Panambi em jogo único valendo a vaga para as semifinais",
-  "fonte": "O Litorâneo",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdms2Q3VfblhtanJZa0pKYkRzQWJONWVrQy1iQnN5WnItck1hM1NyU3BUQXp6SFZTNGVXMmFYaXI4RHUyQ25iZXg3bXdVRUlLRl9XNUNjc283bFlVXzNDVnF5cjVmYV80ZFRhUDM3akpwVlNtaHZsVjAwWm4yWDZmVFUxQkV5bmh1OG1jbUduRUhZR2Z0VVdXWDVsRUN5VmpsNDNqdEt0Y0R4SElWeFhWa05HSVI3Z1RUdmNqZXNpaVQwSmRCYXBVdjdtNFpkVGpWMkFRNnU5N2VJOGoz?oc=5",
-  "publicado": "2026-10-30T11:55:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-10-31T21:20:45.882332+00:00",
-  "enviado": true
- },
- {
   "id": "fonte:ticket360.com.br/evento/33543/ingressos-para-mauricio-manieri-classics-tour-inesquecivel",
   "titulo": "Ticket360: Domingo · 6 Dezembro · 20h Maurício Manieri Classics Tour Inesquecível Espaço Unimed São…",
   "fonte": "Ticket360",
@@ -20598,6 +20586,27 @@
   "tags": [
    "l-grandesp",
    "outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "ventania deixa regioes de sp e aeroporto de congonhas sem energia",
+  "titulo": "Ventania deixa regiões de SP e aeroporto de Congonhas sem energia",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa1FYREx6cVhveU0yQzF3WUxMdkVWdmYycVpSb05BTHhYM1dnWUVkLXhxSURMQ2NQOEx6SFZSVV9rWjE2T1d1OGZQblpad0pmV3hGWFF1MGFyeEVYUE5XeTE1cGtQWV8ta1R2WGRHOG9lQzQxLW5EVGxMWllrTmc5ZXhCMXVRTUE1aTVaM3JTY3JSbk0zMU5FbE9RaEJxR1hkUWt4cw?oc=5",
+  "publicado": "2026-12-07T09:27:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-07T09:30:59.711124+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/ventania-deixa-regioes-de-sp-e-aeroporto-de-congonhas-sem-energia",
+  "tags": [
+   "aeroporto",
+   "chuva",
+   "energia",
+   "l-capital"
   ],
   "enviado": true
  }
