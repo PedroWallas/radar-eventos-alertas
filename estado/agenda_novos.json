@@ -1854,5 +1854,69 @@
 "m":"3550308",
 "nome":"Capital Inicial",
 "url":"https://www.ticketmaster.com.br/event/capital-inicial"
+},
+{
+"cidade":"São Paulo",
+"dias":[
+"2026-11-09",
+"2026-12-15"
+],
+"em":"2026-12-07T16:52:21+00:00",
+"fim":"2026-12-15",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"ordinary-days-2026-11-09-3550308",
+"inicio":"2026-11-09",
+"local":"Teatro Ruth Escobar",
+"m":"3550308",
+"nome":"Ordinary Days",
+"url":"https://www.ticketmaster.com.br/event/ordinary-days-teatro-ruth-escobar"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-07T16:52:21+00:00",
+"fim":"2026-12-16",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"de-dali-a-salvador-2026-11-18-3550308",
+"inicio":"2026-11-18",
+"local":"Teatro Ruth Escobar",
+"m":"3550308",
+"nome":"De Dalí a Salvador",
+"url":"https://www.ticketmaster.com.br/event/de-dali-a-salvador-teatro-ruth-escobar"
+},
+{
+"cidade":"Ribeirão Preto",
+"em":"2026-12-07T16:52:21+00:00",
+"fim":"2026-12-12",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"roupa-nova-ribeirao-preto-2026-12-12-3543402",
+"inicio":"2026-12-12",
+"local":"Multiplan Hall Ribeirão Shopping",
+"m":"3543402",
+"nome":"Roupa Nova | Ribeirão Preto",
+"url":"https://www.ticketmaster.com.br/event/roupa-nova-ribeirao-preto"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-07T16:52:21+00:00",
+"fim":"2026-12-31",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"new-years-eve-2026-shsp-soho-house-2026-12-31-3550308",
+"inicio":"2026-12-31",
+"local":"Soho House São Paulo",
+"m":"3550308",
+"nome":"New Years Eve 2026 SHSP | Soho House",
+"url":"https://www.ticketmaster.com.br/event/new-years-eve-2026-shsp-soho-house"
 }
 ]
