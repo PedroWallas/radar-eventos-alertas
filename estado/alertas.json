@@ -1,17 +1,5 @@
 [
  {
-  "id": "the rasmus transfere show desta noite em sao paulo",
-  "titulo": "The Rasmus transfere show desta noite em São Paulo",
-  "fonte": "Rolling Stone Brasil",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmxBZWt6SmhsSlBSTERQQjc0QTNPMU5aU21zdU90TlRwMkpFQzNINW1TNTNyTXU2WHBYMnlRdTZjT2x3VFk1RVBVaEF3SFhrSVE4MjFGSnhuQmtxSWlnVkNjSExHaFZfRDhEYjdZaFoyTjV0VWNTWU9qMklWUWVJMnZLMDR5UHpQT2htUzB1dnowdW8?oc=5",
-  "publicado": "2026-10-31T20:48:45+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-10-31T21:00:45.497482+00:00",
-  "enviado": true
- },
- {
   "id": "apos adiar show em sao paulo ivete sangalo fala sobre decisao seguranca em prime",
   "titulo": "Após adiar show em São Paulo, Ivete Sangalo fala sobre decisão: “Segurança em primeiro lugar”",
   "fonte": "Alô Alô Bahia",
@@ -20584,6 +20572,27 @@
   "tags": [
    "f-venda",
    "outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "o instituto nacional de meteorologia inmet emitiu neste domingo 6 um alerta lara",
+  "titulo": "🌧️ O Instituto Nacional de Meteorologia (Inmet) emitiu, neste domingo (6), um alerta laranja de perigo para tempestades em 578 municípios do estado de São Paulo, incluindo a capital e todas as cidades da Região Metropolitana.\n\nO aviso é válido até as 23h59 deste domingo e prevê chuva de até 60 milímetros por hora, ventos que podem chegar a 100 km/h e possibilidade de queda de granizo.\n\nSegundo o Inmet, há risco de corte de energia elétrica, queda de árvores e alagamentos. O alerta ocorre em um dia de grande movimentação na capital, que recebe a segunda fase da Fuvest, o último dia da CCXP e o festival Primavera Sound.\n\nA instabilidade deve continuar na segunda-feira (7). A previsão é de chuva intercalada com períodos de sol, temperaturas entre 18°C e 25°C e novas pancadas acompanhadas de raios e rajadas de vento que podem superar 50 km/h.\n\nFonte: g1\n\n📷 Canva\n\n#AlertaDeTempestade #ChuvaEmSP #DefesaCivil\n#G7News",
+  "fonte": "Facebook",
+  "fonteUrl": "https://www.facebook.com",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVlo4MzM3R2dfdy1CUWhVSHVBYU5BaXBPU3RrN24tLTNSNnZFaUpkQW5aZ2U3a214ZjBDbWFuRzJtUHRsYlVDcEJwZzIxT29QZ1RtZG9DTTFXQzhkNW84bGVWQXJfX3FmSkxPbHdrb0FvVnFtUEQ5dlI0aU5qOHlYbl82ZDZSczFINTNoMjBWX2d2Nm0xZHlzWU1GNzJNMFBRY042RXE3anNnM3RsbFpPU05JU3prZndJNU5nYU5hMnFYZ1VYMTdBZnBfeUo1Zm5oM2pFOGJJYw?oc=5",
+  "publicado": "2026-12-06T14:45:56+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-07T08:40:52.193585+00:00",
+  "tags": [
+   "primavera",
+   "geek",
+   "prova",
+   "chuva",
+   "calor-frio",
+   "l-capital"
   ],
   "enviado": true
  }
