@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:promagno.com.br/evento/expo-elevador-2",
-  "titulo": "Pro Magno Centro de Eventos: Expo elevador 2",
-  "fonte": "Pro Magno Centro de Eventos",
-  "link": "https://www.promagno.com.br/evento/expo-elevador-2/",
-  "publicado": "2026-11-06T19:41:14.797361+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: promagno",
-  "detectadoEm": "2026-11-06T19:41:14.797361+00:00",
-  "enviado": true
- },
- {
   "id": "fonte:promagno.com.br/evento/cbtd",
   "titulo": "Pro Magno Centro de Eventos: Cbtd",
   "fonte": "Pro Magno Centro de Eventos",
@@ -22142,6 +22130,25 @@
   "tags": [
    "pop-br",
    "rh",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "festival gratuito em sao paulo exibe filmes raros e producoes restauradas",
+  "titulo": "Festival gratuito em São Paulo exibe filmes raros e produções restauradas",
+  "fonte": "Viagem e Turismo",
+  "fonteUrl": "https://viagemeturismo.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDg4S21CZlpwX2U3X1lWR01ibnYzLWRtdGFqaE1OS2VEQy1tSFNYRDd0b01HTzRDd3JGNWlFWUt2MVBnWDhMSnhQeGdycm02ZVF0ZnZBV3FqNDl6RnptSml0U1JwVjlKdzZ3ZjlVZFlzWGFGYk9WS2FNeDliQkVFTkV3MXA2T0NaYmhIZC1tWEctaGduVHYzcFdNRFpZcUdEWHJITFFjdnUweTVqdUJyVFhYRV9VaURV?oc=5",
+  "publicado": "2026-12-08T17:40:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agências de viagem evento São Paulo",
+  "detectadoEm": "2026-12-08T23:41:11.970919+00:00",
+  "tags": [
+   "cinema",
+   "gratuito",
+   "festival-outros",
    "l-capital"
   ],
   "enviado": true
