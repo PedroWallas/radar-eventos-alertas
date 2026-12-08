@@ -60,7 +60,8 @@
 "lng":-46.66932
 },
 "aabb associacao atletica banco do brasil sao paulo|guaira":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "aacd|sao paulo":{
 "b":"Indianópolis",
@@ -102,7 +103,8 @@
 "lng":-47.25544
 },
 "adega do samba|barueri":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "aeamesp|sao paulo":{
 "b":"Paraíso",
@@ -209,7 +211,8 @@
 "lng":-46.73427
 },
 "arena 3|guaratingueta":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "arena b3|sao paulo":{
 "b":"Glicério",
@@ -252,7 +255,8 @@
 "lng":-46.50181
 },
 "arena itapecerica|itapecerica da serra":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "arena magalu|sao paulo":{
 "b":"Carandiru",
@@ -275,7 +279,8 @@
 "lng":-46.46474
 },
 "arena quintal da xika|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "arena uirapuru|sao paulo":{
 "b":"Parque Vila Prudente",
@@ -371,7 +376,8 @@
 "lng":-46.66113
 },
 "associacao dos funcionarios da penitenciaria de andradina|andradina":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "associacao dos shizuoka kenjin do brasil|sao paulo":{
 "b":"Liberdade",
@@ -412,7 +418,8 @@
 "lng":-46.65529
 },
 "aucani agencia usp de cooperacao academica nacional e internacional usp international office|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "audio club|sao paulo":{
 "b":"Barra Funda",
@@ -579,7 +586,8 @@
 "lng":-47.3948
 },
 "av campos sales 1173|jose bonifacio":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "av da liberdade 532|sao paulo":{
 "b":"Liberdade",
@@ -597,7 +605,8 @@
 "lng":-46.78584
 },
 "av dos imbes 52|campinas":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "av dr guilherme dumont vilares 282|sao paulo":{
 "b":"Ferreira",
@@ -770,7 +779,9 @@
 "lng":-46.68839
 },
 "aws builder loft sao paulo|sao paulo":{
-"x":"2026-12-06"
+"b":"Sumarezinho",
+"lat":-23.54958,
+"lng":-46.69302
 },
 "aya hub|sao paulo":{
 "b":"Morro dos Ingleses",
@@ -778,7 +789,8 @@
 "lng":-46.65263
 },
 "azul airlines|guarulhos":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "b3|sao paulo":{
 "b":"Glicério",
@@ -819,7 +831,8 @@
 "lng":-46.68247
 },
 "bar da praia|sao sebastiao":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "bar do chico|sao paulo":{
 "b":"Canindé",
@@ -1139,7 +1152,8 @@
 "lng":-46.6607
 },
 "campestre clube|monte alto":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "campinas|campinas":{
 "b":"",
@@ -1298,7 +1312,8 @@
 "lng":-46.67302
 },
 "casa grande hotel resort spa|guaruja":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "casa hygge|sao paulo":{
 "b":"Cidade Jardim",
@@ -1331,7 +1346,8 @@
 "lng":-46.66554
 },
 "casa moderna|ribeirao preto":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "casa museu ema klabin|sao paulo":{
 "b":"Jardim Europa",
@@ -1654,7 +1670,8 @@
 "x":"2026-12-07"
 },
 "centro universitario belas artes campus vila mariana|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "centro universitario catolico italo brasileiro|sao paulo":{
 "b":"Santo Amaro",
@@ -1711,7 +1728,8 @@
 "x":"2026-12-03"
 },
 "chacara recanto dos passaros|hortolandia":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "chacara recanto dos pinheirais|franco da rocha":{
 "b":"Vila Palmares",
@@ -1727,7 +1745,8 @@
 "lng":-46.53868
 },
 "chf espaco cultural|parque industrial coronel quito junqueira":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "choperia fielzone|sao paulo":{
 "b":"Vila Campanela São Paulo",
@@ -1819,7 +1838,8 @@
 "lng":-46.68465
 },
 "classic hall|salgadinho olinda":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "club a|sao paulo":{
 "b":"Indianópolis",
@@ -2007,7 +2027,8 @@
 "x":"2026-12-03"
 },
 "comunidade catolica amor fraterno|mogi mirim":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "comunidade do samba maria cursi|sao paulo":{
 "b":"São Mateus",
@@ -2028,7 +2049,8 @@
 "x":"2026-12-03"
 },
 "conexao primeira batista primeira igreja batista de santo andre|santo andre":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "conjunto hospitalar do mandaqui|sao paulo":{
 "b":"Alto de Santana",
@@ -2140,7 +2162,8 @@
 "lng":-46.7233
 },
 "departamento de quimica da ffclrp usp|ribeirao preto":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "departamento de sociologia da universidade de sao paulo|sao paulo":{
 "b":"Caxingui",
@@ -2357,7 +2380,8 @@
 "lng":-46.66856
 },
 "escola de samba fruta noventa|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "escola estadual bento de abreu eeba|araraquara":{
 "x":"2026-12-03"
@@ -2592,7 +2616,8 @@
 "lng":-46.65053
 },
 "est da riviera 4872|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "estacao alphaville|barueri":{
 "b":"Vila Porto",
@@ -2712,7 +2737,8 @@
 "x":"2026-12-07"
 },
 "eulalia casa de samba|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "evolution gastrobar|sao paulo":{
 "b":"Jardim Ângela",
@@ -2857,7 +2883,8 @@
 "x":"2026-12-03"
 },
 "faculdade de enfermagem unicamp|campinas":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "faculdade de engenharia eletrica e de computacao da universidade estadual de campinas feec unicamp|campinas":{
 "x":"2026-12-03"
@@ -2911,7 +2938,8 @@
 "lng":-46.55844
 },
 "faculdade finaci|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "faculdade galileu|botucatu":{
 "x":"2026-12-03"
@@ -3004,7 +3032,8 @@
 "lng":-46.65344
 },
 "fazenda churrascada agua branca|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "fazenda churrascada|sao paulo":{
 "b":"Morumbi",
@@ -3143,7 +3172,8 @@
 "lng":-46.64585
 },
 "force cars pista de arrancada|artur nogueira":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "forum trabalhista ruy barbosa|sao paulo":{
 "b":"Barra Funda",
@@ -3634,7 +3664,8 @@
 "lng":-46.42276
 },
 "hotel fazenda villa vitta|sao pedro":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "hotel intercity interative jardins|sao paulo":{
 "b":"Cerqueira César",
@@ -3808,7 +3839,8 @@
 "lng":-50.45511
 },
 "igreja amor e obras|ferraz de vasconcelos":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "igreja batista da redencao aliancada de americana|americana":{
 "x":"2026-12-03"
@@ -3827,7 +3859,8 @@
 "lng":-46.76362
 },
 "igreja crista templo do louvor|americana":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "igreja da cidade de sao jose dos campos|sao jose dos campos":{
 "b":"Vila Betânia",
@@ -4242,7 +4275,8 @@
 "x":"2026-12-03"
 },
 "jaguary hotel sumare|sumare":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "jai club|sao paulo":{
 "b":"Vila Mariana",
@@ -4290,7 +4324,8 @@
 "lng":-46.7017
 },
 "jolly roger burguer|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "justen pereira oliveira talamini advogados|sao paulo":{
 "b":"Vila Olímpia",
@@ -4428,7 +4463,8 @@
 "lng":-46.66977
 },
 "lions clube de brodowski|brodowski":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "lions clube sao miguel|sao paulo":{
 "b":"São Miguel",
@@ -4576,7 +4612,8 @@
 "lng":-46.5213
 },
 "maya arena beach|maua":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "melia ibirapuera|sao paulo":{
 "b":"Indianópolis",
@@ -4702,7 +4739,8 @@
 "lng":-46.65769
 },
 "mk bar|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "modulo centro universitario campus martim de sa|caraguatatuba":{
 "x":"2026-12-03"
@@ -4717,8 +4755,14 @@
 "lat":-23.59491,
 "lng":-46.67999
 },
+"montreal eventos|ferraz de vasconcelos":{
+"b":"Vila Andeyara",
+"lat":-23.54037,
+"lng":-46.37415
+},
 "morumbi portao 18|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "morumbi town shopping|sao paulo":{
 "b":"Comunidade Travinhas",
@@ -5121,7 +5165,8 @@
 "lng":-46.40323
 },
 "parque vila lobos|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "parque villa lobos|sao paulo":{
 "b":"Vila Ida",
@@ -5129,7 +5174,8 @@
 "lng":-46.70877
 },
 "passagem catorze da francisco loup 150|sao sebastiao":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "passagem estadio do morumbi|sao paulo":{
 "x":"2026-12-03"
@@ -5199,6 +5245,10 @@
 "lat":-21.0132,
 "lng":-48.22095
 },
+"plantao riviera home risort|americana":{
+"v":2,
+"x":"2026-12-07"
+},
 "plenitude educacao|sao paulo":{
 "b":"Bela Vista",
 "lat":-23.55641,
@@ -5210,10 +5260,12 @@
 "lng":-46.69701
 },
 "point lounge bar|diadema":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "policlinica universitaria gideon de oliveira unasp campus sao paulo|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "pompeia|sao paulo":{
 "v":2,
@@ -5230,13 +5282,16 @@
 "lng":-46.64948
 },
 "portao 15a|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "portao 15e|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "portao 15|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "portao b1|sao paulo":{
 "v":2,
@@ -5316,7 +5371,8 @@
 "lng":-46.66103
 },
 "praca prof eduardo gerolamo joao turcao|piracicaba":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "praca professor jorge borges correa 391|araraquara":{
 "b":"Vila Santana",
@@ -5414,6 +5470,11 @@
 "b":"Capão Redondo",
 "lat":-23.65679,
 "lng":-46.78915
+},
+"quadra sociedade rosas de ouro|sao paulo":{
+"b":"VIla Prado",
+"lat":-23.5072,
+"lng":-46.68784
 },
 "quinta do embaixador|guarulhos":{
 "b":"Ponte Grande",
@@ -5615,7 +5676,8 @@
 "lng":-46.54447
 },
 "rancho itaqua|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "rancho|jose bonifacio":{
 "v":2,
@@ -5799,7 +5861,8 @@
 "x":"2026-12-03"
 },
 "rua felix guizard 596|pereque acu":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "rua general francisco glicerio 1407|suzano":{
 "b":"Centro",
@@ -6045,7 +6108,8 @@
 "lng":-46.68732
 },
 "sea club ilhabela|ilhabela":{
-"x":"2026-12-04"
+"v":2,
+"x":"2026-12-07"
 },
 "sebrae sao paulo|sao paulo":{
 "b":"Santo Amaro",
@@ -6081,7 +6145,9 @@
 "lng":-46.64812
 },
 "senac aclimacao|sao paulo":{
-"x":"2026-12-03"
+"b":"Liberdade",
+"lat":-23.56869,
+"lng":-46.63607
 },
 "senac ourinhos|ourinhos":{
 "b":"Centro",
@@ -6510,7 +6576,8 @@
 "x":"2026-12-07"
 },
 "taboao da serra|taboao da serra":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "tao valley|sao paulo":{
 "x":"2026-12-03"
@@ -6616,7 +6683,8 @@
 "lng":-46.64705
 },
 "teatro do kaos|cubatao":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "teatro eva wilma|sao paulo":{
 "b":"Vila Carrão",
@@ -6727,7 +6795,8 @@
 "lng":-46.46669
 },
 "teatro municipal de sao jose dos campos|sao jose dos campos":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "teatro municipal dona zenaide|jaguariuna":{
 "b":"Centro",
@@ -6971,7 +7040,8 @@
 "lng":-46.43968
 },
 "toca da raposa|juquitiba":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "toca do tatu|sao paulo":{
 "b":"Vila Olímpia",
@@ -7054,7 +7124,8 @@
 "lng":-46.70546
 },
 "ufabc universidade federal do abc bloco b l503 laboratorio de informatica|santo andre":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "ufabc universidade federal do abc|santo andre":{
 "b":"Bangú",
@@ -7087,7 +7158,8 @@
 "x":"2026-12-03"
 },
 "unesp faculdade de ciencias e letras fclar|araraquara":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "unesp faculdade de filosofia e ciencias ffc|marilia":{
 "v":2,
@@ -7239,7 +7311,8 @@
 "lng":-46.65288
 },
 "universidade municipal sao caetano do sul|itapetininga":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "universidade paulista|sao paulo":{
 "b":"Mirandópolis",
@@ -7371,7 +7444,8 @@
 "lng":-46.73856
 },
 "vila glam|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-07"
 },
 "vila jk|sao paulo":{
 "b":"Vila Olímpia",
