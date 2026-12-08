@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:promagno.com.br/evento/congresso-aligner-3",
-  "titulo": "Pro Magno Centro de Eventos: Congresso aligner 3",
-  "fonte": "Pro Magno Centro de Eventos",
-  "link": "https://www.promagno.com.br/evento/congresso-aligner-3/",
-  "publicado": "2026-11-06T19:11:14.294039+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: promagno",
-  "detectadoEm": "2026-11-06T19:11:14.294039+00:00",
-  "enviado": true
- },
- {
   "id": "formula 1 espalha demanda hoteleira alem de interlagos",
   "titulo": "Fórmula 1 espalha demanda hoteleira além de Interlagos",
   "fonte": "Hotelier News",
@@ -22106,6 +22094,22 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "chuva em olimpia segue com trovoadas ate quinta feira 10",
+  "titulo": "Chuva em Olímpia segue com trovoadas até quinta-feira (10)",
+  "fonte": "Diário de Olímpia",
+  "fonteUrl": "https://leonardoconcon.com.br",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV1VpVmF3SjM5dkI1S29GUXEyaGs0MGN1eUpIVVJGMlh4eTA4cXJOQTQ4U3BXTnJ1MUY2N2FfRXBZQTRhY1dhOEtFcFVCZkxYTldUVW03bmxNZ3JudXlhRllERXZzaElBQnR3am9hd2d2amxLUGduODNMUW05WDlCMg?oc=5",
+  "publicado": "2026-12-08T21:54:56+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José do Rio Preto 2027",
+  "detectadoEm": "2026-12-08T22:11:15.999498+00:00",
+  "tags": [
+   "chuva"
   ],
   "enviado": true
  }
