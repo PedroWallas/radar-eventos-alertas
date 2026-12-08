@@ -1,29 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:csc-govtech-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): CSC GovTech* (16/11 a 19/11) · Expo Center Norte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/csc-govtech-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:parque-da-mobilidade-urbana-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Parque da Mobilidade Urbana* (16/11 a 19/11) · Expo Center Norte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/parque-da-mobilidade-urbana-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:seal-2026",
   "titulo": "Visite São Paulo (calendário de eventos): SEAL (28/11) · Nubank Parque",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -21701,5 +21677,46 @@
    "participantes": 280
   },
   "enviado": false
+ },
+ {
+  "id": "apos vendaval e novo apagao nunes volta a mirar enel nao tem condicoes",
+  "titulo": "Após vendaval e novo apagão, Nunes volta a mirar Enel: \"Não tem condições\"",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ1I3aWhzendHdUt1aFhmZkthYnkxZ1U1UUFBczNTX3ZEdDJsLTRBbU5RZUdQWE8xT1NlbkZKdjR0VldJQTZGb0hjd1VEaVgwWWNJV1JpanI2dUN4UHR1WmhfZmtJRWVyaS1SekRReHJNM0dBdHM2SWdTVUNXUFgzdmZrRmx0X00zVjZsOUNZZVpHNUJZbGlnbHRuM3hzczdVZV80d1AzZnlacU0?oc=5",
+  "publicado": "2026-12-08T15:59:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-08T16:30:57.025785+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/apos-vendaval-e-novo-apagao-nunes-volta-a-mirar-enel-nao-tem-condicoes",
+  "tags": [
+   "chuva",
+   "energia"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "sandy e junior pre venda de ingressos extras para shows no nubank parque esgota ",
+  "titulo": "Sandy e Junior: Pré-venda de ingressos extras para shows no Nubank Parque esgota em uma hora",
+  "fonte": "Terra",
+  "fonteUrl": "https://www.terra.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPb2lSdHMyU2pSN3hkYkd0Um5RVUw4LU50c2V3MFNPLUxGU3dFVGNCMEY2MFVrVl9qaDg5ZUtfTXhTR0JzaWhDTTNJelk2d3didV9ZR1pSZ1FyTUlsLTdvQVRHeTYzczItZXBaX2VCck5YUWZfaG50aTl5bTAwdmZNeFczUDFnYXhPRGR3NkxHU3lyX3BWSk9hUS1ZVmQ0YUQ3cTBieG9fOWNqM0NIVDRtN0sybWRjbWpFcjM4cVlwajRXSEFrbmpMSS1oUWNJRmwzejh5aW1xWmZNaFZaSXBlZl8xVGpxb0V0ZzFvR0Z5QXVyNkJFbVV2ejR5RDc0YjBRdERSWlItVU1BZw?oc=5",
+  "publicado": "2026-12-08T16:23:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "festival sertanejo São Paulo 2027",
+  "detectadoEm": "2026-12-08T16:31:49.414695+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.estadao.com.br/cultura/musica/sandy-e-junior-pre-venda-de-ingressos-extras-para-shows-no-nubank-parque-esgota-em-uma-hora/",
+  "tags": [
+   "pop-br",
+   "parques",
+   "f-venda",
+   "f-esgotado",
+   "l-allianz"
+  ],
+  "enviado": true
  }
 ]
