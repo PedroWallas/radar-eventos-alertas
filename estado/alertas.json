@@ -1,29 +1,5 @@
 [
  {
-  "id": "fonte:promagno.com.br/evento/cbtd",
-  "titulo": "Pro Magno Centro de Eventos: Cbtd",
-  "fonte": "Pro Magno Centro de Eventos",
-  "link": "https://www.promagno.com.br/evento/cbtd/",
-  "publicado": "2026-11-06T20:11:15.656920+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: promagno",
-  "detectadoEm": "2026-11-06T20:11:15.656920+00:00",
-  "enviado": true
- },
- {
-  "id": "fonte:promagno.com.br/evento/14o-congresso-internacional-de-compliance",
-  "titulo": "Pro Magno Centro de Eventos: 14o congresso internacional de compliance",
-  "fonte": "Pro Magno Centro de Eventos",
-  "link": "https://www.promagno.com.br/evento/14o-congresso-internacional-de-compliance/",
-  "publicado": "2026-11-06T20:21:32.131556+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: promagno",
-  "detectadoEm": "2026-11-06T20:21:32.131556+00:00",
-  "enviado": true
- },
- {
   "id": "banda sepultura se despede dos palcos com megashow em sp",
   "titulo": "Banda Sepultura se despede dos palcos com megashow em SP",
   "fonte": "CNN Brasil",
@@ -22150,6 +22126,45 @@
    "gratuito",
    "festival-outros",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "paulo miklos abre venda de ingressos para show unico de coisas da vida em sao pa",
+  "titulo": "Paulo Miklos abre venda de ingressos para show único de Coisas da Vida, em São Paulo",
+  "fonte": "Os Garotos de Liverpool",
+  "fonteUrl": "https://www.osgarotosdeliverpool.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcmZjX3lvSHk1SXh6VmNxa3BRbGh0MG1YVWRlazFlZlFFNUhDSWRST2xJSVR0NmRhdDlZM1RWQXlreUllMURpRjRXZTlISWJnUVRVQ05CbzFOcFBwazVsczFQZkVjSFlFcjY1WTdfZy1UbkdlY0x3c2FTM3hnRUc0MHVBNVJEYnZyOU9fVW9mU3BYRFE?oc=5",
+  "publicado": "2026-12-08T23:40:47+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-08T23:50:44.975844+00:00",
+  "anuncio": true,
+  "linkReal": "https://abcdoabc.com.br/paulo-miklos-abre-venda-show-unico-sao-paulo/",
+  "tags": [
+   "f-venda",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "machete bomb e freitera lancam o album mundo cao e anunciam shows pelo brasil",
+  "titulo": "Machete Bomb e Freitera lançam o álbum “MUNDO CÃO” e anunciam shows pelo Brasil",
+  "fonte": "Tenho Mais Discos Que Amigos",
+  "fonteUrl": "https://www.tenhomaisdiscosqueamigos.com",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRURxYmxmSFBQR3lJNWRXWkE3b251OEVhcGtzUTlTUDgxXzNxcm9scEFubm5yVG1GS29MeC1xZ2FPcERFcmdQZ0ZRYk5MRU5nTzB6LTNxVEVnVlRRNHlpVWdxeWRFQ0kzY2pTcGdzLU1SNGFmVExmYklrRjBEOERVcmd2cW51WDFCenZfRllBblRBdjdSZlBYQjJPMTZvejdrN21waHVn?oc=5",
+  "publicado": "2026-12-07T18:59:26+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "festival Campinas 2027",
+  "detectadoEm": "2026-12-08T23:51:35.459819+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.msn.com/pt-br/noticias/noticias/machete-bomb-e-freitera-lan%C3%A7am-o-%C3%A1lbum-mundo-c%C3%A3o-e-anunciam-shows-pelo-brasil/ar-AA2j3e16",
+  "tags": [
+   "f-anuncio",
+   "show-outros"
   ],
   "enviado": true
  }
