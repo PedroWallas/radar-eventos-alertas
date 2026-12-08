@@ -1,18 +1,5 @@
 [
  {
-  "id": "ed sheeran volta ao brasil em dezembro com a turne loop tour e show extra em sao",
-  "titulo": "Ed Sheeran volta ao Brasil em dezembro com a turnê Loop Tour e show extra em São Paulo",
-  "fonte": "Tribuna do Planalto",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR1ZvUW9ORkwxb1ZCdzh1b21Fal82QUhUTlgtRllhWnFxX3g1LTVUSlBKNXFRT1ZHeGJhTU9qVnlEcnlKVGdkZUFyQndzQjRkVmhEazNZbm1IcDdMbjlCVnhBVWwxbVdyalhFcFpaS3NsdUtyWDdYbVFuZ0JGN2FYUXhR?oc=5",
-  "publicado": "2026-11-03T19:00:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-11-04T00:30:51.091449+00:00",
-  "tipoAlerta": "mudanca-data",
-  "enviado": true
- },
- {
   "id": "santander ativara programa de beneficios no gp de sao paulo de formula 1 2026",
   "titulo": "Santander ativará programa de benefícios no GP de São Paulo de Fórmula 1 2026",
   "fonte": "Máquina do Esporte",
@@ -21136,6 +21123,23 @@
    "f-anuncio",
    "f-balanco",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "assista a integra do eptv 2 campinas piracicaba desta segunda feira 7 de dezembr",
+  "titulo": "Assista à íntegra do EPTV 2 Campinas/Piracicaba desta segunda-feira, 7 de dezembro de 2026",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQTlFyb2N1N0RXN2l1a2xyRnV0RzRRTDVLX01Db0JZQUlnU3hyVjh0eDUtTTBnWlNYUWhOR1lvWTRzVzVTZGJMaWFGdG9OUUQ3WEtrM1A3N1ZYVjlQTWZzZFNJSjYzVjU3cXNCbFlYUzhmbUhOM1Y3cTd3SWwzcE8xX1JwZTBGYy1MWlJGUWRUSEplcDJvYmJsS19NWmYzWFR4Vm9XbUJoZlNBNkp4cGtYUHZQUTRCR1JtdkZTWWhZSUZmdVpDaE5MWUxmcHVEWHNiY1ZXOFlLamhpWFQtY28yQmZ4eTRzeWRheWZvQ0ZBN2JHUzllczd5VXZzTy1pRW1FbTY0ay1vWmt4VUdtX1ZmRS11WXh5WDNrOVJxWDBLRklJdzVtaGlBUjNHZ3FtU3hrUnpXY3lQZ3nSAbgCQVVfeXFMUE5Rcm9jdTdEVzdpdWtsckZ1dEc0UUw1S19NQ29CWUFJZ1N4clY4dHg1LU0wZ1pTWFFoTkdZb1k0c1c1U2RiTGlhRnRvTlFEN1hLazNQNzdWWFY5UE1mc2RTSUo2M1Y1N3FzQmxZWFM4Zm1ITjNWN3E3d0lsM3BPMV9ScGUwRmMtTFpSRlFkVEhKZXAyb2JibEtfTVpmM1hUeFZvV21CaGZTQTZKeHBrWFB2UFE0QkdSbXZGU1loWUlGZnVaQ2hOTFlMZnB1RFhzYmNWVzhZS2poaVhULWNvMkJmeHk0c3lkYXlmb0NGQTdiR1M5ZXM3eVV2c08taUVtRW02NGstb1preFVHbV9WZkUtdVl4eVgzazlScVgwS0ZJSXc1bWhpQVIzR2dxbVN4a1J6V2N5UGd5?oc=5",
+  "publicado": "2026-12-07T23:53:18+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Piracicaba 2027",
+  "detectadoEm": "2026-12-08T02:11:24.250100+00:00",
+  "tags": [
+   "l-interior",
+   "outros"
   ],
   "enviado": true
  }
