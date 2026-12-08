@@ -1918,5 +1918,375 @@
 "m":"3550308",
 "nome":"New Years Eve 2026 SHSP | Soho House",
 "url":"https://www.ticketmaster.com.br/event/new-years-eve-2026-shsp-soho-house"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-01-21",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"gravacao-de-dvd-rick-renner-pra-sempre-o-legado-2027-01-21-3550308",
+"inicio":"2027-01-21",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Gravação de DVD Rick & Renner Pra Sempre O Legado",
+"publico":5156,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/gravacao-de-dvd-rick-renner-pra-sempre-o-legado-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-01-16",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"sns-summit-seguros-negocios-e-inovacao-2027-01-15-3550308",
+"inicio":"2027-01-15",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"SNS Summit – Seguros, Negócios e Inovação",
+"publico":2500,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/sns-summit-seguros-negocios-e-inovacao-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-01-16",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"turne-dominguinho-sao-paulo-2027-01-16-3550308",
+"inicio":"2027-01-16",
+"local":"Mercado Livre Arena Pacaembu",
+"m":"3550308",
+"nome":"Turnê Dominguinho – São Paulo",
+"publico":40000,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/turne-dominguinho-sao-paulo-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-01-22",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"rupaul-2027-01-22-3550308",
+"inicio":"2027-01-22",
+"local":"Vibra São Paulo",
+"m":"3550308",
+"nome":"RuPaul",
+"publico":7000,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/rupaul-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-01-31",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"ensaios-da-anitta-2027-2027-01-31-3550308",
+"inicio":"2027-01-31",
+"local":"Mercado Livre Arena Pacaembu",
+"m":"3550308",
+"nome":"Ensaios da Anitta 2027",
+"publico":40000,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/ensaios-da-anitta-2027-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-01-31",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"pitbul-im-back-2027-01-31-3550308",
+"inicio":"2027-01-31",
+"local":"Nubank Parque",
+"m":"3550308",
+"nome":"Pitbul I’m Back",
+"publico":47477,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/pitbul-im-back-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-02-13",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"india-fest-2027-2027-02-13-3550308",
+"inicio":"2027-02-13",
+"local":"Memorial da América Latina",
+"m":"3550308",
+"nome":"India Fest 2027",
+"publico":9000,
+"tipo":"Festival",
+"url":"https://visitesaopaulo.com/evento/india-fest-2027-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-03-06",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"vice-versa-turne-de-arnaldo-antunes-e-adriana-calcanhotto-2027-03-06-3550308",
+"inicio":"2027-03-06",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Vice-Versa Turnê de Arnaldo Antunes e Adriana Calcanhotto",
+"publico":7500,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/vice-versa-turne-de-arnaldo-antunes-e-adriana-calcanhotto-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-03-11",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"startse-rh-leadership-festival-2027-03-10-3550308",
+"inicio":"2027-03-10",
+"local":"Pro Magno Centro de Eventos",
+"m":"3550308",
+"nome":"StartSe RH Leadership Festival",
+"publico":6000,
+"tipo":"Conferência",
+"url":"https://visitesaopaulo.com/evento/startse-rh-leadership-festival-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-03-25",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-da-industria-de-reciclagem-animal-2027-03-23-3550308",
+"inicio":"2027-03-23",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Feira da Indústria de Reciclagem Animal*",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-da-industria-de-reciclagem-animal-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-04-04",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-de-negocios-mercado-intimo-sensual-wellness-2027-04-02-3550308",
+"inicio":"2027-04-02",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Feira Internacional de Negócios Mercado Íntimo, Sensual Wellness",
+"publico":20000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-de-negocios-mercado-intimo-sensual-wellness-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-04-08",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"animal-health-science-2027-04-06-3550308",
+"inicio":"2027-04-06",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Animal Health Science*",
+"publico":15000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/animal-health-science-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-04-08",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-de-negocios-em-puericultura-2027-04-06-3550308",
+"inicio":"2027-04-06",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Feira Internacional de Negócios em Puericultura*",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-de-negocios-em-puericultura-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-05-01",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"os-paralamas-do-sucesso-2027-05-01-3550308",
+"inicio":"2027-05-01",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Os Paralamas do Sucesso",
+"url":"https://www.ticket360.com.br/evento/34683/ingressos-para-os-paralamas-do-sucesso"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-05-16",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"salao-casanoivas-2027-2027-05-14-3550308",
+"inicio":"2027-05-14",
+"local":"Casa Higienópolis",
+"m":"3550308",
+"nome":"Salão CasaNoivas 2027",
+"publico":3000,
+"tipo":"Salão",
+"url":"https://visitesaopaulo.com/evento/salao-casanoivas-2027-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-06-16",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"forum-de-estrategias-em-compras-2027-06-15-3550308",
+"inicio":"2027-06-15",
+"local":"Blue Tree Premium Morumbi",
+"m":"3550308",
+"nome":"Fórum de Estratégias em Compras",
+"publico":200,
+"tipo":"Fórum",
+"url":"https://visitesaopaulo.com/evento/forum-de-estrategias-em-compras-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-07-31",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"festivalzinho-2027-2027-07-31-3550308",
+"inicio":"2027-07-31",
+"local":"Jockey Club de São Paulo",
+"m":"3550308",
+"nome":"Festivalzinho 2027",
+"publico":8000,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/festivalzinho-2027-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-08-11",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"forum-de-praticas-em-s-op-e-ibp-supply-chain-2027-08-10-3550308",
+"inicio":"2027-08-10",
+"local":"Blue Tree Premium Morumbi",
+"m":"3550308",
+"nome":"Fórum de Práticas em S&OP e IBP _Supply Chain",
+"publico":280,
+"tipo":"Fórum",
+"url":"https://visitesaopaulo.com/evento/forum-de-praticas-em-sop-e-ibp-supply-chain-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-09-18",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-brasileiro-opme-dmi-para-auditores-em-saude-2027-09-17-3550308",
+"inicio":"2027-09-17",
+"local":"Blue Tree Premium Morumbi",
+"m":"3550308",
+"nome":"Congresso Brasileiro OPME/DMI para Auditores em Saúde",
+"publico":600,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-brasileiro-opmedmi-para-auditores-em-saude-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-10-01",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-nacional-da-associacao-brasileira-de-radiologia-odontologica-e-diagnostico-por-imagem-2027-09-29-355",
+"inicio":"2027-09-29",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Congresso Nacional da Associação Brasileira de Radiologia Odontológica e Diagnóstico por Imagem",
+"publico":1500,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-nacional-da-associacao-brasileira-de-radiologia-odontologica-e-diagnostico-por-imagem-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-10-09",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-para-hotelaria-e-gastronomia-2027-10-09-3550308",
+"inicio":"2027-10-09",
+"local":"Centro de Eventos São Luís",
+"m":"3550308",
+"nome":"Feira Internacional para Hotelaria e Gastronomia*",
+"publico":3500,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-para-hotelaria-e-gastronomia-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T17:02:14+00:00",
+"fim":"2027-11-17",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"influency-me-experience-2027-2027-11-17-3550308",
+"inicio":"2027-11-17",
+"local":"Tokio Marine Hall",
+"m":"3550308",
+"nome":"Influency. me Experience 2027",
+"publico":4000,
+"tipo":"Encontro",
+"url":"https://visitesaopaulo.com/evento/influency-me-experience-2027-2027/"
 }
 ]

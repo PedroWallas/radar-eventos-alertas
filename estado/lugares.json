@@ -444,6 +444,11 @@
 "lat":-23.55144,
 "lng":-46.67932
 },
+"auditorio axia ibirapuera|sao paulo":{
+"b":"Moema",
+"lat":-23.58224,
+"lng":-46.6567
+},
 "auditorio banco bv|sao paulo":{
 "b":"Chácara Santo Antônio",
 "lat":-23.62045,
@@ -519,6 +524,11 @@
 "lat":-23.53745,
 "lng":-46.64585
 },
+"auditorio istvan jancso complexo brasiliana usp|sao paulo":{
+"b":"Butantã",
+"lat":-23.5612,
+"lng":-46.72333
+},
 "auditorio nobre|sao paulo":{
 "v":2,
 "x":"2026-12-07"
@@ -561,6 +571,11 @@
 "b":"Higienópolis",
 "lat":-23.55185,
 "lng":-46.65164
+},
+"auri faria lima teatro dulce auriemo|sao paulo":{
+"b":"Vila Olímpia",
+"lat":-23.59516,
+"lng":-46.68248
 },
 "auslander|sao paulo":{
 "b":"Casa Verde",
@@ -657,6 +672,11 @@
 "lat":-23.55839,
 "lng":-46.65958
 },
+"av paulista 967|sao paulo":{
+"b":"Cerqueira César",
+"lat":-23.56599,
+"lng":-46.65203
+},
 "av paulista com rua augusta lado jardins|sao paulo":{
 "b":"Cerqueira César",
 "lat":-23.55714,
@@ -690,6 +710,11 @@
 "b":"Vila São João",
 "lat":-23.51097,
 "lng":-46.88282
+},
+"avenida baden powell|campinas":{
+"b":"Jardim Nova Europa",
+"lat":-22.94108,
+"lng":-47.05958
 },
 "avenida brigadeiro luis antonio|sao paulo":{
 "b":"Moema",
@@ -1342,6 +1367,11 @@
 "casa grande hotel resort spa|guaruja":{
 "v":2,
 "x":"2026-12-07"
+},
+"casa higienopolis|sao paulo":{
+"b":"Higienópolis",
+"lat":-23.54233,
+"lng":-46.65885
 },
 "casa hygge|sao paulo":{
 "b":"Cidade Jardim",
@@ -3205,6 +3235,11 @@
 "lat":-23.56349,
 "lng":-46.65439
 },
+"fino da bossa|sao paulo":{
+"b":"Vila Madalena",
+"lat":-23.5637,
+"lng":-46.6942
+},
 "fipecafi|sao paulo":{
 "b":"Morro dos Ingleses",
 "lat":-23.57126,
@@ -3957,6 +3992,10 @@
 "b":"Água Branca",
 "lat":-23.51512,
 "lng":-46.7004
+},
+"igreja vida nova de tupa|tupa":{
+"v":2,
+"x":"2026-12-08"
 },
 "ilha love|embu das artes":{
 "v":2,
@@ -5525,7 +5564,9 @@
 "lng":-46.65119
 },
 "pro magno centro de eventos|sao paulo":{
-"x":"2026-12-03"
+"b":"Casa Verde",
+"lat":-23.50987,
+"lng":-46.66357
 },
 "puc campinas campus ii|campinas":{
 "v":2,
@@ -5780,6 +5821,11 @@
 "b":"Vila Madalena",
 "lat":-23.56059,
 "lng":-46.6749
+},
+"rancho 5 amigos pesqueiro navarro|itapevi":{
+"b":"Recanto Paulistano",
+"lat":-23.55737,
+"lng":-46.9566
 },
 "rancho guarulhos|guarulhos":{
 "b":"Vila Augusta",
@@ -6566,6 +6612,11 @@
 "b":"Chácara Santo Antônio",
 "lat":-23.6215,
 "lng":-46.69992
+},
+"shopping metro tatuape|sao paulo":{
+"b":"Cidade Mãe do Céu",
+"lat":-23.54169,
+"lng":-46.57705
 },
 "shopping patio higienopolis|sao paulo":{
 "b":"Higienópolis",
