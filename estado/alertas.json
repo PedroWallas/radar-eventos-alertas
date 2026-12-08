@@ -1,17 +1,5 @@
 [
  {
-  "id": "jao fara show gratuito no reveillon 2027 na avenida paulista",
-  "titulo": "Jão fará show gratuito no Réveillon 2027 na Avenida Paulista",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmUkNkQjFWMVF2MHRzdTRoX1JZeDloZzZYdi1pVy1yREFYNHRGUno3b3p6RFRMZlB0WjBzc2NfTTd0WFlvRVJ0UFN6bWhQSWc3QXJZMnBqdGh3ZERJekVOeVRuWUtnQW04Y2tCNW0wb1VBT2ly?oc=5",
-  "publicado": "2026-11-06T14:30:14+00:00",
-  "prioridade": "CRITICO",
-  "rotulo": "🚨 MEGASHOW / PAULISTA",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-11-06T14:40:37.025866+00:00",
-  "enviado": true
- },
- {
   "id": "sp tem tributo a sabotage shows gratuitos e feiras neste fim de semana",
   "titulo": "SP tem tributo a Sabotage, shows gratuitos e feiras neste fim de semana",
   "fonte": "UOL",
@@ -22025,6 +22013,23 @@
   "detectadoEm": "2026-12-08T20:41:17.521943+00:00",
   "tags": [
    "basquete"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "xuxa diz que criticas a look cavado em turne foram etarismo pessoas sao crueis",
+  "titulo": "Xuxa diz que críticas a look cavado em turnê foram etarismo: 'Pessoas são cruéis'",
+  "fonte": "UOL",
+  "fonteUrl": "https://www.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRVdBMUprMzY4OVZEcUJ3LWU4ejNrTGhQNmd4R0x6dHJ4d0xsb2hUZ2l0Z0RnN3ZuaWlCb2VwdGdHdlpadTBEVmRCRFFVNVpMOUhyYnVZMXl4anprUTBCXzd6Z29XcWhnbVppekhpajhiMzR6M0xFSWR1eFUzUVR4MnBHS1FNdWlEM3dIMmVPaHJpMmhyNFBhMUFROVBfS0Z3UnhVVkhwZUg2N1NLSlE3d1htbi0?oc=5",
+  "publicado": "2026-12-08T18:31:12+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-08T20:52:13.300956+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br"
   ],
   "enviado": true
  }
