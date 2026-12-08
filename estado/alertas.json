@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:bar-brasa-2026-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Bar & Brasa 2026 (06/12) · Grand Hyatt São Paulo",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/bar-brasa-2026-2026/",
-  "publicado": "2026-11-06T13:31:24.965758+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-06T13:31:24.965758+00:00",
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:campeonato-mundial-de-clubes-feminino-de-volei-2026-2026",
   "titulo": "Visite São Paulo (calendário de eventos): Campeonato Mundial de Clubes Feminino de Vôlei 2026 (08/12 a 13/12) · Ginásio Poliesportivo Wlamir Marques",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -21955,6 +21943,23 @@
   "rotulo": "🎤 Evento anunciado em SP",
   "busca": "feira de negócios São Paulo 2027",
   "detectadoEm": "2026-12-08T17:41:08.006168+00:00",
+  "tags": [
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "patrick watson vira ao brasil pela 1a vez para show em sao paulo",
+  "titulo": "Patrick Watson virá ao Brasil pela 1ª vez para show em São Paulo",
+  "fonte": "Rolling Stone Brasil",
+  "fonteUrl": "https://rollingstone.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1g1Rmc5YmdKM0g3elFNRXBUaTJGSU5lTXRRM2V1aS01S1NrLUVTbG5BWGcydFJsT084aURwYkRISUtBQ0ZEQjlWdE94cUNOb3RQVWRMalU3LWRCc2RNR1BjRll3S0tVS1RBZEFsa19DaDN2dnU3ZC1Fb05wNHF2R3ZrQ2NMbUhXZW9CcURPTHdoZE03X3hoSlprVWdwTVpCd3c?oc=5",
+  "publicado": "2026-12-08T17:40:15+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "k-pop show São Paulo 2027",
+  "detectadoEm": "2026-12-08T18:11:46.734014+00:00",
   "tags": [
    "show-outros",
    "l-capital"
