@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:forum-de-esportes-negocios-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Fórum de Esportes & Negócios (12/11 a 13/11) · Alesp - Assembleia Legislativa do Estado de São Paulo",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/forum-de-esportes-negocios-2026/",
-  "publicado": "2026-11-05T21:21:26.043196+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:21:26.043196+00:00",
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:moving-d-edge-sp-pres-mila-journee-pierg-waltervelt-zibetti-2026",
   "titulo": "Visite São Paulo (calendário de eventos): MOVING D-EDGE SP pres.: MILA JOURNÉE. PIERG. WALTERVELT. ZIBETTI (05/11) · D-Edge",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -21497,5 +21485,23 @@
    "participantes": 9000
   },
   "enviado": false
+ },
+ {
+  "id": "aniversario de indaiatuba de 196 anos tera feriado e show do jota quest",
+  "titulo": "Aniversário de Indaiatuba, de 196 anos, terá feriado e show do Jota Quest",
+  "fonte": "Diário de São Paulo",
+  "fonteUrl": "https://spdiario.com.br",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMXdtVlo4dFVha2ptSzJyV2JpWWNVb080ejEwZTNXWS1PczRueTN0V05EZmhGaUNqRU95cEFfWHQxZjJJMHpDNV8tblh2TXJaaG5HQlhOTWxpY1kzM21fdXBMQk5MQ0pCNjZhYzV0a0ZYMEh5X1F2eWR2cm5zSDNUWC1RY3XSAYoBQVVfeXFMUF9DdDRHSkN5VEhTWWhuajFiUTBtWmY1WUk3a0pxc1JySkxyLU8wNG5QbTB0eC1DeDlEVjNLbU4wWGdlaGlVUkxHY1MyTkphZ2ZGZVo0WlViRUMzenAyLUU2LWFISGFQVl9RU2FtMG1fRHQ0U0Q5ZXBJakpkQkc2UTllNm90YVJFVlR3?oc=5",
+  "publicado": "2026-12-08T12:03:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-08T15:50:37.887713+00:00",
+  "tags": [
+   "rock",
+   "feriado",
+   "l-interior"
+  ],
+  "enviado": true
  }
 ]
