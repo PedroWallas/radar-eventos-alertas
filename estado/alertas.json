@@ -1,29 +1,5 @@
 [
  {
-  "id": "vai estar em sao paulo para o gp veja as atracoes para curtir o final de semana ",
-  "titulo": "Vai estar em São Paulo para o GP? Veja as atrações para curtir o final de semana de Fórmula 1",
-  "fonte": "tmc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JMjZJenJjejM2cWZoWkhidmN1dVBPQkRLelFmMEFKd084UEdJUEZvMDMzSXVoZW83RVN0TW5pZGZuWEZkUVJJMkNUem5MaWhkZVpkMm9QQVdxSWROYURtZUNNbWNudGV5ZGJKN2xuLVZsTTZhUXN6WW9EWXBHdw?oc=5",
-  "publicado": "2026-11-06T14:16:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-06T14:31:08.440787+00:00",
-  "enviado": true
- },
- {
-  "id": "fonte:promagno.com.br/evento/startse-rh-leadership-festival",
-  "titulo": "Pro Magno Centro de Eventos: Startse rh leadership festival",
-  "fonte": "Pro Magno Centro de Eventos",
-  "link": "https://www.promagno.com.br/evento/startse-rh-leadership-festival/",
-  "publicado": "2026-11-06T14:31:25.925280+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: promagno",
-  "detectadoEm": "2026-11-06T14:31:25.925280+00:00",
-  "enviado": true
- },
- {
   "id": "jao fara show gratuito no reveillon 2027 na avenida paulista",
   "titulo": "Jão fará show gratuito no Réveillon 2027 na Avenida Paulista",
   "fonte": "Billboard Brasil",
@@ -22014,6 +21990,41 @@
   "tags": [
    "pop-inter",
    "f-anuncio"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "lulu santos anuncia novo projeto com shows no rio e em sao paulo em 2027",
+  "titulo": "Lulu Santos anuncia novo projeto com shows no Rio e em São Paulo em 2027",
+  "fonte": "Gshow",
+  "fonteUrl": "https://gshow.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON0tFSVVtZWd5aWxfbkZBSV9wWEVvSE9TU2JqWDIxNVFUYkVkblVWbTJpZXRXMEpTV3VaZEZ6eDZ6ODE0WTZmMHF5QzE0VE1nOGo3NDNJTk81alc2RTFiRjVkM1FDVHpRR0trWmVtWVdaOTZINWIwV2FwMEFhOUpfc2pWU05XSHVvVlNPTDJnRWR4VTlyWkRvdDVEeGxxZFpiTVZUR0xNWU9MMXcyQS1qb21n0gHAAUFVX3lxTE5XRzlVV21LRTFvVUdwTzNqX2gyamh0RnJVWmRacXNoUW56a1FzNFcyMzBuNVA0N3J6TEpDRW1YN1ZNV0lDaGFNdmpJX09IQ1MzTUpXWDBUeWpMSnRseWlzSUd0UGxXSTFET1BLbUVleFRvQkQ0NjIydEhET3RmU2psVWZfOXpRR1U1cXdVVTJzeGF3eG00N0VYN3R1M0g4ZzdZWE9SeGhJYlVNR1U1Q3F1U2ZHMzdNS3Zkck9ESjRFdw?oc=5",
+  "publicado": "2026-12-08T20:30:28+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-08T20:40:42.680067+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "l-santos",
+   "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "tabela do nbb 2026 27 classificacao e jogos por rodada",
+  "titulo": "Tabela do NBB 2026/27: classificação e jogos por rodada",
+  "fonte": "Olimpíada Todo Dia",
+  "fonteUrl": "https://www.olimpiadatododia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZVo0Um5DS2J1VXJCOThzRTRhV01oVFpRbThLQWoxbnVGTXVxejhZazNUR1lIaHI1Y1lxTXNLMXZiaU4tRWZhSnM2SzdFenFoQUozT1FWdWZkYnlZTzBPTHV0aFpJdFZfX0JfU1pVeml2ek5iOGttMXBOazJGQlBiVVRZajVzckdmVnZ1dnFDRVQ0N1Q0ekE?oc=5",
+  "publicado": "2026-12-08T02:46:48+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "basquete vôlei mundial São Paulo 2027",
+  "detectadoEm": "2026-12-08T20:41:17.521943+00:00",
+  "tags": [
+   "basquete"
   ],
   "enviado": true
  }
