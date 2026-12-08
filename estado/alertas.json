@@ -1,29 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:seal-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): SEAL (28/11) · Nubank Parque",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/seal-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:mariah-carey-christmastime-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Mariah Carey – Christmastime (17/11) · Nubank Parque",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/mariah-carey-christmastime-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:raphael-ghanem-a-carne-so-cai-no-prato-do-vegano-2026",
   "titulo": "Visite São Paulo (calendário de eventos): Raphael Ghanem – A Carne só cai no Prato do Vegano (22/11) · Vibra São Paulo",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -21716,6 +21692,43 @@
    "f-venda",
    "f-esgotado",
    "l-allianz"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "you re gone and i gotta stay high tove lo trara a turne estrus para o brasil em ",
+  "titulo": "You're gone and I gotta stay high! 🗣️ Tove Lo trará a turnê \"Estrus\" para o Brasil em 2027! A cantora se apresentará em São Paulo, em 21 de maio, no Komplexo Tempo. Depois, ela segue para Curitiba, com show marcado para 23 de maio, no Festival Coolri",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WMWc3WjVSb1E4c0d4dzRfOTZkbG4waWpWaEwzMGZwSTRfdEYzSHhGVU1LSS0xWHRpNGtUMXFWNGtNX2ctSWJLcENHencxYXJCSGc?oc=5",
+  "publicado": "2026-12-08T16:02:19+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-08T16:41:23.689033+00:00",
+  "anuncio": true,
+  "tags": [
+   "festival-musica",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "sandy e junior abrem venda geral para seis shows extras nesta quarta veja datas ",
+  "titulo": "Sandy e Junior abrem venda geral para seis shows extras nesta quarta; veja datas e preços",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmdJZWRNd00yTEllZnRRTWpHSEx5NVhTRW5zenktRGFENm01VTZ2UmMxYzVxVTZvcjVoUmhGN1VvWjZ4elhJdkx3Qlc3T2lsY0NlWVNNNUJEemE3dWRNYXZ3Vl92Wk5FaVJTbng0R2s4UURwT1JfV3dzOVdLY0xZdGNadlpKNk9WY1ZLRXRhOVVyeEZQM3FRTThGZ2pCenpBaTM5VHRUbGZPZFpMS3poSi1VQQ?oc=5",
+  "publicado": "2026-12-08T16:29:52+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-08T16:42:35.463723+00:00",
+  "artista": "Sandy e Junior",
+  "tags": [
+   "pop-br",
+   "f-venda"
   ],
   "enviado": true
  }
