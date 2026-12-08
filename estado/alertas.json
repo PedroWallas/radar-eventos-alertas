@@ -1,53 +1,5 @@
 [
  {
-  "id": "fonte:promagno.com.br/evento/10o-congresso-brasileiro-de-harmonizacao-facial-sbti",
-  "titulo": "Pro Magno Centro de Eventos: 10o congresso brasileiro de harmonizacao facial sbti",
-  "fonte": "Pro Magno Centro de Eventos",
-  "link": "https://www.promagno.com.br/evento/10o-congresso-brasileiro-de-harmonizacao-facial-sbti/",
-  "publicado": "2026-11-06T14:51:26.029543+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: promagno",
-  "detectadoEm": "2026-11-06T14:51:26.029543+00:00",
-  "enviado": true
- },
- {
-  "id": "fonte:promagno.com.br/evento/congresso-de-gestao-educacional-para-lideres-geduc",
-  "titulo": "Pro Magno Centro de Eventos: Congresso de gestao educacional para lideres geduc",
-  "fonte": "Pro Magno Centro de Eventos",
-  "link": "https://www.promagno.com.br/evento/congresso-de-gestao-educacional-para-lideres-geduc/",
-  "publicado": "2026-11-06T15:01:26.479607+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: promagno",
-  "detectadoEm": "2026-11-06T15:01:26.479607+00:00",
-  "enviado": true
- },
- {
-  "id": "fonte:promagno.com.br/evento/trade-connection-4",
-  "titulo": "Pro Magno Centro de Eventos: Trade connection 4",
-  "fonte": "Pro Magno Centro de Eventos",
-  "link": "https://www.promagno.com.br/evento/trade-connection-4/",
-  "publicado": "2026-11-06T15:31:27.349329+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: promagno",
-  "detectadoEm": "2026-11-06T15:31:27.349329+00:00",
-  "enviado": true
- },
- {
-  "id": "fonte:promagno.com.br/evento/protagon",
-  "titulo": "Pro Magno Centro de Eventos: Protagon",
-  "fonte": "Pro Magno Centro de Eventos",
-  "link": "https://www.promagno.com.br/evento/protagon/",
-  "publicado": "2026-11-06T15:51:29.037083+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: promagno",
-  "detectadoEm": "2026-11-06T15:51:29.037083+00:00",
-  "enviado": true
- },
- {
   "id": "formula 1 faz ocupacao dos hoteis chegar a 95 em regioes de sao paulo",
   "titulo": "Fórmula 1 faz ocupação dos hotéis chegar a 95% em regiões de São Paulo",
   "fonte": "jornalturismoeeventos.com.br",
@@ -22038,6 +21990,78 @@
    "f-extra",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "sao jose dos campos escolhe a corte do carnaval 2027 neste sabado 12 com show e ",
+  "titulo": "São José dos Campos escolhe a Corte do Carnaval 2027 neste sábado (12) com show e escolas de samba",
+  "fonte": "Costa Norte",
+  "fonteUrl": "https://costanorte.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWlJXRndHODhsNEF3bVl3bm9aNWRUX1N4dkVIczI0S2c5UVc5UFJFdGp0cGZzcnNOeEhRNE1McWRjeEpKYkNaN0psMUdOZ2p6a2JQZEcwdS12WDZjeG1SRlh2eHVqQ0ZBR0pPZE1UeUJmX05taUo5SGVzQkpaVnI0YTk0bzBuaW9ULTZtbXgtd0cyN2ZZZFdXOGtWdTVYNEMzSlJzazdNQ09keGs2aDMzT24xeVJ1UUk1QkhGME9VT0VMRTdLZGJXak9qb1hLUTBVTHh6eWpWU21YZWvSAeABQVVfeXFMTjBKQlBra2dhU3FXMUNqM2NXVF9zNWJnNjlFNDRCb3NLUU93dkRYRURJMjZvMS1vZ1E0a0tDTWtlR2M0NnlmTHBOVFJybWFKS2hOajhLNVlpUjZzZUNQejFfd1hvbjRKQ1E4VEx3a0tRZERMekpkdnRtOUtCeHliOXNWQ21YTUlhcEVWVWFhRXhac3Z1dnVUYTZRMzlueUJSRHpVMkxyd2gwTHA3ZFliSW1aTjRfMkNoLVlmbFlmLWRjREswVUpwXzdDTjd3NV8yTF9JOE9YQXI2XzVEd2VhUTk?oc=5",
+  "publicado": "2026-12-08T20:09:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José dos Campos 2027",
+  "detectadoEm": "2026-12-08T21:21:23.881782+00:00",
+  "tags": [
+   "samba",
+   "carnaval",
+   "l-interior"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "banda djavu faz show gratuito no aniversario de 67 anos de diadema nesta terca 8",
+  "titulo": "BANDA DJAVÚ FAZ SHOW GRATUITO NO ANIVERSÁRIO DE 67 ANOS DE DIADEMA NESTA TERÇA (8)",
+  "fonte": "TV São Bernardo",
+  "fonteUrl": "https://tvsaobernardo.com",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd05BRFJjOWRMaWFLVXUzNWJnbFlobnhsNFFsQXNkZlpDaGozZ3B2cS1rcmZ3YTlyWGxOVm01S00zOVRjdlhaVHlJU252T1BSMk8ycWxrY0gzc2NMelNMZTNzd2JWaTJhNC1yQ0E3TTlNUzZUYTB3UHE0Q3FPRUxhRVVhQlNKZm1lZm5fdTNEVXZLZGgxVW1DaWpIYk5iX3FQNzRiSVN3WWxsMEE?oc=5",
+  "publicado": "2026-12-08T20:49:52+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2026-12-08T21:21:33.392534+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "l-grandesp"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "fim de ano em ubatuba festival gratuito tera cerca de um mes de shows e festa da",
+  "titulo": "Fim de ano em Ubatuba: festival gratuito terá cerca de um mês de shows e festa da virada",
+  "fonte": "Costa Norte",
+  "fonteUrl": "https://costanorte.com.br",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNUZ3WktCOHVObUJkYk1CdWt3dFY3ZTNVN3lfSzNOa01lNGF1Y3dfTXhrOWtfVmlaWVNaM0hzVVg5MDFIcnFVVF82N2s4Z2RzbGlaUXBWVzdRX0pqNWE2NFc2cjE0NVo0dDVLamg2WW4zR0V3VWEzeDgyaWZFazM2aDY5enNRN250N3paN3U3N2piaFQ2Z0NPa18yenhxaS1VeFJxcVIzcWZvMGhscUtQOUpFZUxZbm9VSG5QWEMxUGJSYXMwUnBWbktQUXhfZnfSAdQBQVVfeXFMTkZfRTZBdnUzc05xYU9LWGp2M0xLQXFGd0Q5a1BXVXFXanU1cE9VZU43d1VybERtQjItRHg0MVd0T2xralZqblBJRjBjXzdrT19rZzVIU2ZTd3llYmtvWFZtQlJNWnhSajBGNE52YTVBLUdnclVpTTdHc2RTUVNnNHdQaVpHRTdBWS0wOGFxUlowWlBIMkpwdUpvMm05SnluYVJqMHM4YmJXRU5BRlpaVFdRcUxUVGhJa01WUDdLaFVrdFVBeDh2VExOdjUwVmx1TWtsZzM?oc=5",
+  "publicado": "2026-12-08T20:13:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Réveillon litoral paulista shows",
+  "detectadoEm": "2026-12-08T21:21:44.528844+00:00",
+  "tags": [
+   "show-gratis",
+   "festival-musica",
+   "gratuito",
+   "l-santos"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "show da cantora anitta faz aumentar procura por reservas em hotel de paulinia jb",
+  "titulo": "Show da cantora Anitta faz aumentar procura por reservas em hotel de Paulínia - Jbarretos-eventos",
+  "fonte": "Jbarretos-eventos",
+  "fonteUrl": "https://www.jbarretoseventos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSkVhZkQ5NlhpcTdRMGlhT0Q4c203dFVkbDhmdFRrNTh4eTVHaGlQS3JheUdnazllLUZpM0lOeXd5YkJKZTF5akRwdDhoakpUb0g5RzEzdlRfZXZhY0JQSm1xa0NrR1dFa1BSbXozZ2xscjJUVTY0cWlHblVzajYzMU1sRzF5QzRMd3RCa3loREgxQXViR25WTjkyazBreVpDbnhLX1pQWjhGOXBqV204VnlOdEd1RjA?oc=5",
+  "publicado": "2026-12-08T21:14:33+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Carnaval 2027 interior de São Paulo",
+  "detectadoEm": "2026-12-08T21:21:46.147501+00:00",
+  "tags": [
+   "pop-br",
+   "hotel-outros"
   ],
   "enviado": true
  }
