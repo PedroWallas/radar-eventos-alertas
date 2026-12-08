@@ -1,29 +1,5 @@
 [
  {
-  "id": "fonte:promagno.com.br/evento/startse-ai-festival-2",
-  "titulo": "Pro Magno Centro de Eventos: Startse ai festival 2",
-  "fonte": "Pro Magno Centro de Eventos",
-  "link": "https://www.promagno.com.br/evento/startse-ai-festival-2/",
-  "publicado": "2026-11-06T18:11:14.163210+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: promagno",
-  "detectadoEm": "2026-11-06T18:11:14.163210+00:00",
-  "enviado": true
- },
- {
-  "id": "fonte:promagno.com.br/evento/flexo-labels-experience",
-  "titulo": "Pro Magno Centro de Eventos: Flexo labels experience",
-  "fonte": "Pro Magno Centro de Eventos",
-  "link": "https://www.promagno.com.br/evento/flexo-labels-experience/",
-  "publicado": "2026-11-06T18:51:27.321242+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: promagno",
-  "detectadoEm": "2026-11-06T18:51:27.321242+00:00",
-  "enviado": true
- },
- {
   "id": "fonte:promagno.com.br/evento/congresso-aligner-3",
   "titulo": "Pro Magno Centro de Eventos: Congresso aligner 3",
   "fonte": "Pro Magno Centro de Eventos",
@@ -22088,6 +22064,48 @@
    "nordeste",
    "f-anuncio",
    "f-venda"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "agenda:thiaguinho-25-anos-2027-04-17-3550308",
+  "titulo": "Thiaguinho 25 Anos · 17/04/2027 · Mercado Livre Arena Pacaembu, São Paulo",
+  "fonte": "Ticketmaster",
+  "link": "https://www.ticketmaster.com.br/event/thiaguinho-25-anos-sao-paulo",
+  "publicado": "2026-12-08T21:52:18+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T22:02:01.949816+00:00",
+  "evento": {
+   "nome": "Thiaguinho 25 Anos",
+   "inicio": "2027-04-17",
+   "fim": "2027-04-17",
+   "local": "Mercado Livre Arena Pacaembu",
+   "tipo": ""
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:feijoada-de-jorge-3-edicao-by-frimesa-2026-12-20-3550308",
+  "titulo": "Feijoada de Jorge 3 Edição by Frimesa · 20/12/2026 · Varanda Estaiada, São Paulo",
+  "fonte": "Ticket360",
+  "link": "https://www.ticket360.com.br/evento/34681/ingressos-para-feijoada-de-jorge-3-edicao-by-frimesa",
+  "publicado": "2026-12-08T21:52:18+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Evento novo na agenda",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T22:02:01.947023+00:00",
+  "evento": {
+   "nome": "Feijoada de Jorge 3 Edição by Frimesa",
+   "inicio": "2026-12-20",
+   "fim": "2026-12-20",
+   "local": "Varanda Estaiada",
+   "tipo": ""
+  },
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": true
  }
