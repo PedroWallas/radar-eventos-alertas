@@ -1,17 +1,5 @@
 [
  {
-  "id": "paulo ricardo leva nova turne reinventar para porto alegre curitiba e sao paulo",
-  "titulo": "Paulo Ricardo leva nova turnê REINVENTAR para Porto Alegre, Curitiba e São Paulo",
-  "fonte": "Kiss FM",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYVYxRTRLbVc0WUhPMkpHdFZuR2Nmc0l0UUZEMWZGY0g0N19vVXJXQXNvdTA0SUVXX21FalZQUXJLMVNkWVhOSzVfckJsWEthLXllVUdjY29CMWhIdTRrY2lKUzVzdEQ2RXBfWTR1SFg4N25HVTdDVlR0VFR1eXhOWHItU01CdXUtQklGMFJrNFNmeW9BejVkYWNLSWRDMGpuN2VVdA?oc=5",
-  "publicado": "2026-11-04T20:44:15+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-04T21:01:09.496320+00:00",
-  "enviado": true
- },
- {
   "id": "edital destina r 600 mil para levar espetaculos goianos a festival em sao paulo",
   "titulo": "Edital destina R$ 600 mil para levar espetáculos goianos a festival em São Paulo",
   "fonte": "ojornalismo",
@@ -21264,6 +21252,26 @@
   "tags": [
    "show-outros",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "governo de sp anuncia pacote de medidas para cidades atingidas pelas chuvas na r",
+  "titulo": "Governo de SP anuncia pacote de medidas para cidades atingidas pelas chuvas na região de Campinas",
+  "fonte": "BOM DIA GUARULHOS",
+  "fonteUrl": "https://bomdiaguarulhos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMGttRjBLa3Nwd3dDWl9iRDJpMkpRNnloN2tNNml4WDVoMFBmV1FpY1RudVJxZzczcGJDb3pzVjhDWXdsdUl2dmFMbHI2d283dW8zYUNFTHZVd2JjdG1aZnROR2ZjSWpZUXBwRmJWZXpiTlRhTG51TTB1eEo1aEpFT21wSFFlenhvSTJQOWFKMUFXdUJENmFkQzU3REhQMV9kOVZvdnBSZkdDb2o3U2ZtaDdjSlRwU1d5S053U2VXZ2lxZUtRS3ZXUFppRU00Z2RQZzNuSGNsbzdFUQ?oc=5",
+  "publicado": "2026-12-08T14:19:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-08T14:40:43.170569+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "chuva",
+   "prefeitura",
+   "f-anuncio",
+   "l-interior"
   ],
   "enviado": true
  }
