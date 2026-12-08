@@ -1,29 +1,5 @@
 [
  {
-  "id": "carnaval de sao paulo camarote essepe 2027 confirma seis shows entre 5 e 7 de fe",
-  "titulo": "Carnaval de São Paulo: Camarote Essepê 2027 confirma seis shows entre 5 e 7 de fevereiro",
-  "fonte": "Passeios.org",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FYi01aDZaT2k1YnBVOVBqTnZ3YmZXYW5JanJ6YTdaUnRGVndvRWEtSFhFMEhRSk1BejNDZGNhTEhBeDBHZEJKWTlGZ0ltMkNqTktnVkYyLWR6Q1N3X3BuUmJyQi0xa2htVEZwVmhVLXZIYzNVWEVRdFR3?oc=5",
-  "publicado": "2026-11-04T16:56:38+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival São Paulo 2027",
-  "detectadoEm": "2026-11-04T17:01:48.793788+00:00",
-  "enviado": true
- },
- {
-  "id": "panama leva 17 fornecedores para rodada de negocios mice em sao paulo",
-  "titulo": "Panamá leva 17 fornecedores para rodada de negócios MICE em São Paulo",
-  "fonte": "Brasilturis",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQktaNEZsUHotWUFsWlZxbm5MbWJOSE15aV9PbHR1U3M5MU1YMlByOWFVU2cwc292LVZoeUhoZEp1dFBCSXZXME1SVmdFZUN3WGgzR1gwdFVtRGtTNUVneUtPd1JCQzZlUjF5MDNmdXU1ZTVLSWI5bzhycF9acFdBS3UxektsT215ZWJCbUpsV2JFZERoajFF?oc=5",
-  "publicado": "2026-11-04T16:43:57+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-11-04T17:21:01.802207+00:00",
-  "enviado": true
- },
- {
   "id": "carnaval na cidade se une ao carnauol e anuncia line up para tres dias em sp",
   "titulo": "Carnaval Na Cidade se une ao CarnaUOL e anuncia line-up para três dias em SP",
   "fonte": "Billboard Brasil",
@@ -21218,6 +21194,44 @@
   "tags": [
    "futebol",
    "l-grandesp"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "video rio tiete sobe e marginal e tomada pela agua e interditada apos forte chuv",
+  "titulo": "VÍDEO: Rio Tietê sobe e marginal é tomada pela água e interditada após forte chuva em São Paulo",
+  "fonte": "ND Mais",
+  "fonteUrl": "https://ndmais.com.br",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkNRdDVObjJNOFZULXJxMVZzdnk4eXdUTlgzQXRWMUFQSFZycjhlelN6MkVrdjF1VXVwTGdIMjJXQ25rcXRrX0puWlhkOXVCMTZwcDlVblNOR01nTGp4OExadjE3VzNVRGMzOGU4M05nLU4ySWZzNExTMlhvMlBrRlgweGpIdw?oc=5",
+  "publicado": "2026-12-08T09:39:59+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-08T13:10:53.663550+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "transito",
+   "interdicao",
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "amaury jr andrea bocelli volta a sao paulo em 2027 com turne comemorativa",
+  "titulo": "Amaury Jr - Andrea Bocelli volta a São Paulo em 2027 com turnê comemorativa",
+  "fonte": "UOL",
+  "fonteUrl": "https://www.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcmlpZUtzdTFKLUZsdmFRX1planp6SUxRRmgzR2I3T2lmd2xBT3dXWURmTzhaVnZGVVY1VzFzdXlwM0dSNzZaUF9pVEpnVVhwS0xVa2pIU0tMem0wX2pSdHF4SURXOGNEb01PcUdsT1hCSmd6VTNURExkQmRRNWJMeDhaWHQ0WHQzcV9WQUo0YVBjSzQwWXktUlRhTDJ5RjFYY1FvbXFUZEJZZXNPWkUwejZiNVo3NEdHRVVmSUtTTnZPRnR6?oc=5",
+  "publicado": "2026-12-08T13:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Fórmula E São Paulo 2027",
+  "detectadoEm": "2026-12-08T13:11:20.483743+00:00",
+  "anuncio": true,
+  "tags": [
+   "classica",
+   "l-capital"
   ],
   "enviado": true
  }
