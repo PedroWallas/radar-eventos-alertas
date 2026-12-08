@@ -30,17 +30,20 @@
 "lng":-46.72547
 },
 "a confimar|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "a confirmar|a confirmar":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "a definir ribeirao preto|ribeirao preto":{
 "v":2,
 "x":"2026-12-08"
 },
 "a definir|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "a figueira rubaiyat|sao paulo":{
 "b":"Cerqueira César",
@@ -456,7 +459,8 @@
 "lng":-46.64562
 },
 "auditorio da associacao comercial e industrial de mogi guacu|mogi guacu":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "auditorio da distrital noroeste|sao paulo":{
 "b":"Piqueri",
@@ -520,7 +524,8 @@
 "x":"2026-12-07"
 },
 "auditorio paulo rodolfo leopoldo|botucatu":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "auditorio plaza centenario|sao paulo":{
 "b":"Vila Olímpia",
@@ -1543,7 +1548,8 @@
 "lng":-46.68612
 },
 "centro de convencoes da unicamp|campinas":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "centro de convencoes do clube monte libano|sao paulo":{
 "b":"Indianópolis",
@@ -2051,7 +2057,8 @@
 "lng":-46.72746
 },
 "comunidade batista videira|indaiatuba":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "comunidade catolica amor fraterno|mogi mirim":{
 "v":2,
@@ -2229,10 +2236,12 @@
 "lng":-46.67611
 },
 "divulgacao em breve|cotia":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "divulgacao em breve|sao carlos":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "divulgaremos em breve|sao paulo":{
 "v":2,
@@ -2920,14 +2929,16 @@
 "lng":-46.71619
 },
 "faculdade de educacao da usp|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "faculdade de enfermagem unicamp|campinas":{
 "v":2,
 "x":"2026-12-07"
 },
 "faculdade de engenharia eletrica e de computacao da universidade estadual de campinas feec unicamp|campinas":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "faculdade de filosofia letras e ciencias humanas da universidade de sao paulo|sao paulo":{
 "b":"Caxingui",
@@ -3004,7 +3015,8 @@
 "lng":-46.66546
 },
 "faculdade sesi de educacao|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "faculdade sirio libanes|sao paulo":{
 "b":"Bixiga",
@@ -3012,7 +3024,8 @@
 "lng":-46.65285
 },
 "fam campus moinho mooca|sp":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "famesp|sao paulo":{
 "b":"Saúde",
@@ -3615,6 +3628,10 @@
 "lat":-23.57311,
 "lng":-46.64354
 },
+"hospital e maternidade ribeirao pires pronto atendimento 24h urgencia emergencia adulto maternidade uti ribeirao pires sp|santos":{
+"v":2,
+"x":"2026-12-08"
+},
 "hospital e maternidade sao caetano auditorio|sao caetano do sul":{
 "x":"2026-12-03"
 },
@@ -3684,7 +3701,8 @@
 "lng":-46.68089
 },
 "hotel campestre atibaia|atibaia":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "hotel dan inn planalto sao paulo|sao paulo":{
 "b":"Santa Ifigênia",
@@ -4046,7 +4064,8 @@
 "lng":-46.65095
 },
 "instituto de artes da universidade estadual de campinas ia unicamp|campinas":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "instituto de artes teatro maria de lourdes sekeff sao paulo sao paulo brasil|sao paulo":{
 "b":"Barra Funda",
@@ -4054,7 +4073,8 @@
 "lng":-46.66639
 },
 "instituto de artes unesp|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "instituto de astronomia geofisica e ciencias atmosfericas da universidade de sao paulo|sao paulo":{
 "b":"Butantã",
@@ -4187,7 +4207,8 @@
 "x":"2026-12-08"
 },
 "instituto federal de educacao ciencia e tecnologia de sao paulo ifsp campus campinas|campinas":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "instituto freire|sao paulo":{
 "b":"Vila Madalena",
@@ -4541,7 +4562,8 @@
 "lng":-46.6821
 },
 "local a ser definido|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "local nao definido|sao paulo":{
 "v":2,
@@ -4751,7 +4773,8 @@
 "lng":-46.64804
 },
 "millenium festas eventos|nova odessa":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "ministerio sonho de deus|taubate":{
 "b":"1º Subdistrito",
@@ -5408,7 +5431,8 @@
 "lng":-46.75113
 },
 "praca de eventos da cidade de jandira|jandira":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "praca do meio|sao paulo":{
 "b":"Vila Madalena",
@@ -5487,7 +5511,8 @@
 "x":"2026-12-03"
 },
 "puc campinas campus ii|campinas":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "puc sp|sao paulo":{
 "b":"Sumaré",
@@ -5639,7 +5664,8 @@
 "lng":-46.64907
 },
 "r jose de melo 180|santos":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "r jose de melo 180|sao paulo":{
 "b":"Jardim Imperador (Zona Sul)",
@@ -7270,7 +7296,8 @@
 "x":"2026-12-07"
 },
 "unesp instituto de artes|sao paulo":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "unesp|sao paulo":{
 "b":"Vila Clementino",
@@ -7465,7 +7492,8 @@
 "lng":-46.86158
 },
 "vale das grutas|altinopolis":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "vale do anhangabau|sao paulo":{
 "b":"Sé",
