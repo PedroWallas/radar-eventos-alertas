@@ -5478,6 +5478,10 @@
 "lat":-23.56429,
 "lng":-46.70153
 },
+"praia da tiquatira beach club|sao paulo":{
+"v":2,
+"x":"2026-12-08"
+},
 "praia da tiquatira|sao paulo":{
 "b":"Vila Marieta",
 "lat":-23.5139,
@@ -5830,6 +5834,10 @@
 "b":"Jardim",
 "lat":-23.65449,
 "lng":-46.53571
+},
+"restaurante casa mediterranea comida arabe vinhos e eventos|ribeirao preto":{
+"v":2,
+"x":"2026-12-08"
 },
 "rinopolis|rinopolis":{
 "b":"",
