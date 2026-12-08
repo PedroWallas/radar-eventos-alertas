@@ -1,17 +1,5 @@
 [
  {
-  "id": "ira acustico 20 anos encerra turne neste sabado no palco da vibra em sao paulo",
-  "titulo": "IRA! Acústico 20 anos encerra turnê, neste sábado, no palco da VIBRA, em São Paulo -",
-  "fonte": "Sonoridade Underground",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWmQ5dTNfRC1IQ0FHV2dSOUpYc0JTbnFRTmRfZXFOR2xTMnhIYVlPdHBvcFZiNWFXdlp3Ty01NkxMQksxd2lBVFRjVmlNLTZHWW43RVg4Ml80VTRxVHVlOVBEbmkwcFd2Ry1PaFpPa1BsaFVlUEFtM2gtSnllZm9Qa3h6QWVqc3dlSXFUSUdYeVpEa0pUVjFWelNndnhBd2pnY0k3U2xUV1d2cDJmWGZDSVdqMlhCMmJ2T0I2dU1iaUhacTFBWGc?oc=5",
-  "publicado": "2026-11-03T23:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-04T02:01:09.936020+00:00",
-  "enviado": true
- },
- {
   "id": "sim sao paulo anuncia artistas convidados e os 27 selecionados para os showcases",
   "titulo": "SIM São Paulo anuncia artistas convidados e os 27 selecionados para os showcases de sua 12ª edição",
   "fonte": "Mundo da Música",
@@ -21155,6 +21143,25 @@
    "transito",
    "greve",
    "f-cancel",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "franky rizardo traz a flow a sao paulo veja line up",
+  "titulo": "Franky Rizardo traz a FLOW a São Paulo; veja line-up",
+  "fonte": "Billboard Brasil",
+  "fonteUrl": "https://billboard.com.br",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhV05VbjBMbUVOQXo4dGo2MFV0VTZlazhKWF9QZ2N1bm0ybDEzZnJLQVJwUk9XaFRlYmlwdl91dU56UkxpYmFjZGlUdDlodlE0bi1tM3A1cHgtSExMMklneXlaZHVfMnlhMkNWTQ?oc=5",
+  "publicado": "2026-12-07T21:12:59+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-08T03:20:51.023065+00:00",
+  "anuncio": true,
+  "tags": [
+   "festival-musica",
+   "f-atracoes",
    "l-capital"
   ],
   "enviado": true
