@@ -1,29 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:campeonato-mundial-de-clubes-feminino-de-volei-2026-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Campeonato Mundial de Clubes Feminino de Vôlei 2026 (08/12 a 13/12) · Ginásio Poliesportivo Wlamir Marques",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/campeonato-mundial-de-clubes-feminino-de-volei-2026-2026/",
-  "publicado": "2026-11-06T13:31:24.965758+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-06T13:31:24.965758+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:noite-do-branco-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Noite do Branco (13/12) · Carioca Club Pinheiros",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/noite-do-branco-2026/",
-  "publicado": "2026-11-06T13:31:24.965758+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-06T13:31:24.965758+00:00",
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:fusa-festival-gastronomia-2026",
   "titulo": "Visite São Paulo (calendário de eventos): FUSA Festival Gastronomia (05/12) · Parque da Mooca",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -21963,6 +21939,40 @@
   "tags": [
    "show-outros",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "housi transforma apartamento em cenario de jogos vorazes em sao paulo",
+  "titulo": "Housi transforma apartamento em cenário de Jogos Vorazes em São Paulo",
+  "fonte": "Mercado e Eventos",
+  "fonteUrl": "https://www.mercadoeeventos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWmo1cGVXZHJnZGxjNEYzMGlCMUtWbXQ2a3otQUhaUXVsOG5STi1iNnJqRGpoNW85UUpISF9UbWNBVjR3VnF0MDdweGZWc0VXX3dyLWdVTklldGwwVkJfbUhxV1VoVVNLamF5NVVyZVBITkdKbFRvQzlfbGJQRjdGMGJwSHdBb05kVnZ0OUg2TUxrcERfaXJYaE85MHA1OUtBbldrWGJHNmNQa2h1d0REMGpDS1dlSjNh?oc=5",
+  "publicado": "2026-12-08T18:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de hotelaria São Paulo",
+  "detectadoEm": "2026-12-08T18:41:01.460686+00:00",
+  "tags": [
+   "esporte-outros",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "empresarios do turismo podem participar de estande do viaje parana em feira na e",
+  "titulo": "Empresários do turismo podem participar de estande do Viaje Paraná em feira na Espanha",
+  "fonte": "BOM DIA SOROCABA",
+  "fonteUrl": "https://bomdiasorocaba.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS2lid2tWOHRyMkpWQ2V2YlNWTmlOOTIxNUxFanAtMEY3NzNLcVVoVEE0ZjF2dll0c1pQRjVXRmNoQ05HSWc2Z2c3Z1NZdDRuZEYzNjNZbURPVkRyMl83OFE1OE00NnFkM3dyWVB2VzM4Y21ldDNrbDdfOFRxd21IdGpIdEdCUmdmOTF1NVJWWWViVk1BN1lqQklBVHB2ZnBfRXRFOWEtVmFYQWZuTlA2cHVvZXB6a2xHMVFpa05LaVhBZlc5SzNnakZmMA?oc=5",
+  "publicado": "2026-12-08T18:31:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "evento de turismo São Paulo 2027",
+  "detectadoEm": "2026-12-08T18:41:11.811321+00:00",
+  "tags": [
+   "feira",
+   "hotel-outros"
   ],
   "enviado": true
  }
