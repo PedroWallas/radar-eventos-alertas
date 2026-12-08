@@ -1,17 +1,5 @@
 [
  {
-  "id": "com apoio do nomade festival dia musical movimenta a mercado livre arena pacaemb",
-  "titulo": "Com apoio do Nômade Festival, Dia Musical movimenta a Mercado Livre Arena Pacaembu nos dias 7 e 8 de novembro",
-  "fonte": "Portal Revista Kdea 360",
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaEtPaWFsbW5OMXNweGxhd2RXMmdRQVlkV0FWUExGcFdXYXYwUHFwTTA3VEFHMzFaWDBLMFRxMlJiQmljUDlIaEhvMXhfSmRqMWo0UFlkZnhNdHgwdFcyb3ZUc0lzYWlQaFo1NGNORVF2dXEzRzctLUxlMWIwdW5tYl9VQWk4NktkRVNuVnRyY3N6ay12eF9kVUt5V0cyOU5pcnZjMjRaMWZoc0g2TUt2OXMycGdlVURVYUJRcE8yWnBYOUNqMzFkUmRqV2Y4UWY0Yk03WXR3eHlFN0hmczNkR3Qwb0lZVTA?oc=5",
-  "publicado": "2026-11-04T07:33:07+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Mercado Livre Arena Pacaembu",
-  "detectadoEm": "2026-11-04T09:30:53.519636+00:00",
-  "enviado": true
- },
- {
   "id": "transporte programacao e transito o que voce precisa saber para o gp de sao paul",
   "titulo": "Transporte, programação e trânsito: O que você precisa saber para o GP de São Paulo de F1",
   "fonte": "MotorSport.com.br",
@@ -21187,6 +21175,25 @@
    "transito",
    "obras",
    "l-santos"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "aviao da american airlines e rebocado apos falha em guarulhos",
+  "titulo": "Avião da American Airlines é rebocado após falha em Guarulhos",
+  "fonte": "Poder360",
+  "fonteUrl": "https://www.poder360.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTmktMGhoSlR1dV9zSk8yM3A2UV9Ga1hFM3RTazFsQ3JZczNXcjRTM0J4aEJydHFzd3p1ZW1PakFfUnE2VC1XRnloR0tBZzdGVno5clNrOFBZcnBKLTJlMTlLeGlEN2NKMW16a2dJQ3Vkck1Yd21aRVd2UTQ0c1pBVmVVWE51eUEwclVfNzhwdlNxZ2tjallmdTE5RFdyMzFub0gyeVF3?oc=5",
+  "publicado": "2026-12-08T06:46:16+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "show Guarulhos 2027",
+  "detectadoEm": "2026-12-08T09:41:27.026866+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.poder360.com.br/poder-brasil/aviao-da-american-airlines-e-rebocado-apos-falha-em-guarulhos/",
+  "tags": [
+   "l-grandesp",
+   "outros"
   ],
   "enviado": true
  }
