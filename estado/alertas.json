@@ -1,281 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:conferencia-biodieselbr-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Conferência BiodieselBR (09/11 a 10/11) · Grand Hyatt São Paulo",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/conferencia-biodieselbr-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:congresso-internacional-da-advocacia-extrajudicial-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso Internacional da Advocacia Extrajudicial (13/11) · Ordem dos Advogados do Brasil",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-internacional-da-advocacia-extrajudicial-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:mobimeeting-finance-id-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): MobiMeeting Finance + ID (25/11) · WTC Events Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/mobimeeting-finance-id-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:hsm-2026-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): HSM+ 2026 (04/11 a 05/11) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/hsm-2026-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:eros-ramazzotti-una-storia-importante-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Eros Ramazzotti – Una Storia Importante (30/11) · Vibra São Paulo",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/eros-ramazzotti-una-storia-importante-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:cardiometabolic-summit-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Cardiometabolic Summit (13/11 a 14/11) · InterContinental São Paulo",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/cardiometabolic-summit-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:board-summit-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Board Summit (18/11) · WTC Events Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/board-summit-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:congresso-internacional-a-era-bim-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso Internacional A ERA BIM (24/11 a 26/11) · Centro de Convenções Frei Caneca",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-internacional-a-era-bim-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:caetano-veloso-nos-festivais-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Caetano Veloso nos Festivais (21/11) · Espaço Unimed",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/caetano-veloso-nos-festivais-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:iaslc-latin-america-conference-on-lung-cancer-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): IASLC Latin America Conference on Lung Cancer* (12/11 a 14/11) · Grand Hyatt São Paulo",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/iaslc-latin-america-conference-on-lung-cancer-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:corrida-e-caminhada-um-so-sangue-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Corrida e Caminhada Um Só Sangue (08/11) · Campo de Marte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/corrida-e-caminhada-um-so-sangue-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:salao-paulista-de-cutelaria-2026-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Salão Paulista de Cutelaria 2026 (14/11 a 15/11) · Expo Center Norte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/salao-paulista-de-cutelaria-2026-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:brazil-africa-forum-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Brazil Africa Forum (11/11 a 12/11) · Renaissance São Paulo Hotel",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/brazil-africa-forum-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:festival-mulheres-de-produto-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Festival Mulheres de Produto (07/11) · FAPCOM",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/festival-mulheres-de-produto-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:the-hayley-williams-show-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): The Hayley Williams Show (12/11 a 13/11) · Espaço Unimed",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/the-hayley-williams-show-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:opeth-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Opeth (06/11) · Espaço Unimed",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/opeth-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:festa-38-anos-overnight-com-turbo-b-e-djs-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Festa 38 Anos Overnight com Turbo B e djs (28/11) · Juventus Live Hall",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/festa-38-anos-overnight-com-turbo-b-e-djs-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
-  "id": "ampro awards 2026 bate recorde de inscricoes e abre venda de ingressos para ceri",
-  "titulo": "AMPRO Awards 2026 bate recorde de inscrições e abre venda de ingressos para cerimônia no Jockey Club de SP",
-  "fonte": "Revista Live Marketing",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMmcxc2lva0w3UnBGc1FRRGhuX29BczJlWkZYZ2dNT3I0b3N3RzZnYkJ3M3lUaGJXUnJfRktIV0FSeUltRjE3OTVmdVpyRXJhUzdRTnRlMUgydC1NakJnelZFTXRzTEgwMlFMX3AwZ2l3OFdQaExBendiamJIN3pUOFljblJqazVPSmhnRjFOWndIdDBtU3E3UWcyRjJvMGcwbnhXS3BxR0hhR2JlZ2VWcU0xdm1Rc19jWXZRNjdZWGJTcVhnOEtjS2wtSEd2b1l4VHBmV2RuM0RrVzA?oc=5",
-  "publicado": "2026-11-05T17:43:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-05T21:31:07.261399+00:00",
-  "enviado": true
- },
- {
-  "id": "circo com dinossauros e personagens disney chega a shopping de sao paulo com ing",
-  "titulo": "Circo com dinossauros e personagens Disney chega a shopping de São Paulo com ingressos a partir de R$ 9,90",
-  "fonte": "Portal Vipzinho",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX3NfWW1vTnNNeDBjRlRDQVFSWXdwY1l5bXVERUZVNlp2Y1FndTJRN0FjVnhYZlNERUdCWDFKMlQ2eXNjVTh3ZWQ0c0hNOTRKenNwNDZXaXhTQW16cUlLUmp5cDdwLUdNTGY2SjBld2xjVGliM2YwWjdTQVozcWFXSTdIVlo0Z2F5aGp4TUFJcVViYkpJTUdJektHdEwxZHRjTndJQy03YkxiZG9UczV5MmZhOTZkQ1Vock8zeVFzQ3g1M3Q5YndVbw?oc=5",
-  "publicado": "2026-11-05T14:50:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-05T22:01:09.683811+00:00",
-  "enviado": true
- },
- {
-  "id": "kabum tera evento gratuito de zelda em sp com jogos e itens exclusivos",
-  "titulo": "KaBuM! terá evento gratuito de Zelda em SP com jogos e itens exclusivos",
-  "fonte": "Portal G",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mMHJYQTA4VjRNd3UxTTlNekRoNlI3ejM4U044NVZOUnVXdnJIek9PTVFweDB2Y0M0OGFQd1N6azFQWHdIeHNQeXhlVFNaTWdQXzU3UEMyM05ucF9UVlprNGZpVnZGU1BX?oc=5",
-  "publicado": "2026-11-05T22:32:18+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-11-05T22:40:35.987895+00:00",
-  "enviado": true
- },
- {
-  "id": "amazonastur participa de rodada de negocios em sao paulo a convite da gol e vinc",
-  "titulo": "Amazonastur participa de rodada de negócios em São Paulo a convite da Gol e Vinci Airports",
-  "fonte": "Portal do Lobão",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTnh1RGFma2lia3ZyYXBjWV9KMEZoZGFnb2pGYkpTY0ZPTTRIcEd5bjNGSTNEWmFHaGtrVThrUnpJem50Z0NxM0dnaDgtZjhmVFZrNHcyV05JVTh6cnVyVzRJWS13QTUta1BRaVpsVVdjTUpkN3FwSnMwNjdPVzlZQmlybndTVFo1aGdwTkdTLXRpM2tkR0ctYS1SS1U4SkxObVZfUHJLVHVXQ21ub2RtTHJyc0tOblZwdkEwVA?oc=5",
-  "publicado": "2026-11-05T22:35:34+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-11-05T23:51:00.366203+00:00",
-  "enviado": true
- },
- {
-  "id": "cet anuncia greve em sp bem no fim de semana da formula 1",
-  "titulo": "CET Anuncia Greve Em SP Bem No Fim De Semana Da Fórmula 1",
-  "fonte": "portalgurupi.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BMzdpTWV0YXltazF1bHM0M3ZpUXdXRTIyQTlGZDZVazdwc084M3F3VDdNemlXdmFZUHpMaVJ6UjU4d0RkRHdpODZZenZQUUw1XzNwZkNVQl9rV3N4NUVOVFRkTEYweHdsSEE?oc=5",
-  "publicado": "2026-11-06T01:00:26+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-06T01:10:41.939369+00:00",
-  "enviado": true
- },
- {
-  "id": "nubank house oferece experiencias de formula 1 em sao paulo veja como visitar",
-  "titulo": "Nubank House oferece experiências de Fórmula 1 em São Paulo; veja como visitar",
-  "fonte": "tmc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2cHBYVlFqUVk2OV8wQ2w1ZGhLNzhlSFdUNTduWnhraTNoQlo3TDhrOFFrbzZidmpXQTBTNUx4Snk5MDloNlJ6QnJTQ0pPUUlZcDJKX0JTY1pCRnlhVXRmMXV2NlR6VU52MFZJag?oc=5",
-  "publicado": "2026-11-04T13:03:41+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-11-06T01:30:50.143717+00:00",
-  "enviado": true
- },
- {
   "id": "as vesperas do gp de sao paulo leclerc anuncia nascimento de sua primeira filha",
   "titulo": "Às vésperas do GP de São Paulo, Leclerc anuncia nascimento de sua primeira filha",
   "fonte": "ANSA Brasil",
@@ -21733,6 +21457,476 @@
   "detectadoEm": "2026-12-08T16:51:09.072423+00:00",
   "tags": [
    "l-capital",
+   "outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "agenda:gravacao-de-dvd-rick-renner-pra-sempre-o-legado-2027-01-21-3550308",
+  "titulo": "Gravação de DVD Rick & Renner Pra Sempre O Legado · 21/01/2027 · Espaço Unimed, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/gravacao-de-dvd-rick-renner-pra-sempre-o-legado-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:20.965543+00:00",
+  "evento": {
+   "nome": "Gravação de DVD Rick & Renner Pra Sempre O Legado",
+   "inicio": "2027-01-21",
+   "fim": "2027-01-21",
+   "local": "Espaço Unimed",
+   "tipo": "Show",
+   "participantes": 5156
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:sns-summit-seguros-negocios-e-inovacao-2027-01-15-3550308",
+  "titulo": "SNS Summit – Seguros, Negócios e Inovação · 15/01/2027 a 16/01/2027 · Distrito Anhembi, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/sns-summit-seguros-negocios-e-inovacao-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:20.970754+00:00",
+  "evento": {
+   "nome": "SNS Summit – Seguros, Negócios e Inovação",
+   "inicio": "2027-01-15",
+   "fim": "2027-01-16",
+   "local": "Distrito Anhembi",
+   "tipo": "Congresso",
+   "participantes": 2500
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:rupaul-2027-01-22-3550308",
+  "titulo": "RuPaul · 22/01/2027 · Vibra São Paulo, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/rupaul-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:20.978770+00:00",
+  "evento": {
+   "nome": "RuPaul",
+   "inicio": "2027-01-22",
+   "fim": "2027-01-22",
+   "local": "Vibra São Paulo",
+   "tipo": "Show",
+   "participantes": 7000
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:ensaios-da-anitta-2027-2027-01-31-3550308",
+  "titulo": "Ensaios da Anitta 2027 · 31/01/2027 · Mercado Livre Arena Pacaembu, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/ensaios-da-anitta-2027-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:20.982516+00:00",
+  "evento": {
+   "nome": "Ensaios da Anitta 2027",
+   "inicio": "2027-01-31",
+   "fim": "2027-01-31",
+   "local": "Mercado Livre Arena Pacaembu",
+   "tipo": "Show",
+   "participantes": 40000
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:pitbul-im-back-2027-01-31-3550308",
+  "titulo": "Pitbul I’m Back · 31/01/2027 · Nubank Parque, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/pitbul-im-back-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:20.986127+00:00",
+  "evento": {
+   "nome": "Pitbul I’m Back",
+   "inicio": "2027-01-31",
+   "fim": "2027-01-31",
+   "local": "Nubank Parque",
+   "tipo": "Show",
+   "participantes": 47477
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:india-fest-2027-2027-02-13-3550308",
+  "titulo": "India Fest 2027 · 13/02/2027 · Memorial da América Latina, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/india-fest-2027-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:20.989959+00:00",
+  "evento": {
+   "nome": "India Fest 2027",
+   "inicio": "2027-02-13",
+   "fim": "2027-02-13",
+   "local": "Memorial da América Latina",
+   "tipo": "Festival",
+   "participantes": 9000
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:vice-versa-turne-de-arnaldo-antunes-e-adriana-calcanhotto-2027-03-06-3550308",
+  "titulo": "Vice-Versa Turnê de Arnaldo Antunes e Adriana Calcanhotto · 06/03/2027 · Espaço Unimed, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/vice-versa-turne-de-arnaldo-antunes-e-adriana-calcanhotto-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:20.996515+00:00",
+  "evento": {
+   "nome": "Vice-Versa Turnê de Arnaldo Antunes e Adriana Calcanhotto",
+   "inicio": "2027-03-06",
+   "fim": "2027-03-06",
+   "local": "Espaço Unimed",
+   "tipo": "Show",
+   "participantes": 7500
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:startse-rh-leadership-festival-2027-03-10-3550308",
+  "titulo": "StartSe RH Leadership Festival · 10/03/2027 a 11/03/2027 · Pro Magno Centro de Eventos, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/startse-rh-leadership-festival-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:21.000807+00:00",
+  "evento": {
+   "nome": "StartSe RH Leadership Festival",
+   "inicio": "2027-03-10",
+   "fim": "2027-03-11",
+   "local": "Pro Magno Centro de Eventos",
+   "tipo": "Conferência",
+   "participantes": 6000
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:feira-da-industria-de-reciclagem-animal-2027-03-23-3550308",
+  "titulo": "Feira da Indústria de Reciclagem Animal* · 23/03/2027 a 25/03/2027 · Distrito Anhembi, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/feira-da-industria-de-reciclagem-animal-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:21.006198+00:00",
+  "evento": {
+   "nome": "Feira da Indústria de Reciclagem Animal*",
+   "inicio": "2027-03-23",
+   "fim": "2027-03-25",
+   "local": "Distrito Anhembi",
+   "tipo": "Feira"
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:feira-internacional-de-negocios-mercado-intimo-sensual-wellness-2027-04-02-3550308",
+  "titulo": "Feira Internacional de Negócios Mercado Íntimo, Sensual Wellness · 02/04/2027 a 04/04/2027 · Distrito Anhembi, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-negocios-mercado-intimo-sensual-wellness-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:21.013612+00:00",
+  "evento": {
+   "nome": "Feira Internacional de Negócios Mercado Íntimo, Sensual Wellness",
+   "inicio": "2027-04-02",
+   "fim": "2027-04-04",
+   "local": "Distrito Anhembi",
+   "tipo": "Feira",
+   "participantes": 20000
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:animal-health-science-2027-04-06-3550308",
+  "titulo": "Animal Health Science* · 06/04/2027 a 08/04/2027 · Expo Center Norte, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/animal-health-science-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:21.017889+00:00",
+  "evento": {
+   "nome": "Animal Health Science*",
+   "inicio": "2027-04-06",
+   "fim": "2027-04-08",
+   "local": "Expo Center Norte",
+   "tipo": "Feira",
+   "participantes": 15000
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:feira-internacional-de-negocios-em-puericultura-2027-04-06-3550308",
+  "titulo": "Feira Internacional de Negócios em Puericultura* · 06/04/2027 a 08/04/2027 · Distrito Anhembi, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-negocios-em-puericultura-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:21.023785+00:00",
+  "evento": {
+   "nome": "Feira Internacional de Negócios em Puericultura*",
+   "inicio": "2027-04-06",
+   "fim": "2027-04-08",
+   "local": "Distrito Anhembi",
+   "tipo": "Feira"
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:os-paralamas-do-sucesso-2027-05-01-3550308",
+  "titulo": "Os Paralamas do Sucesso · 01/05/2027 · Espaço Unimed, São Paulo",
+  "fonte": "Ticket360",
+  "link": "https://www.ticket360.com.br/evento/34683/ingressos-para-os-paralamas-do-sucesso",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:21.028137+00:00",
+  "evento": {
+   "nome": "Os Paralamas do Sucesso",
+   "inicio": "2027-05-01",
+   "fim": "2027-05-01",
+   "local": "Espaço Unimed",
+   "tipo": ""
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:forum-de-estrategias-em-compras-2027-06-15-3550308",
+  "titulo": "Fórum de Estratégias em Compras · 15/06/2027 a 16/06/2027 · Blue Tree Premium Morumbi, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/forum-de-estrategias-em-compras-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:21.038550+00:00",
+  "evento": {
+   "nome": "Fórum de Estratégias em Compras",
+   "inicio": "2027-06-15",
+   "fim": "2027-06-16",
+   "local": "Blue Tree Premium Morumbi",
+   "tipo": "Fórum",
+   "participantes": 200
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:forum-de-praticas-em-s-op-e-ibp-supply-chain-2027-08-10-3550308",
+  "titulo": "Fórum de Práticas em S&OP e IBP _Supply Chain · 10/08/2027 a 11/08/2027 · Blue Tree Premium Morumbi, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/forum-de-praticas-em-sop-e-ibp-supply-chain-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:21.050141+00:00",
+  "evento": {
+   "nome": "Fórum de Práticas em S&OP e IBP _Supply Chain",
+   "inicio": "2027-08-10",
+   "fim": "2027-08-11",
+   "local": "Blue Tree Premium Morumbi",
+   "tipo": "Fórum",
+   "participantes": 280
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:congresso-brasileiro-opme-dmi-para-auditores-em-saude-2027-09-17-3550308",
+  "titulo": "Congresso Brasileiro OPME/DMI para Auditores em Saúde · 17/09/2027 a 18/09/2027 · Blue Tree Premium Morumbi, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/congresso-brasileiro-opmedmi-para-auditores-em-saude-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:21.057369+00:00",
+  "evento": {
+   "nome": "Congresso Brasileiro OPME/DMI para Auditores em Saúde",
+   "inicio": "2027-09-17",
+   "fim": "2027-09-18",
+   "local": "Blue Tree Premium Morumbi",
+   "tipo": "Congresso",
+   "participantes": 600
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:congresso-nacional-da-associacao-brasileira-de-radiologia-odontologica-e-diagnostico-por-imagem-2027-09-29-355",
+  "titulo": "Congresso Nacional da Associação Brasileira de Radiologia Odontológica e Diagnóstico por Imagem · 29/09/2027 a 01/10/2027 · Expo Center Norte, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/congresso-nacional-da-associacao-brasileira-de-radiologia-odontologica-e-diagnostico-por-imagem-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:21.066850+00:00",
+  "evento": {
+   "nome": "Congresso Nacional da Associação Brasileira de Radiologia Odontológica e Diagnóstico por Imagem",
+   "inicio": "2027-09-29",
+   "fim": "2027-10-01",
+   "local": "Expo Center Norte",
+   "tipo": "Congresso",
+   "participantes": 1500
+  },
+  "enviado": false
+ },
+ {
+  "id": "agenda:feira-internacional-para-hotelaria-e-gastronomia-2027-10-09-3550308",
+  "titulo": "Feira Internacional para Hotelaria e Gastronomia* · 09/10/2027 · Centro de Eventos São Luís, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/feira-internacional-para-hotelaria-e-gastronomia-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:21.072625+00:00",
+  "evento": {
+   "nome": "Feira Internacional para Hotelaria e Gastronomia*",
+   "inicio": "2027-10-09",
+   "fim": "2027-10-09",
+   "local": "Centro de Eventos São Luís",
+   "tipo": "Feira",
+   "participantes": 3500
+  },
+  "enviado": false
+ },
+ {
+  "id": "stf nega prisao domiciliar a deolane e influenciadora segue presa em sao paulo",
+  "titulo": "STF nega prisão domiciliar a Deolane e influenciadora segue presa em São Paulo",
+  "fonte": "Portal Felipeh Campos",
+  "fonteUrl": "https://felipehcampos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdVN2NzA4cmFvOUNIX0RESVdQNVJLcEo4UHBxTHZpc0JIM2VzaDU4WnZfd0ZNSmg3V3lGb2VPaWRpZjVlSnNzNXQ2UDB0aFBlX1N4MWNOLTNDeU1FMnMxMXlpdXYxRjFBRmRDTDRsSlBQMnFsQnZDLXRleGpxV1lkejRITjNuenU0emRCaG92dFRxMEJMNlVRUjhQYl9USVpQbHM3aWZVNU5qX293RzM2Sno0VHlkWWZ5NzVYYURB?oc=5",
+  "publicado": "2026-12-08T15:04:12+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Carnaval 2027 interior de São Paulo",
+  "detectadoEm": "2026-12-08T17:11:44.022125+00:00",
+  "tags": [
+   "marketing",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "agenda:turne-dominguinho-sao-paulo-2027-01-16-3550308",
+  "titulo": "Turnê Dominguinho – São Paulo · 16/01/2027 · Mercado Livre Arena Pacaembu, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/turne-dominguinho-sao-paulo-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Evento novo na agenda",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:20.976111+00:00",
+  "evento": {
+   "nome": "Turnê Dominguinho – São Paulo",
+   "inicio": "2027-01-16",
+   "fim": "2027-01-16",
+   "local": "Mercado Livre Arena Pacaembu",
+   "tipo": "Show",
+   "participantes": 40000
+  },
+  "tags": [
+   "l-pacaembu",
+   "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "agenda:salao-casanoivas-2027-2027-05-14-3550308",
+  "titulo": "Salão CasaNoivas 2027 · 14/05/2027 a 16/05/2027 · Casa Higienópolis, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/salao-casanoivas-2027-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Evento novo na agenda",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:21.033347+00:00",
+  "evento": {
+   "nome": "Salão CasaNoivas 2027",
+   "inicio": "2027-05-14",
+   "fim": "2027-05-16",
+   "local": "Casa Higienópolis",
+   "tipo": "Salão",
+   "participantes": 3000
+  },
+  "tags": [
+   "l-capital",
+   "outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "agenda:festivalzinho-2027-2027-07-31-3550308",
+  "titulo": "Festivalzinho 2027 · 31/07/2027 · Jockey Club de São Paulo, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/festivalzinho-2027-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Evento novo na agenda",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:21.042902+00:00",
+  "evento": {
+   "nome": "Festivalzinho 2027",
+   "inicio": "2027-07-31",
+   "fim": "2027-07-31",
+   "local": "Jockey Club de São Paulo",
+   "tipo": "Show",
+   "participantes": 8000
+  },
+  "tags": [
+   "l-capital",
+   "outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "agenda:influency-me-experience-2027-2027-11-17-3550308",
+  "titulo": "Influency. me Experience 2027 · 17/11/2027 · Tokio Marine Hall, São Paulo",
+  "fonte": "Visite São Paulo",
+  "link": "https://visitesaopaulo.com/evento/influency-me-experience-2027-2027/",
+  "publicado": "2026-12-08T17:02:14+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Evento novo na agenda",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-08T17:12:21.078135+00:00",
+  "evento": {
+   "nome": "Influency. me Experience 2027",
+   "inicio": "2027-11-17",
+   "fim": "2027-11-17",
+   "local": "Tokio Marine Hall",
+   "tipo": "Encontro",
+   "participantes": 4000
+  },
+  "tags": [
+   "l-tokio",
    "outros"
   ],
   "enviado": true
