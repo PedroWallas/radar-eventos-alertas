@@ -1,17 +1,5 @@
 [
  {
-  "id": "show do bts em sp bate recorde de bilheteria nos cinemas brasileiros",
-  "titulo": "Show do BTS em SP bate recorde de bilheteria nos cinemas brasileiros",
-  "fonte": "Poder360",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzZCWEdzVjlNWmVLQXJYbnhQTG9hU1QtLUpJV1p4QWhxallqc1Iyb1I2RXFyYUVVWDZ3OThOTDVNTGl5SWtIelpWYTRDRXJsTEYxdTZ6THZ0bWVZYTlveDJwaWMwZ1BNcjBvLVp2bTN5cnBfcV90eGlPSEYyU3JMckdsS1o1UkNlc2Ewb3hUQm5rMEFBWlJubE9DY2xxc1R6QmhqSmJ0dm1rRWwzOVE?oc=5",
-  "publicado": "2026-11-04T02:58:43+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "feriado prolongado São Paulo 2027",
-  "detectadoEm": "2026-11-04T03:21:14.147518+00:00",
-  "enviado": true
- },
- {
   "id": "guilherme arantes retorna a sao paulo com sua turne 50 anos luz dia 14 de novemb",
   "titulo": "Guilherme Arantes retorna a São Paulo com sua turnê “50 Anos-luz”, dia 14 de novembro, no Tokio Marine Hall",
   "fonte": "O Repórter Regional",
@@ -21170,6 +21158,24 @@
    "pop-inter",
    "chuva",
    "f-cancel"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "maria callas sera homenageada em festival gratuito em sao paulo",
+  "titulo": "Maria Callas será homenageada em festival gratuito em São Paulo",
+  "fonte": "Alpha FM 101.7",
+  "fonteUrl": "https://www.alphafm.com.br",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRk5VUGNEVWpVdWd0MThnLXNtRTVXdW1jVDlOQV9MQUNIeHBoUXptcXRXUE5UdlN0MVJMOUdDRU1Mc3RFMkhNMUlyWjdBVWVKZW5RQWxCTmZ5TlJVaXdldDlaRXRmWDFLQWVUZ3c4djR1V2t1MnJXbmFzX1lxMjdra1VQS3VpNlJ2dXBIT09UM3BwU29RTVFXaG40aEF1Z1E?oc=5",
+  "publicado": "2026-12-07T16:14:42+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival São Paulo 2027",
+  "detectadoEm": "2026-12-08T05:51:35.405421+00:00",
+  "tags": [
+   "gratuito",
+   "festival-outros",
+   "l-capital"
   ],
   "enviado": true
  }
