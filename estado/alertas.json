@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:fusa-festival-gastronomia-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): FUSA Festival Gastronomia (05/12) · Parque da Mooca",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/fusa-festival-gastronomia-2026/",
-  "publicado": "2026-11-06T13:31:24.965758+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-06T13:31:24.965758+00:00",
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:vegfest-brasil-2026-2026",
   "titulo": "Visite São Paulo (calendário de eventos): VegFest Brasil 2026 (10/12 a 13/12) · Bienal do Ibirapuera",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -21973,6 +21961,24 @@
   "tags": [
    "feira",
    "hotel-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "alunos da maple bear santos apresentam seus filmes em festival de cinema",
+  "titulo": "Alunos da Maple Bear Santos apresentam seus filmes em festival de cinema",
+  "fonte": "THMais",
+  "fonteUrl": "https://thmais.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWUNuQ1RlTkdRdUF5YWdkUnJsMmppa1BVRkhXQVRSdVZmMWFzV3E4Nm5WWDQ0NEQzUVZZd0lUSENDY2R2TmN2eEJOOFQzTGFpN3NnSktiRjIzd2ItVzRMbWlvX1hnUExCYkZsUHdNNGlRXzFVdk9uaHJYYVMxVlJjdlhUb2E4VGxsemxVZ1dJZFowcDRQRm1jQkE1VjRkUXBiVndzakh0SURJVFJvbHhjd3lFYlJ1dHZfTHJDMmNoNDI4N1hkREpTVml1Zk8xZ0JCcmZISDBJeXNBMTZPcFE?oc=5",
+  "publicado": "2026-12-08T18:38:17+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival Campinas 2027",
+  "detectadoEm": "2026-12-08T18:51:34.066415+00:00",
+  "tags": [
+   "cinema",
+   "l-santos",
+   "festival-outros"
   ],
   "enviado": true
  }
