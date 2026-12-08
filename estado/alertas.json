@@ -1,29 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:hashtag-2010-no-bar-alto-o-melhor-dos-anos-2010-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): HASHTAG 2010 no Bar Alto | O melhor dos anos 2010 (07/11) · Bar Alto",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/hashtag-2010-no-bar-alto-o-melhor-dos-anos-2010-2026/",
-  "publicado": "2026-11-05T21:21:26.043196+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:21:26.043196+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:matine-do-provolone-8h-de-forro-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): MATINÊ DO PROVOLONE + 8h de Forró (08/11) · Casa Rockambole",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/matine-do-provolone-8h-de-forro-2026/",
-  "publicado": "2026-11-05T21:21:26.043196+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:21:26.043196+00:00",
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:rock-na-broadway-2026",
   "titulo": "Visite São Paulo (calendário de eventos): Rock na Broadway (14/11) · Casa Rockambole",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -21595,6 +21571,46 @@
   "tags": [
    "f-extra",
    "show-outros",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "fonte:visitesp:forum-de-estrategias-em-compras-2027",
+  "titulo": "Visite São Paulo (calendário de eventos): Fórum de Estratégias em Compras (15/06 a 16/06) · Blue Tree Premium Morumbi",
+  "fonte": "Visite São Paulo (calendário de eventos)",
+  "link": "https://visitesaopaulo.com/evento/forum-de-estrategias-em-compras-2027/",
+  "publicado": "2026-12-08T16:11:40.497187+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: visitesp",
+  "detectadoEm": "2026-12-08T16:11:40.497187+00:00",
+  "evento": {
+   "nome": "Fórum de Estratégias em Compras",
+   "inicio": "2027-06-15",
+   "fim": "2027-06-16",
+   "local": "Blue Tree Premium Morumbi",
+   "tipo": "Fórum",
+   "participantes": 200
+  },
+  "enviado": false
+ },
+ {
+  "id": "transporte de onibus em sao paulo pode sofrer um apagao entenda",
+  "titulo": "Transporte de ônibus em São Paulo pode sofrer um apagão; entenda",
+  "fonte": "VEJA",
+  "fonteUrl": "https://veja.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGp6bUJLVHhGcG9LNkg5V3Y3UnF6dEtVR2c5UTdUbHRUal9manotRjdWMk5NVGc5RDdCbVBXc3BBYmpCYWRldWlscEdCclJUeEl0LVY3N1VJYThlTVpYSlY5RU9sY25oNGI2eTlsTDViMWV1UEdvV0NBUlVRanBWbUNfMHduc1JfWHN5TDBjSEtKcHgwUjhiWUdIYzRHSVJj?oc=5",
+  "publicado": "2026-12-08T16:00:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "agências de viagem evento São Paulo",
+  "detectadoEm": "2026-12-08T16:11:12.567551+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://veja.abril.com.br/economia/transporte-de-onibus-em-sao-paulo-pode-sofrer-um-apagao-entenda/",
+  "tags": [
+   "onibus",
+   "energia",
    "l-capital"
   ],
   "enviado": true
