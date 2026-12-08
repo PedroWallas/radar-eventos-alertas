@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:vegfest-brasil-2026-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): VegFest Brasil 2026 (10/12 a 13/12) · Bienal do Ibirapuera",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/vegfest-brasil-2026-2026/",
-  "publicado": "2026-11-06T13:31:24.965758+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-06T13:31:24.965758+00:00",
-  "enviado": false
- },
- {
   "id": "apos esgotar pre venda em poucas horas motionless in white abre venda geral de i",
   "titulo": "Após esgotar pré-venda em poucas horas, Motionless In White abre venda geral de ingressos para show em São Paulo",
   "fonte": "Sonoridade Underground",
@@ -21979,6 +21967,25 @@
    "cinema",
    "l-santos",
    "festival-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "natal encantado de barueri comeca com shows de jao e mariana fagundes programaca",
+  "titulo": "Natal Encantado de Barueri começa com shows de Jão e Mariana Fagundes; programação segue até dia 20",
+  "fonte": "Correio Paulista",
+  "fonteUrl": "https://correiopaulista.com",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZGJTZGM4YTVwVmdPNGFhd21vNmg5U05ySUQwZmRhZjFjM2RVaGlza1p5OEpseHhyWjR6MVljX3BtUFQ5Nm5iMVpGbnVnQ3FMRzlSQUJMUklaRFRpQ01ncU5ab2o1ZWNFV1FJMHVSX256cHBsdmp0UmpPN1pPUXlEUkFxS0wwQ2VBSTl0R2NBcy1RcnRrcGxuT01LUVBaVndrNk9pYmx0ZEFUcnQwTFVxU1ZRMkI5aDZuQ2wzX0JrYlZ3VGlFVWc?oc=5",
+  "publicado": "2026-12-08T18:51:08+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-08T19:00:35.884915+00:00",
+  "tags": [
+   "pop-br",
+   "natal",
+   "f-guia",
+   "l-grandesp"
   ],
   "enviado": true
  }
