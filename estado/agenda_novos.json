@@ -2288,5 +2288,35 @@
 "publico":4000,
 "tipo":"Encontro",
 "url":"https://visitesaopaulo.com/evento/influency-me-experience-2027-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T21:52:18+00:00",
+"fim":"2026-12-20",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"feijoada-de-jorge-3-edicao-by-frimesa-2026-12-20-3550308",
+"inicio":"2026-12-20",
+"local":"Varanda Estaiada",
+"m":"3550308",
+"nome":"Feijoada de Jorge 3 Edição by Frimesa",
+"url":"https://www.ticket360.com.br/evento/34681/ingressos-para-feijoada-de-jorge-3-edicao-by-frimesa"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-08T21:52:18+00:00",
+"fim":"2027-04-17",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"thiaguinho-25-anos-2027-04-17-3550308",
+"inicio":"2027-04-17",
+"local":"Mercado Livre Arena Pacaembu",
+"m":"3550308",
+"nome":"Thiaguinho 25 Anos",
+"url":"https://www.ticketmaster.com.br/event/thiaguinho-25-anos-sao-paulo"
 }
 ]

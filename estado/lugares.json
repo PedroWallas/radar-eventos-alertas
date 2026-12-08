@@ -730,6 +730,11 @@
 "lat":-23.22544,
 "lng":-45.91198
 },
+"avenida doutor manoel hipolito do rego 1160|sao sebastiao":{
+"b":"Pontal da Cruz",
+"lat":-23.78005,
+"lng":-45.39915
+},
 "avenida forca expedicionaria brasileira 75|ilhabela":{
 "b":"Vila",
 "lat":-23.77407,
@@ -3681,7 +3686,8 @@
 "x":"2026-12-08"
 },
 "hospital e maternidade sao caetano auditorio|sao caetano do sul":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-08"
 },
 "hospital e maternidade sao cristovao|sao paulo":{
 "b":"Parque da Mooca",
@@ -4865,6 +4871,11 @@
 "lat":-23.55479,
 "lng":-46.62795
 },
+"mix arena eventos|guarulhos":{
+"b":"Taboão",
+"lat":-23.43286,
+"lng":-46.5005
+},
 "mix hair therapy|campinas":{
 "v":2,
 "x":"2026-12-08"
@@ -5056,6 +5067,11 @@
 },
 "neps r|sorocaba":{
 "x":"2026-12-03"
+},
+"new gastro bar|sao paulo":{
+"b":"Vila Império",
+"lat":-23.66757,
+"lng":-46.65106
 },
 "nic|sao paulo":{
 "b":"Chácara Santo Antônio",
@@ -5792,6 +5808,11 @@
 "lat":-23.5592,
 "lng":-46.64635
 },
+"r umburanas 912|sao paulo":{
+"b":"",
+"lat":-23.5484,
+"lng":-46.71593
+},
 "r voluntarios da patria 547|sao paulo":{
 "b":"Carandiru",
 "lat":-23.51524,
@@ -6355,6 +6376,11 @@
 "lat":-23.54425,
 "lng":-46.64
 },
+"sesc araraquara|araraquara":{
+"b":"Jardim Salto Grande II",
+"lat":-21.80263,
+"lng":-48.18849
+},
 "sesc avenida paulista|sao paulo":{
 "b":"Paraíso",
 "lat":-23.57065,
@@ -6388,6 +6414,11 @@
 "b":"Botafogo",
 "lat":-22.90416,
 "lng":-47.07524
+},
+"sesc campo limpo|sao paulo":{
+"b":"Jardim São Luís",
+"lat":-23.64785,
+"lng":-46.75568
 },
 "sesc carmo|sao paulo":{
 "b":"Glicério",

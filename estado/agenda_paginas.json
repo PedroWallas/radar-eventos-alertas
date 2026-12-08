@@ -995,6 +995,14 @@
 ],
 "em":"2026-12-03"
 },
+"casa:mix arena eventos":{
+"e":[
+"Rua Deputado Ulisses Guimarães, 140 - Parque Santo Agostinho",
+"Guarulhos",
+"SP"
+],
+"em":"2026-12-08"
+},
 "casa:mk bar":{
 "e":[
 "Rua Giovanni da Conegliano, 50 - Vila Liviero",
@@ -1026,6 +1034,14 @@
 "SP"
 ],
 "em":"2026-12-03"
+},
+"casa:new gastro bar":{
+"e":[
+"Rua Antônio de Pinho de Azevedo, 55 - Jardim Itacolomi",
+"São Paulo",
+"SP"
+],
+"em":"2026-12-08"
 },
 "casa:novo caravela shows e eventos":{
 "e":[
@@ -31194,6 +31210,21 @@
 ],
 "em":"2026-12-07"
 },
+"https://www.ticket360.com.br/evento/34681/ingressos-para-feijoada-de-jorge-3-edicao-by-frimesa":{
+"e":[
+{
+"cidade":"São Paulo",
+"endereco":"Av. Doutor Chucri Zaidan, 155",
+"fim":"2026-12-20",
+"inicio":"2026-12-20",
+"local":"Varanda Estaiada",
+"nome":"Feijoada de Jorge 3 Edição by Frimesa",
+"uf":"SP",
+"url":"https://www.ticket360.com.br/evento/34681/ingressos-para-feijoada-de-jorge-3-edicao-by-frimesa"
+}
+],
+"em":"2026-12-08"
+},
 "https://www.ticket360.com.br/evento/34683/ingressos-para-os-paralamas-do-sucesso":{
 "e":[
 {
@@ -31223,6 +31254,21 @@
 }
 ],
 "em":"2026-12-07"
+},
+"https://www.ticket360.com.br/evento/34690/ingressos-para-guto-e-nando":{
+"e":[
+{
+"cidade":"São Paulo",
+"endereco":"Av. Francisco Matarazzo, 774",
+"fim":"2027-01-29",
+"inicio":"2027-01-29",
+"local":"Villa Country",
+"nome":"Guto & Nando",
+"uf":"SP",
+"url":"https://www.ticket360.com.br/evento/34690/ingressos-para-guto-e-nando"
+}
+],
+"em":"2026-12-08"
 },
 "https://www.ticket360.com.br/evento/661/ingressos-para-camarote-samba-2027/composto":{
 "e":[],
