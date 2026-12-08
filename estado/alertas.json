@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:raphael-ghanem-a-carne-so-cai-no-prato-do-vegano-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Raphael Ghanem – A Carne só cai no Prato do Vegano (22/11) · Vibra São Paulo",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/raphael-ghanem-a-carne-so-cai-no-prato-do-vegano-2026/",
-  "publicado": "2026-11-05T21:31:24.730826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-05T21:31:24.730826+00:00",
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:conferencia-biodieselbr-2026",
   "titulo": "Visite São Paulo (calendário de eventos): Conferência BiodieselBR (09/11 a 10/11) · Grand Hyatt São Paulo",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -21729,6 +21717,23 @@
   "tags": [
    "pop-br",
    "f-venda"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "contas de gas da comgas sobem 4 05 em sp a partir de quinta feira 10 define arse",
+  "titulo": "Contas de gás da Comgás sobem 4,05% em SP a partir de quinta-feira (10), define Arsesp",
+  "fonte": "UOL",
+  "fonteUrl": "https://www.redetv.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT3o4VDhETUxQMmVfZHE1MW9kaTdTQUJscEdYaGppNnE0MUVfTTI0R1A5aVdBaW5Kd005Zm1TU1BwT2dpSzZjQlpkakVOUzlMdFltU2U0enpYeUVFMjhuQi1WVDRXRERROEJ5aWpra2dWaUVLUWFVMDRBSjkzMWRmdW5rSC1fV1dHRS1UWGxBQTd6ZXR2M0hxQ1hPNkxGQnBJNEVxV3J0U21VWnZQTWkyMlZ3?oc=5",
+  "publicado": "2026-12-08T16:18:37+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2026-12-08T16:51:09.072423+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": true
  }
