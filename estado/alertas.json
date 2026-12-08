@@ -1,41 +1,5 @@
 [
  {
-  "id": "formula 1 espalha demanda hoteleira alem de interlagos",
-  "titulo": "Fórmula 1 espalha demanda hoteleira além de Interlagos",
-  "fonte": "Hotelier News",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeWxpTnlsTS1pcG9hci1rSXByT1dLYmVOUm5QSFhGMGc3QUtKTGV3OHFlSjdxS3BybGhvNnZmWTV5R1FkVWpfM1E4MjJyb2tuWmY1VlVMVkY5UjRlSG9VOFNKcXExUENVNVNqVEp0RzJrQ1dYZUVXWHF4aExaSFNtN3ZPOGlhLUpucFRV?oc=5",
-  "publicado": "2026-11-06T18:55:54+00:00",
-  "prioridade": "COMERCIAL+",
-  "rotulo": "🏨 Hotelaria em SP: ocupação e demanda",
-  "busca": "feira de hotelaria São Paulo",
-  "detectadoEm": "2026-11-06T19:20:47.705323+00:00",
-  "enviado": true
- },
- {
-  "id": "rosewood sp celebra semana da formula 1 com novidades",
-  "titulo": "Rosewood SP celebra semana da Fórmula 1 com novidades",
-  "fonte": "Revista Hotéis",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnpQaWhsZ0NsenRQakNKbHBnUzBlR2hxeTFWLU9RNXQwNFBnNExwU1BTWkgwRG9mUGZfc0FCR3VnUGxZVGxvR0Q3NWxvMEdXWFJhX1drc0piLU1McjBpZHN1dDNQcGdPdUtMcXU2RTVGS0xDQmxsUF9faXlQTWZ4eklNalFDeDZvWVow?oc=5",
-  "publicado": "2026-11-06T18:49:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "feira de hotelaria São Paulo",
-  "detectadoEm": "2026-11-06T19:20:47.705759+00:00",
-  "enviado": true
- },
- {
-  "id": "moet chandon e posh club festa da formula 1 em sp",
-  "titulo": "Moët & Chandon e Posh Club: festa da Fórmula 1 em SP",
-  "fonte": "EuQueroInvestir",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZXpGWlFCd0VIT0w2LVVjWnM1WEgxR2xLUUpYNzZXbE1sRzBHUlozcDVUY2M4Rm1kMHB4b2dyTlRQQWFLRmpHaHBBa0FQTVVMdEN2cnF6b1EtSFpZS3hJc1dNamJDdk5sYTgtWGQydFZSLTB3dlNYTm83Umtic1ZUMEVLRG5Wb3k0VTRPbzc5R21VNzZha1M0?oc=5",
-  "publicado": "2026-11-06T13:17:58+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-06T19:31:07.622460+00:00",
-  "enviado": true
- },
- {
   "id": "fonte:promagno.com.br/evento/expomilhas-2",
   "titulo": "Pro Magno Centro de Eventos: Expomilhas 2",
   "fonte": "Pro Magno Centro de Eventos",
@@ -22110,6 +22074,62 @@
   "detectadoEm": "2026-12-08T22:11:15.999498+00:00",
   "tags": [
    "chuva"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "lollapalooza fora de interlagos quais shows paralelos ainda tem ingresso",
+  "titulo": "Lollapalooza fora de Interlagos: quais shows paralelos ainda têm ingresso?",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOak0wbkxPMWstVnN2YVZBTndySkl3ZEhYSnVwaHRZRjFGc1lJY1NGMWNGR1pWbWExdFlEbjJ0ZXRPRW1TWlBkU0JHdjIzWGM4WTlOakZEa2tTMTYwc1dzbGsxQTNKMFBEMHVfRWdGeG9iVEtubkp5aXNseDNlQ3lLeGhpeno3R1VudDh0VzlzVGRQWlJXNUpTYzdoc01rQQ?oc=5",
+  "publicado": "2026-12-08T21:50:09+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "festival Interlagos 2027",
+  "detectadoEm": "2026-12-08T22:31:08.684436+00:00",
+  "tags": [
+   "lolla",
+   "f-venda",
+   "l-interlagos",
+   "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "pre venda de ingressos para shows extras de sandy e junior comeca nesta terca 8",
+  "titulo": "Pré-venda de ingressos para shows extras de Sandy e Junior começa nesta terça (8)",
+  "fonte": "Repórter Diário",
+  "fonteUrl": "https://www.reporterdiario.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSTBESGtmMS10dzdacFRoMmVVbmdqbC10allBQVhPVF9NVW9oemx3Qml2YWRwbXhEckxLSU5kX29jejRCaHRLS2xGTW9abFNiSHBjOFd0YzAtZzlRYUpfelFBem5USXI3NC1oOU91YnVpZGg2MkdVN2VvTHVST0EtM05xaUZrQnVXaldXYThmeFdIMFNBaXpfdUI2aDlpbHhJVEZvcXVQLUN6MHpYcExhOEVTaVBobkU4TVVLMjRncXV4OEU?oc=5",
+  "publicado": "2026-12-08T19:11:22+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-08T22:32:22.560435+00:00",
+  "artista": "Sandy e Junior",
+  "tags": [
+   "pop-br",
+   "f-venda"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "checagem de fatos e falso que sandy e junior estejam sem publico apos serem canc",
+  "titulo": "Checagem de fatos: É falso que Sandy e Junior estejam \"sem público\" após serem \"cancelados\"; dupla anunciou shows extras",
+  "fonte": "Reuters",
+  "fonteUrl": "https://www.reuters.com",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX3BNLVVkajg1YS1JWk4zTTh0R19XeURNVXdZaENYMjRURllMalY2d2x5YjF1NDVvMGhsZFJuSnVaUTl1Q2hYR2x2QWhzMXdfbUxaNHh1X2lmdkw1Tlk2VTFhXzUzb1BjY0dXSDJhNzdrNmtTUEJZNlpuRGZVdGdsRENSc3ltZElIdmgw?oc=5",
+  "publicado": "2026-12-08T20:56:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-08T22:32:22.560917+00:00",
+  "artista": "Sandy e Junior",
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-cancel"
   ],
   "enviado": true
  }
