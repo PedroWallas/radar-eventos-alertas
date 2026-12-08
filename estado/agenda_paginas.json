@@ -239,6 +239,14 @@
 ],
 "em":"2026-12-03"
 },
+"casa:boteco do elton":{
+"e":[
+"Rua Grupo Bandeirante, 61 - Jardim Belval",
+"Barueri",
+"SP"
+],
+"em":"2026-12-08"
+},
 "casa:boteco do tiberio 2":{
 "e":[
 "Avenida Assembléia, 641 - Centro",
@@ -2681,6 +2689,10 @@
 "e3:2-encontro-de-rt-do-coren-rr-811899":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:2-encontro-dos-programas-de-pos-graduacao-em-quimica-do-maranhao-810909":{
+"e":[],
+"em":"2026-12-08"
 },
 "e3:2-encontro-paroquial-das-maes-que-oram-pelos-filhos-804295":{
 "e":[],
@@ -7876,6 +7888,10 @@
 "e":[],
 "em":"2026-12-08"
 },
+"e3:capacitacao-municipal-em-aph-jesuania-590153":{
+"e":[],
+"em":"2026-12-08"
+},
 "e3:capacitacao-oferta-laringe-eletronica-807623":{
 "e":[],
 "em":"2026-12-03"
@@ -8113,6 +8129,14 @@
 "e3:casamento-cintia-e-cleber-655581":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:casamento-cleonice-e-lourival-816314":{
+"e":[],
+"em":"2026-12-08"
+},
+"e3:casamento-cleonice-e-lourival-816316":{
+"e":[],
+"em":"2026-12-08"
 },
 "e3:casamento-de-debora-e-nelson-809482":{
 "e":[],
@@ -10409,6 +10433,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:confraternizacao-fim-de-ano-816312":{
+"e":[],
+"em":"2026-12-08"
+},
 "e3:confraternizacao-final-de-ano-812730":{
 "e":[],
 "em":"2026-12-03"
@@ -10516,6 +10544,10 @@
 "e3:confraternizacao-setor-olinda-a-814614":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:confraternizacao-sindacs-feira-816309":{
+"e":[],
+"em":"2026-12-08"
 },
 "e3:confraternizacao-smart-812713":{
 "e":[],
@@ -11279,6 +11311,10 @@
 "e3:corrida-padre-cicero-vila-extrema-815603":{
 "e":[],
 "em":"2026-12-04"
+},
+"e3:corrida-padre-vieira-vila-extrema-815603":{
+"e":[],
+"em":"2026-12-08"
 },
 "e3:corrida-passos-de-superacao-809656":{
 "e":[],
@@ -12106,6 +12142,10 @@
 "e3:curso-introdutorio-de-formacao-basica-varginha-cifb-590151":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:curso-introdutorio-de-formacao-basica-varginha-cifb-590152":{
+"e":[],
+"em":"2026-12-08"
 },
 "e3:curso-krypto-811209":{
 "e":[
@@ -14111,6 +14151,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:entre-elas-e-deus-816318":{
+"e":[],
+"em":"2026-12-08"
+},
 "e3:entre-emocoes-e-recomecos-815816":{
 "e":[],
 "em":"2026-12-05"
@@ -14262,6 +14306,10 @@
 "e3:escolinha-de-futsal-812989":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:escoliose-na-pratica-clinica-816320":{
+"e":[],
+"em":"2026-12-08"
 },
 "e3:escrevermemoriassilvany-806074":{
 "e":[],
@@ -22195,6 +22243,21 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:oficina-de-guirlandas-natalinas-816324":{
+"e":[
+{
+"cidade":"São Paulo",
+"fim":"2026-12-08",
+"inicio":"2026-12-08",
+"local":"Casa Docol",
+"nome":"Oficina de Guirlandas Natalinas",
+"tipo":"Curso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/oficina-de-guirlandas-natalinas-816324/"
+}
+],
+"em":"2026-12-08"
+},
 "e3:oficina-de-journal-806839":{
 "e":[],
 "em":"2026-12-03"
@@ -22951,6 +23014,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:peim-816322":{
+"e":[],
+"em":"2026-12-08"
+},
 "e3:pelada-da-manha-806875":{
 "e":[],
 "em":"2026-12-03"
@@ -23178,6 +23245,10 @@
 "e3:pnbdn2021-126216":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:pontos-de-checagem-na-avaliacao-de-dietas-de-vacas-leiteiras-de-alta-producao-816321":{
+"e":[],
+"em":"2026-12-08"
 },
 "e3:pool-party-810559":{
 "e":[],
@@ -24149,6 +24220,10 @@
 "e3:renascer-2027-806960":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:renovo-816317":{
+"e":[],
+"em":"2026-12-08"
 },
 "e3:replantio-de-mudas-no-antigo-lixao-2611-813288":{
 "e":[],
@@ -25626,6 +25701,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:seminario-neurodesign-26-814717":{
+"e":[],
+"em":"2026-12-08"
+},
 "e3:seminario-no-caminho-do-resultado-782987":{
 "e":[],
 "em":"2026-12-03"
@@ -26063,6 +26142,10 @@
 "e3:simulacoes-diplomaticas-puc-minas-ifmg-ibirite-2026-807087":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:simulado-hyrox-atlantis-816307":{
+"e":[],
+"em":"2026-12-08"
 },
 "e3:simulado-hyrox-cross-power-815136":{
 "e":[],
@@ -26560,6 +26643,10 @@
 "e3:tecnologia-para-eventos-814859":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:tectalk-nanotecnologia-farmaceutica-de-onde-viemos-onde-estamos-e-para-onde-vamos-814984":{
+"e":[],
+"em":"2026-12-08"
 },
 "e3:tekoa-ii-ciranda-de-saberes-de-economia-solidaria-cultivando-o-bem-viver-812373":{
 "e":[],
@@ -28060,6 +28147,10 @@
 "e3:vi-congresso-luso-brasileiro-de-praticas-clinicas-existenciais-757478":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:vi-curso-de-verao-em-bioquimica-e-biologia-molecular-804073":{
+"e":[],
+"em":"2026-12-08"
 },
 "e3:vi-emads--785856":{
 "e":[],

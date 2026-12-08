@@ -1019,6 +1019,10 @@
 "lat":-23.51735,
 "lng":-46.6327
 },
+"boteco do elton|barueri":{
+"v":2,
+"x":"2026-12-08"
+},
 "boteco do tiberio 2|diadema":{
 "v":2,
 "x":"2026-12-07"
@@ -1320,6 +1324,10 @@
 "b":"Aclimação",
 "lat":-23.56245,
 "lng":-46.62633
+},
+"casa docol|sao paulo":{
+"v":2,
+"x":"2026-12-08"
 },
 "casa eluar|sao paulo":{
 "b":"Bairro Siciliano",
@@ -3022,6 +3030,11 @@
 "b":"Bixiga",
 "lat":-23.55692,
 "lng":-46.65285
+},
+"faculdade unibr|sao vicente":{
+"b":"Parque Bitaru",
+"lat":-23.96397,
+"lng":-46.39054
 },
 "fam campus moinho mooca|sp":{
 "v":2,
@@ -6325,6 +6338,11 @@
 "lat":-23.53106,
 "lng":-46.64326
 },
+"sesc campinas|campinas":{
+"b":"Botafogo",
+"lat":-22.90416,
+"lng":-47.07524
+},
 "sesc carmo|sao paulo":{
 "b":"Glicério",
 "lat":-23.55172,
@@ -6369,6 +6387,11 @@
 "lat":-23.58115,
 "lng":-46.4687
 },
+"sesc jundiai|jundiai":{
+"b":"Vila Municipal",
+"lat":-23.1743,
+"lng":-46.89702
+},
 "sesc marilia|marilia":{
 "v":2,
 "x":"2026-12-07"
@@ -6377,6 +6400,10 @@
 "b":"Socorro",
 "lat":-23.51575,
 "lng":-46.17535
+},
+"sesc o corpo da palavra e poesia tipografica|o corpo da palavra e poesia tipografica":{
+"v":2,
+"x":"2026-12-08"
 },
 "sesc osasco|osasco":{
 "b":"Jardim das Flòres",
@@ -6407,6 +6434,11 @@
 "b":"Centro",
 "lat":-21.17288,
 "lng":-47.80717
+},
+"sesc rio preto|sao jose do rio preto":{
+"b":"Higienópolis",
+"lat":-20.83371,
+"lng":-49.39374
 },
 "sesc santana|sao paulo":{
 "b":"Parada Inglesa",
@@ -6672,6 +6704,11 @@
 "b":"Glicério",
 "lat":-23.55018,
 "lng":-46.63037
+},
+"sr altino|osasco":{
+"b":"Presidente Altino",
+"lat":-23.52709,
+"lng":-46.76869
 },
 "st paul s pub|sao paulo":{
 "b":"Vila Madalena",
