@@ -1,17 +1,5 @@
 [
  {
-  "id": "morumbis na foto de nico hulkenberg o piloto alemao da audi publicou nesta quart",
-  "titulo": "MORUMBIS NA FOTO DE NICO HÜLKENBERG! 🏎️🇾🇪 O piloto alemão da Audi publicou nesta quarta-feira (4) uma foto durante um voo de helicóptero pela capital paulista. Ao fundo, apareceu o MorumBIS, estádio do São Paulo! Companheiro do brasileiro",
-  "fonte": "Instagram",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54dE9TVjdDRlJna0dUOWhTSC00dHlxTHVsU1E4TVdtZkpyRWRXclpVbmlSNUdmbEplenZNRzg0U3BjLXZUUzZYYmU3QmZyWWlhSFE?oc=5",
-  "publicado": "2026-11-05T00:06:16+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show MorumBIS 2027",
-  "detectadoEm": "2026-11-05T00:30:45.838838+00:00",
-  "enviado": true
- },
- {
   "id": "the white buffalo comeca turne com dez shows no brasil e toca em sao paulo no di",
   "titulo": "The White Buffalo começa turnê com dez shows no Brasil e toca em São Paulo no dia 7 de novembro",
   "fonte": "Rato de Show",
@@ -21285,5 +21273,25 @@
    "l-capital"
   ],
   "enviado": true
+ },
+ {
+  "id": "fonte:visitesp:forum-brasileiro-de-moda-circular-2026",
+  "titulo": "Visite São Paulo (calendário de eventos): Fórum Brasileiro de Moda Circular (08/12 a 10/12) · Auditório István Jancsó - Complexo Brasiliana - USP",
+  "fonte": "Visite São Paulo (calendário de eventos)",
+  "link": "https://visitesaopaulo.com/evento/forum-brasileiro-de-moda-circular-2026/",
+  "publicado": "2026-12-08T15:21:43.316217+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: visitesp",
+  "detectadoEm": "2026-12-08T15:21:43.316217+00:00",
+  "evento": {
+   "nome": "Fórum Brasileiro de Moda Circular",
+   "inicio": "2026-12-08",
+   "fim": "2026-12-10",
+   "local": "Auditório István Jancsó - Complexo Brasiliana - USP",
+   "tipo": "Fórum",
+   "participantes": 220
+  },
+  "enviado": false
  }
 ]
