@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:anyma-presents-aeden-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Anyma presents ÆDEN (23/12) · Nubank Parque",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/anyma-presents-aeden-2026/",
-  "publicado": "2026-11-06T13:31:24.965758+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-11-06T13:31:24.965758+00:00",
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:bar-brasa-2026-2026",
   "titulo": "Visite São Paulo (calendário de eventos): Bar & Brasa 2026 (06/12) · Grand Hyatt São Paulo",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -21952,6 +21940,23 @@
    "primavera",
    "festival-musica",
    "f-atracoes",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "sp house tera shows e debates no sxsw 2027",
+  "titulo": "SP House terá shows e debates no SXSW 2027",
+  "fonte": "www.correiodamanha.com.br",
+  "fonteUrl": "https://www.correiodamanha.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOemplaEZEWThISFNBaHlYQXZlY3dqQXdKZGtHNTlha210a0xIQ0Q3QW1rQmN1eDYtQm81ME5YcjdmNS1KaFViTTlRU3lQN3VwR1lENzktOWlHVk9Pemo0MTJJZUIzbmQ1RnF4MUlTYWY5R1VDTFVHc1Y2VGFZV0ltR2ZxQ2dhWnFsN05TYlljVW5xSVdtNFdsMWxWSlRzNE1nQk5BTG94TQ?oc=5",
+  "publicado": "2026-12-08T16:59:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2026-12-08T17:41:08.006168+00:00",
+  "tags": [
+   "show-outros",
    "l-capital"
   ],
   "enviado": true
