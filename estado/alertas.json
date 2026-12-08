@@ -1,17 +1,5 @@
 [
  {
-  "id": "emenda pix de obras paga show de jorge e mateus no interior de sp",
-  "titulo": "Emenda Pix de obras paga show de Jorge e Mateus no interior de SP",
-  "fonte": "Pipoca Moderna",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV2Y1T1gyaXRtWFNHcWYxaXVrUjRfZWFYZHZBQjdvNUZVZld2Tzd5aWEtY1Z6ZEdkS2JtN3NDc01Rb2RkblBORDBrTS1NR2N4RU83TmE5MXB0UXlWcUFPMDdrZDdUa3psWlZYQzhIbGJxZ3l6T05RZHU1eWR6V3lfdjRCcXg?oc=5",
-  "publicado": "2026-11-03T23:03:56+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-03T23:10:46.001870+00:00",
-  "enviado": true
- },
- {
   "id": "ed sheeran volta ao brasil em dezembro com a turne loop tour e show extra em sao",
   "titulo": "Ed Sheeran volta ao Brasil em dezembro com a turnê Loop Tour e show extra em São Paulo",
   "fonte": "Tribuna do Planalto",
@@ -21127,6 +21115,26 @@
    "lolla",
    "f-anuncio",
    "show-outros",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "balanco do primavera sound 2026 aponta acertos musicais falhas logisticas e conf",
+  "titulo": "Balanço do Primavera Sound 2026 aponta acertos musicais, falhas logísticas e confirma nova edição em São Paulo",
+  "fonte": "Fato Paulista",
+  "fonteUrl": "https://fatopaulista.com.br",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkFHMmNlR3lqcGg4Qk9YUnk0YUlvaDJvY3ZIS01JakNuWjBNZFVnWTNZZ19GbE8wX0JvZnZqVkV1ODN1ZlpUNVFERlVWZjdSUmJtTzFfbGxJc05GMWZtdHM1ZlhZb1QtR2QtbnNEeXFEVU9Raks3SlNCTnFzVFB2SXp5Q0o?oc=5",
+  "publicado": "2026-12-07T23:27:51+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-08T00:50:48.822575+00:00",
+  "linkReal": "https://fatopaulista.com.br/primavera-sound-2026-balanco-festival-sao-paulino/",
+  "tags": [
+   "primavera",
+   "f-anuncio",
+   "f-balanco",
    "l-capital"
   ],
   "enviado": true
