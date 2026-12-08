@@ -1,17 +1,5 @@
 [
  {
-  "id": "sim sao paulo anuncia artistas convidados e os 27 selecionados para os showcases",
-  "titulo": "SIM São Paulo anuncia artistas convidados e os 27 selecionados para os showcases de sua 12ª edição",
-  "fonte": "Mundo da Música",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wWi1QRGtBTzVZWjJMYTdYMHJUbEdOTWlIblBhdFRKRmF1eTkxOU9oR29CTjkzV2hCdUt5S0F5NjBXSnNhQThrcnJMbUhEak4xbzVrTUlJWFdkRDJwUTZPMW1uamFTRl9LMmpHSmpGZ1JxRUc2a3BCelNYZ1JxdTg?oc=5",
-  "publicado": "2026-11-04T00:10:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-04T02:30:45.145834+00:00",
-  "enviado": true
- },
- {
   "id": "show do bts em sp bate recorde de bilheteria nos cinemas brasileiros",
   "titulo": "Show do BTS em SP bate recorde de bilheteria nos cinemas brasileiros",
   "fonte": "Poder360",
@@ -21163,6 +21151,25 @@
    "festival-musica",
    "f-atracoes",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "cancelado na web ed sheeran lota estadio mesmo com chuva gosto que o brasil grit",
+  "titulo": "‘Cancelado’ na web, Ed Sheeran lota estádio mesmo com chuva: ‘Gosto que o Brasil grita’",
+  "fonte": "R7 Entretenimento",
+  "fonteUrl": "https://entretenimento.r7.com",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnAwZ3A2U2x3NHBXeGpUOU1SdWJ5NWZ5Y25SUmI2cjNBWDhlMHJfbHJ4d2p2SW93ZHY5aUlDeGV0NzlDQVVjZi1fdGdHT1NzZ250X2JqeFZGZldhemZ1U2M4RDdWckxIMmxOakh1LWg4OTJySFEtS29zYUlLVGRZWmI2TGxRUm1OMENpMkRac1VNclVaUjdTZkFiZkFrSEhBS05ra0liYjVEMlk1QWVSYzd2ZUtILTY5bzdpbU5CbzhobHVEMzBz?oc=5",
+  "publicado": "2026-12-07T20:06:51+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Ed Sheeran\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-08T04:11:38.821325+00:00",
+  "artista": "Ed Sheeran",
+  "tags": [
+   "pop-inter",
+   "chuva",
+   "f-cancel"
   ],
   "enviado": true
  }
