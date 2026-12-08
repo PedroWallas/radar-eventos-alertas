@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:promagno.com.br/evento/rental-fair-by-7a-edicao-imersao-para-locadoras",
-  "titulo": "Pro Magno Centro de Eventos: Rental fair by 7a edicao imersao para locadoras",
-  "fonte": "Pro Magno Centro de Eventos",
-  "link": "https://www.promagno.com.br/evento/rental-fair-by-7a-edicao-imersao-para-locadoras/",
-  "publicado": "2026-11-06T13:41:14.477035+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: promagno",
-  "detectadoEm": "2026-11-06T13:41:14.477035+00:00",
-  "enviado": true
- },
- {
   "id": "vai estar em sao paulo para o gp veja as atracoes para curtir o final de semana ",
   "titulo": "Vai estar em São Paulo para o GP? Veja as atrações para curtir o final de semana de Fórmula 1",
   "fonte": "tmc.com.br",
@@ -22008,6 +21996,24 @@
    "rock",
    "f-anuncio",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "backstreet boys anunciam shows em 2027 mas ainda nao tem previsao de voltar a am",
+  "titulo": "Backstreet Boys anunciam shows em 2027, mas ainda não têm previsão de voltar à América do Sul",
+  "fonte": "96FM Bauru",
+  "fonteUrl": "https://96fmbauru.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjhkWGlRWTc1RGdWWTNJZzQ4endCeHcxMUdCMHNUVW5jTjFWbFhWdkxqaXZoRUpiWV9Wb0hZeWFLRGpUNHQ4azAxYUMzeURxZHZtS1FRbjJDMlROd1psZHJCWTB1aEhuYlUwZE5IeDN5YWVKZnFsdEZQWk44ZFlGUmFsN19SazdOODd5dE1oZ3NiZ3BHQ3NlcHhCVjNVbVJzeXE5MUpUWjBZbk5qMmw0VWhPYjBHbnZ0?oc=5",
+  "publicado": "2026-12-08T19:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Bauru 2027",
+  "detectadoEm": "2026-12-08T19:41:27.296649+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-inter",
+   "f-anuncio"
   ],
   "enviado": true
  }
