@@ -1,17 +1,5 @@
 [
  {
-  "id": "carnaval na cidade se une ao carnauol e anuncia line up para tres dias em sp",
-  "titulo": "Carnaval Na Cidade se une ao CarnaUOL e anuncia line-up para três dias em SP",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBScUVhYkxaM256dW1tMFl3QUdFSGx4Uk52Z0lYSWY3a3dnZWctQXpid2hrdXFaekJVczMxM19PTlVneTFZb1FROGxsSWRtakw5R0Z5SUJUSVBFcmg4NFVnTXNWZ1BFY0tqY2hPbU5Hem5MXzVN?oc=5",
-  "publicado": "2026-11-04T16:53:35+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "calendário de eventos São Paulo 2027",
-  "detectadoEm": "2026-11-04T17:21:11.098336+00:00",
-  "enviado": true
- },
- {
   "id": "farraial 2027 ocorre em 15 de maio na arena anhembi com ana castela e ingressos ",
   "titulo": "Farraial 2027 ocorre em 15 de maio na Arena Anhembi com Ana Castela e ingressos à venda",
   "fonte": "Portal Brasil",
@@ -21231,6 +21219,25 @@
   "anuncio": true,
   "tags": [
    "classica",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "andrea bocelli celebra 30 anos de romanza com show em sao paulo pre venda comeca",
+  "titulo": "Andrea Bocelli celebra 30 anos de \"Romanza\" com show em São Paulo; Pré-venda começa hoje!",
+  "fonte": "Vagalume",
+  "fonteUrl": "https://www.vagalume.com.br",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVlJ4T19KRmYxZGxNZ0hQb2ZxaDhDQWYtaGZYd21nTk1fOXpqQmZXaEowdHdwY3RBUFBhbXl5Q0UwdnJ3MktfVXljX3lmRGVIM1dLWExHUUR1elNUcFVkZmpyakR6R0pQMzFQczg4RkxBOW9NOVJidlZaVktkTklWQ0M0eGlxc3BuY0Y0NmpudV9CenphSXlnZ2NTNWtyemhvOHViNW9FNmFmN1ljS29Va205eDh3UFJodGtmWnk1UGJVcFVMUmI1cTJodDJCdzA?oc=5",
+  "publicado": "2026-12-08T13:12:56+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Andrea Bocelli\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-08T13:22:45.644028+00:00",
+  "artista": "Andrea Bocelli",
+  "tags": [
+   "classica",
+   "f-venda",
    "l-capital"
   ],
   "enviado": true
