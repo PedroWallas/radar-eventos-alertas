@@ -1,17 +1,5 @@
 [
  {
-  "id": "porto bank anuncia pre venda exclusiva para o gp sao paulo 2027",
-  "titulo": "Porto Bank anuncia pré-venda exclusiva para o GP São Paulo 2027",
-  "fonte": "Itamaraju Notícias",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNemVKMkxwWXhvZzV6Z3JERW9xN2JXMzVuUzdqcFNkcWhOenNaVG5FRmFPWDJIU1Z3OVhPUjlvalNqZk1qYkdBWVZ3RGxjdmptLUx6VnFoa0dQRjVMQVdabUJ4TWduNmRjQXFTbWh4dm1GZEtRZGZ2bXhzUkVXa3l5WUdVY25MdzNzR2ZYWTBDaFcwOU1MUTBkSG9rVURFVUlGRllYZkJpU2lxXzlncjBDbm9TdGxIWTVMYks3N1VmSkFvdW5hZXc?oc=5",
-  "publicado": "2026-11-03T21:39:01+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-03T21:50:45.232482+00:00",
-  "enviado": true
- },
- {
   "id": "gp de sao paulo de f1 divulga datas das pre vendas de ingressos para 2027",
   "titulo": "GP de São Paulo de F1 divulga datas das pré-vendas de ingressos para 2027",
   "fonte": "MotorSport.com.br",
@@ -21100,6 +21088,25 @@
    "marketing",
    "chuva",
    "l-interior"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "o que explicam a chuva e ventania que atingiram sao paulo e o que esperar",
+  "titulo": "O que explicam a chuva e ventania que atingiram São Paulo e o que esperar",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQlRvYkZXbDl2dExXMVp2eVRTMmJUeWh1aDB2RWtxWVVaLVd0cjRDVm1UakxvUHJPMi0xQUJzY2ptbGFDc2hmWGIwOVFLdVVjTy1SMjdMNTh0d2ppVDJhVDloM0NEdURSVElHdE1hSko3ZWV3alJ5MVRlbHlWQS05MVFtVVhWT0gxZHF1WWZoYTFTemNxSzlodGpyQ1pPbDlUZXVlSHYtenRyUjlEMWRJ?oc=5",
+  "publicado": "2026-12-07T23:40:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-08T00:00:53.027839+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/o-que-explicam-a-chuva-e-ventania-que-atingiram-sao-paulo-e-o-que-esperar",
+  "tags": [
+   "chuva",
+   "l-capital"
   ],
   "enviado": true
  }
