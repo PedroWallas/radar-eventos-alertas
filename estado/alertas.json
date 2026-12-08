@@ -1,29 +1,5 @@
 [
  {
-  "id": "fonte:promagno.com.br/evento/expomilhas-2",
-  "titulo": "Pro Magno Centro de Eventos: Expomilhas 2",
-  "fonte": "Pro Magno Centro de Eventos",
-  "link": "https://www.promagno.com.br/evento/expomilhas-2/",
-  "publicado": "2026-11-06T19:31:25.014942+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: promagno",
-  "detectadoEm": "2026-11-06T19:31:25.014942+00:00",
-  "enviado": true
- },
- {
-  "id": "xlov faz show unico em sao paulo em novembro veja precos e beneficios vip",
-  "titulo": "XLOV faz show único em São Paulo em novembro; veja preços e benefícios VIP",
-  "fonte": "www.jwave.com.br",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lR3NFOEhDaVhDVWtrT3U4eWhva256c3drOWJhaXJtVmVVd3ZHTUROLVV4VFpQQjdFOTNma0ZXbXBpbU5yMUFfYjVTcVRqeEhucnU2VGFOa0tKT0ZfSWpyenpxZUEwYXQxYWpGZk1scw?oc=5",
-  "publicado": "2026-11-06T19:31:01+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show internacional em SP",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-11-06T19:40:44.655271+00:00",
-  "enviado": true
- },
- {
   "id": "fonte:promagno.com.br/evento/expo-elevador-2",
   "titulo": "Pro Magno Centro de Eventos: Expo elevador 2",
   "fonte": "Pro Magno Centro de Eventos",
@@ -22130,6 +22106,43 @@
    "pop-br",
    "f-anuncio",
    "f-cancel"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "xuxa ve etarismo em criticas a figurino usado na turne o ultimo voo da nave",
+  "titulo": "Xuxa vê etarismo em críticas a figurino usado na turnê “O Último Voo da Nave”",
+  "fonte": "Portal MPA",
+  "fonteUrl": "https://www.sistemampa.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSWE4c1I0TnB2Nkd1YlQ1ZDc3elhya1NrT0FYcHBsOHd2dzlnY3RqS1Q1cndUQ3libjBpZDh5dVF3VFNtbUh4UzBLSUlTOWtlb2JGNTFyel93dUl6UFdEUTNMbU9SOU81aFI4RXFxdnAzY0tSRzNabWVWeHktUS1jSi1YVjFKOGNfWi1LZWZ5NlRZOTVoSWRsb3YyTkZSdzRDd1d3TzdhalRvTERZd1JWLVdKNzJFRGs1TUhkYkJB?oc=5",
+  "publicado": "2026-12-08T21:17:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-08T23:22:09.672674+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "aeroporto"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "turne que celebra 50 anos de carreira de djavan com dose dupla em sp",
+  "titulo": "Turnê que celebra 50 anos de carreira de Djavan com dose dupla em SP",
+  "fonte": "djsound.com.br",
+  "fonteUrl": "https://djsound.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0yOW5RdGdaVFg3Z2hhOElVbjItWnZ5RExaQXJpa0U3aVJLZnZhTG04eXRSMFBSVnJEM283WU1sYnphamxPRkE?oc=5",
+  "publicado": "2026-12-07T20:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Djavan\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-08T23:22:56.198988+00:00",
+  "artista": "Djavan",
+  "tags": [
+   "pop-br",
+   "rh",
+   "l-capital"
   ],
   "enviado": true
  }
