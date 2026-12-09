@@ -1,17 +1,5 @@
 [
  {
-  "id": "ingressos para sao paulo x fluminense pelo campeonato brasileiro home",
-  "titulo": "Ingressos para São Paulo x Fluminense, pelo Campeonato Brasileiro - Home",
-  "fonte": "Home - SPFC",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd1ZtdnRIMjhxbi1YVlNKa0x0dmtqeUdSbzFRQlNwVDFUZGFMUVYzYWZQVE93NUROTllvMmVWTWdGUEZIRW5UbkNkNWt5dmJnUk9zT1hxZ3d2ZzNIYXZWTXVqNVc5RDlZTE9vcjdXWWpUV0V1UnZtaXM2ekphcWlpVi1jUmoteFF1b1BBdkpOQXVlYjM0TGpZ?oc=5",
-  "publicado": "2026-11-06T22:53:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-06T23:01:06.909130+00:00",
-  "enviado": true
- },
- {
   "id": "marshmello fala de funk e brasil antes de show em sp",
   "titulo": "Marshmello fala de funk e Brasil antes de show em SP",
   "fonte": "Billboard Brasil",
@@ -22178,6 +22166,25 @@
    "festival-musica",
    "f-anuncio",
    "f-atracoes"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "ribeirao rodeo music abre pre venda exclusiva do lote raiz para edicao de 2027",
+  "titulo": "Ribeirão Rodeo Music abre pré-venda exclusiva do Lote Raiz para edição de 2027",
+  "fonte": "Cartão de Visita News",
+  "fonteUrl": "https://cartaodevisita.r7.com",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONnl6MnF5NGlWVG1CRnZfZHNKNmgtaE52ODFVeHhGRWtDdkZHVTg3T3VORzJFQ0JaSTRiSnBldF9qNF82aDhaTExpQ0tiSU5qZ0NXbl9UZW5tMnhad3FYNmlSX0lGXzg4elV6V0dhN0dCZU5hMmM0a2pEblRseTNqeDhaVjRIMUo2WHl3RWFkNE5SaWNrN2x3ODRPcXhCOFNRcWxPdy1uRnU2WXVtZnRGRjJlVTBSdU1zUU9abXJma2k?oc=5",
+  "publicado": "2026-12-09T00:32:10+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "rodeio 2027 interior de São Paulo",
+  "detectadoEm": "2026-12-09T00:41:02.754022+00:00",
+  "anuncio": true,
+  "linkReal": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/01/ribeirao-rodeo-music-abre-pre-venda-de-ingressos-para-edicao-2027.ghtml",
+  "tags": [
+   "f-venda",
+   "outros"
   ],
   "enviado": true
  }
