@@ -7264,6 +7264,10 @@
 "lat":-23.57067,
 "lng":-46.6004
 },
+"telasilk|sao jose do rio preto":{
+"v":2,
+"x":"2026-12-09"
+},
 "templo restaurar|birigui":{
 "v":2,
 "x":"2026-12-07"
@@ -7921,5 +7925,9 @@
 "b":"",
 "lat":-23.61704,
 "lng":-46.68736
+},
+"zurich hall|sao paulo":{
+"v":2,
+"x":"2026-12-09"
 }
 }

@@ -2723,5 +2723,2223 @@
 "publico":100000,
 "tipo":"Show",
 "url":"https://visitesaopaulo.com/evento/xuxa-o-ultimo-voo-da-nave-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-24",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"even3",
+"visitesp"
+],
+"id":"2-seminario-mecanicos-premium-2027-04-24-3550308",
+"inicio":"2027-04-24",
+"local":"Holiday Inn Anhembi",
+"m":"3550308",
+"nome":"2° Seminário Mecânicos Premium",
+"publico":300,
+"tipo":"Congresso",
+"url":"https://www.even3.com.br/2-seminario-mecanicos-premium-809677/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-07",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"devevents",
+"doity",
+"visitesp"
+],
+"id":"trends-sao-paulo-2027-2027-05-04-3550308",
+"inicio":"2027-05-04",
+"local":"Centro de Convenções Frei Caneca",
+"m":"3550308",
+"nome":"Trends São Paulo 2027",
+"publico":3000,
+"tipo":"Congresso",
+"url":"https://doity.com.br/agile-trends-2027"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-07-10",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp",
+"zig"
+],
+"id":"expo-empreendedor-2027-2027-07-09-3550308",
+"inicio":"2027-07-09",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Expo Empreendedor 2027",
+"publico":35000,
+"tipo":"Palestras e Congressos",
+"url":"https://zig.tickets/eventos/expo-empreendedor-2027"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-03-04",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"fespa-digital-printing-2027-03-01-3550308",
+"inicio":"2027-03-01",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"FESPA Digital Printing",
+"publico":24000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/fespa-digital-printing-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-03-03",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"rentail-fair-2027-03-01-3550308",
+"inicio":"2027-03-01",
+"local":"PRO MAGNO Centro de Eventos",
+"m":"3550308",
+"nome":"Rentail Fair",
+"publico":3000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/rentail-fair-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-03-04",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"marmormac-brazil-2027-03-02-3550308",
+"inicio":"2027-03-02",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Marmormac Brazil",
+"publico":14000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/marmormac-brazil-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-03-04",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-de-gestao-e-inovacao-para-buffet-2027-03-02-3550308",
+"inicio":"2027-03-02",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Congresso de Gestão e Inovação para Buffet",
+"publico":700,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-de-gestao-e-inovacao-para-buffet-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-03-05",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"dental-congress-2027-2027-03-04-3550308",
+"inicio":"2027-03-04",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Dental Congress 2027",
+"publico":1500,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/dental-congress-2027-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-03-06",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"oswaldo-montenegro-2027-03-06-3550308",
+"inicio":"2027-03-06",
+"local":"Tokio Marine Hall",
+"m":"3550308",
+"nome":"Oswaldo Montenegro",
+"publico":1898,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/oswaldo-montenegro-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-03-10",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"cmo-summit-2027-03-09-3550308",
+"inicio":"2027-03-09",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"CMO Summit",
+"publico":6000,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/cmo-summit-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-03-13",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"sao-paulo-e-prix-formula-e-2027-2027-03-13-3550308",
+"inicio":"2027-03-13",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"São Paulo E-prix – Fórmula E 2027",
+"publico":20000,
+"tipo":"Corrida (Automobilismo)",
+"url":"https://visitesaopaulo.com/evento/sao-paulo-e-prix-formula-e-2027-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-03-18",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"yes-movel-show-sao-paulo-2027-03-15-3550308",
+"inicio":"2027-03-15",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Yes Móvel Show São Paulo",
+"publico":25000,
+"tipo":"Showroom",
+"url":"https://visitesaopaulo.com/evento/yes-movel-show-sao-paulo-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-03-19",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-plastico-brasil-2027-2027-03-15-3550308",
+"inicio":"2027-03-15",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feira Plástico Brasil 2027",
+"publico":52000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-plastico-brasil-2027-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-03-19",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"salao-nacional-e-internacional-das-motopecas-2027-03-16-3550308",
+"inicio":"2027-03-16",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Salão Nacional e Internacional das Motopeças",
+"publico":10000,
+"tipo":"Salão",
+"url":"https://visitesaopaulo.com/evento/salao-nacional-e-internacional-das-motopecas-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-03-20",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"pesca-companhia-trade-show-2027-2027-03-18-3550308",
+"inicio":"2027-03-18",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Pesca & Companhia Trade Show 2027",
+"publico":35000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/pesca-companhia-trade-show-2027-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-03-20",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-brasileiro-de-harmonizacao-facial-2027-03-19-3550308",
+"inicio":"2027-03-19",
+"local":"PRO MAGNO Centro de Eventos",
+"m":"3550308",
+"nome":"Congresso Brasileiro de Harmonização Facial",
+"publico":4000,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-brasileiro-de-harmonizacao-facial-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-03-25",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-da-industria-de-processamento-de-proteina-animal-e-vegetal-2027-03-23-3550308",
+"inicio":"2027-03-23",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Feira Internacional da Indústria de Processamento de Proteína Animal e Vegetal*",
+"publico":12000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-da-industria-de-processamento-de-proteina-animal-e-vegetal-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-03-24",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"erp-summit-brasil-2027-03-23-3550308",
+"inicio":"2027-03-23",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"ERP Summit Brasil",
+"publico":9000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/erp-summit-brasil-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-01",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-estadual-de-municipios-2027-03-30-3550308",
+"inicio":"2027-03-30",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Congresso Estadual de Municípios",
+"publico":14000,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-estadual-de-municipios-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-05",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-da-beleza-saude-e-bem-estar-2027-04-03-3550308",
+"inicio":"2027-04-03",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Feira da Beleza, Saúde e Bem-Estar*",
+"publico":37000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-da-beleza-saude-e-bem-estar-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-07",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-de-brinquedos-2027-04-04-3550308",
+"inicio":"2027-04-04",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Feira Internacional de Brinquedos",
+"publico":20000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-de-brinquedos-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-08",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"bis-sigma-south-america-2027-04-05-3550308",
+"inicio":"2027-04-05",
+"local":"Transamerica Expo Center",
+"m":"3550308",
+"nome":"BiS SiGMA South America",
+"publico":18500,
+"tipo":"Encontro",
+"url":"https://visitesaopaulo.com/evento/bis-sigma-south-america-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-09",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feicon-2027-04-06-3550308",
+"inicio":"2027-04-06",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feicon",
+"publico":100000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feicon-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-08",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"fruit-attraction-sao-paulo-2027-04-06-3550308",
+"inicio":"2027-04-06",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Fruit Attraction São Paulo",
+"publico":16388,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/fruit-attraction-sao-paulo-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-08",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-do-setor-infantojuvenil-teen-e-bebe-2027-04-06-3550308",
+"inicio":"2027-04-06",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Feira Internacional do Setor Infantojuvenil, Teen e Bebê *",
+"publico":7000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-do-setor-infantojuvenil-teen-e-bebe-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-08",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-excluisva-para-o-setor-de-alimentos-e-bebidas-2027-04-06-3550308",
+"inicio":"2027-04-06",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Feira Internacional Excluisva para o Setor de Alimentos e Bebidas*",
+"publico":20000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-excluisva-para-o-setor-de-alimentos-e-bebidas-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-08",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"private-label-brazil-2027-04-06-3550308",
+"inicio":"2027-04-06",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Private Label Brazil*",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/private-label-brazil-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-08",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"onecan-metal-can-summit-expo-2027-04-06-3550308",
+"inicio":"2027-04-06",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"OneCan Metal Can Summit & Expo",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/onecan-metal-can-summit-expo-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-11",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"sparte-2027-2027-04-07-3550308",
+"inicio":"2027-04-07",
+"local":"Pavilhão da Bienal Parque Ibirapuera",
+"m":"3550308",
+"nome":"SP–Arte 2027",
+"publico":31000,
+"tipo":"Exposição",
+"url":"https://visitesaopaulo.com/evento/sp-arte-2027-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-10",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"expert-trader-xp-2027-04-09-3550308",
+"inicio":"2027-04-09",
+"local":"Transamerica Expo Center",
+"m":"3550308",
+"nome":"Expert Trader XP",
+"publico":5000,
+"tipo":"Exposição",
+"url":"https://visitesaopaulo.com/evento/expert-trader-xp-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-10",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"ana-gabriel-2027-04-10-3550308",
+"inicio":"2027-04-10",
+"local":"Tokio Marine Hall",
+"m":"3550308",
+"nome":"Ana Gabriel",
+"publico":2802,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/ana-gabriel-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-13",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"hair-summit-2027-04-11-3550308",
+"inicio":"2027-04-11",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Hair Summit",
+"publico":15000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/hair-summit-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-15",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"world-travel-market-latin-america-2027-04-13-3550308",
+"inicio":"2027-04-13",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"World Travel Market Latin America",
+"publico":32000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/world-travel-market-latin-america-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-15",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"intermodal-south-america-2027-04-13-3550308",
+"inicio":"2027-04-13",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Intermodal South America*",
+"publico":55000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/intermodal-south-america-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-15",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"hr4results-2027-2027-04-14-3550308",
+"inicio":"2027-04-14",
+"local":"Transamerica Expo Center",
+"m":"3550308",
+"nome":"HR4Results 2027",
+"publico":3000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/hr4results-2027-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-15",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"nutri-ingredients-summit-2027-04-14-3550308",
+"inicio":"2027-04-14",
+"local":"Transamerica Expo Center",
+"m":"3550308",
+"nome":"Nutri Ingredients Summit*",
+"publico":10000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/nutri-ingredients-summit-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-15",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"energy-solutions-show-2027-04-14-3550308",
+"inicio":"2027-04-14",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Energy Solutions Show",
+"publico":1000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/energy-solutions-show-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-17",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-internacional-de-uro-oncologia-2027-04-14-3550308",
+"inicio":"2027-04-14",
+"local":"WTC Events Center",
+"m":"3550308",
+"nome":"Congresso Internacional de Uro-Oncologia",
+"publico":6000,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-internacional-de-uro-oncologia-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-17",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-brasileiro-de-cirurgia-dermatologica-2027-04-15-3550308",
+"inicio":"2027-04-15",
+"local":"Transamerica Expo Center",
+"m":"3550308",
+"nome":"Congresso Brasileiro de Cirurgia Dermatológica",
+"publico":4000,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-brasileiro-de-cirurgia-dermatologica-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-17",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"convencao-doterra-brasil-2027-04-16-3550308",
+"inicio":"2027-04-16",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Convenção dōTERRA Brasil",
+"publico":8000,
+"tipo":"Convenção",
+"url":"https://visitesaopaulo.com/evento/convencao-doterra-brasil-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-18",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"protagon-2027-04-16-3550308",
+"inicio":"2027-04-16",
+"local":"PRO MAGNO Centro de Eventos",
+"m":"3550308",
+"nome":"Protagon",
+"publico":3000,
+"tipo":"Conferência",
+"url":"https://visitesaopaulo.com/evento/protagon-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-24",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-de-autopecas-equipamentos-e-servicos-2027-04-20-3550308",
+"inicio":"2027-04-20",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feira Internacional de Autopeças, Equipamentos e Serviços*",
+"publico":75000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-de-autopecas-equipamentos-e-servicos-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-25",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-paulista-de-anestesiologia-2027-04-22-3550308",
+"inicio":"2027-04-22",
+"local":"Transamerica Expo Center",
+"m":"3550308",
+"nome":"Congresso Paulista de Anestesiologia",
+"publico":2900,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-paulista-de-anestesiologia-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-25",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"gamescom-latam-2027-04-22-3550308",
+"inicio":"2027-04-22",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Gamescom Latam",
+"publico":154000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/gamescom-latam-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-25",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"arnold-sports-festival-south-america-2027-04-23-3550308",
+"inicio":"2027-04-23",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Arnold Sports Festival South America*",
+"publico":110000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/arnold-sports-festival-south-america-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-04-29",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"abrint-global-congress-2027-04-26-3550308",
+"inicio":"2027-04-26",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Abrint Global Congress",
+"publico":44000,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/abrint-global-congress-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-02",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"jornada-paulista-de-radiologia-2027-04-29-3550308",
+"inicio":"2027-04-29",
+"local":"Transamerica Expo Center",
+"m":"3550308",
+"nome":"Jornada Paulista de Radiologia*",
+"publico":20000,
+"tipo":"Jornada",
+"url":"https://visitesaopaulo.com/evento/jornada-paulista-de-radiologia-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-02",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-mundial-de-imagem-toracica-2027-04-29-3550308",
+"inicio":"2027-04-29",
+"local":"Transamerica Expo Center",
+"m":"3550308",
+"nome":"Congresso Mundial de Imagem Torácica*",
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-mundial-de-imagem-toracica-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-07",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"bett-brasil-2027-2027-05-04-3550308",
+"inicio":"2027-05-04",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Bett Brasil 2027",
+"publico":35000,
+"tipo":"Exposição e Congresso",
+"url":"https://visitesaopaulo.com/evento/bett-brasil-2027-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-08",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-de-maquinas-ferramenta-e-automacao-industrial-2027-05-04-3550308",
+"inicio":"2027-05-04",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feira Internacional de Máquinas-ferramenta e Automação Industrial",
+"publico":55000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-de-maquinas-ferramenta-e-automacao-industrial-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-05",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"rh-summit-2027-05-04-3550308",
+"inicio":"2027-05-04",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"RH Summit",
+"publico":8000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/rh-summit-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-07",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"ecofusion-expo-2027-05-05-3550308",
+"inicio":"2027-05-05",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"EcoFusion Expo",
+"publico":1200,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/ecofusion-expo-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-06",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"iam-tech-day-2027-05-05-3550308",
+"inicio":"2027-05-05",
+"local":"Transamerica Expo Center",
+"m":"3550308",
+"nome":"Iam Tech Day",
+"publico":2000,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/iam-tech-day-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-07",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"bim-forum-conference-brasil-2027-05-06-3550308",
+"inicio":"2027-05-06",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"BIM Fórum Conference Brasil",
+"publico":1000,
+"tipo":"Fórum",
+"url":"https://visitesaopaulo.com/evento/bim-forum-conference-brasil-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-08",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"criolo-2027-05-08-3550308",
+"inicio":"2027-05-08",
+"local":"Suhai Music Hall",
+"m":"3550308",
+"nome":"Criolo",
+"publico":9000,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/criolo-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-13",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"encontro-internacional-da-industria-da-construcao-2027-05-11-3550308",
+"inicio":"2027-05-11",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Encontro Internacional Da Indústria Da Construção",
+"publico":5000,
+"tipo":"Encontro",
+"url":"https://visitesaopaulo.com/evento/encontro-internacional-da-industria-da-construcao-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-12",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-de-tecnologias-para-automacao-inteligente-de-processos-2027-05-11-3550308",
+"inicio":"2027-05-11",
+"local":"Centro de Convenções Frei Caneca",
+"m":"3550308",
+"nome":"Feira de Tecnologias Para Automação Inteligente de Processos*",
+"publico":5000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-de-tecnologias-para-automacao-inteligente-de-processos-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-13",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-da-agroindustria-feed-food-tecnologia-e-processamento-2027-05-11-3550308",
+"inicio":"2027-05-11",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Feira Internacional da Agroindústria Feed & Food Tecnologia e Processamento*",
+"publico":12000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-da-agroindustria-feed-food-tecnologia-e-processamento-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-14",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-brasileira-de-seguranca-contra-incendio-2027-05-12-3550308",
+"inicio":"2027-05-12",
+"local":"Transamerica Expo Center",
+"m":"3550308",
+"nome":"Feira Brasileira de Segurança Contra Incêndio*",
+"publico":7500,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-brasileira-de-seguranca-contra-incendio-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-20",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"festival-apas-show-2027-05-17-3550308",
+"inicio":"2027-05-17",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Festival Apas Show*",
+"publico":78023,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/festival-apas-show-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-21",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-de-produtos-equipamentos-servicos-e-tecnologia-para-hospitais-laboratorios-farmacias-clini",
+"inicio":"2027-05-18",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feira Internacional de Produtos, Equipamentos, Serviços e Tecnologia para Hospitais, Laboratórios, Farmácias, Clínicas e Consultórios*",
+"publico":85000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-de-produtos-equipamentos-servicos-e-tecnologia-para-hospitais-laboratorios-farmacias-clinicas-e-consultori"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-21",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"fispal-food-service-2027-05-18-3550308",
+"inicio":"2027-05-18",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Fispal Food Service*",
+"publico":72000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/fispal-food-service-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-21",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"fispal-sorvetes-2027-05-18-3550308",
+"inicio":"2027-05-18",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Fispal Sorvetes*",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/fispal-sorvetes-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-21",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"afiliados-brasil-sao-paulo-2027-2027-05-19-3550308",
+"inicio":"2027-05-19",
+"local":"Centro de Convenções Frei Caneca",
+"m":"3550308",
+"nome":"Afiliados Brasil São Paulo 2027",
+"publico":8000,
+"tipo":"Encontro",
+"url":"https://visitesaopaulo.com/evento/afiliados-brasil-sao-paulo-2027-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-22",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-imersao-de-harmonizacao-facial-2027-05-19-3550308",
+"inicio":"2027-05-19",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Congresso/Imersão de Harmonização Facial",
+"publico":12000,
+"tipo":"Congresso e Simpósio",
+"url":"https://visitesaopaulo.com/evento/congressoimersao-de-harmonizacao-facial-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-22",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"medical-cannabis-fair-2027-05-20-3550308",
+"inicio":"2027-05-20",
+"local":"Transamerica Expo Center",
+"m":"3550308",
+"nome":"Medical Cannabis Fair *",
+"publico":4600,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/medical-cannabis-fair-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-22",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-brasileiro-da-cannabis-medicinal-2027-05-20-3550308",
+"inicio":"2027-05-20",
+"local":"Transamerica Expo Center",
+"m":"3550308",
+"nome":"Congresso Brasileiro da Cannabis Medicinal *",
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-brasileiro-da-cannabis-medicinal-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-23",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"virada-cultural-2027-05-22-3550308",
+"inicio":"2027-05-22",
+"local":"Diversos Locais",
+"m":"3550308",
+"nome":"Virada Cultural",
+"publico":4700000,
+"tipo":"Comemorações, Eventos e Festas Populares",
+"url":"https://visitesaopaulo.com/evento/virada-cultural-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-25",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"forum-mooveon-27-2027-05-25-3550308",
+"inicio":"2027-05-25",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Fórum MoOveOn 27",
+"publico":1500,
+"tipo":"Fórum",
+"url":"https://visitesaopaulo.com/evento/forum-mooveon-27-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-30",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"festival-internacional-de-danca-arte-e-cultura-2027-05-27-3550308",
+"inicio":"2027-05-27",
+"local":"WTC Events Center",
+"m":"3550308",
+"nome":"Festival Internacional de Dança, Arte e Cultura",
+"publico":8000,
+"tipo":"Festival",
+"url":"https://visitesaopaulo.com/evento/festival-internacional-de-danca-arte-e-cultura-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-29",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-da-sociedade-de-cardiologia-do-estado-de-sao-paulo-2027-05-27-3550308",
+"inicio":"2027-05-27",
+"local":"Transamerica Expo Center",
+"m":"3550308",
+"nome":"Congresso da Sociedade de Cardiologia do Estado de São Paulo",
+"publico":7500,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-da-sociedade-de-cardiologia-do-estado-de-sao-paulo-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-31",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"beauty-show-2027-05-29-3550308",
+"inicio":"2027-05-29",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Beauty Show*",
+"publico":20000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/beauty-show-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-05-29",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"tarja-2027-05-29-3550308",
+"inicio":"2027-05-29",
+"local":"Tokio Marine Hall",
+"m":"3550308",
+"nome":"Tarja",
+"publico":3524,
+"tipo":"Show",
+"url":"https://visitesaopaulo.com/evento/tarja-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-02",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"celebra-show-2027-05-30-3550308",
+"inicio":"2027-05-30",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Celebra Show",
+"publico":50000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/celebra-show-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-02",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"brazilian-footwear-show-2027-05-31-3550308",
+"inicio":"2027-05-31",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Brazilian Footwear Show",
+"publico":10000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/brazilian-footwear-show-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-03",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-da-industria-e-servicos-de-elevadores-e-escadas-rolantes-2027-06-01-3550308",
+"inicio":"2027-06-01",
+"local":"PRO MAGNO Centro de Eventos",
+"m":"3550308",
+"nome":"Feira da Indústria e Serviços de Elevadores e Escadas Rolantes",
+"publico":4000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-da-industria-e-servicos-de-elevadores-e-escadas-rolantes-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-10",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-de-seguranca-2027-06-08-3550308",
+"inicio":"2027-06-08",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feira Internacional de Segurança*",
+"publico":58000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-de-seguranca-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-10",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"fce-pharma-2027-06-08-3550308",
+"inicio":"2027-06-08",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"FCE Pharma *",
+"publico":23282,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/fce-pharma-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-10",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"fce-cosmetique-2027-06-08-3550308",
+"inicio":"2027-06-08",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"FCE Cosmetique*",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/fce-cosmetique-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-11",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-ganepao-2027-06-09-3550308",
+"inicio":"2027-06-09",
+"local":"Centro de Convenções Frei Caneca",
+"m":"3550308",
+"nome":"Congresso Ganepão*",
+"publico":4000,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-ganepao-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-12",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-de-alimentacao-saudavel-suplementos-produtos-naturais-e-saude-2027-06-09-3550308",
+"inicio":"2027-06-09",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Feira Internacional de Alimentação Saudável, Suplementos, Produtos Naturais e Saúde *",
+"publico":60000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-de-alimentacao-saudavel-suplementos-produtos-naturais-e-saude-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-12",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-de-produtos-organicos-e-agroecologia-2027-06-09-3550308",
+"inicio":"2027-06-09",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Feira Internacional de Produtos Orgânicos e Agroecologia *",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-de-produtos-organicos-e-agroecologia-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-17",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"mundogeo-connect-2027-06-15-3550308",
+"inicio":"2027-06-15",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"MundoGEO Connect*",
+"publico":12000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/mundogeo-connect-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-17",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"droneshow-robotics-2027-06-15-3550308",
+"inicio":"2027-06-15",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"DroneShow Robotics*",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/droneshow-robotics-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-17",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-industrial-espacial-2027-06-15-3550308",
+"inicio":"2027-06-15",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Feira Industrial Espacial*",
+"tipo":"Feira e Congresso",
+"url":"https://visitesaopaulo.com/evento/feira-industrial-espacial-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-17",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"expo-evtol-2026-2027-06-15-3550308",
+"inicio":"2027-06-15",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Expo eVTOL 2026*",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/expo-evtol-2026-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-24",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"eletrolar-show-all-connected-2027-06-21-3550308",
+"inicio":"2027-06-21",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Eletrolar Show All Connected*",
+"publico":48000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/eletrolar-show-all-connected-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-24",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"lighting-show-2027-06-21-3550308",
+"inicio":"2027-06-21",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Lighting Show*",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/lighting-show-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-24",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"expo-ferretera-brasil-2027-06-21-3550308",
+"inicio":"2027-06-21",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Expo Ferretera Brasil*",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/expo-ferretera-brasil-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-24",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"interior-lifestyle-south-america-2027-06-21-3550308",
+"inicio":"2027-06-21",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Interior Lifestyle South America*",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/interior-lifestyle-south-america-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-24",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"future-mobility-2027-06-21-3550308",
+"inicio":"2027-06-21",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Future Mobility*",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/future-mobility-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-24",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"aircon-2027-06-21-3550308",
+"inicio":"2027-06-21",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Aircon *",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/aircon-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-25",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"fispal-tecnologia-2027-06-22-3550308",
+"inicio":"2027-06-22",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Fispal Tecnologia*",
+"publico":48000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/fispal-tecnologia-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-25",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"tecnocarne-2027-06-22-3550308",
+"inicio":"2027-06-22",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"TecnoCarne*",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/tecnocarne-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-06-25",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-para-agua-esgoto-drenagem-e-solucoes-em-recuperacao-de-residuos-2027-06-23-3550308",
+"inicio":"2027-06-23",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feira Internacional para Água, Esgoto, Drenagem e Soluções em Recuperação de Resíduos",
+"publico":20000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-para-agua-esgoto-drenagem-e-solucoes-em-recuperacao-de-residuos-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-07-03",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"abf-franchising-expo-2027-06-30-3550308",
+"inicio":"2027-06-30",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"ABF Franchising Expo",
+"publico":45000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/abf-franchising-expo-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-07-16",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-de-tecnologias-de-impressao-para-os-mercados-de-serigrafia-comunicacao-visual-e-textil-2027-07-13-355030",
+"inicio":"2027-07-13",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Feira de Tecnologias de Impressão para os Mercados de Serigrafia, Comunicação Visual e Têxtil",
+"publico":45000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-de-tecnologias-de-impressao-para-os-mercados-de-serigrafia-comunicacao-visual-e-textil-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-08-05",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"brazil-promotion-2027-08-03-3550308",
+"inicio":"2027-08-03",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Brazil Promotion",
+"publico":10000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/brazil-promotion-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-08-05",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"food-ingredients-south-america-2027-08-03-3550308",
+"inicio":"2027-08-03",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Food Ingredients South America*",
+"publico":12000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/food-ingredients-south-america-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-08-05",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-andav-2027-08-03-3550308",
+"inicio":"2027-08-03",
+"local":"Transamerica Expo Center",
+"m":"3550308",
+"nome":"Congresso ANDAV",
+"publico":18000,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-andav-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-08-12",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-nacional-sobre-gestao-de-pessoas-2027-08-10-3550308",
+"inicio":"2027-08-10",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Congresso Nacional Sobre Gestão de Pessoas",
+"publico":50000,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-nacional-sobre-gestao-de-pessoas-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-08-19",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"concrete-show-south-america-2027-08-17-3550308",
+"inicio":"2027-08-17",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Concrete Show South America",
+"publico":26000,
+"tipo":"Feira e Congresso",
+"url":"https://visitesaopaulo.com/evento/concrete-show-south-america-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-08-26",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-de-saude-e-seguranca-no-trabalho-2027-08-24-3550308",
+"inicio":"2027-08-24",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feira Internacional de Saúde e Segurança No Trabalho *",
+"publico":48000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-de-saude-e-seguranca-no-trabalho-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-08-26",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"intersolar-south-america-2027-08-24-3550308",
+"inicio":"2027-08-24",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Intersolar South America*",
+"publico":58000,
+"tipo":"Feira e Congresso",
+"url":"https://visitesaopaulo.com/evento/intersolar-south-america-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-08-26",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-brasileira-de-solucoes-ambientais-corporativas-2027-08-24-3550308",
+"inicio":"2027-08-24",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feira Brasileira de Soluções Ambientais Corporativas*",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-brasileira-de-solucoes-ambientais-corporativas-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-08-26",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-de-resgate-atendimento-pre-hospitalar-combate-a-incendio-e-emergencias-quimicas-2027-08-24-3550308",
+"inicio":"2027-08-24",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feira de Resgate, Atendimento Pré-Hospitalar Combate a Incêndio e Emergências Químicas*",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-de-resgate-atendimento-pre-hospitalar-combate-a-incendio-e-emergencias-quimicas-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-08-26",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-brasileira-de-solucoes-contra-incendio-2027-08-24-3550308",
+"inicio":"2027-08-24",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feira Brasileira de Soluções Contra Incêndio*",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-brasileira-de-solucoes-contra-incendio-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-09-11",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-de-tecnologia-e-design-em-vidro-2027-09-08-3550308",
+"inicio":"2027-09-08",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Feira Internacional de Tecnologia E Design Em Vidro*",
+"publico":16000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-de-tecnologia-e-design-em-vidro-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-09-11",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"e-squadria-show-2027-09-08-3550308",
+"inicio":"2027-09-08",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"E-squadria Show*",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/e-squadria-show-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-09-17",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-de-refrigeracao-ar-condicionado-ventilacao-aquecimento-e-tratamento-do-ar-e-de-aguas-2027-",
+"inicio":"2027-09-14",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feira Internacional de Refrigeração, AR Condicionado, Ventilação, Aquecimento e Tratamento do AR e de Águas*",
+"publico":20000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-de-refrigeracao-ar-condicionado-ventilacao-aquecimento-e-tratamento-do-ar-e-de-aguas-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-09-17",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-da-industria-eletrica-eletronica-energia-e-automacao-2027-09-14-3550308",
+"inicio":"2027-09-14",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feira Internacional da Indústria Elétrica, Eletrônica, Energia e Automação*",
+"publico":52000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-da-industria-eletrica-eletronica-energia-e-automacao-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-09-16",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"grapas-latam-2027-09-14-3550308",
+"inicio":"2027-09-14",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"GRAPAS LatAm *",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/grapas-latam-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-09-16",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feed-formulation-latin-america-2027-09-14-3550308",
+"inicio":"2027-09-14",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Feed Formulation Latin America*",
+"tipo":"Conferência",
+"url":"https://visitesaopaulo.com/evento/feed-formulation-latin-america-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-09-17",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-brasileiro-de-refrigeracao-ar-condicionado-ventilacao-aquecimento-tratamento-de-ar-e-aguas-2027-09-1",
+"inicio":"2027-09-15",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Congresso Brasileiro de Refrigeração, Ar Condicionado, Ventilação, Aquecimento, Tratamento de Ar e Águas*",
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-brasileiro-de-refrigeracao-ar-condicionado-ventilacao-aquecimento-tratamento-de-ar-e-aguas-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-09-23",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"encontro-internacional-textil-de-moda-e-negocios-2027-09-21-3550308",
+"inicio":"2027-09-21",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Encontro Internacional Têxtil, de Moda e Negócios",
+"publico":7000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/encontro-internacional-textil-de-moda-e-negocios-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-09-23",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"drink-technology-brasil-2027-09-21-3550308",
+"inicio":"2027-09-21",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Drink Technology Brasil",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/drink-technology-brasil-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-09-30",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-de-tecnologia-para-laboratorios-analises-biotecnologia-e-controle-de-qualidade-2027-09-28-",
+"inicio":"2027-09-28",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feira Internacional de Tecnologia para Laboratórios, Análises, Biotecnologia e Controle de Qualidade*",
+"publico":10500,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-de-tecnologia-para-laboratorios-analises-biotecnologia-e-controle-de-qualidade-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-09-30",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"exposicao-internacional-de-fornecedores-para-tintas-2027-09-28-3550308",
+"inicio":"2027-09-28",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Exposição Internacional de Fornecedores Para Tintas*",
+"publico":12000,
+"tipo":"Exposição",
+"url":"https://visitesaopaulo.com/evento/exposicao-internacional-de-fornecedores-para-tintas-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-09-30",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-e-forum-internacional-de-intralogistica-e-automacao-2027-09-28-3550308",
+"inicio":"2027-09-28",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Feira e Fórum Internacional de Intralogística e Automação*",
+"publico":8500,
+"tipo":"Exposição",
+"url":"https://visitesaopaulo.com/evento/feira-e-forum-internacional-de-intralogistica-e-automacao-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-09-29",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"lean-summit-2027-09-28-3550308",
+"inicio":"2027-09-28",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Lean Summit",
+"publico":2000,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/lean-summit-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-09-30",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-e-congresso-internacional-focado-em-embalagens-industriais-etiquetas-e-rastreamento-2027-09-28-3550308",
+"inicio":"2027-09-28",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Feira e Congresso Internacional Focado em Embalagens Industriais, Etiquetas e Rastreamento*",
+"tipo":"Exposição",
+"url":"https://visitesaopaulo.com/evento/feira-e-congresso-internacional-focado-em-embalagens-industriais-etiquetas-e-rastreamento-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-09-30",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"robotics-automation-summit-2027-09-28-3550308",
+"inicio":"2027-09-28",
+"local":"Expo Center Norte",
+"m":"3550308",
+"nome":"Robotics & Automation Summit*",
+"tipo":"Encontro",
+"url":"https://visitesaopaulo.com/evento/robotics-automation-summit-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-10-07",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-para-lavanderias-2027-10-05-3550308",
+"inicio":"2027-10-05",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feira Internacional Para Lavanderias*",
+"publico":9200,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-para-lavanderias-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-10-07",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-nacional-de-lavanderias-2027-10-05-3550308",
+"inicio":"2027-10-05",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Congresso Nacional de Lavanderias*",
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-nacional-de-lavanderias-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-10-07",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"seminario-tecnico-de-processamento-de-roupas-dos-servicos-de-saude-2027-10-05-3550308",
+"inicio":"2027-10-05",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Seminário Técnico de Processamento de Roupas dos Serviços de Saúde*",
+"tipo":"Seminário",
+"url":"https://visitesaopaulo.com/evento/seminario-tecnico-de-processamento-de-roupas-dos-servicos-de-saude-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-10-07",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"seminario-profissional-de-higienizacao-2027-10-05-3550308",
+"inicio":"2027-10-05",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Seminário Profissional de Higienização*",
+"tipo":"Seminário",
+"url":"https://visitesaopaulo.com/evento/seminario-profissional-de-higienizacao-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-10-21",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"nt-expo-2027-10-19-3550308",
+"inicio":"2027-10-19",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"NT Expo",
+"publico":5000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/nt-expo-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-10-29",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-de-tubos-valvulas-bombas-conexoes-e-componentes-2027-10-27-3550308",
+"inicio":"2027-10-27",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feira Internacional de Tubos, Válvulas, Bombas, Conexões e Componentes*",
+"publico":12000,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-de-tubos-valvulas-bombas-conexoes-e-componentes-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-10-29",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-de-fios-e-cabos-2027-10-27-3550308",
+"inicio":"2027-10-27",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feira Internacional de Fios e Cabos*",
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-de-fios-e-cabos-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-11-07",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"salao-internacional-do-automovel-de-sao-paulo-2027-10-30-3550308",
+"inicio":"2027-10-30",
+"local":"Distrito Anhembi",
+"m":"3550308",
+"nome":"Salão Internacional do Automóvel de São Paulo",
+"publico":500000,
+"tipo":"Salão",
+"url":"https://visitesaopaulo.com/evento/salao-internacional-do-automovel-de-sao-paulo-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-11-19",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"feira-internacional-de-equipamentos-para-construcao-e-mineracao-2027-11-16-3550308",
+"inicio":"2027-11-16",
+"local":"São Paulo Expo Exhibition & Convention Center",
+"m":"3550308",
+"nome":"Feira Internacional de Equipamentos para Construção e Mineração*",
+"publico":67465,
+"tipo":"Feira",
+"url":"https://visitesaopaulo.com/evento/feira-internacional-de-equipamentos-para-construcao-e-mineracao-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-09T18:22:50+00:00",
+"fim":"2027-11-18",
+"fonteNome":"Visite São Paulo",
+"fontes":[
+"visitesp"
+],
+"id":"congresso-nacional-das-mulheres-do-agronegocio-2027-11-17-3550308",
+"inicio":"2027-11-17",
+"local":"Transamerica Expo Center",
+"m":"3550308",
+"nome":"Congresso Nacional das Mulheres do Agronegócio",
+"publico":3600,
+"tipo":"Congresso",
+"url":"https://visitesaopaulo.com/evento/congresso-nacional-das-mulheres-do-agronegocio-2027/"
 }
 ]
