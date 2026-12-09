@@ -1,41 +1,5 @@
 [
  {
-  "id": "fonte:suhaimusichall.com.br/evento/reserva-sertaneja",
-  "titulo": "Suhai Music Hall: dom 13 dez Reserva Sertaneja",
-  "fonte": "Suhai Music Hall",
-  "link": "https://suhaimusichall.com.br/evento/reserva-sertaneja/",
-  "publicado": "2026-11-20T17:01:24.556937+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: suhai",
-  "detectadoEm": "2026-11-20T17:01:24.556937+00:00",
-  "enviado": false
- },
- {
-  "id": "zz top faz show em sp neste sabado apos mais de 16 anos longe do brasil veja hor",
-  "titulo": "ZZ Top faz show em SP neste sábado após mais de 16 anos longe do Brasil; veja horários e ingressos",
-  "fonte": "G1",
-  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcGxEQnF2V2dZckszOXZSeTVNNEJGdGFGbUhDeF94b294MW4tZHpiU3cwU1lhcFZEUUhQSkhBUFpDMTkxamp0OW0tb2lYUVU4QVB0WlNQcmhuTTExemNDVElCMUswc1lxNWtEU05peEl0QzNtb2ZRMkhubmpSa0JXYThxTnBuejI1YzZIM3RkcVMwcXE3c29xZU16TWxzYXlNRHpqaW1uVnJIUUprTkxfZWZrMDJXb1Q4dWF0MlJ4aFUtakVIVzd4V1dnaTVQUGhQOW01QzFTMGNqYndJaWhEdG9YU0dQaHZvbEdiX9IB-wFBVV95cUxNdU1CRHRzNy02RS1fRUx0QmtqNTdZYnhOdjY5TnJtWXBVcmk4aUt6ckpZMnNwMUs1N1NTYUcxcGQ1dUMyOXVvMW5zWlY2dmtTWWgyWkVTd01ONU04YkhpVlhFZTJKMDhBcnBrbFhpTU51Rzk5Mm82d25WU1E1VUdxSWplOW5obmdhekxzR2pvOXlKbWV6azVpMmxGRHllY3dIdXR5ZkZXSGlFd3Q0RVRlUmVLQ2M1eHh6RUxlS0hQR0p2LW9DaFlqbk5zSUtKODBZcXVrZFFMN1FqN015amNNeGFrSHRQaGlpUDctbFUyYkVkVDdFaDNIeEQzSQ?oc=5",
-  "publicado": "2026-11-20T17:07:16+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Suhai Music Hall",
-  "detectadoEm": "2026-11-20T17:30:58.597965+00:00",
-  "enviado": true
- },
- {
-  "id": "velho oeste rock fest chega a quarta edicao com shows gratuitos e feira undergro",
-  "titulo": "Velho Oeste Rock Fest chega à quarta edição com shows gratuitos e feira underground no Butantã",
-  "fonte": "Correio Paulista",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUXJVWVBvSDV4YVd0enoxZlVWNWdla293MS13UUd0U1hZaWxJcjNscENjMXZWMXU5N2ozbU5UQmt6SzdBcC1lUXY5NzlTVHZ6VW9tMURKSzl3NUxwOWhHODlGNzNVY3NsUFh4aFdNMjNHUnoyamZQVFFrRXAyUkY2UzR4RHB3Wl9OeEZWSExrck9uUW1QOTNtTjhoX2Z2aGEzbkFCb1llVkl2MjVJRExRY052dHR3U1ktVzBYdzM0SGU?oc=5",
-  "publicado": "2026-11-20T04:39:19+00:00",
-  "prioridade": "CRITICO",
-  "rotulo": "🚨 MEGASHOW / PAULISTA",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-11-20T17:50:48.654129+00:00",
-  "enviado": true
- },
- {
   "id": "toloi deixa jogo contra o fluminense com dores e preocupa o sao paulo",
   "titulo": "Tolói deixa jogo contra o Fluminense com dores e preocupa o São Paulo",
   "fonte": "LANCE!",
@@ -25275,6 +25239,62 @@
    "restaurantes",
    "festival-outros",
    "hotel-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "chuva causa morte falta de luz e desabamentos e espalha caos por sp",
+  "titulo": "Chuva causa morte, falta de luz e desabamentos e espalha caos por SP",
+  "fonte": "BossaNews Brasil",
+  "fonteUrl": "https://br.bossanews.com",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUZLdW12MThUeGJhN3JxVkdFODBPTVFRYmROUmFMbGpISG11QjhZOFB2Uml5aFYwQmR2MlhRT0x0dWdsVThtbFFkZEliRDNIdXVaSWtjeDNRU1hGYThWVjNaSUIzSG1WeDZYdGtLUFNGQjQ1QWlCOHNrbWNKODM1R2tyejUtRk1QZ3YyUE9aUWxDOXZPXzRvbw?oc=5",
+  "publicado": "2026-12-08T07:48:33+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-09T20:10:56.844560+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.msn.com/pt-br/noticias/other/chuva-causa-morte-falta-de-luz-e-desabamentos-e-espalha-caos-por-sp/ar-AA2j6zsv",
+  "tags": [
+   "chuva",
+   "energia",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "xuxa anuncia que salvador recebera turne o ultimo voo da nave em 2027",
+  "titulo": "Xuxa anuncia que Salvador receberá turnê O Último Voo da Nave em 2027",
+  "fonte": "Maior Viagem",
+  "fonteUrl": "https://www.maiorviagem.net",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWR2ZZVXk1SmNMWnRFYlF3Y25xaFdYM3M1cTFnQXFDOW1GeXF1eHRzQmNUSkNvRUV2dHNGU1IyYUNrOHdvajNMcFJ5MDIxZnRYZ2NSM0M0VVdGTjlGbnlReHFGY3JFRWI0SWFFWDNR?oc=5",
+  "publicado": "2026-12-09T19:28:57+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-09T20:12:04.847111+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "aeroporto",
+   "f-anuncio"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "jao chama isabel teixeira a morte da turne para show no premio multishow",
+  "titulo": "Jão chama Isabel Teixeira, a Morte da turnê, para show no Prêmio Multishow",
+  "fonte": "bra1.com.br",
+  "fonteUrl": "https://www.bra1.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaXluVVBZcFFiX2NjVm1GbTFtMGdMUXJnZFdMeFdfd0RSUF9vVXNmREJCVnoxLW05U1BQQ0l5cXE5UDZMTnhTQnByNm1FekdqMzQySzNkZ0RFbkF4X3k5Ri1EUjA2QjZueS1vdkF0Q0FVMVF1UzU5NVZ6QVc2NEtMTlpOaUlOTXpEZXdPNU52LXZMaUk3RWh3Z1FHekNKOWl1NVd4aUVvY2d1bUpTQW8zblp6cU5Td283WjlR?oc=5",
+  "publicado": "2026-12-09T19:50:51+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Jão\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-09T20:12:13.552750+00:00",
+  "artista": "Jão",
+  "tags": [
+   "pop-br"
   ],
   "enviado": true
  }
