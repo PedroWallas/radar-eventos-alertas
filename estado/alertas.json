@@ -1,17 +1,5 @@
 [
  {
-  "id": "marshmello fala de funk e brasil antes de show em sp",
-  "titulo": "Marshmello fala de funk e Brasil antes de show em SP",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45S21qSGlUbWYtblphWXB3R2FYVnFOX2NLRjNDc0w4LTdCbTVKbDlDWDR2a3NJQmxkV1lSeHdubUFZdUtUR2FQLURyZjYxMzZ1SnhPT1FVMGJNSnRUUlptckxIODQzTm1odTZsZThOYlZpTlpo?oc=5",
-  "publicado": "2026-11-06T17:21:30+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Mercado Livre Arena Pacaembu",
-  "detectadoEm": "2026-11-06T23:30:50.444214+00:00",
-  "enviado": true
- },
- {
   "id": "formula 1 em sao paulo deve elevar ocupacao hoteleira a 100 e atrair mais de 300",
   "titulo": "Fórmula 1 em São Paulo deve elevar ocupação hoteleira a 100% e atrair mais de 300 mil visitantes em novembro de 2026",
   "fonte": "Jornal Grande Bahia",
@@ -22185,6 +22173,23 @@
   "tags": [
    "f-venda",
    "outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "gtc summit sao paulo 2027 27 e 28 de janeiro",
+  "titulo": "GTC Summit São Paulo 2027 | 27 e 28 de janeiro",
+  "fonte": "NVIDIA",
+  "fonteUrl": "https://www.nvidia.com",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WOU0yNzloWWhYWGhFOXd3Y0ZDS0Qza2piT1BsYjBQeHhqLUJpYzd3OG5nZ1hQRjVFZllYbUFJS0VidGV2RVo2Rmp6c0V4UzlNeEE?oc=5",
+  "publicado": "2026-12-09T01:06:44+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Transamerica Expo Center 2027",
+  "detectadoEm": "2026-12-09T01:11:07.942806+00:00",
+  "tags": [
+   "summit",
+   "l-capital"
   ],
   "enviado": true
  }
