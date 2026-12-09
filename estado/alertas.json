@@ -1,17 +1,5 @@
 [
  {
-  "id": "formula 1 estende contrato e mantem gp de sao paulo no calendario ate 2035",
-  "titulo": "Fórmula 1 estende contrato e mantém GP de São Paulo no calendário até 2035",
-  "fonte": "OREPORTER.COM",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVEM5OUJSaVZQNlcxd0FBSVpMSk9mLUZIaUVHWk5FN0t1U21TQlFXZHpPdThXbDRlY25NcDlZRFJMTlU5RkVORFEyTHZENTZJaXJXTUVDdEx4M2Z6VGk3Wm1wY3lxWjEyMjZXX2pOcTBFQ1hPbC1Db0R2SmVsXzJLR2d6RDM?oc=5",
-  "publicado": "2026-11-07T18:11:53+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "GP São Paulo Fórmula 1 2028",
-  "detectadoEm": "2026-11-07T18:41:06.761155+00:00",
-  "enviado": true
- },
- {
   "id": "ed sheeran em assuncao ingresso no paraguai sai mais barato que em sao paulo",
   "titulo": "Ed Sheeran em Assunção: ingresso no Paraguai sai mais barato que em São Paulo?",
   "fonte": "escutai",
@@ -22308,6 +22296,25 @@
    "f-esgotado",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "tudo o que sabemos sobre o the town 2027 atracoes ingressos e novidades",
+  "titulo": "Tudo o que sabemos sobre o The Town 2027: atrações, ingressos e novidades",
+  "fonte": "Exame",
+  "fonteUrl": "https://exame.com",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYXFaNmNaanJlOUlOWmhhbFNUUVJEaU5zQ1JsRjg0SUxDOGxkSkQxZVFfQXpCX3RheDJKOU1DV1hxQkd1Q3VkOVNVa3BTVi1FeGo3OUNfVUREeDkyVlBubzZlZDJQN3ItZ09YNFp5TVlHalNRZ3JKU0pRc0lEMTVOdWZkTk44M1J0VWtfb25LVzg2ZHVuX0k1YXJR?oc=5",
+  "publicado": "2026-12-09T12:02:22+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "calendário de eventos São Paulo 2027",
+  "detectadoEm": "2026-12-09T12:11:24.399933+00:00",
+  "anuncio": true,
+  "tags": [
+   "the-town",
+   "f-venda",
+   "f-atracoes"
   ],
   "enviado": true
  }
