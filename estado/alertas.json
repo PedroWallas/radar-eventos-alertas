@@ -1,41 +1,5 @@
 [
  {
-  "id": "gp de las vegas x gp de sao paulo por que um ainda tem ingressos a venda e o out",
-  "titulo": "GP de Las Vegas x GP de São Paulo: por que um ainda tem ingressos à venda e o outro esgota rápido?",
-  "fonte": "UOL",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55elZ0TDJ0MHBQV2QyYklSYnNlNTZfLUZpWXUzdndsMkZ2QllfMzlUMHZKQVZYeHFrOHhvX2FpcEMwSm9ZSURqeUtEUl9zUGRMQjhHcWozUmRCanNnblppUms5VUdZWTg?oc=5",
-  "publicado": "2026-11-20T00:18:18+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-20T06:31:07.687905+00:00",
-  "enviado": true
- },
- {
-  "id": "o universo de the boys invadiu a ccxp26 jensen ackles e aya cash sao anunciados",
-  "titulo": "O UNIVERSO DE THE BOYS INVADIU A CCXP26! Jensen Ackles e Aya Cash são anunciados",
-  "fonte": "Febre Teen",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaFBkZDZhTjE3eXRuRmpZX0p1OHB1NTJ4WFNBQkhwZlpWSHRrR1M4aExnSF96SG8zVzEzTlVuSFY2YzcwRzF6N1FGZHhHZFNSdkdBb3RPMUgzNXNxaFhmNmtRajJJNFNnemVydUsyRWR0bjlqLW1qeks0Vklpc2M1NTN3VE1LUTFEMFdlX3hMNFo5NDhrVXl2OUxuczlla240NDc2UjdDY2g?oc=5",
-  "publicado": "2026-11-19T16:26:34+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-11-20T10:10:46.382901+00:00",
-  "enviado": true
- },
- {
-  "id": "feriadao da consciencia negra em sp caetano tattoo week tasha tracie e mais atra",
-  "titulo": "Feriadão da Consciência Negra em SP: Caetano, Tattoo Week, Tasha & Tracie e mais atrações imperdíveis",
-  "fonte": "Povo na Rua",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMXQzN3dPbEdvSHcyOGVONFFnQ3Y2LVZXOExlWXZsaUNRSlNCVzBKeERXLTVhUFRVd3pOUDA4LWItMlNtd2FWS2ZpOUhyY2NWWGlfTWNkajZZZXRXNFZWMVZ2Y1hlNGU0amxCTUJRc3hLTXpxZkpEU1FpUURUYmdmSU1VWV9tV25oREFJYzA0azQwWS1vRUpVcDRxRE1jYjhVZGppUW1JWjlJNDlrTFF6M092TWtNWHY5X0xDV21KYw?oc=5",
-  "publicado": "2026-11-20T05:35:08+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "show Mercado Livre Arena Pacaembu",
-  "detectadoEm": "2026-11-20T11:00:50.659190+00:00",
-  "enviado": true
- },
- {
   "id": "tributo ao show alive do daft punk chega a sp nesta sexta 20",
   "titulo": "Tributo ao show 'Alive', do Daft Punk chega a SP nesta sexta (20)",
   "fonte": "Billboard Brasil",
@@ -25212,6 +25176,60 @@
   "tags": [
    "f-anuncio",
    "l-santos",
+   "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "slowdive anuncia show unico em sao paulo para marco de 2027",
+  "titulo": "Slowdive anuncia show único em São Paulo para março de 2027",
+  "fonte": "Wikimetal",
+  "fonteUrl": "https://www.wikimetal.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ENldlcVpVNmdZNWtMT2JkdmhhTmNPZkRZSWw4dzhOWmVyX3lZNUpqZkRlbDNDeVRib2tGd0xPN2hCNm9VN2NPdkI3Zi1JY05aZzNXdnBfMGtWTkJLYzhjdXFNa2Q0ZFVJTFcwYVBmSEtaLWdEYURZZ2Zn0gF_QVVfeXFMUEN5VmItSDF0d1cxRjM0cjZpNmVnc2pRQkZpRkd4RkkxSDl3TU9xZ0I2Yi1TZUljWmlDN0ZqV0JDRlEzX2lUSXd2Q1JhLWxlV09aSU9HNm80ME5iaTRZbWpJUVpRd3RSM3dMZ3NNeXR0d2hHWk1rc1p2Z0gxRTdXRQ?oc=5",
+  "publicado": "2026-12-09T18:56:14+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-09T19:00:44.723762+00:00",
+  "anuncio": true,
+  "linkReal": "https://billboard.com.br/slowdive-show-unico-sao-paulo-2027/",
+  "tags": [
+   "f-anuncio",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "museu da imagem e do som de ribeirao preto recebe exposicao de miniaturas nesta ",
+  "titulo": "Museu da Imagem e do Som de Ribeirão Preto recebe exposição de miniaturas nesta quinta-feira, 10",
+  "fonte": "Revide",
+  "fonteUrl": "https://www.revide.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNnVzdE5hY01RR1ktRmlwTHdBRVRYZkdxU2IyZi02eWQ3Z0x6UzFFQXVNVW9hMHh3V1VlRHZMMzlkbWI3SVg2R1VXbUdQUEpOd3o5WmRubERsVVZfbnVoZDlRM2h0Vi1JRVBJOFFKZWY4M3lqOUdEUUNaVGg2cVpFNFZ3ZG84UngwQ01HMVFpeW5MaE1SMHhSdWtRRllBQVk4OHZTT3BUd01qdGhVZW16WDFYd0tCQTJEcHhoX3U0MzV3LUFPLVBIQ3pYUkczcF85ZENDbkl3?oc=5",
+  "publicado": "2026-12-09T18:10:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Ribeirão Preto 2027",
+  "detectadoEm": "2026-12-09T19:01:21.164587+00:00",
+  "tags": [
+   "exposicao",
+   "l-interior"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "edital do carnaval 2027 recebe 26 inscricoes de blocos e alas shows",
+  "titulo": "Edital do Carnaval 2027 recebe 26 inscrições de blocos e alas shows",
+  "fonte": "Prefeitura de São José do Rio Preto",
+  "fonteUrl": "https://www.riopreto.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdlRRSE40OFNKeTM4SnllOEg1U2RVODBFVUdxY0UwM0JWU0FIdGZqZkIyZ1A5Q1Zac0h1WFR0SGhYbEZCeGcxM1VRSV9HM19odG1pQTlQNG5WaUVrcGNrUlJNWWdVbXdqWVgxYXQzcXFIdGt5X2dUN3pya1hTWldYOHB1c1VJbXZRM2dBVWRseU93VVV0RGRQbkgxMThkaEhKSDdNVXVuV3VfWVU?oc=5",
+  "publicado": "2026-12-09T13:32:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José do Rio Preto 2027",
+  "detectadoEm": "2026-12-09T19:01:22.897526+00:00",
+  "tags": [
+   "carnaval",
    "show-outros"
   ],
   "enviado": true
