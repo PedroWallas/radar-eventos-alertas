@@ -1,17 +1,5 @@
 [
  {
-  "id": "formula 1 cambista com ingressos do gp de sao paulo e levado a delegacia",
-  "titulo": "Fórmula 1: cambista com ingressos do GP de São Paulo é levado à delegacia",
-  "fonte": "CNN Brasil",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZW1FOWpaOE9yS2x6WkxhQThnRkFMUzBXTV94a2hKNTlCOG0xczhOSlZpSmRoQXNjQ2F2alc5SjZERDVJcUJKeUNaUDZLZUJqQlNPR2JTM2YtaVNfbXZvWHNWOXNZd3B5ZE90UTR3OVVsaU5JMVBjRTNqMHBWVTlWUHNEampTOUU3RWdiWnlmS1ppN09lUWcyUlFya2ZZRnI0TF8yYWdwU1VsbW5OanV4MlNpVTF3VWJMVDVPTnhGRQ?oc=5",
-  "publicado": "2026-11-07T17:33:48+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-07T18:01:08.220898+00:00",
-  "enviado": true
- },
- {
   "id": "formula 1 estende contrato e mantem gp de sao paulo no calendario ate 2035",
   "titulo": "Fórmula 1 estende contrato e mantém GP de São Paulo no calendário até 2035",
   "fonte": "OREPORTER.COM",
@@ -22300,6 +22288,26 @@
   "detectadoEm": "2026-12-09T11:31:20.058681+00:00",
   "tags": [
    "prova"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "artista de atibaia jun aoyama esgota ingressos de show em sao paulo em 48 horas",
+  "titulo": "Artista de Atibaia, Jun Aoyama esgota ingressos de show em São Paulo em 48 horas",
+  "fonte": "Atibaia.com.br",
+  "fonteUrl": "https://www.atibaia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOFJ3Qm9xMjFNYWJYd3V2enlYUndiSkl6Yjh4bnlfQ0FRbkFTb3VHTXY0U2dBWVFOa3M4Zm1BQWFJMWZhS1QwaldNbUkteFVfN29YR2FfWVR4TWcxUFpFeEpJc3pvcUdTSDVRdzhBNy05NnhhZHN4VXJIYi1hN3R4dkx3a3hqYWUzMmhYall3NUFWNERDaUEyMVdvaVdLcWduUHJLeG8zN0dDRWgtd25lM045YW4?oc=5",
+  "publicado": "2026-12-08T21:30:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-09T11:51:21.649931+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "f-esgotado",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": true
  }
