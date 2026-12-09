@@ -6010,6 +6010,11 @@
 "lat":-23.54645,
 "lng":-46.6316
 },
+"rua arari leite 789|sao paulo":{
+"b":"Parque Novo Mundo",
+"lat":-23.51868,
+"lng":-46.58353
+},
 "rua aroldo de azevedo|sao paulo":{
 "b":"Campo Limpo",
 "lat":-23.63341,
@@ -6172,6 +6177,11 @@
 "b":"Campos Elísios",
 "lat":-23.53422,
 "lng":-46.63983
+},
+"salao chica e tuani|panorama":{
+"b":"Centro",
+"lat":-21.36048,
+"lng":-51.8573
 },
 "salao da associacao comercial|sao vicente":{
 "v":2,
@@ -6835,6 +6845,10 @@
 "b":"Água Branca",
 "lat":-23.51183,
 "lng":-46.70082
+},
+"studio vidya analia franco|sao paulo":{
+"v":2,
+"x":"2026-12-09"
 },
 "suhai music hall|sao paulo":{
 "b":"Campo Grande",
