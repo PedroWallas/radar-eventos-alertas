@@ -1,17 +1,5 @@
 [
  {
-  "id": "banda sepultura se despede dos palcos com megashow em sp",
-  "titulo": "Banda Sepultura se despede dos palcos com megashow em SP",
-  "fonte": "CNN Brasil",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNU1nTjh1Vm9UQ0FwODdnb0pCVUJJbTV0QWVXLVZnLUxEN0l3MXRURUt3NDY5WHdnTE56eVVad2duS1JISUtMZzc1OXRWWG1YQW9tU0RxNXhWbkM3dHgyelBHSG01ckFwSVhrRUY0R3MtRTM0N2pWR282cEdsUGdodVlraGRybWVxZWotV05haTNVakdCUkdsa25obm4xdw?oc=5",
-  "publicado": "2026-11-06T20:30:17+00:00",
-  "prioridade": "CRITICO",
-  "rotulo": "🚨 MEGASHOW / PAULISTA",
-  "busca": "megashow Avenida Paulista",
-  "detectadoEm": "2026-11-06T20:40:36.282803+00:00",
-  "enviado": true
- },
- {
   "id": "neural wreck toca no festival a noite depois do fim em sao paulo no dia 4 de dez",
   "titulo": "Neural Wreck toca no festival A Noite Depois do Fim, em São Paulo, no dia 4 de dezembro",
   "fonte": "Rato de Show",
@@ -22165,6 +22153,23 @@
   "tags": [
    "f-anuncio",
    "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "stock car pro series define campeao e vice em interlagos motorsport com",
+  "titulo": "Stock Car Pro Series define campeão e vice em Interlagos - Motorsport.com",
+  "fonte": "Motorsport.com - Fórmula 1, NASCAR, MotoGP, Fórmula Indy",
+  "fonteUrl": "https://motorsport.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObW1QQWlZYlZrcS1hTGdFaHhsMVRVRndyR1VxU0EtQWpXOUFIV0VGbmI4UUZsWEpKaTRSbjBvUjNSYVYySUtvc21rWUtDWThxRDRueHBTa3N1b1FXUzEzUnc4MGUtbDVaYnVyU3ZoYUx2V1prQWJOT0EtLThhZlFqNnFNYzNNc01wM1FGbWdqX3FZSjloSUI5YWRBM1lienEzNFBlR0lpSGdHMHdMbG9vVWotMA?oc=5",
+  "publicado": "2026-12-08T19:55:47+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Stock Car Interlagos 2027",
+  "detectadoEm": "2026-12-09T00:21:32.020453+00:00",
+  "tags": [
+   "motor",
+   "l-interlagos"
   ],
   "enviado": true
  }
