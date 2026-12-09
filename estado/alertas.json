@@ -1,17 +1,5 @@
 [
  {
-  "id": "mariah carey faz natal cenografico e solta hits em show de estreia em sp",
-  "titulo": "Mariah Carey faz Natal cenográfico e solta hits em show de estreia em SP",
-  "fonte": "Portal Lineup",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0EwM29zYU5hTE5zUXM3RFNyRnpTR3prUm8wb0ZvYnczV2VOVktUOGtub3NxNW5WRGtjMzlmanlWV0gtRlZNLUNwb3VQWXJhVEFKMlhyY04zcmtpb1NlX1NsQ2RvcjhFTWQxa2lLNXh4S1l4MWRhU3pRRlNfMHpSNUcwcVZycmRFRFM2WTY0STNSRVAxYmJhOE9xdVB4bUcxOGJMWUtZWWRkaEtmZmlteFI2dFlaRzdk?oc=5",
-  "publicado": "2026-11-19T05:17:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-20T05:50:41.453319+00:00",
-  "enviado": true
- },
- {
   "id": "gp de las vegas x gp de sao paulo por que um ainda tem ingressos a venda e o out",
   "titulo": "GP de Las Vegas x GP de São Paulo: por que um ainda tem ingressos à venda e o outro esgota rápido?",
   "fonte": "UOL",
@@ -25206,6 +25194,25 @@
   "tags": [
    "automoveis",
    "l-anhembi"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "lulu santos anuncia volta aos palcos em 2027 com shows em sao paulo e no rio",
+  "titulo": "Lulu Santos anuncia volta aos palcos em 2027 com shows em São Paulo e no Rio",
+  "fonte": "Muita Informação",
+  "fonteUrl": "https://muitainformacao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbmFELTdwNW1Ib1NpdmliNmVXVE5NOE5JSmRMeExFNnhydlBMV1R5cU9vSzByR1hWNlQyR1F5UEVLQlZpaE1wcmxhTEpGM0hUMGNhVEE2ZUxVSnZQal9maFZrQV9haDlOcUY5NlpEaVU4OC05RVNZaW1HTTBVck8zYkI4cHZJY1Y5SFh2LU9TQy1SVUpHNXdsMkRDX3ZuYU43OUwzeFhKaFhlTG1yRUtuYTdodFZ0NGhEVnJyT3RXVGJ3a0tzVlBveXV0VWpLaGgt?oc=5",
+  "publicado": "2026-12-09T18:20:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "evento de turismo São Paulo 2027",
+  "detectadoEm": "2026-12-09T18:51:12.206995+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "l-santos",
+   "show-outros"
   ],
   "enviado": true
  }
