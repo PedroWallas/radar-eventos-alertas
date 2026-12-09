@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/33934/ingressos-para-carol-biazin-odeio-muito-a-despedida",
-  "titulo": "Ticket360: Domingo · 20 Dezembro · 20h Carol Biazin Odeio Muito a Despedida Espaço Unimed São Paulo…",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/33934/ingressos-para-carol-biazin-odeio-muito-a-despedida",
-  "publicado": "2026-11-07T23:31:27.284553+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-11-07T23:31:27.284553+00:00",
-  "enviado": false
- },
- {
   "id": "salvador boat show abre espaco para a moda com colecao apresentada na sao paulo ",
   "titulo": "Salvador Boat Show abre espaço para a moda com coleção apresentada na São Paulo Fashion Week - Portal IN",
   "fonte": "Portal IN - Pompeu Vasconcelos",
@@ -22343,6 +22331,25 @@
   "tags": [
    "energia",
    "prefeitura"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "apagao no aeroporto de congonhas atrasa voos e deixa terminal as escuras",
+  "titulo": "Apagão No Aeroporto De Congonhas Atrasa Voos E Deixa Terminal às Escuras",
+  "fonte": "Portal & TV Gurupi",
+  "fonteUrl": "https://portalgurupi.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcFNROG1CTnFybGlIWDZhcU4tVHNVLVludjMwRmJRSmhwNGRKczV1UWY2NDBUSEpDMGh2QjN4MEdvZnZKQ1VqcjZzQ0puR256bU91UnVmbDZQS3pKRi15cXlLTmg0bHZFNWx6SnZNZk8xWlpoYzhxbXdCMld2TlQzei1zWHUyWVpPbkVkSU1jOUdyUUJhbFhPUjZKTDJ2NEhYNUVr?oc=5",
+  "publicado": "2026-12-07T18:42:18+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-09T13:21:01.701463+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.noticiasaominuto.com.br/brasil/2434913/apagao-no-aeroporto-de-congonhas-atrasa-voos-e-deixa-saguao-as-escuras",
+  "tags": [
+   "aeroporto",
+   "energia"
   ],
   "enviado": true
  }
