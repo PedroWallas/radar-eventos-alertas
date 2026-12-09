@@ -1,4 +1,12 @@
 {
+"casa:a casa da rocha guarulhos":{
+"e":[
+"Rua José Martins, 15 - Parque Renato Maia",
+"Guarulhos",
+"SP"
+],
+"em":"2026-12-09"
+},
 "casa:a casa da rocha tatuape":{
 "e":[
 "Rua Platina, 213 - Vila Azevedo",
@@ -38,6 +46,14 @@
 "SP"
 ],
 "em":"2026-12-03"
+},
+"casa:adega altino bistro bar":{
+"e":[
+"Rua Erasmo Braga, 1127 - Presidente Altino",
+"Osasco",
+"SP"
+],
+"em":"2026-12-09"
 },
 "casa:adega do samba":{
 "e":[
@@ -842,6 +858,14 @@
 "casa:la iglesia":{
 "e":[],
 "em":"2026-12-03"
+},
+"casa:lagoinha betim":{
+"e":[
+"Rua João da Silva Evangelista, 101 - Bom Retiro",
+"Betim",
+"MG"
+],
+"em":"2026-12-09"
 },
 "casa:laje carioca":{
 "e":[
@@ -9113,6 +9137,10 @@
 "e3:cha-de-panela-813661":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:cha-de-panela-816584":{
+"e":[],
+"em":"2026-12-09"
 },
 "e3:cha-de-panela-da-amanda-810997":{
 "e":[],
@@ -24446,6 +24474,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:projeto-solidario-816585":{
+"e":[],
+"em":"2026-12-09"
+},
 "e3:projeto-tecendo-redes-de-saude-e-saber-807337":{
 "e":[],
 "em":"2026-12-03"
@@ -28653,6 +28685,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:v-encontro-integrado-de-trabalhos-academicos-em-andamento-806034":{
+"e":[],
+"em":"2026-12-09"
+},
 "e3:v-escola-de-verao-do-g-tercoa-816143":{
 "e":[],
 "em":"2026-12-06"
@@ -28955,6 +28991,10 @@
 "e3:vi-phb-open-de-capoeira-807539":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:vi-reforest-simposio-nacional-sobre-restauracao-florestal-816363":{
+"e":[],
+"em":"2026-12-09"
 },
 "e3:vi-seibio-semana-de-educacao-inclusiva-no-ensino-de-biologia-814865":{
 "e":[],

@@ -19,6 +19,11 @@
 "lat":-23.54065,
 "lng":-46.64669
 },
+"a casa da rocha guarulhos|guarulhos":{
+"b":"Fátima",
+"lat":-23.45939,
+"lng":-46.51014
+},
 "a casa da rocha tatuape|sao paulo":{
 "b":"Vila Azevedo",
 "lat":-23.54126,
@@ -109,6 +114,11 @@
 "b":"Altos de Sumaré",
 "lat":-22.81729,
 "lng":-47.25544
+},
+"adega altino bistro bar|osasco":{
+"b":"Presidente Altino",
+"lat":-23.53255,
+"lng":-46.76431
 },
 "adega do samba|barueri":{
 "v":2,
@@ -2287,6 +2297,14 @@
 "b":"Cerqueira César",
 "lat":-23.5634,
 "lng":-46.67611
+},
+"diversos locais da cidade|sao paulo":{
+"v":2,
+"x":"2026-12-09"
+},
+"diversos locais|sao paulo":{
+"v":2,
+"x":"2026-12-09"
 },
 "divulgacao em breve|cotia":{
 "v":2,
@@ -4940,6 +4958,11 @@
 "lat":-23.53045,
 "lng":-46.63059
 },
+"mosteiro de sao bento sao paulo|sao paulo":{
+"b":"Glicério",
+"lat":-23.54394,
+"lng":-46.63436
+},
 "mosteiro de sao bento|sao paulo":{
 "b":"Glicério",
 "lat":-23.54394,
@@ -6009,6 +6032,11 @@
 "b":"Glicério",
 "lat":-23.54645,
 "lng":-46.6316
+},
+"rua amauri 244|sao paulo":{
+"b":"Jardim Europa",
+"lat":-23.58001,
+"lng":-46.68153
 },
 "rua arari leite 789|sao paulo":{
 "b":"Parque Novo Mundo",
