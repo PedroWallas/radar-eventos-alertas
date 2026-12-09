@@ -1,17 +1,5 @@
 [
  {
-  "id": "gp de formula 1 fecha ruas muda sentido de avenida e provoca desvios no transito",
-  "titulo": "GP de Fórmula 1 fecha ruas, muda sentido de avenida e provoca desvios no trânsito da zona sul de São Paulo",
-  "fonte": "Gazeta de São Paulo",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTWJHYlJWaFNoWTBGZ2VFUF81NFllQkV3XzczQUlLSWw3WEVoMXFfdWRfY1cwM2JRd0pYVTBHakxZWHJnZXVCdWpqVGRRUHBnbHoySkFYV19RVlU5cU45NGJsODlzclpNSTBLSC1LSUQ3eDNPOFBGUEUtazlLSmliMjRIRXhjeVhMakRuTGktSUY0SXUtc2QxS2xBckVnTS1GNEN2dFhoVk9HWlN1SWdTaDV6VFo3TkV6ejdYa2xPTGdqSzJ6SmY2OVpjLWpDOGkzMEQxSkppSnc?oc=5",
-  "publicado": "2026-11-06T14:30:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "GP São Paulo Fórmula 1 2028",
-  "detectadoEm": "2026-11-07T05:11:07.341075+00:00",
-  "enviado": true
- },
- {
   "id": "horarios corrida sprint e transmissao do gp de sao paulo de formula 1 2026",
   "titulo": "Horários, corrida sprint e transmissão do GP de São Paulo de Fórmula 1 2026",
   "fonte": "Rádio Itatiaia",
@@ -22208,6 +22196,28 @@
   "artista": "Xuxa",
   "tags": [
    "pop-br"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "apos esgotar seis shows sandy e junior anunciam seis datas extras e estendem a r",
+  "titulo": "Após esgotar seis shows, Sandy e Junior anunciam seis datas extras e estendem a residência “Nada É Por Acaso” em São Paulo",
+  "fonte": "Bastidores da TV",
+  "fonteUrl": "https://www.bastidoresdatv.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPN3BBcmFORDlqbVVETG5Ec3Z2MGRIaVJzb0duRVNhcmZQVU5aTE02bUlmVjFLc19adm9hckdVemJWeDgwbHhpeVZYeDkzSW1JWVJ6V25rd0dNclZoM0puNGY5Q25WOWc1QzNMS3QwRVBpc0hxZ3B0U2U1ZEJ3NDhpTjI1TzlfZ3AyZkhOZmVrR0w5VURyNk1kbkdObFluUjNjNlBxWjUwclJoeW1WVGZkLXJncWwta0tHM3VpZ3FGRDhiU0dpRFBkTm9rTEUyNURITmR2YTNZak1GOTAzMkdTeUJJZHBxQmctVFRMRjQxbFlNUQ?oc=5",
+  "publicado": "2026-12-08T09:49:11+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "Live Nation Avenida Paulista",
+  "detectadoEm": "2026-12-09T02:40:40.484136+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.terra.com.br/diversao/musica/apos-esgotar-seis-shows-sandy-e-junior-anunciam-datas-extras-de-residencia-em-sao-paulo,8cf4c283cb1770fe7704e3bce9b4e9a7yi91zslc.html",
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-esgotado",
+   "f-extra",
+   "l-capital"
   ],
   "enviado": true
  }
