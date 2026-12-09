@@ -1,17 +1,5 @@
 [
  {
-  "id": "neural wreck toca no festival a noite depois do fim em sao paulo no dia 4 de dez",
-  "titulo": "Neural Wreck toca no festival A Noite Depois do Fim, em São Paulo, no dia 4 de dezembro",
-  "fonte": "Rato de Show",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUk0yVGd1NVREWFJnY1ZFNFYxcm4wS0ZyOWVWRVRWdFVCX1YtNmM3MFlpdkRiVm9vWkhmRHd5ZW5ueVNRb1ZPQkFJeFBTZF8zZDk0NWxqcU1scXFraVY1UlBSUkZkSkVRV3FiVU1uMVdjTmdxUmJRTVdqTTJMX2JpSy1HcFowNXhlcVBOZ0pTaUV0SU5FTU54OGM2aEU2Vm1rN24xSEVVUE5kaGhnbUdTTDBZc2E0dw?oc=5",
-  "publicado": "2026-11-06T19:17:11+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-06T21:30:33.800962+00:00",
-  "enviado": true
- },
- {
   "id": "ingressos para sao paulo x fluminense pelo campeonato brasileiro home",
   "titulo": "Ingressos para São Paulo x Fluminense, pelo Campeonato Brasileiro - Home",
   "fonte": "Home - SPFC",
@@ -22170,6 +22158,26 @@
   "tags": [
    "motor",
    "l-interlagos"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "the town anuncia three days grace e crypta no line up do festival",
+  "titulo": "The Town anuncia Three Days Grace e Crypta no line-up do festival",
+  "fonte": "Gshow",
+  "fonteUrl": "https://gshow.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRUNyenc2UTk0alRNZ2NEaHRRY1dUSm53RE14UXZRb1RuaXNqQkJwMVRFTEhtMWN1bmkxU2RmQ1A5cXVNSkduNVpxN3VnQjNjUzRCX2MzSW9VYnRQVVBwbFlkNFBid09DNjdndnZHMnhWd2EydVJZVDNTcFJhdklZa0w4dUFSbnRHbnVtSm9VdEl0Zno4TnRxeTA5aE52V3lOQmNUNmV1LUdZT0dLSXBqUUg1MHczRkZvdEhwRmhlSdIBzgFBVV95cUxQdF8yVFhyWXRMalNlYTdPODZkdjk4N0JFZjBYYzRoUmd3TXEzamoxTEk1M191SG9kaHgxTFNNQ3hReVk2ckNpaXNQbGZScm1LS2JrTENKRjE2UXBGWHBoWndFVW5WbUtKWGoxRnJrMFd5N3pfOHdCWVlyMUtlTGlWX0ZseVptZXFFTmtqRDRnN05DMk1lOXhNSXBKZHBFYThwQ200Y0psYURiMjU3QWp6cDFtdWJhNXgzOENoVlJPSGN3NU9PTElyVzB2eDdNQQ?oc=5",
+  "publicado": "2026-12-09T00:22:55+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-09T00:30:48.198957+00:00",
+  "anuncio": true,
+  "tags": [
+   "the-town",
+   "festival-musica",
+   "f-anuncio",
+   "f-atracoes"
   ],
   "enviado": true
  }
