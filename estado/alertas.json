@@ -1,17 +1,5 @@
 [
  {
-  "id": "lollapalooza anuncia lolla cabana e pacotes personalizados para edicao de 15 ano",
-  "titulo": "Lollapalooza anuncia Lolla Cabana e pacotes personalizados para edição de 15 anos",
-  "fonte": "Caderno Pop",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY3A1SHhxbEN3eHp3Q05KMUN3VVMxQTg5LVhmQmtTaTJxMXpqME5jYmJsMXZfQ3hLeG5BalhMUkRkVEM0MHozYk5oWEw4Y3dMaDhERktfMVhzQlNOWHM2ZTlkUThQTzNFQkpFZGV4OTFzMUFqYlNOUEhZNkRlVlI5YkIydEJVbkJyVUFWNFRqZkFQUXlOUXlTU3BBMUNSNURFYm5JblUyUmlnTWl6?oc=5",
-  "publicado": "2026-11-16T17:06:27+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-11-16T17:10:59.537444+00:00",
-  "enviado": true
- },
- {
   "id": "shows festivais e feiras em sp poderao ter novas regras para destinacao de resid",
   "titulo": "Shows, festivais e feiras em SP poderão ter novas regras para destinação de resíduos",
   "fonte": "Tamoios News",
@@ -23898,6 +23886,24 @@
   "tags": [
    "exposicao",
    "l-grandesp"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "faltam 100 dias para o lollapalooza brasil 2027 9 atracoes do festival somam 30 ",
+  "titulo": "Faltam 100 dias para o Lollapalooza Brasil 2027: 9 atrações do festival somam 30 indicações ao Grammy",
+  "fonte": "Mix FM",
+  "fonteUrl": "https://radiomixfm.com.br",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TVXNlSU9meExaRXdDNFR6V1ZrYlpWOVlzak9XTnJrc0FHelhQcFgxd2tBMFBSUlQ1M0RsZGNibzhCYXVUMjJuYnVnanBuU0hPM09KaHdxUzBjdUNtbGM0SUdqejU0TC1TY2NIRWRFVktTcVRuc3c?oc=5",
+  "publicado": "2026-12-09T17:40:34+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "festival música eletrônica São Paulo 2027",
+  "detectadoEm": "2026-12-09T18:21:45.833666+00:00",
+  "anuncio": true,
+  "tags": [
+   "lolla",
+   "f-atracoes"
   ],
   "enviado": true
  }
