@@ -1,29 +1,5 @@
 [
  {
-  "id": "vai a shows em sao paulo conheca a experiencia do backstage mirante",
-  "titulo": "Vai a shows em São Paulo? Conheça a experiência do Backstage Mirante",
-  "fonte": "GPS Brasília",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hb3MxRGFJbUhjRWl3ZWY1b1RiM1hCem94a3NDRU01MTlqY2tlazdPa3dyLVVNWEZDZzVYVnRoSHd0RVVyTlBzMDQ3cjhrcEdVSE5Tb3Rzb09kN1g0N0t2bVp4WFowRnZqZTlqckRSaURkVXFpWXExeWpn?oc=5",
-  "publicado": "2026-11-15T12:00:11+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-11-15T12:20:59.520544+00:00",
-  "enviado": true
- },
- {
-  "id": "fossilization e confirmado no show do my dying bride em sao paulo",
-  "titulo": "Fossilization é confirmado no show do My Dying Bride em São Paulo",
-  "fonte": "Rato de Show",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdHd1VHZ0UG04ejA2ZUViOEhOV2xZTWVrWVl1RlJrbzAtNEcwWTQya2tSV25NYVkzRnhHTGxpZk9FZkxlUmEzMk4wUnVRUlNyWTREaHRnLU91UkZGYWhSM1c5OVNTMC1rWVVFQ1BaQmFLMDE5VlVPTUdqdC1JUFNtQ25rOXpudmU2M1hzLXhOYkJ6bkRuck0tbzJ0WQ?oc=5",
-  "publicado": "2026-11-15T14:05:52+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-15T14:31:07.399381+00:00",
-  "enviado": true
- },
- {
   "id": "renner anuncia dvd homenagem a rick com show no espaco unimed",
   "titulo": "Renner anuncia DVD-homenagem a Rick com show no Espaço Unimed",
   "fonte": "diariodamidia.com.br",
@@ -23817,6 +23793,42 @@
   "tags": [
    "show-gratis",
    "gratuito"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "dono do hit always gavin james confirma tres shows no brasil em 2027",
+  "titulo": "Dono do hit \"Always\", Gavin James confirma três shows no Brasil em 2027",
+  "fonte": "Caderno Pop",
+  "fonteUrl": "https://cadernopop.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNazZfWVR2TjlFNVZWMDFRelJ4a2xaZlprX0RPMWdUOHhIM1hQNnJQNzNaZVJVOFQySTBQYVM5NlBBMmpUVlJ0VjIxN1JHemhWRHFZcmNDdENROXdEVFN4ZXNtczhkT2JhQnZFNHFET1pNbXZxMmtuY3R0cGdqMkJKUXhlRXgxN0tYdWNuSUE3MEhpa19yWTktaWMzTQ?oc=5",
+  "publicado": "2026-12-09T17:12:55+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-09T17:20:51.709892+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "feira de mulheres empreendedoras tem edicao especial de natal com 80 expositoras",
+  "titulo": "“Feira de Mulheres Empreendedoras” tem edição especial de Natal com 80 expositoras na Praça Carlos Gomes",
+  "fonte": "Campinas.com.br",
+  "fonteUrl": "https://campinas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc0tWR09GUVZIVDVsbkpjTGVvazl4VVBWNHFyQmFDeWgyZ3FOeTBVY21ySVF6Mzc4eTBLS084NGhUNEdmaUhmQWZueURSUDNXTEE3RVFsM3hET1pqZHNwV3pSUWY5WlBtaC1FMFpibEV6X3lhQjRtSGwxTWVUTnpuemQ4NnNRNWplLUFDTzlYcldrZFBPR1FVR1k0TzZMRnRTdmh1NzdYalMxXzQ0bGVpc0piYmJhVlBoUUduN0JVZHNuZW9LVktIMndWcEM1ZGs?oc=5",
+  "publicado": "2026-12-09T16:58:06+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2026-12-09T17:21:20.535103+00:00",
+  "tags": [
+   "feira",
+   "startups",
+   "natal"
   ],
   "enviado": true
  }
