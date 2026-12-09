@@ -1,29 +1,5 @@
 [
  {
-  "id": "linha 8 diamante reforca acesso a shows em sp",
-  "titulo": "Linha 8-Diamante reforça acesso a shows em SP",
-  "fonte": "Mobilidade Sampa",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMkdvTXhHUzAxeURKaWNXZWRyZ19sZ1l3eHNNb0w1WnhFWlNORld4aThmSGVvZWRYZjFUM2lmYjJpN3FtTC0wU3FDN1JNOXJ6a0dEZm5WcFlrSDNPeEVaQVdZSU5iZkFVaUgtbXV4aFpNRzU4MndWazA5aGRndUNheFZ6WWFEQzg?oc=5",
-  "publicado": "2026-11-15T11:27:23+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-11-15T11:50:57.866368+00:00",
-  "enviado": true
- },
- {
-  "id": "fifa anuncia venda de pacotes de ingressos para a copa do mundo feminina de 2027",
-  "titulo": "Fifa anuncia venda de pacotes de ingressos para a Copa do Mundo Feminina de 2027 no Brasil",
-  "fonte": "Click Guarulhos",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOekRNMzZHLTVObnhRcUtYVFhPa2RHbnJoV212UEpoT29FODlQck5ZbHRjV29fdWdmQWtrVWgwaTBEZnR3TXVQQnJqay1EOFNyc1BSbXhyeC1zVkVaeHM0bWMwZ2FnNW1COUJiT0hEdXJyRGtBRWw4UjZyMnE0dFpCV0I5MmdJWXBmN1kybnZWeVg0XzdHMlNPYkJZWTU1dnhMcU12SFAwc0xsbGJyRDBDY3B6dDA4b24zeEpkY19DT1Z0TF9WZC1rY2dQNHlxRFU5Z3c?oc=5",
-  "publicado": "2026-11-15T12:00:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show internacional em SP",
-  "busca": "anuncia show no Brasil 2027",
-  "detectadoEm": "2026-11-15T12:10:42.844898+00:00",
-  "enviado": true
- },
- {
   "id": "vai a shows em sao paulo conheca a experiencia do backstage mirante",
   "titulo": "Vai a shows em São Paulo? Conheça a experiência do Backstage Mirante",
   "fonte": "GPS Brasília",
@@ -23805,6 +23781,42 @@
   "tags": [
    "pop-br",
    "f-cancel"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "lollapalooza brasil 2027 anuncia cinco sideshows by flying fish",
+  "titulo": "Lollapalooza Brasil 2027 anuncia cinco Sideshows by Flying Fish",
+  "fonte": "djsound.com.br",
+  "fonteUrl": "https://djsound.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5pREQ3UXA2Unp1VWgyMloyZUpVclVPcmRHZ1BGZjFOdHJqZ2JXTE5icEZzV0R5M2drc3JiRXAyWVp4bmNxNnc?oc=5",
+  "publicado": "2026-12-07T17:42:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anuncia show no Brasil 2027",
+  "detectadoEm": "2026-12-09T17:10:48.256532+00:00",
+  "anuncio": true,
+  "linkReal": "https://rollingstone.com.br/musica/lollapalooza-brasil-2027-anuncia-cinco-sideshows-em-sao-paulo/",
+  "tags": [
+   "lolla",
+   "f-anuncio"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "festa do figo 2027 em valinhos confira os dias de shows pagos e com pista gratis",
+  "titulo": "Festa do Figo 2027 em Valinhos: confira os dias de shows pagos e com pista grátis",
+  "fonte": "Passeios.org",
+  "fonteUrl": "https://www.passeios.org",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ2F2bGhPcE9EdmRhTEo4b1dnanNqWHQwczBra3ZEc1VvMld4VzJzRC1QOHFWY0ZlVHdNa21uLXFQcUJSUDN6cVZiOXhDLVNNQW1kMWZ6azZxOXZ1Nk81bHUxdW1xbWN3UTJySE1DOW4tR0xpVFpONmFraDlqVUdCeHdPYmw3YkJSaDk5dQ?oc=5",
+  "publicado": "2026-12-09T16:48:26+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "evento de turismo São Paulo 2027",
+  "detectadoEm": "2026-12-09T17:11:17.203936+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito"
   ],
   "enviado": true
  }
