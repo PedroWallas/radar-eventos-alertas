@@ -1,18 +1,5 @@
 [
  {
-  "id": "shows sao cancelados no rio e no interior de sp por causa da chuva",
-  "titulo": "Shows são cancelados no Rio e no interior de SP por causa da chuva",
-  "fonte": "UOL",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUklwdWJnVU56eVFfdF9YZWNwZVl5Y0Z0TGNiNHFaQ1RZcXNFYTVzZW82X0l6OUtSNXBPQTk3OEc2VF9DNmZXTWlWOEFKcDh1dnVQcUxRY2xrWkxsODlhelNla1NiaGhxa2d3SzE5eWUtNUNiaEFRbHJTWHNOeElKbFpnZkdjNGFJR1RQYkM2SjExYnhCVHdlZ0RqcmRLSjVvVEl5ZmF6RmhSUjAxdW5IUEhqd0xSUQ?oc=5",
-  "publicado": "2026-11-08T07:13:34+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-08T12:10:41.026972+00:00",
-  "tipoAlerta": "mudanca-data",
-  "enviado": true
- },
- {
   "id": "turne de bandas porto alegrenses esgota ingressos com show em sao paulo laborato",
   "titulo": "Turnê de bandas porto-alegrenses esgota ingressos com show em São Paulo - Laboratório de Jornalismo",
   "fonte": "Laboratório de Jornalismo - PUCRS",
@@ -22400,6 +22387,23 @@
    "samba",
    "f-balanco",
    "l-interior"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "thiaguinho celebra 25 anos com show especial no pacaembu",
+  "titulo": "Thiaguinho celebra 25 anos com show especial no Pacaembu",
+  "fonte": "Billboard Brasil",
+  "fonteUrl": "https://billboard.com.br",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42MFU2V3EwZTU2a3IzMTlBaW5GSzZGWnZHZktrTV9DeFRTckF3YlBydHRNTnhMQlpsNmpRU081dEd2c0MtU3N4VjlLYURadE1qYXBiWlZqckl3dk1pT0p6MUJwZFlmQWNRbHg1MlkwWERQeENCdzR1SA?oc=5",
+  "publicado": "2026-12-09T14:46:01+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gospel São Paulo 2027",
+  "detectadoEm": "2026-12-09T15:01:34.218870+00:00",
+  "tags": [
+   "samba",
+   "l-pacaembu"
   ],
   "enviado": true
  }
