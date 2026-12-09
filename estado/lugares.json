@@ -1154,6 +1154,11 @@
 "lat":-23.54922,
 "lng":-46.63299
 },
+"camaleao bar e restaurante|franco da rocha":{
+"b":"Residencial Villa Verde",
+"lat":-23.3129,
+"lng":-46.75701
+},
 "camara americana de comercio para o brasil|sao paulo":{
 "b":"Chácara Santo Antônio",
 "lat":-23.62929,
@@ -6501,6 +6506,11 @@
 "b":"Pompéia",
 "lat":-23.52581,
 "lng":-46.6835
+},
+"sesc presidente prudente|presidente prudente":{
+"b":"Jardim Campo Belo",
+"lat":-22.12023,
+"lng":-51.41433
 },
 "sesc registro|registro":{
 "b":"Centro Histórico",
