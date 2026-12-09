@@ -2795,7 +2795,8 @@
 "lng":-46.66571
 },
 "estaleiro bar|ilhabela":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-09"
 },
 "estancia alto da serra|sao bernardo do campo":{
 "b":"Riacho Grande",
@@ -5447,6 +5448,11 @@
 "lat":-23.55641,
 "lng":-46.65564
 },
+"point da verinha|sao paulo":{
+"b":"Rio Pequeno",
+"lat":-23.58312,
+"lng":-46.75684
+},
 "point da villa grajau|sao paulo":{
 "b":"Grajaú",
 "lat":-23.73883,
@@ -5946,6 +5952,10 @@
 "b":"Barra Funda",
 "lat":-23.51945,
 "lng":-46.68165
+},
+"restaurante 7 mares|sao caetano do sul":{
+"v":2,
+"x":"2026-12-09"
 },
 "restaurante baby beef jardim|santo andre":{
 "b":"Jardim",

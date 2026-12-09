@@ -1107,6 +1107,14 @@
 ],
 "em":"2026-12-03"
 },
+"casa:point da verinha":{
+"e":[
+"Rua Maria Rita Balbino, 680 - Jardim Ester",
+"São Paulo",
+"SP"
+],
+"em":"2026-12-09"
+},
 "casa:point da villa grajau":{
 "e":[
 "Av. Grande São Paulo, 100 - Parque Brasil",
@@ -32081,6 +32089,21 @@
 }
 ],
 "em":"2026-12-08"
+},
+"https://www.ticket360.com.br/evento/34703/ingressos-para-ze-henrique-e-gabriel":{
+"e":[
+{
+"cidade":"São Paulo",
+"endereco":"Av. Francisco Matarazzo, 774",
+"fim":"2027-03-19",
+"inicio":"2027-03-19",
+"local":"Villa Country",
+"nome":"Zé Henrique & Gabriel",
+"uf":"SP",
+"url":"https://www.ticket360.com.br/evento/34703/ingressos-para-ze-henrique-e-gabriel"
+}
+],
+"em":"2026-12-09"
 },
 "https://www.ticket360.com.br/evento/661/ingressos-para-camarote-samba-2027/composto":{
 "e":[],
