@@ -1,17 +1,5 @@
 [
  {
-  "id": "video thiago aquino anuncia nascimento do terceiro filho durante show em sao pau",
-  "titulo": "Vídeo: Thiago Aquino anuncia nascimento do terceiro filho durante show em São Paulo | Bahia",
-  "fonte": "G1",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT0cyTzlsamhiWkVqUWtvR1o5MGExazYzWndmS1E1WWZtS2x6MHNaTnc0dE93WV9ZdVdZekkzNkgtYU5jalM4d09tRmc5Q1kxMjZHQU03djc5c0pab2cyOFJwZ2NNV0V6RHZ5Y0ZfUjd5NXV0aEljcFozbUFJQmVWdVhacjZQbF9KdFZqOFFzMVhJSkk1bDJ2VmExSEdUT0JBME04ZV8ybUx1ZE5RZ3JPUFZ4ZEhCOFRraklRYm1GaDFqRUpUU0E?oc=5",
-  "publicado": "2026-11-20T13:49:33+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-20T14:40:42.665158+00:00",
-  "enviado": true
- },
- {
   "id": "impacto economico da f1 em sp cresce 114 em 6 anos",
   "titulo": "Impacto econômico da F1 em SP cresce 114% em 6 anos",
   "fonte": "Poder360",
@@ -25251,6 +25239,25 @@
    "virada",
    "f-atracoes",
    "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "cidade de sp esta em estado de atencao para alagamentos nesta quarta 9 12",
+  "titulo": "Cidade de SP está em estado de atenção para alagamentos nesta quarta (9/12)",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFE2QnpVUG0zNFJSMjBVeDFEY1NST0hkYkE1cXFFd1UtTWg1M1FVM3lrRkQyb2s3elM4SjgzNDFwMV9sVFBXVGF1aDVEVEdHZk1Td0c0bTlkZkh0dXNjQk8zQjFkcFhXaHZZVkxpOHNFLVFyelM1ZTAwQlJqVFhzbzg4YUhHUjJzU0o2TnpOZE9hZkVUWXdkQnVQNm5BVVdzWFFiVzgxRHl5cEpGQjBR?oc=5",
+  "publicado": "2026-12-09T16:32:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-09T19:51:01.288423+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/cidade-de-sp-esta-em-estado-de-atencao-para-alagamentos-nesta-quarta-9-12",
+  "tags": [
+   "chuva",
+   "l-capital"
   ],
   "enviado": true
  }
