@@ -1,29 +1,5 @@
 [
  {
-  "id": "segunda feira marca o inicio da venda geral de bilhetes para o gp de sao paulo 2",
-  "titulo": "Segunda-feira marca o início da venda geral de bilhetes para o GP de São Paulo 2027",
-  "fonte": "Fato Paulista",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwQ1VmZGxXYlRtdUNlcHpaVERtYkt0LXN5eERoam5odk1pVnJpWk84UTRQUGVoTHpBUENhcU00akFfVFlBMHM0bkttQ0wxcWplWFFodFFTT01mWkJyRXVvVGRKcXRFa2E3bWxuSTlZODl4a0NmbDU0?oc=5",
-  "publicado": "2026-11-16T10:20:38+00:00",
-  "prioridade": "COMERCIAL",
-  "rotulo": "💼 Feira / congresso em SP",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-16T10:31:07.515142+00:00",
-  "enviado": true
- },
- {
-  "id": "liberation festival 2026 dimmu borgir slaughter to prevail testament e mais em s",
-  "titulo": "Liberation Festival 2026 : Dimmu Borgir , Slaughter to Prevail , Testament e mais em São Paulo",
-  "fonte": "Cultura em Peso",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSF9uaG5kOWJ1eG1fc2FDN1docGV2MV9QMmoxWUJKN2Fwam5nZXJLaEVieTl6Wkp0eGNSUk9sR1JTbzBIQ2VmWG5nOVVGUUEyZjlnbE9zX2ZLNm03SFU3bGk4RUN0cGZ0NVlTS3dFeFNjTmpQTzlLbUtEWDNTaUxIdkRzN1ZpMXpldmNmcVRoZkVTdGdXLWZ0MFNRY2YyRFBVaVB1QnJsTklSN0doRlB4bmpBc2tTQQ?oc=5",
-  "publicado": "2026-11-16T13:10:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "calendário de eventos São Paulo 2027",
-  "detectadoEm": "2026-11-16T13:21:16.888336+00:00",
-  "enviado": true
- },
- {
   "id": "garanta seu lugar em interlagos ingressos para a f1 2027 abrem hoje a partir de ",
   "titulo": "Garanta seu lugar em Interlagos, Ingressos para a F1 2027 abrem hoje a partir de R$ 545",
   "fonte": "O Mato Grosso",
@@ -23860,6 +23836,40 @@
    "pop-br",
    "f-venda",
    "f-esgotado"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "fonte:expocenternorte.com.br/eventos/13a-expocatadores",
+  "titulo": "Expo Center Norte: 13ª EXPOCATADORES A ExpoCatadores, o maior encontro de catadores e catadoras de materiais…",
+  "fonte": "Expo Center Norte",
+  "link": "https://www.expocenternorte.com.br/eventos/13a-expocatadores",
+  "publicado": "2026-12-09T18:01:44.255566+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Nova data em fonte oficial",
+  "busca": "fonte oficial: expocenternorte",
+  "detectadoEm": "2026-12-09T18:01:44.255566+00:00",
+  "tags": [
+   "l-centernorte",
+   "outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "fonte:expocenternorte.com.br/eventos/bett-brasil",
+  "titulo": "Expo Center Norte: Bett Brasil Maior evento de inovação e tecnologia educacional da América Latina, que…",
+  "fonte": "Expo Center Norte",
+  "link": "https://www.expocenternorte.com.br/eventos/bett-brasil",
+  "publicado": "2026-12-09T18:01:44.255566+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Nova data em fonte oficial",
+  "busca": "fonte oficial: expocenternorte",
+  "detectadoEm": "2026-12-09T18:01:44.255566+00:00",
+  "tags": [
+   "tecnologia",
+   "startups",
+   "educacao",
+   "l-centernorte"
   ],
   "enviado": true
  }
