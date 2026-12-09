@@ -1,17 +1,5 @@
 [
  {
-  "id": "resumo de la na minha terra de quinta feira 19 11 rosenda anuncia viagem a sao p",
-  "titulo": "Resumo de 'Lá na Minha Terra' de quinta-feira (19/11): Rosenda anuncia viagem a São Paulo",
-  "fonte": "O Tempo",
-  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQeUU5eVp5QmVHTTdOZWlIdkdoUjhoR3g5a253bTNZYWtXcTVJcUJOa01kY2VoSGEzYnlaM0toZzRYZm5TUVBGUFF1LXdEYUx3OUhqMHd1RzFtWXM4bDU2a2FQY2NJTzY2YXZVTDY0UXhQRnN0SHY4ZlM2VkNEVHhEd1VkN2l0TDhPWW54Nmw2Mkk4YzFUYXpqbTVISENxOUdNMUN1NllneFdnN1JlU1BiRVd3ZGxaaFNjUkhYb0taOEdfZVRlQ3NXWmQtWTNpXzE3SEh4N3JZdXB2WXR3aFVITXBzMUR5dFdSZG9rV0xYRktmYnZB?oc=5",
-  "publicado": "2026-11-19T09:00:15+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-20T18:50:41.905440+00:00",
-  "enviado": true
- },
- {
   "id": "caetano veloso retorna ao espaco unimed com show neste sabado",
   "titulo": "Caetano Veloso retorna ao Espaço Unimed com show neste sábado",
   "fonte": "Trambicast",
@@ -25302,6 +25290,26 @@
   "tags": [
    "f-anuncio",
    "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "apos vendaval deixar 900 mil imoveis sem luz na grande sp novos temporais preocu",
+  "titulo": "Após vendaval deixar 900 mil imóveis sem luz na Grande SP, novos temporais preocupam moradores",
+  "fonte": "ncnews.com.br",
+  "fonteUrl": "https://ncnews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZFVOc2RqdEhiMUpxa0pYbFB2el9DXzI5V3VuRUVGa0tnUTFGcmtJdnE2NldteVAzaGdGU21QaE1JZG1YYVlCZnpCdWJMaVpvODVoeF96Q0xyblppNXJXLWlCRVQzRHQ1bkxnMTNUN1dQMXhoTVpNWTlELXYzc1drY2xFR0FLbTFXZDNBRTJJMXhDak4tb1plMGpPY2FrbTRTclFoYnl0dkNYT2E2N1FULUkySVpYU2tqQkVTT3FDUmRweGZaZXc?oc=5",
+  "publicado": "2026-12-08T10:00:09+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-09T20:31:06.285288+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "construcao",
+   "chuva",
+   "energia",
+   "l-grandesp"
   ],
   "enviado": true
  }
