@@ -1,29 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/34033/ingressos-para-livinho-fazer-falta-tour",
-  "titulo": "Ticket360: Quarta · 23 Dezembro · 21h Livinho Fazer Falta Tour Espaço Unimed São Paulo / SP",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34033/ingressos-para-livinho-fazer-falta-tour",
-  "publicado": "2026-11-14T19:21:29.097603+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-11-14T19:21:29.097603+00:00",
-  "enviado": false
- },
- {
-  "id": "ccxp26 truque para pegar ingresso com preco de 2o lote usando bb visa",
-  "titulo": "CCXP26: Truque para pegar ingresso com preço de 2º lote usando BB Visa!",
-  "fonte": "Gamerscore Brasil",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR3JkcTBJZTBqQTZWUDY1WVp4R2xwdnpGbVlETVVuRkdJTUViN3cySVRVVWdBZ1ZKcWJvUkVLNzRoYWFGQjZTTXp5dkJkZTd3N19lZWJ2YzRkUkg5MFBJbGxZSy05VWhXZnJGOHNPRnNyNXluOGNxRnYzZGJYOWR5OWhQTDN4MzBDVHFwRF90ZTJGQV9IN1U5UndNLUdSUjdWZGc?oc=5",
-  "publicado": "2026-11-14T19:31:01+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-14T20:01:06.173538+00:00",
-  "enviado": true
- },
- {
   "id": "hayley williams encerra passagem pelo brasil com show marcado por surpresas e co",
   "titulo": "Hayley Williams encerra passagem pelo Brasil com show marcado por surpresas e conexão com o público em São Paulo",
   "fonte": "Moodgate",
@@ -23760,6 +23736,40 @@
    "casa-show",
    "l-vibra",
    "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "defesa civil emite alerta de chuvas fortes em sp ate quinta feira 10",
+  "titulo": "Defesa Civil emite alerta de chuvas fortes em SP até quinta-feira (10)",
+  "fonte": "MAUÁ AGORA!",
+  "fonteUrl": "https://mauaagora.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRkNhQVFCZDNSM29sZXpHTFZCdFJ4SnotVktTZF9qd1NIS05tXzBVaDJqM2RuT1JjSTFPV296ODBWMmc1WHBYcEVfQzZxSHo1YnB4TzhCNTNBVHpnQTQwVHhFalJoNWlSbFBsU1luMEtFdzBBTlM4ZWN5NVdYWnRmTUxTVG1tZzFXOHpDRnVFRU1fTzY2Wi1Dcko1YmFvSlNKODJfWEFfbUE4QXUzZjVldNIBsAFBVV95cUxNRkNhQVFCZDNSM29sZXpHTFZCdFJ4SnotVktTZF9qd1NIS05tXzBVaDJqM2RuT1JjSTFPV296ODBWMmc1WHBYcEVfQzZxSHo1YnB4TzhCNTNBVHpnQTQwVHhFalJoNWlSbFBsU1luMEtFdzBBTlM4ZWN5NVdYWnRmTUxTVG1tZzFXOHpDRnVFRU1fTzY2Wi1Dcko1YmFvSlNKODJfWEFfbUE4QXUzZjVldA?oc=5",
+  "publicado": "2026-12-08T06:06:37+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José do Rio Preto 2027",
+  "detectadoEm": "2026-12-09T16:31:17.023014+00:00",
+  "tags": [
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "shows e festas para curtir em sao paulo de 11 a 13 de dezembro",
+  "titulo": "Shows e festas para curtir em São Paulo de 11 a 13 de dezembro",
+  "fonte": "Viva a Cidade",
+  "fonteUrl": "https://vivaacidadenews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHFIN2l0WFVLU25iRHJYcHJXTXNZaW9nS09SazZhLWV0N3M5dktEeGxEZTRtNWxmdHVUWUpxaHczVW9MZmpoUkhiRkM4UnZ0Q0ZLVEtpLURKdi1XMGVKQWQ5VlpKSUVfbHRxUmg4R0tqdTN2NC1CcUV1RTVWX2NMR3ZKSjlMakNwZWJ3QlAydUJuSThLNUZjSEhOdG9FTnZsSmZ3TXVScHBXTS1CMWNVWmxvX1RaZndoeTFzZDIyUQ?oc=5",
+  "publicado": "2026-12-09T14:05:30+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2026-12-09T16:31:27.211332+00:00",
+  "tags": [
+   "show-outros",
+   "l-capital"
   ],
   "enviado": true
  }
