@@ -1,17 +1,5 @@
 [
  {
-  "id": "nunes abre investigacao sobre show contratado pela prefeitura de sp",
-  "titulo": "Nunes abre investigação sobre show contratado pela Prefeitura de SP",
-  "fonte": "Poder360",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlhqMTJ0RE1PVFhLT2xwTWdEUWxKUE1rVDA4Z09KVjBoTHJLQ0VPQlozTml5Zko0d1B3SURBMkNyM1l5Sk1nbjVMV0FKZTZmdHBhNnEtMlFGZ0tWUFVLTmlSTHQzbW52dmQzZ2d4ZWRlMUplaFVFTEprX0lhYkNzTWt0WERObjhxSW9wa2VWYVRKZWxINElEbHhHcDViQ3JzR1RMQVlYTUc2YnJ5T1E?oc=5",
-  "publicado": "2026-11-07T17:45:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-11-07T17:50:39.552230+00:00",
-  "enviado": true
- },
- {
   "id": "formula 1 cambista com ingressos do gp de sao paulo e levado a delegacia",
   "titulo": "Fórmula 1: cambista com ingressos do GP de São Paulo é levado à delegacia",
   "fonte": "CNN Brasil",
@@ -22296,6 +22284,22 @@
   "tags": [
    "l-santos",
    "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "vestibular 2027 fatec divulga locais de prova nesta quarta feira 9",
+  "titulo": "VESTIBULAR 2027: Fatec divulga locais de prova nesta quarta-feira (9)",
+  "fonte": "CBN São José dos Campos e Vale",
+  "fonteUrl": "https://www.cbnvale.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYmtHaUtLQTZoN2U1TUZjNm9HbldNRmloWF9rc3FLLTJnRnRZc1k5V0NkdXV0d1JQbjg2bzlHRkY1WXhZaXBKbi1NcXVqdmVUUUMyY3RPa3NESkQ0cXViSTVWdHlsRnNTMldURGZSVV9pVkI5T09XR1BpZll6cjE5and5ZGl3LXpJeTNTZmRoZHhwcmpnV0Z5d0R3?oc=5",
+  "publicado": "2026-12-09T11:09:19+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José dos Campos 2027",
+  "detectadoEm": "2026-12-09T11:31:20.058681+00:00",
+  "tags": [
+   "prova"
   ],
   "enviado": true
  }
