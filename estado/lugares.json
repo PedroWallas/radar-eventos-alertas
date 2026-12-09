@@ -193,6 +193,11 @@
 "lat":-23.53796,
 "lng":-46.67124
 },
+"anhembi morumbi sorocaba|sorocaba":{
+"b":"Vila Jandira Leão",
+"lat":-23.50327,
+"lng":-47.46444
+},
 "apcd|sao paulo":{
 "b":"Carandiru",
 "lat":-23.51524,
@@ -3946,6 +3951,10 @@
 "b":"Vila Madalena",
 "lat":-23.56206,
 "lng":-46.68465
+},
+"ieq casa do pai|aracatuba":{
+"v":2,
+"x":"2026-12-09"
 },
 "ifsp campus sao paulo|sao paulo":{
 "b":"Canindé",
