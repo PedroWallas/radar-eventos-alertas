@@ -1,17 +1,5 @@
 [
  {
-  "id": "maisa silva desfile looks em cliques de viagem a sao paulo",
-  "titulo": "Maisa Silva desfile looks em cliques de viagem a São Paulo",
-  "fonte": "Gshow",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWnhMYW5jaGVmUHVEejk0YlpIckdfT3lWVDYxd3p1ZGhBN1lsekdFajRhUUREUTJFRmIzbU42d0ZldzJUbE1JMjZNRDdfMTNJVzJ4eTFsSklsT3YzbXVaTmIxakVoclJxdEpHVjNoVDBFWjBlOG5McEE2OUFxNTVicDlHUmZEd0NZTGdrcVVJLTdRczVxMWk1eTNwQ2dPMEpHdFVqUDQxQkE1UzFjM0YzdXZUNFV1Sm_SAcYBQVVfeXFMTVVwWEJXU0dHcHE4NFBXNl9hdU9uaG1DMWZ0MjNJTFpjcHBheEtJWTlDQVNXZ3RRd2pXcmVVRndpM3doTlJmWFFVemhNcV91MHJTMkQ4VFY0eW5MblJXbktiQzExOFZpN0t3OFdlUFFoVFl3NXI3RExrUld2MktpX2hKbnhBQlM2aW5Zem9VOEZUcE1QRGh6LTRJU3dKWlNmc0diMnBuclhUS3ptdXVPOERYdmpaVWRNUm1WU19sVU80OE4zR2VB?oc=5",
-  "publicado": "2026-11-20T22:05:10+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-11-21T00:20:57.141278+00:00",
-  "enviado": true
- },
- {
   "id": "bloomberg linea summit debate agenda economica e oportunidades do brasil para 20",
   "titulo": "Bloomberg Línea Summit debate agenda econômica e oportunidades do Brasil para 2027 em São Paulo",
   "fonte": "Brasil Inovador",
@@ -25341,6 +25329,23 @@
    "f-venda",
    "f-esgotado",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "chuva provoca alagamentos e afeta transporte publico na grande sao paulo e abc p",
+  "titulo": "Chuva provoca alagamentos e afeta transporte público na Grande São Paulo e ABC paulista nesta quarta-feira (9)",
+  "fonte": "Diário do Transporte",
+  "fonteUrl": "https://diariodotransporte.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMHRseEY2VC1FOUJZTllXck54bTFXdEk4UGVjNFZpVlc0Njg2TjE4OHpSVlJmRmo2WDZyV2JVVU9RMms0MVJsRUlwdTd0UmkxR3A4NDFLS0VvNFpVbmIwOEJtd09SVk9rMmpwZnRxa2d4c041WXRnRTB5WjhxZS1CWkUxOWxvZHVSR1p4RUpKVTJHSlhVQ3dfaEo2THlQbGxUUHBvdUdtVTNHM0k5UWxRRUduOEhsU0RfcGd5OFdsQVdUWGZqdm5ZTkRRWEI1VEtBUEIxWE9HOEhiZUUwc1d4Y281Ny16TmVZUmc?oc=5",
+  "publicado": "2026-12-09T21:07:41+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-09T21:20:55.220478+00:00",
+  "tags": [
+   "chuva",
+   "l-grandesp"
   ],
   "enviado": true
  }
