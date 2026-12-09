@@ -1,17 +1,5 @@
 [
  {
-  "id": "santos ja vendeu 30 mil ingressos e espera casa cheia no morumbi",
-  "titulo": "Santos já vendeu 30 mil ingressos e espera casa cheia no Morumbi",
-  "fonte": "Portal Hortolândia",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUWRZMnl0UnlkN1lwcGx2MGdqNHR4bDVsWnFqMUJqYjA5LUJRWmpSV1NJTU0wUkNPbGx6Z0F1OTYxd3dJdF9yRFk0TFNDUnViaFYydktXb1QzVlpHZUJYZUdkTWlUcWRXeDdnclZtWW5PZUotRndMLVF0VDFzMTgzRkJ6T1FyT0xGc3N0NHFWcFJlVHFsemhTOXdvb25DX2ptVW5YRW9jVWUyMUZVVk1GYU5nMnhRM1o1TEFBaUxEOA?oc=5",
-  "publicado": "2026-11-20T17:45:23+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-21T22:31:10.828300+00:00",
-  "enviado": true
- },
- {
   "id": "festival nicho apresenta cinema negro com exibicoes gratuitas em sp",
   "titulo": "Festival Nicho apresenta cinema negro com exibições gratuitas em SP",
   "fonte": "Agora Litoral",
@@ -25445,6 +25433,24 @@
   "tags": [
    "parques",
    "l-interior"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "the human league anuncia shows no brasil apos 16 anos",
+  "titulo": "The Human League anuncia shows no Brasil após 16 anos",
+  "fonte": "Pipoca Moderna",
+  "fonteUrl": "https://pipocamoderna.com.br",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJazJGb3l3Qy1YQTRFM1h5N2ppM1llbkpQT2JKTlYwdi0xeHJEa19vYmlDdmhsV0VFbW12WnV5Y05ZMktLVmJiUk9uX0ZXUlBQdHM3eVZVbFRIOUVVNUxmcnRZQ0p4Q3BfTXpLX2ZEc08?oc=5",
+  "publicado": "2026-12-09T23:16:16+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia turnê Brasil",
+  "detectadoEm": "2026-12-09T23:20:47.292617+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros"
   ],
   "enviado": true
  }
