@@ -1,17 +1,5 @@
 [
  {
-  "id": "cambistas vendem ingressos para o gp de sao paulo por precos absurdos",
-  "titulo": "Cambistas vendem ingressos para o GP de São Paulo por preços absurdos",
-  "fonte": "tmc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeElyUWJwYVdDcDBhZXhKVzV3VEhRd1cwelQ0emctZmJnaGVscllqU01aZzNNNGZZNi00Y1ZGVlB2c19sSHVFLUFObFhHa0pjU2lYOGVzZ2FaOTFUZUplTFVLVURzcVBXUm1uMndMLWw1U3BKbDQxUlVMRm9VVk02bVFlSQ?oc=5",
-  "publicado": "2026-11-07T15:52:13+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-07T16:01:07.014439+00:00",
-  "enviado": true
- },
- {
   "id": "mais um brasileiro no grid da formula 1 em sao paulo max verstappen",
   "titulo": "Mais um 'brasileiro' no grid da Fórmula 1 em São Paulo: Max Verstappen",
   "fonte": "Extra online",
@@ -22283,6 +22271,26 @@
    "pop-br",
    "f-venda",
    "f-extra"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "luan santana e projeto com nattan e ze vaqueiro confirmados no verao da ilha eco",
+  "titulo": "Luan Santana e projeto com Nattan e Zé Vaqueiro confirmados no verão da Ilha Ecomax; ingressos à venda",
+  "fonte": "Blog do Gustavo Negreiros",
+  "fonteUrl": "https://gustavonegreiros.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcWw3R2tRV3VtRGE2UnQzbnB1Z1ZOU0ZuOFlqejZsSEZjaTIxb3RSUjgwbl9MXzdLNUIzcXpQUHl6OHhFeGI4QVl0ZEthN21PcUZNWDdsZ0tlemtyM2hXZ0hBREx0WG9ZaldMZFBjd0F3X0w4LWJUUlZyejlzSi0td3oxek92MHpvbjlUdmw0eUhvcUhjNTVRbVVld1FubWFFSWZTczlITGs0SWhsdHBuSkpxdGU4Z1JocjlMVVF2NFN2Nmc5d253WWFqVzIwUkc4RUxVMVc0OGFlUHdRR2ZNdG9hWmM?oc=5",
+  "publicado": "2026-12-09T08:42:24+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-09T09:22:46.917920+00:00",
+  "artista": "Luan Santana",
+  "tags": [
+   "sertanejo",
+   "nordeste",
+   "f-anuncio",
+   "f-venda"
   ],
   "enviado": true
  }
