@@ -1,17 +1,5 @@
 [
  {
-  "id": "tributo ao show alive do daft punk chega a sp nesta sexta 20",
-  "titulo": "Tributo ao show 'Alive', do Daft Punk chega a SP nesta sexta (20)",
-  "fonte": "Billboard Brasil",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02RlJWTG5wTFJDRm5pZzhqUVlBVFlHcU1kWjRHMWtRX1Y2RnNzTVVjNDh3cDNTQ1h1dEh3UDA1azJjd0J4S0NORnpyQ19fb0hYcTBGQjN2cXhsOEZTN20tUkp4RFVodlJYU0FLTw?oc=5",
-  "publicado": "2026-11-20T12:01:53+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "shows internacionais 2027 agenda Brasil",
-  "detectadoEm": "2026-11-20T12:31:22.620329+00:00",
-  "enviado": true
- },
- {
   "id": "blocos questionam megashow na paulista no pre carnaval e especialista alerta par",
   "titulo": "Blocos questionam megashow na Paulista no pré-Carnaval e especialista alerta para pressão sobre estrutura de SP",
   "fonte": "G1",
@@ -25231,6 +25219,25 @@
   "tags": [
    "carnaval",
    "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "chuwi anuncia show em sao paulo em 2027",
+  "titulo": "Chuwi anuncia show em São Paulo em 2027",
+  "fonte": "Billboard Brasil",
+  "fonteUrl": "https://billboard.com.br",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpTThqdTBDbUY0bXJ3WWFnZkRLOHNXcmJSM2xHZllXNjB4enlNX0d5NzhuZEU2Q1ZOWXlTOWtSRVJkTEVjR09zWkFWN3BtaDZyRml6NWh2R0E0ME55VjNMWmF3VFBjTHBQM3JWYVJvSU96dkE?oc=5",
+  "publicado": "2026-12-09T19:08:07+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-09T19:10:43.370501+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": true
  }
