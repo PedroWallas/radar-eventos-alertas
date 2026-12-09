@@ -1,17 +1,5 @@
 [
  {
-  "id": "no clima do gp de formula 1 sao paulo tem quatro passeios para celebrar a paixao",
-  "titulo": "No clima do GP de Fórmula 1, São Paulo tem quatro passeios para celebrar a paixão pelo automobilismo",
-  "fonte": "Gazeta de São Paulo",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVDFiaFNTMzVpdnA3RDVPVmtkRUtUaGlIdVZVUmJLZXNMb3dHaWNXTW9EMGpfZmJyc0hPMDVERmxTMnNoUGRwSzNXR0oyWFhSRWI1dTdscGNMTGFCVjVoMTdHQW80ak4yOTRjUTBMR0dLcVhpY2wxbGhZSXFnS1ZjVUw5N0FERnkwbUNENXdCdXQ2M3F6czh2Q1c4Sy1hbHdMTnl6N1llazR3Y3F4T3MyWDk1S1FLTnVLb05lYVl2LWxqWTFNZi05MWJ6Q2VpWlht?oc=5",
-  "publicado": "2026-11-07T14:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-11-07T14:20:58.081702+00:00",
-  "enviado": true
- },
- {
   "id": "lily allen explora crise pessoal em show no primavera sound sp 20",
   "titulo": "Lily Allen explora crise pessoal em show no Primavera Sound SP 20",
   "fonte": "Billboard Brasil",
@@ -22261,6 +22249,25 @@
   "tags": [
    "samba",
    "l-interior"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "the town card ingresso antecipado vira opcao de presente de natal",
+  "titulo": "The Town Card: ingresso antecipado vira opção de presente de Natal",
+  "fonte": "89 A Rádio Rock",
+  "fonteUrl": "https://www.radiorock.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPekFQNjFreEl0cG1PRmtKa3d6RTB6Y3FJQllqWlFVTEdMUTYyc2plN1hZbFpzN0s1MDZWTlAzQXBEQ0dBZ3VpWFJUUS1peTVRY01iSmFIS2pBbG0zYnlyei1VdE5RaTVfYXF5S1NZa252ajZFSWp6WFB0ZHlsdUxXeTR3?oc=5",
+  "publicado": "2026-12-09T06:29:55+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "Ticketmaster Brasil anuncia show",
+  "detectadoEm": "2026-12-09T06:51:25.776943+00:00",
+  "linkReal": "https://www.radiorock.com.br/noticias/the-town-card-ingresso-antecipado-vira",
+  "tags": [
+   "the-town",
+   "natal",
+   "f-venda"
   ],
   "enviado": true
  }
