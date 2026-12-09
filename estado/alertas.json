@@ -1,17 +1,5 @@
 [
  {
-  "id": "belo pixote rodriguinho e marquinhos sensacao fazem show inedito em sp",
-  "titulo": "Belo, Pixote, Rodriguinho e Marquinhos Sensação fazem show inédito em SP",
-  "fonte": "VEJA SÃO PAULO",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkxBcE1TREU5OGZmNHhUbGI4N2FTUXNGTFhhNW11T2R3enc1VE16NlY5RXhLVm5zMDV6Vms4WThiX05JMFg0QWZGY0FtVGdmWjNhaHJ2ZkxxNW9pWVNWMnhuUVVEaTFxb0JiVE1nRWtha01QVU5Id1A1LUNKMDNYVDU0Z0NkNHZ1X1lrY3lDLUk0UXVvRHk5UWc1RFhfRVBqUGVmS1lB?oc=5",
-  "publicado": "2026-11-20T12:00:46+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-11-20T14:00:52.333441+00:00",
-  "enviado": true
- },
- {
   "id": "video thiago aquino anuncia nascimento do terceiro filho durante show em sao pau",
   "titulo": "Vídeo: Thiago Aquino anuncia nascimento do terceiro filho durante show em São Paulo | Bahia",
   "fonte": "G1",
@@ -25242,6 +25230,26 @@
   "detectadoEm": "2026-12-09T19:21:43.089200+00:00",
   "artista": "Maurício Manieri",
   "tags": [
+   "show-outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "com atracoes da virada cultural e shows nacionais toledo celebra 74 anos",
+  "titulo": "Com atrações da Virada Cultural e shows nacionais, Toledo celebra 74 anos",
+  "fonte": "Oeste Notícias",
+  "fonteUrl": "https://oestenoticias.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb0ZmeVprS0x6UHhEeW1VX0xJNG9VVmE4MG43TDVOalo2eGFtYmtiRVlDeXJaMWhRXzFFYlUwQTNpWHAyYkItelA5ZWFVZjA1WWthSW55ZDI4bXl4bHdIbV95RV9rMmNZNm9SY0MzUngwTGZEbjBjS2Flbk9MR2pKLUFOVHhiNUZyR1JqZGtwN1lXbzlscjI1WUoyX1BoUVBrZEh4WXR6eXRTTnZmZGpZRUx5NTc?oc=5",
+  "publicado": "2026-12-09T19:20:55+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "Virada Cultural 2027",
+  "detectadoEm": "2026-12-09T19:41:33.615293+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.toledonews.com.br/noticia/toledo-celebra-74-anos-com-tres-dias-de-shows-e-virada-cultural",
+  "tags": [
+   "virada",
+   "f-atracoes",
    "show-outros"
   ],
   "enviado": true
