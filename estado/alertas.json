@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticketmaster.com.br/event/sandy-e-junior",
-  "titulo": "Live Nation Brasil: Sandy e Junior Nada É Por Acaso Pré-Venda Elo: 1 e 2/12 | Venda Geral: 3/12",
-  "fonte": "Live Nation Brasil",
-  "link": "http://ticketmaster.com.br/event/sandy-e-junior",
-  "publicado": "2026-11-24T19:51:35.996093+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: livenation",
-  "detectadoEm": "2026-11-24T19:51:35.996093+00:00",
-  "enviado": true
- },
- {
   "id": "sandy e junior confirmam volta em 2027 com 6 shows em sp veja datas e precos dos",
   "titulo": "Sandy e Junior confirmam volta em 2027 com 6 shows em SP: veja datas e preços dos ingressos",
   "fonte": "NSC Total",
@@ -25919,6 +25907,24 @@
   "tags": [
    "pop-br",
    "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "lions law anuncia turne pela america latina com show unico no brasil em janeiro ",
+  "titulo": "Lion’s Law anuncia turnê pela América Latina com show único no Brasil em janeiro de 2027",
+  "fonte": "Agenda Metal",
+  "fonteUrl": "https://agendametal.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR1MtbDYtQWtkbmlyOVoza2RZVHVWVU1TNkFzOHY3MGc2V0JtV2JYVmJMVTVJQWFkLURKaWtrVENlX28tcVAzR2p4TU95SEMwQmp0YXNiNGNWUDJJSVlhUHl6N0tpN3hZbm4tNEdZXzE0VTFiZUV0bi1MTHA2dl9UNmx6RGJqNUlSUFhRNmFJM1A2X1FabVUyQkpxclU1VUttUUVXMnNwSXlNWkV3SWNrLWxaYWZZQQ?oc=5",
+  "publicado": "2026-12-10T21:42:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia show no Brasil 2027",
+  "detectadoEm": "2026-12-10T23:00:44.184905+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros"
   ],
   "enviado": false
  }
