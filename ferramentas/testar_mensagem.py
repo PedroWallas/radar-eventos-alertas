@@ -20,11 +20,14 @@ assert "No meu voo da manhã achei esta notícia de criticidade alta:" in m[0]
 assert "1x" not in m[0] and "Radar" not in m[0] and "Apê" not in m[0]
 assert "🔴 *Nova data em fonte oficial*" in m[0]
 
-m = montar_mensagens([evento, fonte], datetime(2026, 11, 26, 20, 5, tzinfo=SP_TZ))
+alto = dict(evento, prioridade="ALTO", rotulo="🎤 Grande evento anunciado")
+m = montar_mensagens([alto, fonte], datetime(2026, 11, 26, 20, 5, tzinfo=SP_TZ))
 print(m[0], end="\n\n")
 assert "No meu voo da noite achei 2 novidades. A mais importante é de criticidade alta:" in m[0]
 assert m[0].startswith("🎫 *Expo Center Norte: 44º CIOSP* (+1)\n"), m[0]
-assert m[0].index("Nova data") < m[0].index("Show anunciado")  # mais quente primeiro
+assert m[0].index("Nova data") < m[0].index("Grande evento")  # mais quente primeiro
+# notícia comum de show (EVENTO) não toca o celular: fica só no Faro (pedido de Pedro, 10/12/2026)
+assert montar_mensagens([evento], manha) == [] and "Banda X" not in montar_mensagens([evento, fonte], manha)[0]
 
 m = montar_mensagens([dict(evento, prioridade="CRITICO")], manha)
 assert m[0].startswith("🚨 *Banda X em SP*\n*Faro · ALERTA CRÍTICO*") and "voo da manhã" in m[0]

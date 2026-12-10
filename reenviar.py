@@ -15,7 +15,7 @@ from pathlib import Path
 AQUI = Path(__file__).parent
 # importa funções compartilhadas com monitor.py
 sys.path.insert(0, str(AQUI))
-from monitor import carregar, salvar, montar_mensagens, enviar, ALERTAS as ALERTAS_PATH
+from monitor import carregar, salvar, montar_mensagens, enviar, ALERTAS as ALERTAS_PATH, AVISA_CELULAR
 
 
 def main():
@@ -24,7 +24,7 @@ def main():
     args = parser.parse_args()
 
     alertas = carregar(ALERTAS_PATH, [])
-    pendentes = [a for a in alertas if not a.get("enviado") and a.get("prioridade") not in ("REGISTRO",)]
+    pendentes = [a for a in alertas if not a.get("enviado") and a.get("prioridade") in AVISA_CELULAR and not a.get("silenciada")]
 
     if not pendentes:
         print("Nenhum alerta pendente para reenviar.")

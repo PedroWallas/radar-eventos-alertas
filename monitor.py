@@ -52,6 +52,12 @@ MAX_VISTOS = 5000
 MAX_ALERTAS = 1500
 MAX_POR_MENSAGEM = 8
 MAX_LINKS_REAIS = 15      # consultas ao Bing por execução, para achar o link real e a imagem
+# WhatsApp só para o que é grande (pedido de Pedro em 10/12/2026: "tá chegando de tudo... os eventos mais importantes").
+# O resto continua com a mesma prioridade no arquivo e no Faro (vira card, aparece no painel); só não toca o celular.
+AVISA_CELULAR = {"CRITICO", "FONTE", "ALTO", "COMERCIAL+", "COMERCIAL", "TAG"}  # EVENTO (notícia comum de show, painel da CCXP etc.) fica só no Faro
+PUBLICO_AVISO = 10000     # evento novo da agenda avisa a partir deste público...
+LOCAIS_AVISO = ["allianz", "morumbi", "pacaembu", "neo quimica", "interlagos", "nubank parque", "sambodromo"]  # ...ou em estádio/arena grande
+MAX_AGENDA_AVISO = 5      # por rodada: fonte nova na agenda não vira enxurrada (09/12/2026: 155 avisos de uma vez)
 UA = "Mozilla/5.0 (RadarEventosApe/1.0; +https://github.com)"
 TESTE = os.environ.get("MODO_TESTE") == "1"
 
@@ -438,7 +444,7 @@ def chamada(itens):
 def montar_mensagens(novos, agora_dt=None):
     agora_dt = agora_dt or datetime.now(SP_TZ)
     agora, periodo = agora_dt.strftime("%d/%m %H:%M"), periodo_do_voo(agora_dt.hour)
-    novos = [x for x in novos if not x.get("silenciada")]  # tag desligada no Faro
+    novos = [x for x in novos if not x.get("silenciada") and x["prioridade"] in AVISA_CELULAR]  # tag desligada no Faro; o que não é grande fica só no Faro
     msgs = []
     for n in [x for x in novos if x["prioridade"] == "CRITICO"]:
         msgs.append(f"🚨 {chamada([n])}\n*Faro · ALERTA CRÍTICO* · {agora}\n\nNo meu voo da {periodo} vi algo urgente.\n{n['fonte']}\n{n['link']}\n\n"
@@ -461,21 +467,27 @@ def montar_mensagens(novos, agora_dt=None):
     return msgs
 
 
+def agenda_grande(x):
+    """Evento da agenda que merece o celular: público grande ou estádio/arena. O agenda.py já filtra a partir de 3 mil; aqui o corte é o do WhatsApp."""
+    return (x.get("publico") or 0) >= PUBLICO_AVISO or tem(" " + norm(x.get("local") or "") + " ", LOCAIS_AVISO)
+
+
 def da_agenda(vistos, novos, recentes, alertas):
     """Evento novo e grande que o agenda.py achou em bilheteria ou calendário: avisa no celular e vai com data e local para virar card no Faro.
 
     Na primeira carga da agenda (marcada com "carga") os eventos só viram card: não manda centenas de mensagens de uma vez.
     """
-    fila = [x for x in carregar(AGENDA_NOVOS, []) if x["em"] > vistos.get("agendaAte", "")]
+    fila, avisos = [x for x in carregar(AGENDA_NOVOS, []) if x["em"] > vistos.get("agendaAte", "")], 0
     for x in fila:
         ini, fim = (d[8:] + "/" + d[5:7] + "/" + d[:4] for d in (x["inicio"], x["fim"]))
         dias = ", ".join(d[8:] + "/" + d[5:7] for d in x["dias"]) + "/" + x["fim"][:4] if x.get("dias") else ini + (" a " + fim if fim != ini else "")
         titulo = f"{x['nome']} · {dias} · {', '.join(v for v in (x.get('local'), x.get('cidade')) if v)}"
-        avisa = not x.get("carga") and not any(mesma_noticia((assunto(x["nome"])[0], "", set(), assunto(x["nome"])[3]), r) for r in recentes if r[0] and not r[1])
+        avisa = avisos < MAX_AGENDA_AVISO and agenda_grande(x) and not x.get("carga") and not any(mesma_noticia((assunto(x["nome"])[0], "", set(), assunto(x["nome"])[3]), r) for r in recentes if r[0] and not r[1])
         reg = {"id": ("agenda:" + x["id"])[:120], "titulo": titulo[:260], "fonte": x.get("fonteNome") or "Agenda", "link": x.get("url"), "publicado": x["em"], "prioridade": "FONTE" if avisa else "REGISTRO",
                "rotulo": "🆕 Evento novo na agenda" if avisa else "Registro (sem aviso)", "busca": "agenda do estado", "detectadoEm": datetime.now(timezone.utc).isoformat()}
         if x.get("m") in ("3550308", "3548500"):  # capital e Santos, onde a Apê tem unidade: vira card
             reg["evento"] = {k: v for k, v in {"nome": x["nome"], "inicio": x["inicio"], "fim": x["fim"], "dias": x.get("dias"), "local": x.get("local") or "", "tipo": x.get("tipo") or "", "participantes": x.get("publico")}.items() if v is not None}
+        avisos += avisa
         (novos if avisa else alertas).append(reg if avisa else dict(reg, enviado=False))
         recentes.append(assunto(x["nome"]))
     if fila:
@@ -589,7 +601,7 @@ def main():
         msgs = montar_mensagens(novos)
         ok = all(enviar(m) for m in msgs) if msgs else True
         for n in novos:
-            n["enviado"] = ok and not n.get("silenciada")
+            n["enviado"] = ok and not n.get("silenciada") and n["prioridade"] in AVISA_CELULAR
         alertas.extend(novos)
         if not ok:
             print("Atenção: alguma mensagem não foi enviada.")

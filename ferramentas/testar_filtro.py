@@ -27,7 +27,7 @@ assert mesma("Andrea Bocelli anuncia quatro shows no Brasil em 2027", "Andrea Bo
 # Eventos da agenda: a primeira carga só vira registro com data (card no Faro); evento novo avisa, se ainda não saiu por notícia
 with tempfile.TemporaryDirectory() as d:
     m.AGENDA_NOVOS = os.path.join(d, "n.json")
-    base = {"fim": "2027-03-18", "inicio": "2027-03-18", "local": "Suhai Music Hall", "cidade": "São Paulo", "m": "3550308", "url": "https://x.test", "fontes": ["ticketmaster"]}
+    base = {"fim": "2027-03-18", "inicio": "2027-03-18", "local": "Suhai Music Hall", "cidade": "São Paulo", "m": "3550308", "url": "https://x.test", "fontes": ["ticketmaster"], "publico": 12000}
     json.dump([{**base, "id": "a", "nome": "BABYMONSTER", "em": "2026-12-03T01:00", "carga": 1}, {**base, "id": "b", "nome": "A Perfect Circle", "em": "2026-12-03T04:00"},
                {**base, "id": "c", "nome": "Andrea Bocelli", "em": "2026-12-03T04:00"}, {**base, "id": "d", "nome": "Rodeio", "m": "3505500", "cidade": "Barretos", "em": "2026-12-03T04:00"}], open(m.AGENDA_NOVOS, "w"))
     vistos, novos, al, rec = {}, [], [], [m.assunto("Andrea Bocelli anuncia quatro shows no Brasil em 2027")]
@@ -37,4 +37,12 @@ with tempfile.TemporaryDirectory() as d:
     assert "18/03/2027 · Suhai Music Hall, São Paulo" in novos[0]["titulo"]
     m.da_agenda(vistos, novos, rec, al)
     assert len(novos) == 2  # não repete
+    # Só o grande toca o celular, e no máximo MAX_AGENDA_AVISO por rodada (fonte nova chegou com 155 eventos de uma vez)
+    pequeno = {**base, "publico": 4000, "local": "Teatro Ruth Escobar"}
+    json.dump([{**pequeno, "id": "p1", "nome": "Peça pequena", "em": "2026-12-04T01:00"}, {**pequeno, "id": "p2", "nome": "Show no estádio", "local": "Allianz Parque", "em": "2026-12-04T01:00"}]
+              + [{**base, "id": f"g{i}", "nome": n, "em": "2026-12-04T01:00"} for i, n in enumerate(["Feicon", "Bett Brasil", "Hospitalar", "Fenatran", "Agrishow", "Beauty Fair", "Intermodal", "Expo Revestir"])], open(m.AGENDA_NOVOS, "w"))
+    novos, al = [], []
+    m.da_agenda(vistos, novos, rec, al)
+    assert [x["id"] for x in novos] == ["agenda:p2", "agenda:g0", "agenda:g1", "agenda:g2", "agenda:g3"], [x["id"] for x in novos]
+    assert sorted(x["id"] for x in al) == ["agenda:g4", "agenda:g5", "agenda:g6", "agenda:g7", "agenda:p1"], [x["id"] for x in al]  # ficam no Faro, sem aviso
 print("filtro: ok")
