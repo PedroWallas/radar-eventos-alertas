@@ -1,17 +1,5 @@
 [
  {
-  "id": "dave matthews band confirma shows no brasil sao paulo rio e curitiba",
-  "titulo": "Dave Matthews Band confirma shows no Brasil: São Paulo, Rio e Curitiba",
-  "fonte": "Brasil Fora da Caverna",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR21yTkllQVdEdlpBbVQycDI1NDFQc3VRdTRDTlFNUGI3Q3c4VVRvWk9JQ2dLWkFJSGhnazJWSkt4YVQ3a0NEaERKQTg1T1ZRUEUxOWZhSlVnVllLUXNSYWtZbmVoUDJCNmhFbnFzYk9xVDFaUEFtTEMtblN3WjNPOUVDRkhWSFJHa3kyOFBwTGtDYUZHckNOcG90WjdFanZ5dV9RcDA1UQ?oc=5",
-  "publicado": "2026-11-23T17:00:09+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show internacional em SP",
-  "busca": "festival São Paulo 2027",
-  "detectadoEm": "2026-11-23T18:01:19.120551+00:00",
-  "enviado": true
- },
- {
   "id": "reveillon da paulista 2027 artistas e horarios dos shows",
   "titulo": "Réveillon da Paulista 2027: artistas e horários dos shows",
   "fonte": "São Paulo Secreto",
@@ -25700,5 +25688,25 @@
    "f-esgotado"
   ],
   "enviado": false
+ },
+ {
+  "id": "the town 2027 ingressos precos atracoes e datas de venda",
+  "titulo": "The Town 2027: ingressos, preços, atrações e datas de venda",
+  "fonte": "revistabusiness.com.br",
+  "fonteUrl": "https://revistabusiness.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQT3FvMVU1S2V0SHlfdXZxdlBBQ1dfR0VfYUxnS2t1cHdUVUpTWjNoQlFEWjcwVXY5RG5ENVgweXJRRVV1eHptZzV5d1ZKemxRaHNWUW1DeEEwOXNUZ1BTNFE4bXZ1RUdxRkhJR0ZmcE1QU0JZTzZ1cHdYX3RqNlByTWFQRXZoYXk4QjVCVGZ6bFJwRXdaR3daeXNNNzRzUEhERDVnQWZ0ZkdlN19QbVBfbHFfLUVSaWpnVkNPQnNXU3VvUjVMVEcyeGpVQjR5VVA0UnF5dk9VdEpKODhjYnNTVzE4cm9tRjl2OEYyN25rMzV1dWRvb1NhbE1LR1JXNWVRUVc0Zjc2aVJVdGZ5WTFsYk5NSnZ2X3VoTWlfaVhBYi1zdw?oc=5",
+  "publicado": "2026-12-10T17:52:53+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-10T18:00:48.579677+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.tupi.fm/entretenimento/the-town-2027-veja-datas-atracoes-confirmadas-e-precos-dos-ingressos/",
+  "tags": [
+   "the-town",
+   "f-venda",
+   "f-atracoes"
+  ],
+  "enviado": true
  }
 ]
