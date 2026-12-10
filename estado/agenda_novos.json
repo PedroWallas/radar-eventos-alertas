@@ -4941,5 +4941,20 @@
 "publico":3600,
 "tipo":"Congresso",
 "url":"https://visitesaopaulo.com/evento/congresso-nacional-das-mulheres-do-agronegocio-2027/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-10T20:12:28+00:00",
+"fim":"2026-12-10",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"alluz-a-busca-pela-luz-ultimos-dias-2026-12-10-3550308",
+"inicio":"2026-12-10",
+"local":"Basílica Sant’Ana",
+"m":"3550308",
+"nome":"Alluz: A Busca Pela Luz | Últimos dias",
+"url":"https://www.ticketmaster.com.br/event/alluz"
 }
 ]
