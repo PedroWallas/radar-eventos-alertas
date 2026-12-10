@@ -1,17 +1,5 @@
 [
  {
-  "id": "senacon orienta sobre cobranca de taxa adicional em ingressos para shows no nuba",
-  "titulo": "Senacon orienta sobre cobrança de taxa adicional em ingressos para shows no Nubank Parque",
-  "fonte": "RADAR DIGITAL BRASÍLIA",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMDY4X29tSG9BSy1Bdl9USjNXQl9wT1JkY2Z2bWd5REtpSkJtY0xpMkRoalAzNXg1c2labXFCakZyckxpRHBQa0pzTHN4YmFYenNKdHdWQ1FHZEZWUDR6SV9EZHVpc2JXYV9vNnhZTjQtb3ExYmU2NlYxNFBZN0hyWEQwZVpubU5iS1lBbWc0ZlU2TzM3em1lbnVMV19ZZ28yU1h5aF9JdUtiMzhCUW1feTMwcE1kU0RjaVIyMUU1YWl4ZndpZDZROGpFaHhMRGN6?oc=5",
-  "publicado": "2026-11-23T20:04:21+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-11-23T20:30:55.358640+00:00",
-  "enviado": true
- },
- {
   "id": "orquestra paulistana de viola caipira e gabriel sater fazem show gratuito na con",
   "titulo": "Orquestra Paulistana de Viola Caipira e Gabriel Sater fazem show gratuito na Concha Acústica do Taquaral",
   "fonte": "Campinas.com.br",
@@ -25738,5 +25726,26 @@
    "f-venda"
   ],
   "enviado": false
+ },
+ {
+  "id": "the town anuncia novidades para line up do festival em 2027",
+  "titulo": "The Town anuncia novidades para line-up do festival em 2027",
+  "fonte": "Portal Opinião Publica",
+  "fonteUrl": "https://www.portalopiniaopublica.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV2ZlRnZkMXBldHVoa0daeEVlVkt1aTdwQll6aDJ2V3hyY05iSDF4aGtCOTVuU3hTQWpTWEhhdTl1WnhRYXRiamRSSnNQRWZlX182RVUzMEY0QkxzdG16UWdLZlNMZGZDTXFTTXNoZnBiWGVFam8zWUl3eFB6RWdjRldsby1vNXNkVmZ2MWVNbXlweTF5SEFQUFNlemFjNTFpZVQ3OEJ2cUZtMngwaWRINnZZZ1hEN3Z1Nnc?oc=5",
+  "publicado": "2026-12-10T18:39:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-10T18:50:54.161746+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.portalopiniaopublica.com.br/noticia/14573/the-town-anuncia-novidades-para-line-up-do-festival-em-2027.html",
+  "tags": [
+   "the-town",
+   "festival-musica",
+   "f-anuncio",
+   "f-atracoes"
+  ],
+  "enviado": true
  }
 ]
