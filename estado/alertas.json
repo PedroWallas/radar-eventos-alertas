@@ -1,18 +1,5 @@
 [
  {
-  "id": "lauryn hill convoca criolo e chance the rapper para show em sp",
-  "titulo": "Lauryn Hill convoca Criolo e Chance the Rapper para show em SP",
-  "fonte": "VEJA SÃO PAULO",
-  "fonteUrl": "https://vejasp.abril.com.br",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd2NLal9mQ3l5eWtTNmEtSUFnRmRpdURWMkhiRXFmUjYxT0o1MEhaWmxVVm9nUlljbXNfYXRHd2NOX2NXZVBOdU9ZY29yaHE0ZEZFVC11c1dCS2FkMVl6dTJveDNrN3NPRzVLS2FXQXdjLTVyVldBU3F1Y0FMbDQwLVdpREdaOUY2RG84Qg?oc=5",
-  "publicado": "2026-11-24T14:41:28+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-11-24T15:00:52.335629+00:00",
-  "enviado": true
- },
- {
   "id": "gipsy kings faz show com sidney magal em sao paulo neste sabado",
   "titulo": "Gipsy Kings faz show com Sidney Magal em São Paulo neste sábado",
   "fonte": "VEJA SÃO PAULO",
@@ -25840,5 +25827,23 @@
    "pop-br"
   ],
   "enviado": false
+ },
+ {
+  "id": "dj alesso e o nome mais cotado para megashow gratuito na avenida paulista",
+  "titulo": "DJ Alesso é o nome mais cotado para megashow gratuito na Avenida Paulista",
+  "fonte": "Vanity Brasil",
+  "fonteUrl": "https://vanitybrasil.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX2p4QU1CN19zSzhPNThJam0yRngzMmdPcUJUbWVwM0RFTTVEYjFueUNCeUlzTkFmbzR3S1MxbXFaQ3htU1g1T3YtS3p5X0tVVkxMVmJ1YzhyQ0NPQ21VNjBSU1hhUHRtVFRlWnhVWmxxTmpjdUxxQjNPZ0hLZGlWaExfSEFOM2ZTQWk2Mi0xQThjU3g5ZEFoTDJTdUt5dVg3WEpmWA?oc=5",
+  "publicado": "2026-12-10T20:28:46+00:00",
+  "prioridade": "CRITICO",
+  "rotulo": "🚨 MEGASHOW / PAULISTA",
+  "busca": "megashow Avenida Paulista",
+  "detectadoEm": "2026-12-10T20:30:35.736198+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "l-paulista"
+  ],
+  "enviado": true
  }
 ]
