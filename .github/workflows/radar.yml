@@ -57,7 +57,7 @@ jobs:
           git config user.email "radar-bot@users.noreply.github.com"
           git add estado
           git diff --cached --quiet || git commit -m "radar: atualiza estado $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase --autostash || true
+          git pull --rebase --autostash || git rebase --abort 2>/dev/null || true  # runner próprio reaproveita a pasta: nada de rebase pela metade
           git push || true
       - name: Pedir a agenda do estado a cada 3 horas (o agendamento do GitHub atrasa)
         env:
