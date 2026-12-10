@@ -17,7 +17,7 @@ jobs:
   avisar:
     # roda no PC de Pedro (runner "faro"): o repositório é privado e os minutos grátis do GitHub não cobrem o monitor.
     # Para voltar ao GitHub: runs-on: ubuntu-latest (o resto do arquivo funciona nos dois).
-    runs-on: [self-hosted, faro]
+    runs-on: ubuntu-latest
     defaults:
       run:
         shell: bash   # no Windows, o Git Bash (o .path do runner põe ele na frente)
