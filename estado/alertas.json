@@ -1,29 +1,5 @@
 [
  {
-  "id": "orquestra paulistana de viola caipira e gabriel sater fazem show gratuito na con",
-  "titulo": "Orquestra Paulistana de Viola Caipira e Gabriel Sater fazem show gratuito na Concha Acústica do Taquaral",
-  "fonte": "Campinas.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcmluS0FYbkhIMkJ1dFJIN2NxQ3Q0UWRfazNram1QTGhnWmVaQlN4Y1FNeEtTUFFxUDdEdkFJOEJqdGdYVDJYRUJyOHF2eHJTZlVrMTJkLXJxWkMtWS01UEZLUzR4aTllYklRV2JxcUhEa2k1SG1BZDhhYzRFcGVZTjdSU1N6SF9pU1Z6cHVxZmlxSk9XbHRSQjIwVVpza1hfc29vMjZQTDhxZmJ1b05OWThlQ1I5REF5bXB6WS02Rk5nMkswV1lBLS1rNFhlZHp0dkE?oc=5",
-  "publicado": "2026-11-23T14:44:43+00:00",
-  "prioridade": "CRITICO",
-  "rotulo": "🚨 MEGASHOW / PAULISTA",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-11-23T21:10:35.440910+00:00",
-  "enviado": true
- },
- {
-  "id": "fonte:ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees",
-  "titulo": "Live Nation Brasil: Ms. Lauryn Hill & Wyclef Jean Celebrate 30 Years of Fugees’ The Score Venda Geral: 24/11",
-  "fonte": "Live Nation Brasil",
-  "link": "https://www.ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees",
-  "publicado": "2026-11-23T22:11:15.425374+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: livenation",
-  "detectadoEm": "2026-11-23T22:11:15.425374+00:00",
-  "enviado": true
- },
- {
   "id": "guia completo da ccxp 2026 datas ingressos convidados programacao e como chegar",
   "titulo": "Guia completo da CCXP 2026: datas, ingressos, convidados, programação e como chegar",
   "fonte": "Remessa Online",
@@ -25747,5 +25723,41 @@
    "f-atracoes"
   ],
   "enviado": true
+ },
+ {
+  "id": "rodrigo amarante anuncia turne pelo brasil e argentina",
+  "titulo": "Rodrigo Amarante anuncia turnê pelo Brasil e Argentina",
+  "fonte": "89 A Rádio Rock",
+  "fonteUrl": "https://www.radiorock.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVGI5VFRjZFFobjFDbjlkN3M5RDJHOE14RGlJRGJJellSWFNVVHZsMWpoRnhRUUo0UlpkbkNWWVFZcVFaa3BBclpHOFVscnVYWE9ldWlEUWNMY2tCYkxfQUxzekNXNFRtNU8wRE1ycTlRR0U4dXdseDU1UEo2ZExqWTdkbVJNRDY5Ml9UOUNn?oc=5",
+  "publicado": "2026-12-10T16:45:50+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia turnê Brasil",
+  "detectadoEm": "2026-12-10T19:20:48.568813+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.radiorock.com.br/noticias/rodrigo-amarante-anuncia-turne-brasil-argentina",
+  "tags": [
+   "f-anuncio",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "starrett bassani f4 encara etapa de interlagos da formula 4 brasil com patrocini",
+  "titulo": "Starrett Bassani F4 encara etapa de Interlagos da Fórmula 4 Brasil com patrocínio de naming rights renovado - Motorsport.com",
+  "fonte": "Motorsport.com - Fórmula 1, NASCAR, MotoGP, Fórmula Indy",
+  "fonteUrl": "https://motorsport.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZnFmSUJvYk5aWjliS0hkTWFydjlVTy1fZjVZWTJCVHhMWmpXYy1yQXY5OE1PWlZtZ3p1aWdKSTRwbVU2aGFmM0lHX2UxVXlNTENTSkMzOGNjdlVSd1lKQ0Mzbk9YVlkwUXRjUmhGeHNLTWd0azJxNVlUMVlybE9yVnVZS0N3NEVrbmZTS3BEVVV5LUd5VnBmeUNmVGJkOGNkRE00OVJRaGtBTzM2TEpaWk5vd3kyZWxzMFkwSHFRVkJWYWR0eTZUQzJxNDVKRTlZeHRIYmkyS241eTJsVWFVTkE0c3cwZkFpT2c?oc=5",
+  "publicado": "2026-12-10T18:35:38+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Fórmula E São Paulo 2027",
+  "detectadoEm": "2026-12-10T19:21:23.271806+00:00",
+  "tags": [
+   "casa-show",
+   "l-interlagos"
+  ],
+  "enviado": false
  }
 ]
