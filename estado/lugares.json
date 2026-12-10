@@ -1072,6 +1072,11 @@
 "v":2,
 "x":"2026-12-07"
 },
+"boteco mathias|suzano":{
+"b":"Centro",
+"lat":-23.53931,
+"lng":-46.30996
+},
 "boteco sol e bronze|sao paulo":{
 "b":"Bairro Siciliano",
 "lat":-23.52709,
@@ -7072,6 +7077,11 @@
 "b":"Barra Funda",
 "lat":-23.51889,
 "lng":-46.67503
+},
+"teatro jardim sul sala 2|sao paulo":{
+"b":"Comunidade Travinhas",
+"lat":-23.63095,
+"lng":-46.73536
 },
 "teatro jardim sul sala felipe paltronieri|sao paulo":{
 "b":"Comunidade Travinhas",
