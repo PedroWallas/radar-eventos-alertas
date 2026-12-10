@@ -1825,6 +1825,10 @@
 "lat":-23.71074,
 "lng":-46.70461
 },
+"ceu juscelino kubitschek|sao paulo":{
+"v":2,
+"x":"2026-12-10"
+},
 "chacara 3 irmaos|diadema":{
 "b":"Centro",
 "lat":-23.6905,
@@ -5873,6 +5877,10 @@
 "lat":-23.53636,
 "lng":-46.36955
 },
+"r srg claudiner evaristo dias 10|sao paulo":{
+"v":2,
+"x":"2026-12-10"
+},
 "r toldas 24|sao paulo":{
 "b":"Jardim Bartira",
 "lat":-23.51164,
@@ -6897,7 +6905,8 @@
 "lng":-47.65139
 },
 "sportzone academia|tatui":{
-"x":"2026-12-03"
+"v":2,
+"x":"2026-12-10"
 },
 "spprev sao paulo previdencia|sao paulo":{
 "b":"Glicério",
