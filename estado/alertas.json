@@ -1,31 +1,5 @@
 [
  {
-  "id": "formula e e prix de sao paulo de 2027 ja tem ingressos a venda com preco promoci",
-  "titulo": "Fórmula E: E-Prix de São Paulo de 2027 já tem ingressos à venda com preço promocional",
-  "fonte": "F1Mania",
-  "fonteUrl": "https://www.f1mania.net",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNEZSOEh3SzRDYXpVX0VLMmpXSkNCVDVROWR1NnBSbkFyVmhHSTJ6aFllYi1zTFBhSlJYQnV5MG10MzNQRTJjMk5WOGZwTFRabFloZU1RLVBmSF9NMndlZGxHQTZTNU5TSzJHY3l4bWl3bEstdHQwZ09QOUMxdG9pZnc3RVh3cHlUY01jT050MVE4LTFIemptVWU5dF85cnl4bkxWdlJ5U21aUWNmNkZGQ0RBUDFLdHJXbVNF?oc=5",
-  "publicado": "2026-11-24T18:21:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "pré-venda ingressos São Paulo show",
-  "detectadoEm": "2026-11-24T18:31:25.864944+00:00",
-  "enviado": true
- },
- {
-  "id": "bloco do silva anuncia shows no rio e em sao paulo em 2027 veja ingressos",
-  "titulo": "Bloco do Silva anuncia shows no Rio e em São Paulo em 2027; veja ingressos",
-  "fonte": "Billboard Brasil",
-  "fonteUrl": "https://billboard.com.br",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiY1NHYXVucnRVak04WEg1R0NxbXRPbEtFcVNqVGdXbnJUM0RjNTY1YlBUSDNLZWEwM3QxTXBKS0NvRTg2M2N6LVlGVEgtclduSE5KRGhtd214eWpycTRNemItTDJ3cy1EWFYyWkxLTFpmenpxUFRuRw?oc=5",
-  "publicado": "2026-11-24T13:57:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-24T18:40:42.197831+00:00",
-  "enviado": true
- },
- {
   "id": "fonte:ticketmaster.com.br/event/sandy-e-junior",
   "titulo": "Live Nation Brasil: Sandy e Junior Nada É Por Acaso Pré-Venda Elo: 1 e 2/12 | Venda Geral: 3/12",
   "fonte": "Live Nation Brasil",
@@ -25908,6 +25882,43 @@
   "tags": [
    "l-santos",
    "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa anuncia show em belem com ingressos a venda a partir de 17 de dezembro",
+  "titulo": "Xuxa anuncia show em Belém com ingressos à venda a partir de 17 de dezembro",
+  "fonte": "RomaNews.com.br",
+  "fonteUrl": "https://www.romanews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZFctckE1TTdtMFZ0djdOZHcyazlvUVhkc0hnOWt1OWtnVG1nYmhfSnNKaWZwOEtfd1dPTlNvemlqT1dUcE1GOE1ud2tqS0s1bDZqa2plR0t5U1N2aXF5RHdDSlR5SG1faEZyUGMzVHJrdVRWQWVaM21hUWphTG5FN2JoQnNmTW5qVFFFbG5SWjZhNzFwM3lBNFk3T2Ftem1nWVQ2eXZSS2J2VTdCNXQ1REw1QXl1dU5UVzVhdDBoNm4?oc=5",
+  "publicado": "2026-12-10T21:36:57+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-10T22:52:13.538526+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa anuncia show em belem com turne de despedida da nave",
+  "titulo": "Xuxa anuncia show em Belém com turnê de despedida da Nave",
+  "fonte": "OFuxico",
+  "fonteUrl": "https://ofuxico.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNi1GSWdSUTQxeDQzU0E4WXUzc0NrVDVpMEptd1hFZ3g4WnM4SkVzbGM3MGljbWNhSkZmTGliTUtIVHdUeWg5MENKVzluRzU5d2h6MjZ3cTltQjRPV0hJbDVhS1dXcXFxallYczgxUFVkd0JnUXU2OC1aUmlEUEtIRTRjTzhSNUNoaHlrR1dCcw?oc=5",
+  "publicado": "2026-12-10T21:28:57+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-10T22:52:13.539024+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-anuncio"
   ],
   "enviado": false
  }
