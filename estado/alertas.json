@@ -1,19 +1,5 @@
 [
  {
-  "id": "linha 1 azul do metro de sp opera com velocidade reduzida por falha na via",
-  "titulo": "Linha 1-Azul do metrô de SP opera com velocidade reduzida por falha na via",
-  "fonte": "Portal do Holanda",
-  "fonteUrl": "https://www.portaldoholanda.com.br",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSFlGNW53WUt4a0s2bDVaVVlsR0l6Y29qSl83NmctVndfaUFILXRUVVhORzQyYkNheTAxTTQ3VXJRMUl2SW5wT3NSVnhkMkFaeHRHVVRQQ1pCUDlHNTVtVl9Vb1E3cl9VWUlHOF9kUHI2UE9mR3FrbzlYQ3hrUVhzdm5QSjZHT1dHeGI2OG9DcllTMUtEMkM1dHNyYVFVSnNGTWNKYzI5UnVZZjhJQzlLa2FrNndjbXM?oc=5",
-  "publicado": "2026-11-24T04:49:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "greve metrô São Paulo",
-  "detectadoEm": "2026-11-24T17:42:26.213255+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
   "id": "chuva forte faz ruas virarem rios e deixa carros submersos em sp tunel anhangaba",
   "titulo": "Chuva forte faz ruas 'virarem rios' e deixa carros submersos em SP; Túnel Anhangabaú foi bloqueado",
   "fonte": "G1",
@@ -25878,6 +25864,23 @@
    "pop-br",
    "sertanejo",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "1a feira brasileira de pesquisa clinica 18 a 20 de marco de 2027 em sao paulo",
+  "titulo": "1ª Feira Brasileira de Pesquisa Clínica – 18 a 20 de março de 2027 em São Paulo",
+  "fonte": "Portal Radar",
+  "fonteUrl": "https://portalradar.com.br",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xWmFaWm5UQklrV2NsdVdud2N4M2F5ZkVPTU1NVzdVUkE2QndvaEVoZEhhck9PTWtkX1hPTGN6b0tLdjdyWHFHR3dKX0dlZ3pLTE1yLVhYX0M0NERzOXpLWFlYYzhITExzRWt0Qy1Qb0ZzUU5samNmaWEyTWphZw?oc=5",
+  "publicado": "2026-12-09T07:22:36+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira São Paulo Expo 2027",
+  "detectadoEm": "2026-12-10T21:21:00.731549+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
