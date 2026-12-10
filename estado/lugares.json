@@ -70,6 +70,11 @@
 "lat":-23.46709,
 "lng":-46.66932
 },
+"a igreja de jesus cristo dos santos dos ultimos dias|taubate":{
+"b":"1º Subdistrito",
+"lat":-23.02363,
+"lng":-45.56315
+},
 "aabb associacao atletica banco do brasil sao paulo|guaira":{
 "v":2,
 "x":"2026-12-07"
@@ -696,6 +701,11 @@
 "b":"Cerqueira César",
 "lat":-23.55714,
 "lng":-46.66133
+},
+"av paulista x r augusta jardins side|sao paulo":{
+"b":"Morro dos Ingleses",
+"lat":-23.5615,
+"lng":-46.65596
 },
 "av paulo becker 123|sao jose dos campos":{
 "b":"Vila Adyana",
@@ -2604,6 +2614,10 @@
 "lat":-23.63199,
 "lng":-46.71413
 },
+"espaco floresta|osasco":{
+"v":2,
+"x":"2026-12-10"
+},
 "espaco fm show|sao paulo":{
 "b":"Grajaú",
 "lat":-23.77272,
@@ -2656,6 +2670,10 @@
 "b":"Vila Olímpia",
 "lat":-23.58878,
 "lng":-46.67503
+},
+"espaco multiplan hall|ribeirao preto":{
+"v":2,
+"x":"2026-12-10"
 },
 "espaco nobre|sao paulo":{
 "b":"Morro dos Ingleses",
@@ -2831,6 +2849,10 @@
 "estr dr altino bondesan 500|sao jose dos campos":{
 "v":2,
 "x":"2026-12-08"
+},
+"estr santa catarina|biritiba mirim":{
+"v":2,
+"x":"2026-12-10"
 },
 "estrada do baygton|embu guacu":{
 "b":"",
@@ -5851,6 +5873,11 @@
 "lat":-23.53636,
 "lng":-46.36955
 },
+"r toldas 24|sao paulo":{
+"b":"Jardim Bartira",
+"lat":-23.51164,
+"lng":-46.40738
+},
 "r treze de maio 681|sao paulo":{
 "b":"Bixiga",
 "lat":-23.5592,
@@ -5865,6 +5892,10 @@
 "b":"Carandiru",
 "lat":-23.51524,
 "lng":-46.62711
+},
+"r votuporanga 111|santos":{
+"v":2,
+"x":"2026-12-10"
 },
 "racle|sao paulo":{
 "b":"Chácara Santo Antônio",
@@ -5970,6 +6001,11 @@
 "restaurante casa mediterranea comida arabe vinhos e eventos|ribeirao preto":{
 "v":2,
 "x":"2026-12-08"
+},
+"ribeirao preto|ribeirao preto":{
+"b":"Centro",
+"lat":-21.17754,
+"lng":-47.80645
 },
 "rinopolis|rinopolis":{
 "b":"",
@@ -6558,6 +6594,10 @@
 "b":"Jardim das Flòres",
 "lat":-23.53536,
 "lng":-46.78889
+},
+"sesc parque dom pedro ii|sao paulo":{
+"v":2,
+"x":"2026-12-10"
 },
 "sesc pinheiros|sao paulo":{
 "b":"Vila Madalena",
@@ -7850,6 +7890,11 @@
 "b":"Granja Julieta",
 "lat":-23.64818,
 "lng":-46.71611
+},
+"virtual|sao paulo":{
+"b":"Vila Ede",
+"lat":-23.49128,
+"lng":-46.58648
 },
 "vitoria hotel concept campinas|campinas":{
 "v":2,
