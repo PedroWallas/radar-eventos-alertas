@@ -1,19 +1,5 @@
 [
  {
-  "id": "chuva em sp deixa 3 pessoas afogadas e provoca queda de teto em shopping",
-  "titulo": "Chuva em SP deixa 3 pessoas afogadas e provoca queda de teto em shopping.",
-  "fonte": "Metrópoles",
-  "fonteUrl": "https://www.metropoles.com",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUmhQd3JwNkhyMTNXX2ExblVpUGxxTDh6ZXd3enJDdnRyQ2phb2hHQlJVbDdfdVlhV2dIMnk1S3QzcU5aMWs2dEg5N2JZdy1MRUNxS01na3ZxWWN6V0hOcloxQVI0QWNHUVRSQUdIMVBzSk5wbVl3alZaYkV6X0xHWmtqNHhLUGE0TDB1UXVRR3JpWFJ6NjhIaWVreWVKZ0lobHlDVUZYZHBEVkhVZEE?oc=5",
-  "publicado": "2026-11-23T00:05:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-11-24T17:42:29.116884+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
   "id": "formula e e prix de sao paulo de 2027 ja tem ingressos a venda com preco promoci",
   "titulo": "Fórmula E: E-Prix de São Paulo de 2027 já tem ingressos à venda com preço promocional",
   "fonte": "F1Mania",
@@ -25905,6 +25891,23 @@
    "f-extra",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "santos pode disputar tres jogos longe da vila e destino chama atencao",
+  "titulo": "Santos pode disputar três jogos longe da Vila e destino chama atenção",
+  "fonte": "Santistas",
+  "fonteUrl": "https://santistas.net",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnaVNmVk5ia01ILUdPYW0yMG4tYmUtLVNDckVTemRHYTQ5VFlCUjlBZWQ0bmRpOE5lUlhoUjFRUERhQms3Q3A0dUVQYkFobVFDdnpRM2cwSW9VQTBaSEtISlpsc1g5ZENtY25GaW14cHFfX0E?oc=5",
+  "publicado": "2026-12-10T21:47:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2026-12-10T22:31:25.563263+00:00",
+  "tags": [
+   "l-santos",
+   "esporte-outros"
   ],
   "enviado": false
  }
