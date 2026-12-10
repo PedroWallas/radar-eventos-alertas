@@ -1,17 +1,5 @@
 [
  {
-  "id": "show de eddie vedder em sp e uma prova de suicidio comercial que deu certo",
-  "titulo": "Show de Eddie Vedder em SP é uma prova de ‘suicídio comercial’ que deu certo",
-  "fonte": "Estadão",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORklKMGJLSDdfYkpmdEY4T0I0QlMweWVGbzdSb2YzOXpGTHBWT3dBcFpSaU5aTjlOaGtXWm55NnRFRnJ0bXB2R1hEaHptWVBDcF83RVgxcUgzV3Nnb3g1a0I0eUNUU09tRzJacmlFd284aGRpYXJ5ZG9ZZlU3NEsyVlo2TFdNQnk0ckFTNmtpdGdzX2oyMTlhM1RfdDNLYTZ5T0lTUFJ6Uncza3JEN20tZUtBUmR4Z9IBuwFBVV95cUxQYV9TVjRFTHFlbm5xVXJWQkl5ZTJOZEl1MzFhRzJiYkNaY1Z5NjhmNXFObmRlTmE5V2xmMzI4SXQ0TlNuZWVjQ0pLLU9NaHk1ZFIxSjRsTGhyYkF0TVQ1LWhqRVMwaEpVT2g1MFRoUkdkTzBNMU9DMUFtYm9IZUd1WDF3Z0htZTZDdF9FdUNQVl8zQmNMeEVXLTBpSWxYcGtWQ0VzOGNpdGVudWJtbjV4LTFnd2J4elNUUHVR?oc=5",
-  "publicado": "2026-11-21T11:58:18+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "pré-venda ingressos São Paulo show",
-  "detectadoEm": "2026-11-22T11:31:08.544292+00:00",
-  "enviado": true
- },
- {
   "id": "solange almeida e coroada rainha de bateria da aguia de ouro em sao paulo",
   "titulo": "Solange Almeida é coroada Rainha de Bateria da Águia de Ouro, em São Paulo",
   "fonte": "Gshow",
@@ -25511,6 +25499,23 @@
    "pop-br",
    "f-venda",
    "l-capital"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "atencao alcateia o nosso lobinho chegou jao e isabel teixeira posaram juntos no ",
+  "titulo": "Atenção, alcateia, o nosso lobinho chegou! 😍🐺 Jão e Isabel Teixeira posaram juntos no tapete do #PrêmioMultishow, nesta quarta-feira (9). O cantor levou a atriz, que interpreta a Morte durante os shows da turnê “Memórias Póstumas” e estará na apresentaç",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3Vl8ySnpVR1VWRE9oeEJpc2lMbWc3ZW1sTlRUa0lFaEMwZVByQXJUTV8zR3Vtd2l0bEVzUGNTMjMwcmtGa3J4aThuNkZldUN6TXItNVpR?oc=5",
+  "publicado": "2026-12-10T02:03:30+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Jão\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-10T02:52:24.020525+00:00",
+  "artista": "Jão",
+  "tags": [
+   "pop-br"
   ],
   "enviado": true
  }
