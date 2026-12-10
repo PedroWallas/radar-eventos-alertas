@@ -1,29 +1,5 @@
 [
  {
-  "id": "unna x anuncia album de estreia e apresenta show especial em sao paulo com parti",
-  "titulo": "UNNA X anuncia álbum de estreia e apresenta show especial em São Paulo com participação de Clau",
-  "fonte": "The Music Journal Brazil",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQXI2amVtNGczLUI2QW5NVnRkR0xmb2FHeTBmY3htYlJJV1U4ZFluRXRfVUVSbFc4aVdoaUtfZFR2M3pPei1uUGhOckg4OTQzMXdoVXo5Vlp1dW5VdU9kcUE4eXl0b1kyVnhyaG1ncjFIUTJsNEJLVW5ZQk52TEhaa21qd0FwNkYtQmFPNUJhSmNaNXR1cFF2ZFRkQUo0eGxqcjFTazNZZTh4WGpibU1FN3JCVWFXNXNwVjZLTUk3Tm9HMEVBZGpj?oc=5",
-  "publicado": "2026-11-24T03:03:03+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-24T03:20:41.971400+00:00",
-  "enviado": true
- },
- {
-  "id": "johnny marr em sao paulo quais classicos do the smiths podem entrar no show",
-  "titulo": "Johnny Marr em São Paulo: quais clássicos do The Smiths podem entrar no show?",
-  "fonte": "Alpha FM 101.7",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbWItZGRpNWFDbmpVcnBQVmVBRHhmU0I2cXBqQ050R2diWlNETzZqNUFjVEVwVHBxTVF4b3FuNnRQZkwzd25EbHduelFwSG9Lel9keURMQjFHRkp5U1VsLWJXLUloTlppXzdsSjljNENtMDZacEh2NlN6TjJISnljd0VnT0s0cC1aelloRzE5S3hCWFFuanhTVmF2SU5aYWpUUHJIZEMwYjhFUQ?oc=5",
-  "publicado": "2026-11-23T15:49:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-24T04:01:06.501505+00:00",
-  "enviado": true
- },
- {
   "id": "fugees em sao paulo show precos e ingressos",
   "titulo": "Fugees em São Paulo: show, preços e ingressos",
   "fonte": "Moodgate",
@@ -25806,6 +25782,46 @@
   "tags": [
    "natal",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "estrus tour tove lo anuncia show extra no brasil em 2027 e mostra que tem muita ",
+  "titulo": "“ESTRUS TOUR”: Tove Lo anuncia show extra no Brasil em 2027 e mostra que tem muita demanda!",
+  "fonte": "papelpop",
+  "fonteUrl": "https://www.papelpop.com",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdWxtZWhBOEowN1FPV3BRSGt6dzZIb01OU1F6QV9oQUsxalZFNTlMa3VveUYtQjNQUWEyaHBEaXk5aVVaX0dyZzhYUjVrX2dKVlg1dWR6T1M2NElGYjZ3WE9FWE94bnJZZGg5cGNkc3IzOVdSTEhNX000angyWlN3TXdCY2h6TGEzMkxGX2YzQnNWaUJReVFuSXozUGtNVGJXMkt4VjE4NFJ1RjFTVm4yNFRkZjBVX3dfZWhWS2FB?oc=5",
+  "publicado": "2026-12-10T20:07:05+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-10T20:10:42.076777+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "f-extra",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sesc parque dom pedro ii inaugura com shows e teatro gratis",
+  "titulo": "Sesc Parque Dom Pedro II inaugura com shows e teatro grátis",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://www.abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wd0FheUlnUDRrcUJ2bS01djlrNWVibXZvTWNyQlNXekhRVzFaS0VYRmsydTdRNHRTcGNjOEFpM3BfYmRlTHo4OEhySTNGaW5aUVJZNWlFdW9JTnphNzZORUhoaFJ5Vl9xSTlOcEljOHVjdk9nd19yVzZ4aWg?oc=5",
+  "publicado": "2026-12-10T19:42:43+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "k-pop show São Paulo 2027",
+  "detectadoEm": "2026-12-10T20:11:48.588623+00:00",
+  "tags": [
+   "show-gratis",
+   "teatro",
+   "sesc",
+   "parques",
+   "gratuito",
+   "inauguracao"
   ],
   "enviado": false
  }
