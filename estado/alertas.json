@@ -1,19 +1,5 @@
 [
  {
-  "id": "risco de alagamentos complica transito em sao paulo que registra quase 400 km de",
-  "titulo": "Risco de alagamentos complica trânsito em São Paulo, que registra quase 400 km de lentidão durante chuva forte e alerta severo",
-  "fonte": "Gazeta de São Paulo",
-  "fonteUrl": "https://www.gazetasp.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORHE3TlFPM2ZTUWNwUkZUd3ZsVzhCQ2sxMzAyMDhYbkhDRUZUZVNGTVlFcmRNV2R5TmswWG1lZXdvOE40YmZwNnltNGxiM2RCaGpRLVR4X3RYR3BTQzRKRjJxNTdMTktsbnljMUhxVTI5Vjd6MVlpRWJJMzRJZVc0X0piVmk2cW1vV0cyY1k4a2lyUnczSmNaZXJtWk9Dc1AwSGJSbTI1dnZuelpmQzFVMlMzNlc1VXFYRTRWcUZuTnc5U2lLWm9PVms5b3F4RnI2ZVJkeFVHQkJEZVAtVkh0ejU4YWt1OHNkOXdWYzJCR0VUcFdBR3AxbVQ2bw?oc=5",
-  "publicado": "2026-11-23T19:26:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-11-24T17:42:29.116550+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
   "id": "chuva em sp deixa 3 pessoas afogadas e provoca queda de teto em shopping",
   "titulo": "Chuva em SP deixa 3 pessoas afogadas e provoca queda de teto em shopping.",
   "fonte": "Metrópoles",
@@ -25897,6 +25883,28 @@
   "tags": [
    "natal",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "tove lo anuncia show extra em sao paulo veja data e como comprar ingressos",
+  "titulo": "Tove Lo anuncia show extra em São Paulo; veja data e como comprar ingressos",
+  "fonte": "tracklist.com.br",
+  "fonteUrl": "https://tracklist.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRFh3YnJaRVpadHRLNDB1eE9tYUhKV0FLZHRJWXAyTE1zeWZlVC0temlLRlpXSVhNSWpVNmczUVZPQVgzM1NnMVRvdmppUEt0ZzR5cW1IVml4R1VUamJsQWxnOEhzb210NjZpSXdXNXUtM2gyWGFfcE5YQ1VsZ3BIbU5zNTZaNjNhV1NkMHU3OFZmaVItV091ZlYyenhCMTJFbVE?oc=5",
+  "publicado": "2026-12-10T21:46:15+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-10T21:50:45.671232+00:00",
+  "tipoAlerta": "mudanca-data",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "f-venda",
+   "f-extra",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
