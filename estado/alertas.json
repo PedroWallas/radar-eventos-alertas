@@ -1,17 +1,5 @@
 [
  {
-  "id": "defesa civil reforca alerta para chuva forte em todo o estado de sp entre doming",
-  "titulo": "Defesa Civil reforça alerta para chuva forte em todo o estado de SP entre domingo (22) e terça-feira (24)",
-  "fonte": "Tamoios News",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOU9EcW5NSHRIbEdhWEE5SXh0ZF9kckVRZWlVZjF2VTc2VFI5QnJ3YjNjVXZJWGxJNGo1aWdJd2FUdHphbnR3U3dWVkh5T0hHSEx6Vnp6Y3VRbEU1ZXdrUkthRjhsdG15ckRUdTRTTHc0WXRMdUtNQnJMS2txUFZIZGFBVDFUSDJpeUxDOHB3N2NnLThIQnlRLTB0ZkxfQmdaUnlwcEpXQ21wQlNIME9tUEU5TkloNEg4LTVKSmRJSG9OY28zbURzSA?oc=5",
-  "publicado": "2026-11-22T11:00:45+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "feira de hotelaria São Paulo",
-  "detectadoEm": "2026-11-22T11:20:44.700081+00:00",
-  "enviado": true
- },
- {
   "id": "show de eddie vedder em sp e uma prova de suicidio comercial que deu certo",
   "titulo": "Show de Eddie Vedder em SP é uma prova de ‘suicídio comercial’ que deu certo",
   "fonte": "Estadão",
@@ -25504,6 +25492,25 @@
   "tags": [
    "l-interlagos",
    "outros"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "sandy e junior superam 600 mil ingressos vendidos em sao paulo",
+  "titulo": "Sandy e Junior superam 600 mil ingressos vendidos em São Paulo",
+  "fonte": "Pipoca Moderna",
+  "fonteUrl": "https://pipocamoderna.com.br",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XYXJ0ak1Ial84cHFPZmRLcF8zY1A0bWRYRFk4QXc1RWo3ejZObi0wM0tJOE9jWERYNURRMUlBRXcxWF9rRE9oWjVQSTRwbXcweE9fbjdua0gzV3hESXZGVFBVdHA2MFdTZmhTNWg4NFlLYVhEdnJF?oc=5",
+  "publicado": "2026-12-10T01:16:23+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-10T02:02:21.767771+00:00",
+  "artista": "Sandy e Junior",
+  "tags": [
+   "pop-br",
+   "f-venda",
+   "l-capital"
   ],
   "enviado": true
  }
