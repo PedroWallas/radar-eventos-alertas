@@ -1,18 +1,5 @@
 [
  {
-  "id": "monica vai ao morumbis para jogo do sao paulo entenda ligacao historica com o cl",
-  "titulo": "Mônica vai ao Morumbis para jogo do São Paulo; entenda ligação histórica com o clube",
-  "fonte": "O Tempo",
-  "fonteUrl": "https://www.otempo.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQc19NVC10NUhjUjNZZGNjN2E1ZkM3b3hoTzYxRWRCVWdNRS1DZGJ3TDlIcnktWnozb0N4bjVUQW5fTGMzVDVlYVFnQU9HbTFBa3J1SUxsTmExMHRxZ1lHaGhiUEdJdF9MSGQyVjFPT3BpVTNDblRfRl9BRUQ5eE83ZTZZdEFsT29Vd3dUdE1yTUFJUmxaVlB1b2JaRVZ6Q2sxRUl6ck1BRnFwN2hudm1EWnhSQTlOMVhUaDB5Vmk5QXVZd29TWGhWWk9hRThUTXNGWWFGQUNYZExjNmRDSFNCM3MzMThVZ1VuWUE?oc=5",
-  "publicado": "2026-11-26T16:15:20+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "NFL jogo São Paulo 2027",
-  "detectadoEm": "2026-11-26T18:41:16.188513+00:00",
-  "enviado": true
- },
- {
   "id": "sao paulo impulsiona ecoturismo e aventura no abeta summit consolidando destinos",
   "titulo": "São Paulo Impulsiona Ecoturismo e Aventura no Abeta Summit, Consolidando Destinos Sustentáveis",
   "fonte": "Jornal Digital da Região Oeste",
@@ -26287,5 +26274,24 @@
    "esporte-outros"
   ],
   "enviado": false
+ },
+ {
+  "id": "prefeitura de sp preve gastar r 20 milhoes no show da virada na paulista",
+  "titulo": "Prefeitura de SP prevê gastar R$ 20 milhões no Show da Virada na Paulista",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObHdhYlFkVEx4OTVTM2NEVU5lRlJPT0JKVEVPek5sQlEtMmlubWpyRGRZOFpyOTRmMHV3ZWxvcUVvekZtMXRMZ0xLaVAwTDJMUFFzZ3RWNHo5elFJSDA2Y1hyOXA4LWJnVFF0WmVfeDViV3hSQnVKVjdXeUZQbUdNcmpmeFlBWEg2UXMxeFNxY293QW1BZVE4RnFqV1FpYTI3U3VmZGpkYUowQWZlbHc?oc=5",
+  "publicado": "2026-12-11T18:36:00+00:00",
+  "prioridade": "CRITICO",
+  "rotulo": "🚨 MEGASHOW / PAULISTA",
+  "busca": "Live Nation Avenida Paulista",
+  "detectadoEm": "2026-12-11T19:40:42.236110+00:00",
+  "linkReal": "https://www.metropoles.com/sao-paulo/prefeitura-de-sp-preve-gastar-r-20-milhoes-no-show-da-virada-na-paulista",
+  "tags": [
+   "prefeitura",
+   "l-paulista",
+   "show-outros"
+  ],
+  "enviado": true
  }
 ]
