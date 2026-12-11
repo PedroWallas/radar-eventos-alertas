@@ -1,19 +1,5 @@
 [
  {
-  "id": "australian crawl volta apos 40 anos e anuncia cinco shows no brasil em 2027",
-  "titulo": "Australian Crawl volta após 40 anos e anuncia cinco shows no Brasil em 2027",
-  "fonte": "VEJA SÃO PAULO",
-  "fonteUrl": "https://vejasp.abril.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVWVlN3hXX1JRdlFfN2dhWVRaUjAteDl3dlhxYi1fRzVMN3JnN052ZlpGaEJyQlQ1Vm1SX0c4Qy1xQTdHM3ZWTWJzWGpQQk1nSmtKT0xjM1ZoVWw2a25yTloyQ3ljdXN1VW1VMUczWUI4U212Szc1ckRzVHNOSERKdnhB?oc=5",
-  "publicado": "2026-11-26T21:32:54+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show internacional em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-26T21:40:46.989956+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "vi festival mario de andrade traz shows de negra li luedji luna e evinha apresen",
   "titulo": "VI Festival Mário de Andrade traz shows de Negra Li, Luedji Luna e Evinha, apresentação de Vera Holtz e conversa com Milton Hatoum e Andrea Del Fuego, no centro de SP",
   "fonte": "Prefeitura de São Paulo",
@@ -26325,6 +26311,22 @@
   "tags": [
    "reveillon",
    "turismo-sp",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "faesp show estreia em avare com foco em pequenos e medios produtores paulistas",
+  "titulo": "Faesp Show estreia em Avaré com foco em pequenos e médios produtores paulistas",
+  "fonte": "sentidohorario.com.br",
+  "fonteUrl": "https://sentidohorario.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM2w5SzN0Uzg5QXFlVGdTLVpqWTNVcmtBSzZfNG5qS2otdU5nYmZnZ29iMUZZVTVHbG1RWlN4MVVwRklhZnEwWkRXeFhtUUJTU0xHYV9sVFhiZjk3NUNzOWpZV3hXdFgxVWtIRmNqaVJ3VlphdGRpY013V19TU3dNaFdjalRsZkw0ZEVjd1RYamVwTVRhYUZMeG42SVFwZ0NhaVRuUnd0bG1MN3ZUaHc?oc=5",
+  "publicado": "2026-12-11T14:53:55+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "musical estreia São Paulo 2027",
+  "detectadoEm": "2026-12-11T21:11:20.930945+00:00",
+  "tags": [
    "show-outros"
   ],
   "enviado": false
