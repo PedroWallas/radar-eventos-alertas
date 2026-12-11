@@ -1,18 +1,5 @@
 [
  {
-  "id": "epica anuncia segundo show da turne the symphonic synergy em sao paulo",
-  "titulo": "EPICA anuncia segundo show da turnê “The Symphonic Synergy” em São Paulo",
-  "fonte": "Drops de Jogos",
-  "fonteUrl": "https://dropsdejogos.uai.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWldlQ3cxZFBkMXFTa0otaUpVaHhmVjBmYm0tVkQ5QUJpTGpGRHNmV0ZKLUt2bDdYcFB2QWhhVC1ubnBreUt5b0x5TmdxRkJsZXJyVkIwNnVvbzFFY3pTaWVERGJrdUxhWUFwcl9xUzljb2R1Z2gwazFEUnJHZ3NOaTE2WjJsV2E4MDBJSmFSNkZ2MnhYdlkyczFoT0FZUHU1ZDZzcFNhMWZRd09YY3pVWmlhMGZYRlQ5Y2tpTQ?oc=5",
-  "publicado": "2026-11-23T23:12:51+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-24T21:20:42.100156+00:00",
-  "enviado": true
- },
- {
   "id": "morro de sao paulo beira 100 de ocupacao no feriado e se prepara para festival d",
   "titulo": "Morro de São Paulo beira 100% de ocupação no feriado e se prepara para Festival da Primavera",
   "fonte": "MundoBA",
@@ -25957,6 +25944,23 @@
   "tags": [
    "pop-br",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "feira do livro e de autores sorocabanos realiza 10a edicao no sesc",
+  "titulo": "Feira do Livro e de Autores Sorocabanos realiza 10ª edição no Sesc",
+  "fonte": "Portal Sorocaba.com",
+  "fonteUrl": "https://sorocaba.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPODJyMDZMV0xSanc5a3h4R25iUGpzYWhBd3JBTGNfbGFPNU16b2duZUszLUxvWWxJZk5HQUgzdjQxZzkxRjEtWnZNdGV4ZTdCQjUwS2tlVDNBMVlMNU9TVjV1SHBXYlA3N0U1YWVVZktNZ0tMRDJHdzQ5T2U0QlFvVkhIdk52eXlOOVRCZjZyamFZSXAwclRYY3I5d01Lal9CNUNTSldPVQ?oc=5",
+  "publicado": "2026-12-10T08:46:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Sorocaba 2027",
+  "detectadoEm": "2026-12-11T00:11:26.551669+00:00",
+  "tags": [
+   "livros",
+   "sesc"
   ],
   "enviado": false
  }
