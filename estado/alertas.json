@@ -1,19 +1,5 @@
 [
  {
-  "id": "site oficial athletico x sao paulo informacoes sobre a venda de ingressos para a",
-  "titulo": "Site Oficial » Athletico x São Paulo: Informações sobre a venda de ingressos para a torcida visitante",
-  "fonte": "Athletico Paranaense – Site Oficial",
-  "fonteUrl": "https://www.athletico.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVWVTcjB0aGJpeWRoOGRFRFZxM1gzaktUUEcxcWt4LWtYM3hkRHFzZUc5V2ZZRWk0Z3YxZGN0a05OUnhTenBfVEVULUlldUk5Vm5pNV8xLS1UbE1IMW5ReV9ueGUtYXdYSXFkNU5qN1VUU05HeGJNV042cE1xX1RySzVkWXpsQjlyajZ5TGlTeWlRN2ZMMUxFS29wVzItUFhwd25UQlpMQXFTSVV4QlpUZWFSZEZla0IyUWVwaXFuWDM?oc=5",
-  "publicado": "2026-11-24T08:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-26T03:31:13.213548+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "chuva de ate 110 mm pode provocar alagamentos e inundacoes em sp rj es e mg nest",
   "titulo": "Chuva de até 110 mm pode provocar alagamentos e inundações em SP, RJ, ES e MG nesta quinta-feira; veja a previsão do tempo",
   "fonte": "G1",
@@ -26184,6 +26170,25 @@
   "detectadoEm": "2026-12-11T16:41:42.389228+00:00",
   "tags": [
    "geek"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "samba teatro e festival multicultural agitam o fim de semana na baixada santista",
+  "titulo": "Samba, teatro e festival multicultural agitam o fim de semana na Baixada Santista; confira",
+  "fonte": "A Tribuna",
+  "fonteUrl": "https://www.atribuna.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVy03eVhfRmZGaTR4MDlmMldpcHJDMldLWUVWTUdBdFNsZFBtMzJERnAwNzBPUTU2WUpVUUlNVzhzc21JRXBtV0VQT3dneVA1eUN4ZDFtXzVoYXlPNl93OFpfZkRvUTRJQkdabDcwT0hkeWxUakMzYkJra0FxdGVaVWp4cUZWcjA0cngyZVJTb1o1cW9mZjRNcTdJMHRHWjRDN25vaW5iS1VKLU1fQndXbWM4UjRsOG02MW9ONVB1blljMV9fTFRVRi1yMlBLMUdpM29URi1zVnV0c1FYTWc?oc=5",
+  "publicado": "2026-12-11T16:29:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-11T16:51:25.970026+00:00",
+  "tags": [
+   "samba",
+   "teatro",
+   "l-santos",
+   "festival-outros"
   ],
   "enviado": false
  }
