@@ -1,20 +1,5 @@
 [
  {
-  "id": "deep purple anuncia nova data de show adiado em sao paulo veja",
-  "titulo": "Deep Purple anuncia nova data de show adiado em São Paulo; veja",
-  "fonte": "Alpha FM 101.7",
-  "fonteUrl": "https://www.alphafm.com.br",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV0hPWFRNX0N5R1B0MGI2ODhSMEYwX25EcHlNQXJCcjduTF81OVZvanNRalR6Q2doX1JONVlEdVItWHdLRDNGRi14aE4tajFuby1KckV0UHkwdS00NVpMN3NyN0JYaDVEZEtEZXEwRDA0V1lsdXFmUG9rTTRWN1p1WmpldndXY0VrYS1lS05jNW1HTHRWVV9JbGlSSXB2QQ?oc=5",
-  "publicado": "2026-11-25T16:24:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-25T16:30:41.545431+00:00",
-  "tipoAlerta": "mudanca-data",
-  "linkReal": "https://whiplash.net/materias/news_665/385272-deeppurple.html",
-  "enviado": true
- },
- {
   "id": "final do palmeiras muda acesso a show no nubank parque entenda",
   "titulo": "Final do Palmeiras muda acesso a show no Nubank Parque; entenda",
   "fonte": "NossoPalmeiras",
@@ -26068,6 +26053,23 @@
    "f-venda",
    "f-guia",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "alcaraz enfrenta guto miguel em sp entenda como vai ser o jogo de exibicao deste",
+  "titulo": "Alcaraz enfrenta Guto Miguel em SP: entenda como vai ser o jogo de exibição deste sábado",
+  "fonte": "ge",
+  "fonteUrl": "https://ge.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRUhfRng2RURqb1E4cmVPTVA2RVdmTmV1U0V2WnR4anktdWs4UTVzdU1acEFRaFpjMWlJY2hmb3d5RnpSZ09ZZ3hlRkEtM2pfRllrb29fTzhYUWVSV2o4UkZLWVVFT0IxYkp4aFpOMHJNNjJlLUx1TmJRWEo0V19XTG5UQzluc09hRGpnRmk4UHlrd1EtODQ4ekV0OVA2UGVhNEk5NGwwRzNlSGwxcU9oeHNZZC1kSjIzSDBnUHRocUdHVl90anpxTC1JeHdhcFdzcHJoclNR0gHkAUFVX3lxTE94a0g3MXFRazV5UnRhUTN1d3lhdmJZN2hSRVJBU1dvcDRvZTBKck15WE5kak5rVlFhQ3g0R0MwYlhsMVlVd3g4R3l0bVdHeThtRzlnZEVYMUtuc0hQRDlyTDVUN2g1aU1SdHI0RFp4YTZQTW9VZHFLMGRrbTNMWUlnbVRINFpzTk5yNkNsbWFPdDlKRmF5SUlkNS1iNVNwa3pCV09lVmgwS2Jla2xfVkhtNTNtMkhjRTBBSk9Ea0ozOTI3aTZ2Z2hoTUFMUU53V1pYcDI4eF9LUnRRTDFXTC0zWFFmTQ?oc=5",
+  "publicado": "2026-12-11T11:00:01+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "NBA jogo Brasil São Paulo",
+  "detectadoEm": "2026-12-11T11:31:22.633123+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
