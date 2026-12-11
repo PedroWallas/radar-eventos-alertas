@@ -1,18 +1,5 @@
 [
  {
-  "id": "nunes vai reduzir valor pedido por patrocinio ao carnaval e ao megashow",
-  "titulo": "Nunes vai reduzir valor pedido por patrocínio ao Carnaval e ao megashow",
-  "fonte": "Metrópoles",
-  "fonteUrl": "https://www.metropoles.com",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQlhtcW5WTTlrbUdRNE9SakVTOFVaMkpJaGNyWjcyb2FVNTUwUlNJcG5PV3k3cVpkR2ZnOGxWQjZFVDItdFM4TGx0dmJMV2JER1BuM3l6S0dYall5RVNCM25uZWhqNXNZZ3FjbzN1aDlFXzJLSUgwMXFhWUJMYVRYRlg4b3cyUktXZlFhQ3hqM3lGU3J1R0pmaGRkVnZTcE00X0VmNFJCUFkzcVZLU3R6UHExZTI2enNGRW1hcTFhb3Jhbjg?oc=5",
-  "publicado": "2026-11-25T18:10:00+00:00",
-  "prioridade": "CRITICO",
-  "rotulo": "🚨 MEGASHOW / PAULISTA",
-  "busca": "megashow Avenida Paulista",
-  "detectadoEm": "2026-11-25T18:20:34.769303+00:00",
-  "enviado": true
- },
- {
   "id": "nubank parque recebe seal em seu primeiro show solo em arena no brasil",
   "titulo": "Nubank Parque recebe Seal em seu primeiro show solo em arena no Brasil",
   "fonte": "Grupo Jota Sidney",
@@ -26098,6 +26085,25 @@
    "pop-br",
    "f-venda",
    "f-extra"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ministerio publico vai investigar nova falha na linha 8 diamante em sp",
+  "titulo": "Ministério Público vai investigar nova falha na Linha 8-Diamante em SP",
+  "fonte": "CNN Brasil",
+  "fonteUrl": "https://www.cnnbrasil.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdElyUVJVS1p1Zm1lSmdIWFRubXVoT1V0NjFaZU1JMzZKMXByZ3NPSXpkeElHckt4Zmg1RFBxblNMQVFIVlIyNzJzT0s1UGo4ZUE3cHcyYWpBamVQb2xwYmR5TWo2WTRuUWNUNFlkSFBFLUd2ZjMtZFlzaHVCYmdHaEppa0tQSkFNeUlRVTdIdEQ1RWg0dC1fVHRoV0F2cjd5LXpaSjRSalliV1BKc1NkSVBJSUFlamN1REZpYQ?oc=5",
+  "publicado": "2026-12-11T11:33:27+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve CPTM ônibus São Paulo",
+  "detectadoEm": "2026-12-11T13:20:59.710280+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "trem",
+   "falha",
+   "l-capital"
   ],
   "enviado": false
  }
