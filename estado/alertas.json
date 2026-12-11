@@ -1,20 +1,5 @@
 [
  {
-  "id": "chuva provoca alagamentos afeta circulacao de trens e interdita vias em sp",
-  "titulo": "Chuva provoca alagamentos, afeta circulação de trens e interdita vias em SP",
-  "fonte": "G1",
-  "fonteUrl": "https://g1.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaUI1WlUzZ2k4STlwMlZ4bExjM0xBaEktcWFFbURQT1hpVHJQQU5LVGNnOVhGSWNzZ3BicU9pOFZJZHNCbnJDdU5iYmtnUllrcS1rOER3MkdPZG1GRWVDellWcURYQmFTLWxERmowSGhBUXVWSTFmZTRobTVqWnBucTZ2SGtDOXdwNHpyM2lnVGYxRDNtVWxtOWNYVnFOOW5LdVZoandaZDdrMERaaE0zdEliWUdhLXZrektDaUxWS0tUYjBDU3UtZlZ3alZWZ9IB3AFBVV95cUxPcmY5dFVXRkJsODdjWURYcUVXQWFhcXhHQlFqbWx4T1pQVTRURzhNTFBBNTNINUp6UnFVeUhtOWpBYnFkYmZucTY3ZFVVMm1rTnFHaUEzTE5CS1BqWlJieVRhcDFmdy1TMGVwbk5NRFlaQU5LVGtLWnZKWjE1WmZKdDlHU3BUNGlLYk1fWGVWVVpzYVVSWmN2Qzk4OFlSTUdWMC0yZGg5Ym5VWEg0N0k0MjlIV09zNm4zTThOeXRDUDlSbjBDUGFtQS1CNFg0dmtpZzBDYWdsRHVmc0w0?oc=5",
-  "publicado": "2026-11-25T09:39:38+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-11-25T10:00:51.700971+00:00",
-  "tipoAlerta": "ruptura",
-  "linkReal": "https://g1.globo.com/sp/sao-paulo/noticia/2026/11/25/chuva-provoca-alagamentos-afeta-circulacao-de-trens-e-interdita-vias-em-sp.ghtml",
-  "enviado": true
- },
- {
   "id": "sao sebastiao sp antecipa o clima do verao com shows reveillon e carnaval em ter",
   "titulo": "São Sebastião (SP) antecipa o clima do verão com shows, Réveillon e Carnaval em terra e no mar",
   "fonte": "Blog do Amarildo",
@@ -26024,6 +26009,24 @@
   "tags": [
    "sertanejo",
    "rh"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "saiba quais os shows internacionais confirmados para 2027 no brasil",
+  "titulo": "Saiba quais os shows internacionais confirmados para 2027 no Brasil",
+  "fonte": "Caderno Pop",
+  "fonteUrl": "https://cadernopop.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSEw1SHRJTnQtamNsZTV3RlhweGhVZVhUbVJuUklYYVM3NTQ3NXRVTjFESW1La3FQNVU2cDZlcnZkdnRMdWd3Y01DT1JDZHlvOTBqcHpJMXFZd2VrWm1pR3lZak1LSmgyOHM0NDgtRE5GQlZmNFBfNVpHWFhTVGsxNE1aSUNrUkpNTlBDQUNXWVJVc3lIeHp5RlNB?oc=5",
+  "publicado": "2026-12-11T03:10:16+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "maratona São Paulo 2027",
+  "detectadoEm": "2026-12-11T03:41:08.719874+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros"
   ],
   "enviado": false
  }
