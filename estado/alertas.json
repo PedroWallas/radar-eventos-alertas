@@ -1,20 +1,5 @@
 [
  {
-  "id": "corinthians esgota reservas de ingressos para duelo contra o gremio na neo quimi",
-  "titulo": "Corinthians esgota reservas de ingressos para duelo contra o Grêmio na Neo Química Arena",
-  "fonte": "Meu Timão",
-  "fonteUrl": "https://www.meutimao.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd1FBWkNCbk8yZTB1V25KUExNRHF4VS10SWhVbWo4V3o3NnI4NWkyUkhZbUFLMjFmaHBXVXJXZ25HeEY3NGNERnpEbkhXMzJFN2tnbUQyd0toZmhGdW5IWnBMdC1vbVdiZXoxTXpRM2t2QTVqM2phaW95OFRIczNtdml1VERILXdhbzJNai1zcDVWQW1hZk53bnpiQ2dNdVVlM0ptT2tjd2J2WW16TmxacFR0RXZ0M1ZfRjF1NVJrU29TeDBmYTF6WGJKXzZpOW5u?oc=5",
-  "publicado": "2026-11-26T18:39:39+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "show Neo Química Arena 2027",
-  "detectadoEm": "2026-11-27T02:30:59.922643+00:00",
-  "anuncio": true,
-  "linkReal": "https://www.meutimao.com.br/noticias-do-corinthians/544870/corinthians-esgota-reservas-de-ingressos-para-duelo-contra-o-gremio-na-neo-quimica-arena",
-  "enviado": true
- },
- {
   "id": "sao paulo x remo tricolor tenta encerrar jejum de cinco jogos no ultimo duelo em",
   "titulo": "São Paulo x Remo: Tricolor tenta encerrar jejum de cinco jogos no último duelo em casa",
   "fonte": "Muita Informação",
@@ -26379,6 +26364,24 @@
    "reveillon",
    "l-santos",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "renato albani apresenta show de humor em sp neste domingo",
+  "titulo": "Renato Albani apresenta show de humor em SP neste domingo",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://www.abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1X2lWOVZ1czhKNlZGVDBxajNhNGRvMlM2Y3NqdGNWdC1WeWcyVklkUHk1ZzZsdWdhWFpHY2szVjZIWm9paUpsTWtOaGNoR1JSVHRjZHFjeEUzYWdqcnNvV1dXbEZlNWZSbFBJMUQwd0JySlZidGY1bkRYb1M5ZVk?oc=5",
+  "publicado": "2026-12-11T16:43:55+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "stand-up comedy São Paulo 2027",
+  "detectadoEm": "2026-12-11T22:51:22.828090+00:00",
+  "tags": [
+   "standup",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
