@@ -1,18 +1,5 @@
 [
  {
-  "id": "ed sheeran em sao paulo confira os horarios dos shows",
-  "titulo": "Ed Sheeran em São Paulo: confira os horários dos shows",
-  "fonte": "Midiorama",
-  "fonteUrl": "https://www.midiorama.com",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ2dTSDZaWkhUWkxVNEI3ek1JUmxvdXBLZEo5ZXp5RzNVZm9mUW4zMlhjb2FiRlUwSndEbXU5WEZtWUN1dzJsTFU0RklhOTZJWU1EODBSWVFqR3dXUG40MXlzVUZOQ0w5M1VTSHpqV0tyTGE1YlVyYndmOFRBM2tXTDhvTmV2Zw?oc=5",
-  "publicado": "2026-11-26T17:17:10+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-11-26T23:30:57.150628+00:00",
-  "enviado": true
- },
- {
   "id": "agenda cultural de sao paulo shows teatro exposicoes e mais",
   "titulo": "Agenda cultural de São Paulo: Shows, teatro, exposições e mais",
   "fonte": "Estadão",
@@ -26349,5 +26336,22 @@
    "l-anhembi"
   ],
   "enviado": true
+ },
+ {
+  "id": "alesso tour pelo brasil com show misterioso em sao paulo",
+  "titulo": "Alesso tour pelo Brasil com show misterioso em São Paulo",
+  "fonte": "Agitossp",
+  "fonteUrl": "https://www.agitossp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNjl4VXRaSXhPdXdvcDVfSVVfOW9fZHJCZVZJUGdJamt4QVhsQVE2ZmczQ2ZEVTVpMmlwQlJJd2VBVUhHZWZ2R1JWRUZCY1NFQUN0VFJEajBfY3VCZTVPRjRpRkJrUEhESGRKR1R3Sl92V0ZIRHZoVE9ENEJuTGt3ZVkwbkFVYjRpNVQ3WWx3?oc=5",
+  "publicado": "2026-12-11T21:31:59+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "calendário de eventos São Paulo 2027",
+  "detectadoEm": "2026-12-11T21:41:21.185859+00:00",
+  "tags": [
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
  }
 ]
