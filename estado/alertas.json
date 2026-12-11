@@ -1,18 +1,5 @@
 [
  {
-  "id": "agenda cultural de sao paulo shows teatro exposicoes e mais",
-  "titulo": "Agenda cultural de São Paulo: Shows, teatro, exposições e mais",
-  "fonte": "Estadão",
-  "fonteUrl": "https://www.estadao.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeHMyM3lWeGYyN0FEejJIZ29qVjltbzY3T3JRamJKZXZiUURldkNGUGFiOFVJWVBBWFJqTXAwSXdOb09jcFVuZG16am5FZlhEMnRad20yZ055QmZwMHFyTnpmN0c2SGpHRS14NzBaN3hGMklZWTFJXzlkTVlrSWRCOGFiV0pzSFV4S1I2WGlndGo1STBnbFNYWk54WDRfTFBLb0g2ZHVYMTBDMno1NjZJZDVsWWI3eGh6WTdoNGVR?oc=5",
-  "publicado": "2026-11-26T15:02:52+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-11-26T23:30:57.151132+00:00",
-  "enviado": true
- },
- {
   "id": "primavera sound sao paulo 2026 veja horarios dos shows ingressos e como chegar",
   "titulo": "Primavera Sound São Paulo 2026: veja horários dos shows, ingressos e como chegar",
   "fonte": "Caderno Pop",
@@ -26351,6 +26338,26 @@
   "tags": [
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "renault segue sua trajetoria no universo do tenis como parceira do sao paulo sup",
+  "titulo": "RENAULT SEGUE SUA TRAJETÓRIA NO UNIVERSO DO TÊNIS COMO PARCEIRA DO SÃO PAULO SUPER MATCH E EXIBE O LINEUP DA NOVA RENAULT – ABC da Comunicação",
+  "fonte": "ABC da Comunicação",
+  "fonteUrl": "https://www.abcdacomunicacao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWjAtWXEweVg2U3dwT2poQkxpWkhVejhtQVg2YWJ0Wi1QNXBkbVB4eXItNjIwTFBkTGJDempnMnFpajAwVDRUUjNGel9SOWpiWWROQnpJOFhZdnpfX0VvNktqSC1Dcm9tX1lFYkFxSFdVTzNWWldIT2JudU9OTjVJY3lVQS1nVDUzdVJua3hNeWs3VFNoU3gxdVpUV210cDQ2enBhVmRUX2RhUTQydXVlWllDSGlYeXRkaHNUZGtGU1Z3a25na2ZpS0RoRkJMYkxCVUcwbVRZcFBTWlRxM0hycVQ0Nk5XQzZGS08ydUJyaw?oc=5",
+  "publicado": "2026-12-11T21:56:34+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-11T22:00:51.221774+00:00",
+  "anuncio": true,
+  "tags": [
+   "festival-musica",
+   "tenis",
+   "f-atracoes",
+   "l-grandesp"
   ],
   "enviado": false
  }
