@@ -1,18 +1,5 @@
 [
  {
-  "id": "santos conversa com quatro clubes e avalia estadios para mandar seus jogos entre",
-  "titulo": "Santos conversa com quatro clubes e avalia estádios para mandar seus jogos entre janeiro e fevereiro",
-  "fonte": "ge",
-  "fonteUrl": "https://ge.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPMG9KeFl4d0ZYMDNvUWlReWtBaUxTMDhGdEZRUEppaE5PaTNGdmMtRnQ1UUx1S294a1hPZ2FSaEUwbHNUc0JEZ1hDdnE2QnpkMGk5R1hfQ1ZWRW9ZSlc4TjM1N2hTN1NvdXdFV2M1d2VoSkhWOWV5NHlhYTFOOWRzdGo1OWZsSU1PbkdpSGdKbXdnWWZFLUJmZVNTTWx0aER1MzB6TC15SjBZdmNZWEdsZGlSZzdLNWVrUlVCQUh1MDViWGN4aE5XUi12c2tCYWNMWmFaZEdQenliUjlPN3VyZkl2ODJudzRZVGw2VlZmTWtWSF9FNEhCbDllZFozbTVDWTQwQWlwMGlPcDRkLVRSUUNkem9kTy1kc2s0SkxrdlR4MjjSAaMCQVVfeXFMTzBvSnhZeHdGWDAzb1FpUXlrQWlMUzA4RnRGUVBKaWhOT2kzRnZjLUZ0NVFMdUtveGtYT2dhUmhFMGxzVHNCRGdYQ3ZxNkJ6ZDBpOUdYX0NWVkVvWUpXOE4zNTdoUzdTb3V3RVdjNXdlaEpIVjlleTR5YWExTjlkc3RqNTlmbElNT25HaUhnSm13Z1lmRS1CZmVTU01sdGhEdTMwekwteUowWXZjWVhHbGRpUmc3SzVla1JVQkFIdTA1YlhjeGhOV1ItdnNrQmFjTFphWmRHUHp5YlI5Tzd1cmZJdjgybnc0WVRsNlZWZk1rVkhfRTRIQmw5ZWRaM201Q1k0MEFpcDBpT3A0ZC1UUlFDZHpvZE8tZHNrNEpMa3ZUeDI4?oc=5",
-  "publicado": "2026-11-26T17:43:43+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show MorumBIS 2027",
-  "detectadoEm": "2026-11-26T20:30:53.634734+00:00",
-  "enviado": true
- },
- {
   "id": "expresso transatlantico faz dois shows na sim sao paulo",
   "titulo": "Expresso Transatlântico faz dois shows na SIM São Paulo",
   "fonte": "Rato de Show",
@@ -26305,6 +26292,22 @@
    "gratuito",
    "restaurantes",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ldo de 2027 e vetos presidenciais estao na pauta do congresso na terca",
+  "titulo": "LDO de 2027 e vetos presidenciais estão na pauta do Congresso na terça",
+  "fonte": "BOM DIA GUARULHOS",
+  "fonteUrl": "https://bomdiaguarulhos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1FHM0VkcnVuQ0M5SEVpZGVwNUlMR3VScHFMS0hkMERaTkhCQzRMRl9pdU51V2t0UlNZRFVENmpJTzlkanNsMXhQQk9pLUJGWXlNNjd4YlYyUHY4UFNjaS1PVnlua2VRSDNGbW9ndWdmS2xMZ0R0MUE5akRZYjNXSXpPZDNMVlFVbWwyYzVGeGpPZ19BcUIxekVhVkZfWGREcng1UlJtWVd1SkdROTJyRjFsaHNydw?oc=5",
+  "publicado": "2026-12-11T20:06:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "congresso internacional São Paulo 2027",
+  "detectadoEm": "2026-12-11T20:41:07.403152+00:00",
+  "tags": [
+   "congresso"
   ],
   "enviado": false
  }
