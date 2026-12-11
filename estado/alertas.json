@@ -1,19 +1,5 @@
 [
  {
-  "id": "nomade festival 2027 anuncia anitta baianasystem e gilberto gil em sao paulo",
-  "titulo": "Nômade Festival 2027 anuncia Anitta, BaianaSystem e Gilberto Gil em São Paulo",
-  "fonte": "www.jwave.com.br",
-  "fonteUrl": "https://www.jwave.com.br",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMS1iOGxJWTI4aTJGaTJMMlhpOUN6aWJ3bmJibEg1TEtuOFYzdm5haXFJUXNDcGtBNk5uLW52S1dKRHZ2Z2NJUVF3Z3dvclhac1NKY1YyS2x6WnRVeDY2TmhxR3gzUjBZbFZCTUhoMFNvVU1uUjUxOExyUDdRVUVSelBrLWx2MVZMaXNqVU5IWTUxTjkyLWFZSk9WdHZyaS1oWkpRM1hmT1d0OHFmMkM4?oc=5",
-  "publicado": "2026-11-25T20:54:12+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-25T21:00:41.804199+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "bastidores viagem no dia do jogo e clima de oba oba geram ruido no santos apos d",
   "titulo": "Bastidores: viagem no dia do jogo e clima de \"oba-oba\" geram ruído no Santos após derrota para o Grêmio",
   "fonte": "ge",
@@ -26155,5 +26141,23 @@
    "l-capital"
   ],
   "enviado": true
+ },
+ {
+  "id": "pitty fara show em jundiai em 2027",
+  "titulo": "PITTY fará show em Jundiaí em 2027",
+  "fonte": "Jornal Jundiaí Agora",
+  "fonteUrl": "https://jundiagora.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5OeUlwRG83bEhvTVZnQ1FSeTB0YTFCM0xTN0hTYzlMd05hMEhqejVEX2JKbjhkNy1XUzN6bFhFSVlYMUJtQnpJ?oc=5",
+  "publicado": "2026-12-11T12:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Jundiaí 2027",
+  "detectadoEm": "2026-12-11T16:01:20.659954+00:00",
+  "tags": [
+   "f-anuncio",
+   "l-interior",
+   "show-outros"
+  ],
+  "enviado": false
  }
 ]
