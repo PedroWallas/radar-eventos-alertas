@@ -1,19 +1,5 @@
 [
  {
-  "id": "palco tarantino encerra circuito com show gratuito de bandas independentes pauli",
-  "titulo": "Palco Tarantino encerra circuito com show gratuito de bandas independentes paulistanas",
-  "fonte": "Wikimetal",
-  "fonteUrl": "https://www.wikimetal.com.br",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc1kzNXpIR2NfOU9yaFMxTjQ4Z3JPdDVvRlZtU0RoUFNRSmEweFFpME4wMjJUdzlxNHJMRkNvbGpEZVNxSjZqWTlXQ2haNEpfZjBvU0tVTm5Vc3NCWWNDcVdUNmpvVDdJQkdDVjhaTl84Smk5a3dQbDZOZ1hoQ1QzQUZKVGxWNjZrN0x4TVJlMlFIT2_SAZgBQVVfeXFMUGFSQU9xTDlscTR0TUNLb0lCenNNaGJCM0tkWV9ZUFBFX2JBMUJ2MEtjV0VSREl3U2pwU0ZZSFFHN3g3UVh3SktPdFBhRjFCbjAzcy1tTXd5T05XektGMkxiUmFMbFd3MDJZV3ZOdHNBZ3VDUDlEdm1ENGZzT2ZnaTNJVFREbFoyS1NwR1JZUU1SNGRGY3VmZ20?oc=5",
-  "publicado": "2026-11-25T15:05:46+00:00",
-  "prioridade": "CRITICO",
-  "rotulo": "🚨 MEGASHOW / PAULISTA",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-11-25T15:10:47.206046+00:00",
-  "linkReal": "https://www.wikimetal.com.br/palco-tarantino-encerra-show-bandas-independente-paulistana/",
-  "enviado": true
- },
- {
   "id": "deep purple anuncia nova data de show adiado em sao paulo veja",
   "titulo": "Deep Purple anuncia nova data de show adiado em São Paulo; veja",
   "fonte": "Alpha FM 101.7",
@@ -26062,6 +26048,26 @@
   "tags": [
    "pop-br",
    "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "djavan 50 anos em sao paulo horarios ingressos e servico",
+  "titulo": "Djavan 50 anos em São Paulo: horários, ingressos e serviço",
+  "fonte": "Billboard Brasil",
+  "fonteUrl": "https://billboard.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlaEIzUjJobk52TVVjdURQY0F6TGE4cGZNbW1UdmNabXFONTl2ZDdHV2g4MWhNdTM0OHZ4WkI1NDUzbU95b1NhM05FbkVwMFFYSzFHUk1NYXRaWWtBbVRhVHdGcUtuYzJNZWtHNDh4Z0tiMDB0cWVwbWZ3?oc=5",
+  "publicado": "2026-12-11T11:00:52+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Mercado Livre Arena Pacaembu",
+  "detectadoEm": "2026-12-11T11:21:05.885682+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-br",
+   "f-venda",
+   "f-guia",
+   "l-capital"
   ],
   "enviado": false
  }
