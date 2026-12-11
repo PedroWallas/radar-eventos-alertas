@@ -1,19 +1,5 @@
 [
  {
-  "id": "ed sheeran inicia turne na america do sul e se prepara para dois shows em sao pa",
-  "titulo": "Ed Sheeran inicia turnê na América do Sul e se prepara para dois shows em São Paulo",
-  "fonte": "jwave.com.br",
-  "fonteUrl": "https://www.jwave.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQWt1WDNqOWo4bG9GdVNKeUdDWjhONEdvSy0yVklmWk43S2ZVUmRaMXZLNDRUU3Q1UXFKS21LNXJuaHRjMmJpN2w5dEt1Y3piTHpIblZELWdEbGZXTXA1NmhFd3dPWWhSbmh0N3lSMDVCd09tM3p4ZXFtaG90SzQwSnRFRVgycl9vejl0Z2w5YzJVVlJNSW5kQURSWm9kRThLOGhqYk1XQWNtMDV4OWdfUEpQald6QWot?oc=5",
-  "publicado": "2026-11-25T14:44:22+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-11-25T15:01:01.163429+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "palco tarantino encerra circuito com show gratuito de bandas independentes pauli",
   "titulo": "Palco Tarantino encerra circuito com show gratuito de bandas independentes paulistanas",
   "fonte": "Wikimetal",
@@ -26058,6 +26044,24 @@
    "nordeste",
    "f-venda",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "jao desembarca na capital com a turne memorias postumas",
+  "titulo": "Jão desembarca na capital com a turnê Memórias Póstumas",
+  "fonte": "Correio Braziliense",
+  "fonteUrl": "https://www.correiobraziliense.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeHg4RTJfR3h0STV4WEw2dThrSE1qMjgxb1p5Q3RIbjBUMllLSG04RTFpV3ZyanZPUFZ2YkhUTDIxcXk1Zkl4SHlUYl9idTlEQzBBbXNlZERWZi10Zk41WDI4N1NlSHdpNGsyZ0RFZXlYdzQ1RHBZS3VSQk5WaTI4UWM4Um4tVWszWWRYZnAyQndOZU1MTHVmOWJER2c3Q2pJNnItRTJDMFFUQ2ZWbERQdFdHZWFfaEg2ZFByUThXa1czUlFoak040gHMAUFVX3lxTE1mU0s0eWpkRkozM0hLQkVXeUhPblViSC15cERmOHYtd0pWbVM4b2N3blVNcFJCX3M0R1JjVHVpWnRwX1JHa2FuazNEMHZNSzdJcWhrYjBETlBXQW1VOHF3d2ljNU5zdVgyNm8tVk93N042eUptb05lNmdUZmE1Z1BVTlF1ZTJyb2J3VnVIWnU5MkxRdzJMN2J6elVSREhoVmN2bDBGWDA3cVcxSG1JTjloUDg1M1F2eXlDWjk3N0t3MFNvcnpwUm0tWjFrYg?oc=5",
+  "publicado": "2026-12-11T10:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Jão\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-11T10:31:58.628741+00:00",
+  "artista": "Jão",
+  "tags": [
+   "pop-br",
+   "f-anuncio"
   ],
   "enviado": false
  }
