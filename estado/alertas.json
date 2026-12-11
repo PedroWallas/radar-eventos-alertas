@@ -1,19 +1,5 @@
 [
  {
-  "id": "chuva provoca alagamentos derruba arvores e causa transtornos no transito e nos ",
-  "titulo": "Chuva provoca alagamentos, derruba árvores e causa transtornos no trânsito e nos trens em São Paulo",
-  "fonte": "O GLOBO",
-  "fonteUrl": "https://oglobo.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUlReUoxaXMzRS1MMndyandmR01QbEE5VjFnMndCZjItLVdZU0gxUFQzTjJsT3dYcERISnBUZlc0elhoS2EzX2RHVE9HS0NEU2dnM1UxM2c3RnF6eGM5ZWhMb0Z2Z1ZWQ2pUeXFEdEF6eEJ1a2NDVlJjZVBzb3ViSXFWZlFzRDNQQnNNZVJqeXRSdnNGajNEYlNWUnJ4YmRHVlhORmh2VU5ZX03SAboBQVVfeXFMT3ZpZzhXLUxseE1GaVpSUXVubTdubVVUR3JIQ0U0dEVVNWJwMzBFajdpUnh5N0VSZEF5UTBMZE5JOFlMaGxvanFFZ1lIS2cwWHJNMkNhMkVKN1MyR2h1NXA5TFZ5cmw2ZlV0NjNobWNVZ1BDcjhsVG9nbWhPMkpmdlBLWTE2T0RYdDB0eGNrTmdXSDVQVGlsSFRwWXM2YzRGV1Z0eTBmc0c5LWRQUV9pUU1FS3A3UHJvNnRn?oc=5",
-  "publicado": "2026-11-25T11:52:04+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-11-25T12:10:50.276165+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
   "id": "trama afetiva exibe jaquetas de guarda chuvas descartados na avenida paulista",
   "titulo": "Trama Afetiva exibe jaquetas de guarda-chuvas descartados na Avenida Paulista",
   "fonte": "Espaço do Povo",
@@ -26035,6 +26021,24 @@
   "tags": [
    "f-venda",
    "festival-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "zayn homenageia fas brasileiros apos show unico em sp minha segunda casa",
+  "titulo": "Zayn homenageia fãs brasileiros após show único em SP: \"Minha segunda casa\"",
+  "fonte": "CNN Brasil",
+  "fonteUrl": "https://www.cnnbrasil.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGs1WGdYUVFTcDFGRU95dG9TWThtWmZ2ZDQxTV9IYVppRDFlT3J2VzZMdmRTTWhISzg3b0pORG9kZWdtdWlHdDdjREtGMnlkcEpyX0RsamtkX0d2dktyQ0l5a1FMQk9NTXFVTHEzTFlDdDg5WDhLeTlMa3FxSmJLLTJMWWU3dnZGZzFmZVpQemlCSzdsQTYwZTRpZlNESDEzdWJVaEZlQlhHZUlVX3E4VkxXZEt6dXdpRFNJ?oc=5",
+  "publicado": "2026-12-11T05:58:15+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-11T06:50:47.266562+00:00",
+  "anuncio": true,
+  "tags": [
+   "show-outros",
    "l-capital"
   ],
   "enviado": false
