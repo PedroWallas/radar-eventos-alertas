@@ -1,18 +1,5 @@
 [
  {
-  "id": "shows e festas para curtir em sao paulo de 27 a 29 11",
-  "titulo": "Shows e festas para curtir em São Paulo de 27 a 29/11",
-  "fonte": "Viva a Cidade",
-  "fonteUrl": "https://vivaacidadenews.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdl9XbHJ6c29BOEJ5aUFobkhVdmJ3T2E3Rm5VVWdfN2g0elBJU0QxTnhzOWtOcllVb2l2OGM0cHR0WlVFTlNndEp1M0NubDNGTmFLdkdoMEE5UXByTjdhTnNSMlNIY1llZ2JBM2k1TXRpaUhVU3ZiVjRWdXhDUE1VZDVpNUhxaUU0dkZhT1laRk9Db3hUTElxSVpTVjRTQ1ZEZjlrZTdGWFYxcURuSC00YU4xb09IX3ZiVGRB?oc=5",
-  "publicado": "2026-11-25T15:05:05+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-11-25T19:00:34.834151+00:00",
-  "enviado": true
- },
- {
   "id": "black eyed peas e joao gomes sao atracoes em festival de musica do nubank em sao",
   "titulo": "Black Eyed Peas e João Gomes são atrações em festival de música do Nubank em São Paulo",
   "fonte": "Guia Folha",
@@ -26109,6 +26096,24 @@
    "agro",
    "l-interior",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa em belem veja precos dos ingressos e datas de venda",
+  "titulo": "Xuxa em Belém: veja preços dos ingressos e datas de venda",
+  "fonte": "NCNews",
+  "fonteUrl": "https://ncnews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12c0pXZHBtaEtvMS1PSEdwdDVuYmswb0RxOVNtaTFmLThXVmlRaGFKSzRETlhPQzkzQ3JMSWd6RlFTdU5TVG5WSGd3SEFDcG02WndQMm1mX3RoWXJYS2VhcmZTZFdpbS1yZWExdW9FUk9FQQ?oc=5",
+  "publicado": "2026-12-11T13:26:26+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-11T13:52:13.327794+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda"
   ],
   "enviado": false
  }
