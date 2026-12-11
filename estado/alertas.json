@@ -1,18 +1,5 @@
 [
  {
-  "id": "kitkat e a patrocinadora master do spotify superfans experience festival de fand",
-  "titulo": "KitKat é a patrocinadora master do Spotify Superfans Experience, festival de fandoms que estreia em São Paulo",
-  "fonte": "Conexão POP",
-  "fonteUrl": "https://conexaopop.com.br",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd0MteV9FRENCZkY3bTJNZUxOMnlXR2xBZTRYelpYb1ItSEhaeFpKOE5MdWR4NVhCVWhLdjNPaHpzOUFVTFRRRnZaa0JTMXFPc0JsOFhqZkcwVFVaeXlleEtfaWljYV9hOEFWRnpvVHJneTRxdk9JNXRKeWlybmRhN3oteWhIWWlZeGh1a3QxV3JhQQ?oc=5",
-  "publicado": "2026-11-25T19:48:01+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "calendário de eventos São Paulo 2027",
-  "detectadoEm": "2026-11-25T19:51:17.211889+00:00",
-  "enviado": true
- },
- {
   "id": "chuva alaga a zona leste de sp e fecha tunel no centro",
   "titulo": "Chuva alaga a Zona Leste de SP e fecha túnel no centro",
   "fonte": "O Antagonista",
@@ -26136,6 +26123,24 @@
   "tags": [
    "classica",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao jose do rio claro mt anuncia dois dias de shows para celebrar a chegada de 2",
+  "titulo": "São José do Rio Claro/MT anuncia dois dias de shows para celebrar a chegada de 2027; Veja vídeo",
+  "fonte": "Power Mix",
+  "fonteUrl": "https://www.powermix.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQ2h0TThFTVkwY2o1WHgtcVJKQ05SMFdhOS0yVm5JSkF4WVlGNGN5em90dWZoSUNsZEl0SjJYRjQydjlQUE1OcWNqeEJoODdIVWU5MWt1SUpuaWZ0ay16bHlBeGZ0OV9ueHFQLVhpXzZ1X0xrTE10ZnVLS0pROW95VWpUWDJCdzVSZGNNbU9XR0FHcHlBOGRBR1dETmFLZGY1WDN4Q3BMWnkwMjdLRUdLU1hSOHh3NVVQVEtHNjlhek5PelNBclhRdFlQVWVfS0dBT2Z1MkQ1cEx6ZGhVUnpLbmdMRQ?oc=5",
+  "publicado": "2026-12-11T14:51:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José do Rio Preto 2027",
+  "detectadoEm": "2026-12-11T15:11:18.427974+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros"
   ],
   "enviado": false
  }
