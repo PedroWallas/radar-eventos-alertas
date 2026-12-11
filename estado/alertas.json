@@ -1,31 +1,5 @@
 [
  {
-  "id": "sao paulo x remo tricolor tenta encerrar jejum de cinco jogos no ultimo duelo em",
-  "titulo": "São Paulo x Remo: Tricolor tenta encerrar jejum de cinco jogos no último duelo em casa",
-  "fonte": "Muita Informação",
-  "fonteUrl": "https://muitainformacao.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOekllWFpnS2lRd2NhU1FpM1RvT3JjMy1JWG5tSFBDZllEWkdJTEdzNDRwZWZFQkxfQ0VGb3ZKTDRqYlZJSWZHTG5OM3RUNDQ1YlJ0MDZHQkJrb1ZfVVpUTVJ5YTJsWnV4Sm5OeTZkdkx1Mjl1WEc5QzhCVm5NX2NsWWtfbXZSOWJhTmhMVTc3VUk3eTBkNzNQOXJDcmx2ckdHLVd6WWEzdENQTXo3T1k4Um1wT28tRHhkMUhGOVNxMDdQSTA?oc=5",
-  "publicado": "2026-11-26T10:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "feira de hotelaria São Paulo",
-  "detectadoEm": "2026-11-27T03:20:56.565174+00:00",
-  "enviado": true
- },
- {
-  "id": "casa do corinthians do santos veja qual clube vai mandar jogos no pacaembu",
-  "titulo": "Casa do Corinthians? Do Santos? Veja qual clube vai mandar jogos no Pacaembu",
-  "fonte": "R7 Esportes",
-  "fonteUrl": "https://esportes.r7.com",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWEdjVzFUTmFHVG00Z1FPN1U2NkRWMkxRblZZN2NDdDRQZTc5bDBia0VYY3ZKSUJxaWdKenB3UlRKdmd4d19EYnNvQjBDUXFzS1lYcUxicUJ2WUhvS2JkbElVNnd5cHZjdVc3VDk3aDhHcEN2SmlJRTU3UWtjTUNseUFUYnk5MWFnU0FONTFQSzRVd3pxS09GX1RhYkdaa0FGYnVqdXNuS05ZNHpLR2FPWnR6RlprSFE?oc=5",
-  "publicado": "2026-11-27T00:17:17+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Mercado Livre Arena Pacaembu",
-  "detectadoEm": "2026-11-27T03:31:03.502206+00:00",
-  "enviado": true
- },
- {
   "id": "the monic fara a abertura do show esgotado do babymetal em sao paulo",
   "titulo": "The Mönic fará a abertura do show esgotado do Babymetal em São Paulo",
   "fonte": "Agora Litoral",
@@ -26382,6 +26356,42 @@
    "standup",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "entrevista cmat comemora show no primavera sound sao paulo e parceria com elton ",
+  "titulo": "Entrevista: CMAT comemora show no Primavera Sound São Paulo e parceria com Elton John",
+  "fonte": "Tracklist",
+  "fonteUrl": "https://tracklist.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVkUtbkZnVWxYOVM2Sk9TWGRjeHNqcFFFNEV1MEtQV0RmbDlUaHBCZEE0eWIzMUdXRDc2d0RLWHpoeS1fV0pvUXRTNlV5UG5DaGJ2Nnc1N0liM2ptcktyVlVhak9xRlJwTV9fSVU1OFhPZDRld08tNnBiWTBJZWZyTVp3M1VKdWFTRFhxcWIzNGx3aFVMNHlnRk5aeGJRMzlzOUMzU3dZMEZtSnAyMlA4?oc=5",
+  "publicado": "2026-12-10T23:15:33+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Primavera Sound São Paulo 2027",
+  "detectadoEm": "2026-12-11T23:01:31.277836+00:00",
+  "tags": [
+   "primavera",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ivete sangalo encerra turne ivete clareou com participacao de diogo nogueira",
+  "titulo": "Ivete Sangalo encerra turnê “Ivete Clareou” com participação de Diogo Nogueira",
+  "fonte": "Tracklist",
+  "fonteUrl": "https://tracklist.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYTFtU1dmUE9DakRvUGFIa0QtcmVhY1lMSDlJR19VckEwVDh3aGxTaFcxNVpaU1BMMnhjR2hwSzk5R0RjZjBialdqX3FLc2o5VG1wTmp2TTZ4MUhkbW1IbGxJNzAtWElWRjdmTnEzV0VaX2E0ei16WTFDNmlsMUxZQkxRRHV1ZXJjQVM0Y1pGWUZiY1NUYS1VNF9YS1Vsa05BSjB4SQ?oc=5",
+  "publicado": "2026-12-11T22:26:25+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Ivete Sangalo\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-11T23:02:00.258603+00:00",
+  "artista": "Ivete Sangalo",
+  "tags": [
+   "pop-br",
+   "f-balanco"
   ],
   "enviado": false
  }
