@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:suhaimusichall.com.br/evento/summer-reggae",
-  "titulo": "Suhai Music Hall: dom 31 jan Summer Reggae",
-  "fonte": "Suhai Music Hall",
-  "link": "https://suhaimusichall.com.br/evento/summer-reggae/",
-  "publicado": "2026-11-25T14:51:32.321530+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: suhai",
-  "detectadoEm": "2026-11-25T14:51:32.321530+00:00",
-  "enviado": false
- },
- {
   "id": "ed sheeran inicia turne na america do sul e se prepara para dois shows em sao pa",
   "titulo": "Ed Sheeran inicia turnê na América do Sul e se prepara para dois shows em São Paulo",
   "fonte": "jwave.com.br",
@@ -26051,6 +26039,25 @@
   "detectadoEm": "2026-12-11T09:21:26.208880+00:00",
   "tags": [
    "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ingressos para shows de calcinha preta priscila senna e victor santos em penedo ",
+  "titulo": "Ingressos para shows de Calcinha Preta, Priscila Senna e Victor Santos em Penedo começam a ser vendidos nesta quinta",
+  "fonte": "pontofinal.com.br",
+  "fonteUrl": "https://pontofinal.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNFRsbnR3ODZvYWZFaDdhZGxaSjJzaHVXUTZZXzItOE50WHJDREVfaHUtRXdNQUItM2V0cTJsdFlMNTI0bEIzc2dRM1ZvY2N5dXoteWpYNHVWV21TajYxeERoUEpWbVFEb0RYOUJRM3plWGpFZk5vOXdOSHJURmRxZVEwdl81ejg2b3VLZFJja1NzMUtQZndTMnJIVGYyclpDV3dwZGtsdW90SG00VkZ0bUh5SUZuejkwV19kYnd0SmhkYUZMR0ItYU9hS3B2TVU2RVRZVXpaSURZZw?oc=5",
+  "publicado": "2026-12-09T11:49:40+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-11T10:11:21.129022+00:00",
+  "anuncio": true,
+  "tags": [
+   "nordeste",
+   "f-venda",
+   "l-santos"
   ],
   "enviado": false
  }
