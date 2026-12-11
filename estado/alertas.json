@@ -1,19 +1,5 @@
 [
  {
-  "id": "super chuva sao paulo deve ter volume mais extremo da semana hoje veja possiveis",
-  "titulo": "Super chuva: São Paulo deve ter volume mais extremo da semana hoje; veja possíveis rotas de trânsito, riscos de alagamentos e o que fazer em caso de emergência",
-  "fonte": "Gazeta de São Paulo",
-  "fonteUrl": "https://www.gazetasp.com.br",
-  "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOb1I3YWt3UHN3eTBXdnBQOGJPRUhONGlQeUlLSmkxdDFEVkVCRUdBOUlhU0ExWGR2NkNLOVRKdlcyV09IWU9mR0Z3NmtzRFJMMWZ6TkZxT2RnQVVEcC0ybThlVl9jaHM4WWRmckg5aHAyTXFfZkdHRkxVeFRid1p4dW01NHpIYjh6dzhlZmI4Y3FoNzRPSGtXTVhaLXZoQzJuUnM5Uy1lVHlyM1JzdVVUQ3ZCNER6MWwwNnVFV0tfZGQ3U3FRcWI5SGNtby1oMVVNcV85dWRvMV9pN2J1cTJkUWJJdWJTeWNCSGszVDVjT0p3YXVtTkw3WkpUaDAyRFE4cnQwREp4VW1TRGdnaFFyYW1mNlZDTFdsZllKYQ?oc=5",
-  "publicado": "2026-11-25T13:41:52+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-11-25T14:00:49.995728+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
   "id": "fonte:suhaimusichall.com.br/evento/summer-reggae",
   "titulo": "Suhai Music Hall: dom 31 jan Summer Reggae",
   "fonte": "Suhai Music Hall",
@@ -26049,6 +26035,22 @@
   "tags": [
    "reggae",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "uscs recebe encontro formativo em docencia com apresentacao de jogos serios cria",
+  "titulo": "USCS RECEBE ENCONTRO FORMATIVO EM DOCÊNCIA COM APRESENTAÇÃO DE JOGOS SÉRIOS CRIADOS POR LICENCIANDOS",
+  "fonte": "TV São Bernardo",
+  "fonteUrl": "https://tvsaobernardo.com",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWko2U3RGOTNuOWVrRUl0ajhqZlkyUnRRLV84QWhZVDBLcFFzeVNkQkdoY2hFUzZqQTFtRjB3MjVVTzUxa3lQQzd3RE5MZTVPX09vM0tzNVFpTXI4a3E0N1NZMUhObnBTcm9qa1UzQndCMEFEeVdMRDNzNmpxRU1IX0UwWE16clBoSG5kV2o3bkRVSEJwbDlfdFNRVnFBWENPeWgxajJHRFMwWlFXS3ZJZGRnYTFHZzhidm1vR3A0RnZETUZtVVE?oc=5",
+  "publicado": "2026-12-11T01:17:25+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2026-12-11T09:21:26.208880+00:00",
+  "tags": [
+   "esporte-outros"
   ],
   "enviado": false
  }
