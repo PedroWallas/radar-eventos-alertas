@@ -1,19 +1,5 @@
 [
  {
-  "id": "arvores caem e bloqueiam vias em sp capital teve 46 ocorrencias por chuva",
-  "titulo": "Árvores caem e bloqueiam vias em SP; capital teve 46 ocorrências por chuva",
-  "fonte": "UOL Notícias",
-  "fonteUrl": "https://noticias.uol.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZHowVFVxdl9uMVBSbzRCdkdPSzBnaHpVZWNMVnVfOUdrNWcxb1JvaDV6T3FfTzJhTnI2YVRZcUU3QlhrSDJsbFBRelVYeHZEUlBWdUtnWU0zNkVhUk9pVGpvN0NPUF9WMzNOS0RVMmJJLTduME1Qc0dmcE5PdGNma2U5dkxUNkxIakNySWo3eHNxWHF0UUN2N2x3TFhZOVhLN2NmdmdPVmVsdXJhOFN1SU91bDlxQWI4RHRpZ20tY2owU3hVak16X2xQQzVDUEczU3JSeEJvUQ?oc=5",
-  "publicado": "2026-11-25T07:14:52+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-11-25T11:14:11.793469+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
   "id": "chuva provoca alagamentos derruba arvores e causa transtornos no transito e nos ",
   "titulo": "Chuva provoca alagamentos, derruba árvores e causa transtornos no trânsito e nos trens em São Paulo",
   "fonte": "O GLOBO",
@@ -26030,6 +26016,25 @@
   "detectadoEm": "2026-12-11T04:10:59.085616+00:00",
   "tags": [
    "parques",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "diversao offline 2027 inicia vendas do primeiro lote de ingressos para festival ",
+  "titulo": "Diversão Offline 2027 inicia vendas do primeiro lote de ingressos para festival em São Paulo",
+  "fonte": "ON Pop Life",
+  "fonteUrl": "https://onpoplife.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaGFpUzBUNldFMVd4cDBVdmxpUEdnNDVvMUJEaTVnN2dIOXN6cldZeFQ5eldwOUVIOGtENUlBaHFCczRWQVZ6VVJRcmVMLXBEZmUwRFA0UDBJd21xUkpYUzJZdWM0X05fT3hTcHYwVEYxQ3dnNTdCWlRTYngyV1o3YXBYMjBTYldkSVVNbEFpZnItNnZBSHVFeE1VYTlfREgwQUlITl9oMHh4eWpCSzVWTEFMMWxtYWVTVFE?oc=5",
+  "publicado": "2026-12-11T06:03:25+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Arena São Paulo shows Center Norte",
+  "detectadoEm": "2026-12-11T06:21:10.592093+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "festival-outros",
    "l-capital"
   ],
   "enviado": false
