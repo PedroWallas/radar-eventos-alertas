@@ -1,44 +1,5 @@
 [
  {
-  "id": "expresso transatlantico faz dois shows na sim sao paulo",
-  "titulo": "Expresso Transatlântico faz dois shows na SIM São Paulo",
-  "fonte": "Rato de Show",
-  "fonteUrl": "https://www.ratodeshow.com.br",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOazdvbVUyZ1hkT0V2VHExVjVWNGRxTE1TOHZCNUh6OTRKWkxoYnJzeHlHOGV5b3dVRnpYU0YtV3VCazJGbUNGck9DbGw5SjRKTGNCYjE2UUVLSDFBX3F0c2hKU0piX3B0ekNtOTd0aEtWQUtfSG9iQUtUNzg5TEpSRzEwOXN6REpjN2VBdThR?oc=5",
-  "publicado": "2026-11-26T00:50:09+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Primavera Sound São Paulo 2027",
-  "detectadoEm": "2026-11-26T20:31:28.807426+00:00",
-  "enviado": true
- },
- {
-  "id": "santos analisa estadios para mandar jogos no inicio da temporada 2027",
-  "titulo": "Santos analisa estádios para mandar jogos no início da temporada 2027",
-  "fonte": "A Tribuna",
-  "fonteUrl": "https://www.atribuna.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVzFld1J2Z25hRWlMM2ZHUkVMbnF3RkNJZERCQl9vNTFmbEZ1eU5jSFBhMlF1X09RRWNsS3ZSbU5hekNXZk1CVXoyR3NlcEdvX3lKQWNFT1BpVlNER0pJVHl4YjhDWmVhMWxWZWx6NV9XeGNLc0NzNjZsWVRmUU1WSnRsaDZSd1BsVjVLTi1KTUI3RkxzZ1JSUWttR0hnV1NhSG15akJ3N1ZMSW1obGt3bWVjOVFibkp0NEtKalpmZ2xFNTQ?oc=5",
-  "publicado": "2026-11-26T20:19:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show MorumBIS 2027",
-  "detectadoEm": "2026-11-26T21:00:54.044003+00:00",
-  "enviado": true
- },
- {
-  "id": "pacaembu sera palco de jogos da furia novorizontino em 2027",
-  "titulo": "Pacaembu será palco de jogos da Furia Novorizontino em 2027",
-  "fonte": "tmc.com.br",
-  "fonteUrl": "https://tmc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkVjVaRW5KeDI4NmdRNmYtOEVJS0hIX3hobTNnMzRONVFXeEU0NHo4OHpwbGtERGdpeVRrWFJ1eG05Nl85NEkwc0RTRVJBQndReldvcVFUVGtOV28tVElDdW1HUVdHVE9lTkZsaUMydXJ2U3JlQUE?oc=5",
-  "publicado": "2026-11-26T19:19:17+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Mercado Livre Arena Pacaembu",
-  "detectadoEm": "2026-11-26T21:30:59.058605+00:00",
-  "enviado": true
- },
- {
   "id": "australian crawl volta apos 40 anos e anuncia cinco shows no brasil em 2027",
   "titulo": "Australian Crawl volta após 40 anos e anuncia cinco shows no Brasil em 2027",
   "fonte": "VEJA SÃO PAULO",
@@ -26308,6 +26269,63 @@
   "detectadoEm": "2026-12-11T20:41:07.403152+00:00",
   "tags": [
    "congresso"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "show gratuito do grupo roupa nova na programacao do natal da cidade em hortoland",
+  "titulo": "Show gratuito do grupo Roupa Nova na programação do “Natal da Cidade”, em Hortolândia, tem nova data",
+  "fonte": "Campinas.com.br",
+  "fonteUrl": "https://campinas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON193clVRLTBsUE82TFZwU2I2bTRLTUpwaUR0YjRaSF9aQTJldE5PdnkyS1M0V2JpcjZYX1h6enZRZndXOTViUHJXMlN4T21oSU5NWkk4TEt4a2YyMWluRGxHakoxTHFZWkhTXzJzTWdvUlRERWVYaTlfWWgxbnRweklxVXc4MVN6ZWJqQnR5YXpCMkZvZ1ZXNDhJVy1xb0tnYmZoc095cWZLR2IybkYySWFSWFpJeXpFRk5aazN0TUZScndLQVEw?oc=5",
+  "publicado": "2026-12-11T20:33:48+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2026-12-11T21:01:18.039185+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-br",
+   "show-gratis",
+   "gratuito",
+   "natal",
+   "f-extra",
+   "f-guia"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "confira os destaques do esporte de campinas e regiao desta sexta feira 11 de dez",
+  "titulo": "Confira os destaques do esporte de Campinas e região desta sexta-feira, 11 de dezembro",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQX1J3d0ZLbUJDcEdMblhVMW45emxjbjVuWF9RT3FJOEtXR1FwS0RSUi05T1NoaWdrQWhCVjF6aHRBdVBFMnJRRzJManhBZ25yRm5sXzBIdlBSYVJKM3FTUGoxZ0lYX2JrTk1WVzREenNmZ1M2d28wRS1PWHZpamJKblltMGUtY2pkOU9lU2w3ZHByRThJOUFsdmsxS3FDU3g4aS1vOVVfNzh5LUtQTlNIMWxjSkVwQUR1NzBZYjdpeTJZLTFwaFZGSXpsU2FMcGVKd1Y1bVlpdnFhaTgwSmFlRUt1c1JMQ2NHQkRRX3owYjhQRDJaV2h4eU1LVWMzSmxGeDJVN1BOc25WbTd5ZFJEZnF1U29lWkZJd2c?oc=5",
+  "publicado": "2026-12-11T12:54:27+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2026-12-11T21:01:18.039727+00:00",
+  "tags": [
+   "l-interior",
+   "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao sebastiao tera festas de ano novo em 13 pontos fogos sem barulho e shows par",
+  "titulo": "São Sebastião terá festas de Ano Novo em 13 pontos, fogos sem barulho e shows para receber mais de 500 mil turistas",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLVp6RnNLY18xZzVCc3ZaTnR2T3EzSlEwRVdZSzlYMzRoUjEwbFE5VzFpd05jMFhTRF9rSWhEcUxIZ3U1R05iSFVwVXRmUmlBT1lIRDVsVjlmbFk5MDl3YWRUamtpMTM0N0dQNkp0OTNtMHhWWm92ZkZtcWRwMVVCa3NBSFdZbjNlLXBpdE9WVmhIcl8zTGVjcUs4dFJvQ0c3b3pZaUNYXzdJN0NSUHktLTFKNzFBbW90WlNmdkMxTXhkcVVHRWM0Wm1xRUI5UEZZQVF0R05oUGlIeWxmMlFxZW83RHA1VDcz?oc=5",
+  "publicado": "2026-12-11T16:56:57+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "aniversário da cidade shows 2027 prefeitura SP",
+  "detectadoEm": "2026-12-11T21:01:49.956685+00:00",
+  "tags": [
+   "reveillon",
+   "turismo-sp",
+   "show-outros"
   ],
   "enviado": false
  }
