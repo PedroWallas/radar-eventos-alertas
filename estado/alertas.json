@@ -1,47 +1,5 @@
 [
  {
-  "id": "xlov volta a sao paulo nesta semana seis meses apos show cancelado",
-  "titulo": "XLOV volta a São Paulo nesta semana, seis meses após show cancelado",
-  "fonte": "UOL",
-  "fonteUrl": "https://www.uol.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcFZudWhFRWh3ZzlBRnUtN3lZV2FaeWV4enRVcjFlNFQwSEdBZVZMUjlxcS1zUTZwaWtZNXAxREFuOXkxbVR6WWR0VWV4d2Nyb3BsSGdEMkxPRmJYQXhUX3ZFWFpLMkEzV2M2SklOQjhBY0c1TjM2cWFHUGw1SWF2UXlUQ3dmWllGQ0JwejdheGhhRTlqbnZ4UUlnT3A5cHV2ZUpUZ3NjcE0?oc=5",
-  "publicado": "2026-11-26T15:07:23+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "show Tokio Marine Hall",
-  "detectadoEm": "2026-11-26T16:01:10.713262+00:00",
-  "tipoAlerta": "mudanca-data",
-  "linkReal": "https://www.uol.com.br/toca/noticias/2026/11/26/xlov-volta-a-sao-paulo-seis-meses-apos-show-cancelado.htm",
-  "enviado": true
- },
- {
-  "id": "ministerio publico propoe compensacao de 30 passagens a passageiros prejudicados",
-  "titulo": "Ministério Público propõe compensação de 30 passagens a passageiros prejudicados por falhas nos trens de São Paulo",
-  "fonte": "Blogger.com",
-  "fonteUrl": "https://diariodacptm.blogspot.com",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeDhIRXI0LVNISjVnRTdqYmVzczNrdTBmLVc2ZTdPOE5hdDNoMjJBdDFJaGJTMnkxd0duWDFBakdudWJIdi1JX2ktLW1WQ0U4eWVFMGFfU2tacFhOYUJERWVfWHhoZGxXUVh2Q2Z3UzVyRmQ3ZUZVX25Fd3o0SklZSk1XWkZlcFhkR1o4MA?oc=5",
-  "publicado": "2026-11-26T10:26:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "greve metrô São Paulo",
-  "detectadoEm": "2026-11-26T16:30:46.104146+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
-  "id": "agenda esportiva de hoje 26 11 sao paulo x remo liga europa nfl no dia de acao d",
-  "titulo": "Agenda esportiva de hoje (26/11): São Paulo x Remo, Liga Europa, NFL no Dia de Ação de Graças e NBA",
-  "fonte": "Revista Oeste",
-  "fonteUrl": "https://revistaoeste.com",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTXBGTk82MEVSNUJFRW5uUkZ2Sm9Yenk2dm92WGNva3E2ZS1pOUYtMzZRaWxfX2MwcGtTUFBQX0VwcjB4c09WM2RJbW1qUl81aW1MM1o5MWNqZnZhV0FVN3FXblpsR2JhVlp5aEEyUXNmWTZUSHpNbjd2N0lRall6U1cwaThwT3lyOGdidFpfSzUyREV2elE4OWRIRE5TZEtM?oc=5",
-  "publicado": "2026-11-26T10:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "NBA jogo Brasil São Paulo",
-  "detectadoEm": "2026-11-26T17:11:22.403425+00:00",
-  "enviado": true
- },
- {
   "id": "bandas de sc fazem show de rock autoral em sao paulo",
   "titulo": "Bandas de SC fazem show de rock autoral em São Paulo",
   "fonte": "Portal ABC do ABC",
@@ -26258,6 +26216,59 @@
    "f-anuncio",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa leva turne de despedida para a argentina",
+  "titulo": "Xuxa leva turnê de despedida para a Argentina",
+  "fonte": "VEJA",
+  "fonteUrl": "https://veja.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWkxWYnhZTEx3dXhOZXU5bVAzelg2bGlpRmZROTFLemZOZDNhMHZva3gyNHdxazRtd1NqNnFudlpZaVl6eTNxOHA4SnRVdlZycGFkVDNqYWNYU0lEVU1ZOVUzUzdjNUZyYk1FVmdwR3BrUWdkckl6Mll3MVFmM0MtSU4tbHlfS0k?oc=5",
+  "publicado": "2026-12-11T18:38:25+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-11T18:52:12.740622+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa quer encerrar turne na argentina e anuncia show no velez em 2027",
+  "titulo": "Xuxa quer encerrar turnê na Argentina e anuncia show no Vélez em 2027",
+  "fonte": "Jornal de Brasília",
+  "fonteUrl": "https://jornaldebrasilia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObU1GTFduUGNJQmN3bmI4MGtPU1RIOXJpcmJTYjVYTGdnNXVtMlZhRzhVUTBZTlJRZU9ZMHA5QUI0NWo4dWlCVlZlRUU5RExQa3UxeFlxRWk0cm9SYjlPd0VkTzJGWS01bzUzdW1aQ0wyMjgtenU2WF9Qc0pFMi1YRWsxbDRyMk1aWWU4QjdkZ3ZPSS02UVd5ZU15Rm5EM01OT0kxNHVCRVhjOVVWZ2Fnei1Td0Z3OWZJSnFlekxEazhnNjlhb0dnLVpn?oc=5",
+  "publicado": "2026-12-11T18:45:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-11T18:52:12.740877+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa meneghel anuncia show da turne de despedida na argentina quero terminar per",
+  "titulo": "Xuxa Meneghel anuncia show da turnê de despedida na Argentina: Quero terminar pertinho de vocês",
+  "fonte": "Estrelando",
+  "fonteUrl": "https://www.estrelando.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWl6WTc5NmlMT0JrZ1hGaGc0SFpEbGEzLXpROGNuTFJmS0xpSVo5c2lqdEMzdE1laE9ydjVSQUdxbWhsVk1RREc0cHF4MU1sX29wbEprUVl2Znd0X0t5cmQ1UW45UWZLYXpzRXJZSlVIREdERUxHOW1Ja1ZtNU51NXkzYkxIM3J3S0dDRkRJTENLN2doWEFMNXVnSzZqOFp6Nzgzd3g0YXdjdkZHNmVsdkdNM0E?oc=5",
+  "publicado": "2026-12-11T18:30:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-11T18:52:12.741343+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-anuncio"
   ],
   "enviado": false
  }
