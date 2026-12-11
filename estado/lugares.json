@@ -5216,6 +5216,11 @@
 "lat":-23.55151,
 "lng":-46.6341
 },
+"oh fregues|sao paulo":{
+"b":"Parque Monteiro Soares",
+"lat":-23.50215,
+"lng":-46.69895
+},
 "okayama kenjinkai|sao paulo":{
 "b":"Liberdade",
 "lat":-23.55962,
@@ -5343,6 +5348,10 @@
 "parque de diversoes gramado|":{
 "v":2,
 "x":"2026-12-10"
+},
+"parque de vaquejada olho d agua|sao paulo":{
+"v":2,
+"x":"2026-12-11"
 },
 "parque do carmo|sao paulo":{
 "b":"Jardim Nossa Senhora do Carmo",
