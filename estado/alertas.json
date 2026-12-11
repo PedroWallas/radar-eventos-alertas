@@ -1,19 +1,5 @@
 [
  {
-  "id": "my dying bride faz primeiro show em sao paulo neste domingo",
-  "titulo": "My Dying Bride faz primeiro show em São Paulo neste domingo",
-  "fonte": "Rato de Show",
-  "fonteUrl": "https://www.ratodeshow.com.br",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSmluVGhHQURFUUREU2ltUXJTSllVY0d6UWdURW5Da2NOa0dXdU03QjhpWGlzQTRIeURnMk15NWhyVkZRUmVTYmJiaWZ2MEhIQWJoOXR4LW4wek00ay1id2RTaFppc0hacUZlXzJkV3puUl85SU5tTmNIMUpUWkdSMzRPTkM5MHJ2R3MzelFZZFF0SUE?oc=5",
-  "publicado": "2026-11-26T23:35:12+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-27T01:31:12.903447+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "corinthians esgota reservas de ingressos para duelo contra o gremio na neo quimi",
   "titulo": "Corinthians esgota reservas de ingressos para duelo contra o Grêmio na Neo Química Arena",
   "fonte": "Meu Timão",
@@ -26375,6 +26361,24 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon de ilhabela tera djs shows e queima de fogos de ate 15 minutos em quat",
+  "titulo": "Réveillon de Ilhabela terá DJs, shows e queima de fogos de até 15 minutos em quatro pontos",
+  "fonte": "Costa Norte",
+  "fonteUrl": "https://costanorte.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa0ZpM3hpRHl6ckZ6QzJCTERQc2loeEdpVGNrWWdjZzgwOEl4SnJaUTlmUUFSUVg0a1BZQ3VKRE9KN1ZTLXU1ajdvMk04bHdwMmlmY1lvZEp1cjJwbkFxMHRJY00xQmE4MWdJM2p1dDZBYUV4N25PVmdWanRCTlBYVGVqS1lZWTJTaXpDSjBQY2EwT0kwTDRSVHFxaVZjSG4xMS1RM3pIbjVKY3Y3TXk4ZHhzT2hFaUZPck1jSGUxZklBSjRUc0NxbmZBTUpWcTZ3aGpR0gHYAUFVX3lxTFBoTHFRZE1tZm5nUW92UnhOV1J6MkQ4VVJTcXBQaG5RYU9Bd1VPVUZLVldzZkFTVmJJVXJYakVFWFRFbUJsejc2eFRFTG9MeUxkWUpxeEdyZnFBc08zX2RjdzdfckVLdzBBc3lLa0dMQnBFc0szVXpoZjFiWWZZelFsbGhoczNRRFVzemZUTU1iaXpFbEljX1hjMnkxTlEzMTVhQmFkWkh6VWNJLTd0M25LSHF2aDh0MHJrRTB1akZnLThGaFNQYlFnbkQ1VXFaSnF2THNPUGUxbQ?oc=5",
+  "publicado": "2026-12-11T19:23:55+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Réveillon litoral paulista shows",
+  "detectadoEm": "2026-12-11T22:41:46.736382+00:00",
+  "tags": [
+   "reveillon",
+   "l-santos",
+   "show-outros"
   ],
   "enviado": false
  }
