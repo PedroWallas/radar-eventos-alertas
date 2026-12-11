@@ -1,18 +1,5 @@
 [
  {
-  "id": "festival mario de andrade chega a sua 6a edicao em sao paulo confira programacao",
-  "titulo": "Festival Mário de Andrade chega a sua 6ª edição em São Paulo: confira programação",
-  "fonte": "Assine Abril",
-  "fonteUrl": "https://bravo.abril.com.br",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORzJKQURWcHUycGdPci1ta0lvQnU0WXpQRTFlV2FNQjQybG5jWkdEZTJybU15WnZ3ZDRNOHdpdTFuWkN6QTNsQnZ3Ui1GWlVGQzdRNnF4VWdpcUZybTVBRHJaLVJ1RVJYS2xEcm5Db18xRlhyX2NrSnB1ZUV4SXM5SVduMzNta3FUcmw3WUgxTHVPRWhRTkE?oc=5",
-  "publicado": "2026-11-24T23:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-11-24T23:51:10.264935+00:00",
-  "enviado": true
- },
- {
   "id": "primavera sound sp 2026 horarios e rotas de trem e metro para o festival",
   "titulo": "Primavera Sound SP 2026: horários e rotas de trem e metrô para o festival",
   "fonte": "93 Notícias",
@@ -25995,5 +25982,24 @@
    "show-outros"
   ],
   "enviado": false
+ },
+ {
+  "id": "uberlandia anuncia projeto da bienal do livro 2028 com presenca de nomes da bien",
+  "titulo": "Uberlândia anuncia projeto da Bienal do Livro 2028 com presença de nomes da Bienal de SP e CCXP neste fim de semana",
+  "fonte": "Não Perde Não",
+  "fonteUrl": "https://naoperdenao.com",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObnVxX3VGbWoxZUFndVBwd3hLUVdwdWRES1pPVGc3OFhOWkZvY180UzRzelRHb2pSMjdJaGNCUExjLTlZUUVENzhTRnZfV0VHdHVKblFibzB4OXl6b2dqcng4QVFxa0xTaVY2bzRMbmlibWFiTGtILWdpT1FVSzZiLWR5elFjb2RRYk9sVWF1RlNjby1FczlYeURadjlMZFpyeDZKeTgxdF9CRENxNzViNWVwUTVjT2k4a3E0ZUtkNXExVWU0TThxUGNELXU3QUNxc3pXLVJWM0NrNkhxV0NrN2t4U3dyQQ?oc=5",
+  "publicado": "2026-12-09T20:51:35+00:00",
+  "prioridade": "COMERCIAL",
+  "rotulo": "💼 Feira / congresso em SP",
+  "busca": "Bienal do Livro São Paulo 2028",
+  "detectadoEm": "2026-12-11T01:31:09.327402+00:00",
+  "tags": [
+   "livros",
+   "geek",
+   "f-anuncio",
+   "l-capital"
+  ],
+  "enviado": true
  }
 ]
