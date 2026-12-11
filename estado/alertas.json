@@ -1,33 +1,5 @@
 [
  {
-  "id": "trama afetiva exibe jaquetas de guarda chuvas descartados na avenida paulista",
-  "titulo": "Trama Afetiva exibe jaquetas de guarda-chuvas descartados na Avenida Paulista",
-  "fonte": "Espaço do Povo",
-  "fonteUrl": "https://espacodopovo.com.br",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uX3VYSXZobU82ck5LX3JpWnVOdjZpdUluRGhyYzNWZlZjRkxxREJIT1gxeWVQVkZ5ZUhia1lldWl3UW5mUnIza28yUllTYVNfMFVOVmpMMHlSZEtUUVRHbEJlYXZ4NHVVdEFtYzd2Um9qZEFXNFhwcW9vQ3I?oc=5",
-  "publicado": "2026-11-25T12:11:51+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-11-25T12:40:35.325519+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
-  "id": "daniel caesar cancela show em sao paulo e toda a turne na america latina sem exp",
-  "titulo": "Daniel Caesar cancela show em São Paulo e toda a turnê na América Latina sem explicar motivo",
-  "fonte": "Vagalume",
-  "fonteUrl": "https://www.vagalume.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb2hCS2RMbHQxc0pacl85Mnh6VXN1VXFnRzNsMGJKWkJ3cUQ0VEJkbU1GUmxWRzFiUkVGbE5BbjJtMmF6VURBMXJjYWFrSFRBQXo3YS14VGR1YkpuNTl0SnB1TGF4SHNaWGdheXR6Q05XT3U0X0dMRDVKc1ZodXVPd3YycXI2RzhVMnpWS2tmSENQLVFablNNVlNRc2MxWmVKUHRuZkxObnpyUFpaVk14ZmJwRmF2eWRZb1BVV0ZDcUFEeVpWLTFtUFh5WXBVWWxUS3R0ejNkWTc?oc=5",
-  "publicado": "2026-11-25T13:14:27+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "show Suhai Music Hall",
-  "detectadoEm": "2026-11-25T13:31:03.723785+00:00",
-  "tipoAlerta": "mudanca-data",
-  "enviado": true
- },
- {
   "id": "super chuva sao paulo deve ter volume mais extremo da semana hoje veja possiveis",
   "titulo": "Super chuva: São Paulo deve ter volume mais extremo da semana hoje; veja possíveis rotas de trânsito, riscos de alagamentos e o que fazer em caso de emergência",
   "fonte": "Gazeta de São Paulo",
@@ -26039,6 +26011,43 @@
   "anuncio": true,
   "tags": [
    "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "primavera sound sao paulo recebe 85 mil pessoas e confirma edicao de 2027",
+  "titulo": "Primavera Sound São Paulo recebe 85 mil pessoas e confirma edição de 2027",
+  "fonte": "Wonderland in Rave",
+  "fonteUrl": "https://wonderlandinrave.com",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSmlwUlpVTnVmWHhfNVllUWZJeDBtRkFsZ0VmaUY4d0xxLWVjakh2YXJiRkJCbF9DMFNQOENBWEw4TEZHVVZkT3A5LVZYMzFmM3JSeFpJbHJaMVVqMGZmRjgtY0l6UWFPb093elVtZW94MEMyUk1ZRGo2d3lPX1VUbkhmaWRteGRvV0FmVkxGTldJdWdWSV91d2lSeTdyRFRuTjVQNi1n?oc=5",
+  "publicado": "2026-12-10T19:24:28+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-11T08:50:53.358998+00:00",
+  "linkReal": "https://billboard.com.br/primavera-sound-sao-paulo-2026-85-mil-pessoas/",
+  "tags": [
+   "primavera",
+   "f-anuncio",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "skasu abre show da turne se o tempo passa de armandinho em sp",
+  "titulo": "SKASU abre show da turnê 'Se o Tempo Passa', de Armandinho, em SP",
+  "fonte": "89 A Rádio Rock",
+  "fonteUrl": "https://www.radiorock.com.br",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94RHBTTjRLdG9Hb0d3SkxLTnFGUGwzSkdNcEkyVmhfN0ljbE5jdVVjdXFHYThFRjVENFpNaU5RN0NoOTdsdUoxMWhPRmlUUXN2Vzdaa1VhWGFtc244N1c0UG9FNkp6bTNwaXNLZ0RVVnR6WHFaZGRR?oc=5",
+  "publicado": "2026-12-10T20:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Suhai Music Hall",
+  "detectadoEm": "2026-12-11T08:51:17.138003+00:00",
+  "anuncio": true,
+  "tags": [
+   "reggae",
    "l-capital"
   ],
   "enviado": false
