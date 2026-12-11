@@ -1,32 +1,5 @@
 [
  {
-  "id": "sao paulo impulsiona ecoturismo e aventura no abeta summit consolidando destinos",
-  "titulo": "São Paulo Impulsiona Ecoturismo e Aventura no Abeta Summit, Consolidando Destinos Sustentáveis",
-  "fonte": "Jornal Digital da Região Oeste",
-  "fonteUrl": "https://jornaldigitaldaregiaooeste.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ3ltaDFrQWNlMzFnQU5GOUZMU1hlTXJUTTk5WUEyZW9tQjlmaTR2cGJCWk1Vb2pxU2ZmaC1rWk5sVGpVM0JaZS1MbnFfQXpfdkcwQWw1WDQ1RU5reDZudnZsU2ZJS3A5WXp1WW1qVHBsakJtVjNsZjUwaWVCYmhISkxmbi1DNFNtWDV4QXZVTHFXZlRKc2xEaE52TVVRYVMzSlFZQU91d3ppeEVFMmt5ZHhJb1VUMnhvQnB4ZXFOeHRocTktWjV0bjJOS2lSRE44UkE?oc=5",
-  "publicado": "2026-11-26T19:08:38+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-11-26T19:51:04.978579+00:00",
-  "enviado": true
- },
- {
-  "id": "quando comeca a ccxp26 veja datas horarios e atracoes",
-  "titulo": "Quando começa a CCXP26? Veja datas, horários e atrações",
-  "fonte": "Exame",
-  "fonteUrl": "https://exame.com",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb1lOVEVjUUdCUi0tN0kzcGN0UGIxeUlhX3BsdjdtbzNQQ2JEc2xaSV9icVRaRkM1dFZPSDhWaFU3WDB5SXlMMW5tajNQR2JyNTdRVkVVdGJGa3RhUW9qWmN1NC1XTVd4UnpoWTEyWVlTQjY3Y3h2dkF5bUljT044b1hB?oc=5",
-  "publicado": "2026-11-26T19:41:15+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "CCXP 2027 datas",
-  "detectadoEm": "2026-11-26T19:51:28.744337+00:00",
-  "linkReal": "https://exame.com/pop/quando-comeca-a-ccxp26-veja-datas-horarios-e-atracoes/",
-  "enviado": true
- },
- {
   "id": "nunes corta obras e shows de projeto sobre ruidos em sp",
   "titulo": "Nunes corta obras e shows de projeto sobre ruídos em SP",
   "fonte": "www.correiodamanha.com.br",
@@ -26293,5 +26266,40 @@
    "show-outros"
   ],
   "enviado": true
+ },
+ {
+  "id": "ivete clareou em campinas data local ingresso e convidado",
+  "titulo": "Ivete Clareou em Campinas: data, local, ingresso e convidado",
+  "fonte": "Recorte Lírico",
+  "fonteUrl": "https://recortelirico.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY2kyclpTd0NYdmw4UEFIVTdKWGZLQVkyTVdma1p1Y3dSbEQ1NkJpdmVmVmdGOXZ3Vzd1dHI2bHhORUt0SklkY1FVelRUSjQwSzRuNGpIQjdfWVd3VW5rLU5leUlHQUpKSkk5V3NfZFpEdlo2MmltT2ZLODVNazVZSnhqdDU3elYxb3JQVFAzREFveEg5SXNQbmQwbzFFNUx0RUZvOVZtd0tKREFzZ243dHl6TzdSZjY1Zi13UlVjYU80LWtNNWc?oc=5",
+  "publicado": "2026-12-11T18:30:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2026-12-11T20:11:15.355158+00:00",
+  "tags": [
+   "f-venda",
+   "l-interior",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "operacao verao comeca segunda feira 14 em 16 municipios do litoral paulista",
+  "titulo": "Operação Verão começa segunda-feira (14) em 16 municípios do litoral paulista",
+  "fonte": "Jornal da Orla",
+  "fonteUrl": "https://jornaldaorla.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOW5NOHRkX21DOV8wWGNjbVFHaFFPQVlIZG1EajZiRjdjUXpwdXJLQThtdVA3WmFnT1Y4ckpOMDczTFpXdWswSVd4WXpTVVBrOUoyMzJ3REFucnZQMUFNeU8wcUNPdHRhX3p4ZTJnMUFVV0lVeXhjOFI4SXRWQWRrNkhvTXpUODNDQmF3anh6T1FDU0lEb0N4MjJSeWg5SGZMRmk0M0dfaC05VVdVM3gtVA?oc=5",
+  "publicado": "2026-12-11T19:45:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Guarujá Praia Grande show verão",
+  "detectadoEm": "2026-12-11T20:11:50.670681+00:00",
+  "tags": [
+   "l-santos",
+   "outros"
+  ],
+  "enviado": false
  }
 ]
