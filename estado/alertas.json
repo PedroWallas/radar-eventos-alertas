@@ -1,18 +1,5 @@
 [
  {
-  "id": "sao sebastiao sp antecipa o clima do verao com shows reveillon e carnaval em ter",
-  "titulo": "São Sebastião (SP) antecipa o clima do verão com shows, Réveillon e Carnaval em terra e no mar",
-  "fonte": "Blog do Amarildo",
-  "fonteUrl": "https://blogdoamarildo.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM3pRWlI2NU9oMGVHMjAxbldCQ1g5VTkwaVg0eUc4cHA4S1A2UFhDUDAwcUpBQWNnTDQyTC1rdmRSOS1qeVU1RnNGRkNUOGFmVkpCaVVRMmh4WnJ4ZTh4U21ETkI1LUpLVktoNWUwT1JwRmQtaWdZNUFUZ1BobjNFaWZ4VlFFVmhoNXFzcTlaZE5VMElVamVlVU9jTUlNSW94elE3d3NRWENhaXpwczFXZTZCZkk4d1BvazY2aV8wWQ?oc=5",
-  "publicado": "2026-11-25T10:38:20+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "evento de turismo São Paulo 2027",
-  "detectadoEm": "2026-11-25T10:51:08.270617+00:00",
-  "enviado": true
- },
- {
   "id": "arvores caem e bloqueiam vias em sp capital teve 46 ocorrencias por chuva",
   "titulo": "Árvores caem e bloqueiam vias em SP; capital teve 46 ocorrências por chuva",
   "fonte": "UOL Notícias",
@@ -26027,6 +26014,23 @@
   "tags": [
    "f-anuncio",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "doin it in the park em sao paulo festa no parque villa lobos",
+  "titulo": "DOIN’ IT IN THE PARK em São Paulo: festa no Parque Villa-Lobos",
+  "fonte": "topingressos.com.br",
+  "fonteUrl": "https://topingressos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yNHZEMk5ucldmbkFwY29wb1ozVHg0anRpdU8yWW9nYlFuSEIzVGEtSTFWT2VEekk5UTFqWWYxZTZMMkRlbW5nWnVSNTRKWmZCSnVPb2xyNjgxa0hj?oc=5",
+  "publicado": "2026-12-10T22:10:19+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-11T04:10:59.085616+00:00",
+  "tags": [
+   "parques",
+   "l-capital"
   ],
   "enviado": false
  }
