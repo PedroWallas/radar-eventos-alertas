@@ -3212,6 +3212,11 @@
 "lat":-23.54349,
 "lng":-46.73303
 },
+"fcm faculdade de ciencias medicas|campinas":{
+"b":"Barão Geraldo",
+"lat":-22.82981,
+"lng":-47.06296
+},
 "fea usp|sao paulo":{
 "b":"Butantã",
 "lat":-23.55918,
@@ -5187,6 +5192,10 @@
 "lat":-23.52604,
 "lng":-46.67911
 },
+"o caipira restaurante|guarulhos":{
+"v":2,
+"x":"2026-12-11"
+},
 "oab jabaquara|sao paulo":{
 "b":"Vila Mariana",
 "lat":-23.60208,
@@ -6706,6 +6715,10 @@
 "b":"Vila Sá Barbosa",
 "lat":-23.52712,
 "lng":-46.63041
+},
+"sesi jau|jau":{
+"v":2,
+"x":"2026-12-11"
 },
 "sesi marilia|marilia":{
 "v":2,
