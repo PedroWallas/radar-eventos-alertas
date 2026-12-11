@@ -1,19 +1,5 @@
 [
  {
-  "id": "nubank parque recebe seal em seu primeiro show solo em arena no brasil",
-  "titulo": "Nubank Parque recebe Seal em seu primeiro show solo em arena no Brasil",
-  "fonte": "Grupo Jota Sidney",
-  "fonteUrl": "https://www.irecelider.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMFo0M3RXejMtdkphWlU0d2oyQVJZVjlsd0RVYWxscVQ5SWpCeDVxRy1jQ3czV0pGVTIxV3Y0bGJPSXYwSWRaUENBZkQzWVJKUUZSTWZKS0J2dmI4YWFuSkNqVHFEa2RnbkZsNVJ2UkluclVfR09LRHZqTnl0VXdXQVJqQi1fTHljYVo0N2JlSXBQSFZmSE1kYllRVDNOZ0dINU1QUndWWlVZYXZVZlBaX1pPQlRfd2dXeGhRTmZtcktOSXgxN1J0R0haRXphNVRvblF2dWRCSFNNdWhzbkHSAeMBQVVfeXFMT2xoYzh4eEZaa1YzeFJtdzhBTXlYS2YyU2J2blhkVnFmNVFnaEEtSmtWV1MtWHpfOHY4Q3VWakpDRVNnTWd0T3ROMmNBdTdpN2x5cFczb3JiYmRhMk1ZMmdQalhpdU8zZmNOb3JYWWJNSGZtLW9MUEc3Yk44c3oxZDRQbTVNbUFkMGloNDNUVXJGTWFmRUJTaXJVdFZZNW9vZHpSRTdZd0otQ3JQeHdXT0l1dUU3MkxNd0VBcDZZbWRTemIzRjJVdE5TYWRZNU5ibXZsLUozMW9QVWtZZFYwVDdrVDA?oc=5",
-  "publicado": "2026-11-25T18:09:10+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-11-25T18:31:00.128431+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "shows e festas para curtir em sao paulo de 27 a 29 11",
   "titulo": "Shows e festas para curtir em São Paulo de 27 a 29/11",
   "fonte": "Viva a Cidade",
@@ -26104,6 +26090,25 @@
    "trem",
    "falha",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "expoagro corupa tera shows nacionais e rodeio classificatorio para barretos em 2",
+  "titulo": "ExpoAgro Corupá terá shows nacionais e rodeio classificatório para Barretos em 2027",
+  "fonte": "OCP News",
+  "fonteUrl": "https://ocp.news",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTFk5akROS2x2TGpSaVF6MmV6T1V4WVo1V0dfM3hURnBhMTdzSndJalBjc0ZZcjl4TzJTM2hOdVl3YVNMRjNOSlVKeU82bGV0bTZHNjhtVlk4ZzdfMVdDR3JITnpib0s3WlduTTBRamxmUzBLWVRnZDhDaTdQR2p5MFM3Y0F5c2lLRjRMR0hENG0ybngtTkNxWktoTDZOTWxRZDZvdWRZWVlWOWdYT0h3?oc=5",
+  "publicado": "2026-12-11T13:07:46+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "📍 Evento no interior e litoral",
+  "busca": "Festa do Peão de Barretos 2027",
+  "detectadoEm": "2026-12-11T13:31:06.327096+00:00",
+  "linkReal": "https://ocp.news/cotidiano/expoagro-corupa-tera-shows-nacionais-e-rodeio-classificatorio-para-barretos-em-2027",
+  "tags": [
+   "agro",
+   "l-interior",
+   "show-outros"
   ],
   "enviado": false
  }
