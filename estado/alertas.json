@@ -1,18 +1,5 @@
 [
  {
-  "id": "ainda tem ingresso para a ccxp 2026 veja precos e datas disponiveis",
-  "titulo": "Ainda tem ingresso para a CCXP 2026? Veja preços e datas disponíveis",
-  "fonte": "tmc.com.br",
-  "fonteUrl": "https://tmc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbHhUY0JBVURhV1p6TXdKaUFBem1QUUI4dlQ1V3hVYWl4R1ZPRUZ3NUF3em9QVzFpNzF2QkhjanY3Rl9DcndvVjlUY0UtRGJnblE4Y0x4NEZJeXRvdm55bmcyQVB3Nm1LQnVreXpXUmdwb2ljdVJaZzFocHRiOTBTZ0J6WDF0dw?oc=5",
-  "publicado": "2026-11-24T16:47:17+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-11-25T05:10:56.245408+00:00",
-  "enviado": true
- },
- {
   "id": "empresarios do turismo de aventura de socorro sp marcam presenca na 23a abeta su",
   "titulo": "Empresários do Turismo de Aventura de Socorro (SP) marcam presença na 23ª ABETA Summit em MS",
   "fonte": "Sala da Notícia",
@@ -26003,6 +25990,28 @@
   "tags": [
    "l-interior",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "djavan tem show extra em sao paulo neste domingo e ainda ha ingressos a venda ve",
+  "titulo": "Djavan tem show extra em São Paulo neste domingo e ainda há ingressos à venda; veja preços e horários",
+  "fonte": "NCNews",
+  "fonteUrl": "https://ncnews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XMEpIclV4b0Q0YkdqMmlDVjkwUXQzN09yQUI2UDg2aWJhd3NGUTRhd1RINWRPcG90d2U4WXMxS1M5N3ZVamZPU2JqejV2bWFldFFROG9tRmRkXy1rY240emJxcXBMUHJ4dGlEQmpFYTFSREtNT3lFUDEzcw?oc=5",
+  "publicado": "2026-12-11T02:00:02+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "show Mercado Livre Arena Pacaembu",
+  "detectadoEm": "2026-12-11T02:11:07.798509+00:00",
+  "tipoAlerta": "mudanca-data",
+  "anuncio": true,
+  "tags": [
+   "pop-br",
+   "f-venda",
+   "f-extra",
+   "f-guia",
+   "l-capital"
   ],
   "enviado": false
  }
