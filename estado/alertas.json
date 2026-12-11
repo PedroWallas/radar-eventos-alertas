@@ -1,18 +1,5 @@
 [
  {
-  "id": "bandas de sc fazem show de rock autoral em sao paulo",
-  "titulo": "Bandas de SC fazem show de rock autoral em São Paulo",
-  "fonte": "Portal ABC do ABC",
-  "fonteUrl": "https://www.abcdoabc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGVTdnJDeG9CcWctLW9HMU1HQ1l6REVIbTFwbW5abXEyeXl1NUFJQnZCTFVZY0ZMd1VlV0FMNkxoUTBXZWloWWNPU1lzaTlRTkxvT1dZS3dHR21LMXNnQ010bzkwaHpjOE5UMURoS1ZPUVJCM3d5M0Z0ZUNET2pRZg?oc=5",
-  "publicado": "2026-11-26T17:09:26+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-11-26T17:20:47.822225+00:00",
-  "enviado": true
- },
- {
   "id": "nba cup pega fogo lebron faz historia gui santos brilha e mavs avancam",
   "titulo": "NBA CUP pega fogo: LeBron faz história, Gui Santos brilha e Mavs avançam",
   "fonte": "RCWTV",
@@ -26269,6 +26256,24 @@
   "tags": [
    "pop-br",
    "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "zeca pagodinho alcione e jorge aragao encerram turne com martinho da vila em sao",
+  "titulo": "Zeca Pagodinho, Alcione e Jorge Aragão encerram turnê com Martinho da Vila em São Paulo",
+  "fonte": "Guia Folha",
+  "fonteUrl": "https://guia.folha.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN2Y3RlFYZ0lYRV9iR3Zjem9qcnBJV2RnOHVwX2hhN0Z3VFlaUG1ZYnZHZllYcjdNSmJtMGhkVGZVTDhfQktud2I1TkQxUVE5RzJDT25IYlVhdmk3T0VfbHRYREFMOVE3UUswSGFDTUotdWx1T0lvS2kxNTl1cEdGYk95ZFhxamhCY2UwYlVtZ1hSd2hxdk14bFVrMjVZc0NXdzlIa1ZWY0ZrLWtETzRvS2JNc3Zaa1FKMTFKSURLYWJqY05pc0pCQVpUMFJ1SGUyZXc?oc=5",
+  "publicado": "2026-12-11T19:02:03+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-11T19:10:42.805668+00:00",
+  "anuncio": true,
+  "tags": [
+   "samba",
+   "l-capital"
   ],
   "enviado": false
  }
