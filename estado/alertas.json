@@ -1,18 +1,5 @@
 [
  {
-  "id": "nem problemas tecnicos afetam johnny marr e seu otimo show em sp",
-  "titulo": "Nem problemas técnicos afetam Johnny Marr e seu ótimo show em SP",
-  "fonte": "Igor Miranda",
-  "fonteUrl": "https://igormiranda.com.br",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOekdSa1dPOFFMV0ZlYU5ORjdfX2tkbGhlbGg1QjdIV2RyZnYwdnR1b0N5UTlxRWVLQl9ObDVfNDBLRERBYi1SNWVnY1U5MGpsWDBFUU9SN3BJdFFYTjZHVGtScEhQa1dHbDZqZW5DRVFEdlRranFMNUZraExYNXQ3MA?oc=5",
-  "publicado": "2026-11-24T08:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "data extra show São Paulo",
-  "detectadoEm": "2026-11-25T19:31:11.454577+00:00",
-  "enviado": true
- },
- {
   "id": "anitta confirma show equilibrivm no nomade 2027 em sp cultura e fe",
   "titulo": "Anitta confirma show 'Equilibrivm' no Nômade 2027 em SP: 'Cultura e fé'",
   "fonte": "UOL",
@@ -26122,5 +26109,24 @@
    "f-atracoes"
   ],
   "enviado": true
+ },
+ {
+  "id": "prefeitura vai promover o 1o festival da cerveja de aracatuba o cervejata",
+  "titulo": "Prefeitura vai promover o 1º Festival da Cerveja de Araçatuba, o CervejAta",
+  "fonte": "BOM DIA GUARULHOS",
+  "fonteUrl": "https://bomdiaguarulhos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQekRyVXlaQ2ZicG1ZSDlNU3hiN3lzUHNzbnZQYXBMVkU2UkFWdGJlTkQ2bGowbDdjV2lZeXphb3kxczZlaG00UlFKTlJxeWFSUThaSXY0T25rM2xXblliODNuTXA2RU1vZlVpUU8xVWx0MzdsbE5QdVl5cjROWXFtc2NBRU5xMXVhYUxEZkZVYkNtd3UzQ08tdUZSVFI5WVdrZnlUNkl4NHZNTzlONkFOR09GRHVIODJRcGc?oc=5",
+  "publicado": "2026-12-11T13:41:04+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "evento de turismo São Paulo 2027",
+  "detectadoEm": "2026-12-11T14:11:11.569226+00:00",
+  "tags": [
+   "vinho-cerveja",
+   "prefeitura",
+   "l-interior",
+   "festival-outros"
+  ],
+  "enviado": false
  }
 ]
