@@ -1,19 +1,5 @@
 [
  {
-  "id": "black eyed peas e joao gomes sao atracoes em festival de musica do nubank em sao",
-  "titulo": "Black Eyed Peas e João Gomes são atrações em festival de música do Nubank em São Paulo",
-  "fonte": "Guia Folha",
-  "fonteUrl": "https://guia.folha.uol.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdEl0UV85TEVRN1cycDBaa2k1YXRhS3NyWFM5Y0l6T0hIblRseTRHbExPQlJFWld2eUNYbVBVbEtIdERYM1owNnkwRTF4ZElQYm5sSlc2VzNCRUV6NERDT2NEbVAzS2cwWWgtbkJCbzNXSlRnSnN5ang5X1JrWEwzYlUyRDFzS2NJUjJ2eHVDcFNJMC1WQWFTUEVNTmtSOEJFeFYtSzExcnJVLThzQXJiNjU0cGpEdVRzMDhBRE1KZDlqTzFiek1BTGFFZVgwS3BLb0E?oc=5",
-  "publicado": "2026-11-25T18:58:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-11-25T19:30:58.898506+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "nem problemas tecnicos afetam johnny marr e seu otimo show em sp",
   "titulo": "Nem problemas técnicos afetam Johnny Marr e seu ótimo show em SP",
   "fonte": "Igor Miranda",
@@ -26116,5 +26102,25 @@
    "f-venda"
   ],
   "enviado": false
+ },
+ {
+  "id": "confirmada no line up do lollapalooza 2027 marina diniz aposta em bisous sua col",
+  "titulo": "Confirmada no line-up do Lollapalooza 2027, Marina Diniz aposta em “Bisous”, sua collab com o DJ Batata para as pistas",
+  "fonte": "Play BPM",
+  "fonteUrl": "https://playbpm.com.br",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNelBWMDE3VW5LT2x5ekg5VmpxWHp3dENzdXZnM05pTWFueTVXWWdJRkpGOFh0eVFBRkl4QzdFNV8zUE52Vm5kTXpFNWhTaVkxalg2VVdZUG1sSTJMeXpwRVViVktVd2lNektUdV9YX1BHMUl4VXMzMFVlY2N6RG1EOA?oc=5",
+  "publicado": "2026-12-11T03:15:10+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-11T14:00:51.092713+00:00",
+  "anuncio": true,
+  "tags": [
+   "lolla",
+   "festival-musica",
+   "f-anuncio",
+   "f-atracoes"
+  ],
+  "enviado": true
  }
 ]
