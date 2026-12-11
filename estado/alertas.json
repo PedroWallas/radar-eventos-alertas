@@ -1,18 +1,5 @@
 [
  {
-  "id": "nba cup pega fogo lebron faz historia gui santos brilha e mavs avancam",
-  "titulo": "NBA CUP pega fogo: LeBron faz história, Gui Santos brilha e Mavs avançam",
-  "fonte": "RCWTV",
-  "fonteUrl": "https://www.rcwtv.com.br",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQUxwb2g5LUxiUV80cFRpRTlEc1NINHRjRkRnV2pkbWVNTFQ3cWh6NFM2UXhyVThkbVBEdHVsT2N2SmlzbU5PWHdKVy1mZC1lRk9OYm4zcW1FU255R0l5cmtleEpGVHRJb3lBOTlqNWI1VXZvMjZDM1ZMYkRpWlo5dzl3Z01IMDN2MlZ3b2kyMlo5azBjYVg5REgzdmlhRUxMWEttckd3?oc=5",
-  "publicado": "2026-11-26T17:12:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "NBA jogo Brasil São Paulo",
-  "detectadoEm": "2026-11-26T17:41:24.801828+00:00",
-  "enviado": true
- },
- {
   "id": "o vasco da gama rj sera um dos destaques da primeira fase da copa sao paulo de f",
   "titulo": "O Vasco da Gama (RJ) será um dos destaques da primeira fase da Copa São Paulo de Futebol Júnior de 2027, que terá jogos em Mogi das Cruzes. O clube carioca foi confirmado no Grupo 21, ao lado do União Mogi (SP), Camaçariense (BA) e Barra (SC). A",
   "fonte": "Instagram",
@@ -26274,6 +26261,24 @@
   "tags": [
    "samba",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "varanda apresenta novo album em seu primeiro show em campinas ao lado de elimina",
+  "titulo": "Varanda apresenta novo álbum em seu primeiro show em Campinas ao lado de Eliminadorzinho",
+  "fonte": "Carta Campinas",
+  "fonteUrl": "https://cartacampinas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYXd3WEdrdzhKSHdKMlE4QVhjbVRMZ1FqY1dCLUhjUW1lLWRzYndTTmc5SUxKNWIwM3ZWVFgxc2lDdEY5Z0V6V2VEN0UzTGZ3Z3ZMNWZpblB0NzhXekctaHBiRWpJbnlRMG1qUkZ0M3hYY3JzcDNKV2pia09YVno5UGJ0NzNSbk54amhxVEV6YkQyVDVobUw3ZFJ1T2JjX0ttLXVRelVuMjlDNDdxRHhFbDR1YTQ4LXY0ZUlEeFFWb3RLdDRU0gHKAUFVX3lxTE9MWE14RTdhTUxRTW1jVXhJYU5oallnM1A3X2FfcGNhbzFzZ3ZtaTgxMVV6U1dwWV9ySm1XU2l0aHFOX2hjTHBWMlBuQzhhOFktb2VSNXVSM2ZsQ1NaMWhMakJFUTBkUUpXS1I5RFkzbWU1YjhPQzFZS3d2aGVtbkxHY1VIUG1CeWQ1NlBkLW9mRl90d2pMVW5xYWFDV25tbjh5WWl6b3RreWJuTlBycXByb2tXOHdSN1RCeW1oMVFlU3lITVJKV2ZFalE?oc=5",
+  "publicado": "2026-12-11T12:28:35+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2026-12-11T19:21:15.621229+00:00",
+  "anuncio": true,
+  "tags": [
+   "l-interior",
+   "show-outros"
   ],
   "enviado": false
  }
