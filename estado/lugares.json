@@ -1955,6 +1955,10 @@
 "v":2,
 "x":"2026-12-07"
 },
+"cle centro de logica epistemologia e historia da ciencia|campinas":{
+"v":2,
+"x":"2026-12-12"
+},
 "club a|sao paulo":{
 "b":"Indianópolis",
 "lat":-23.61572,
@@ -2949,6 +2953,11 @@
 "b":"Barra Funda",
 "lat":-23.52681,
 "lng":-46.66013
+},
+"faceres|sao jose do rio preto":{
+"b":"Vivendas",
+"lat":-20.83867,
+"lng":-49.39977
 },
 "faculdade anhanguera franca|franca":{
 "b":"Vila de Santa Tereza",
@@ -5320,6 +5329,10 @@
 "lat":-23.55558,
 "lng":-46.55963
 },
+"parque comendador antonio carbonari parque da uva|jundiai":{
+"v":2,
+"x":"2026-12-12"
+},
 "parque da agua branca|sao paulo":{
 "b":"Barra Funda",
 "lat":-23.52821,
@@ -5885,6 +5898,10 @@
 "b":"Bixiga",
 "lat":-23.55692,
 "lng":-46.65285
+},
+"r prof jose barreto 405|cotia":{
+"v":2,
+"x":"2026-12-12"
 },
 "r quatro 401|monte mor":{
 "b":"",
