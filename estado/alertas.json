@@ -1,19 +1,5 @@
 [
  {
-  "id": "festa das orquideas comeca nesta sexta feira com shows e passeios gratuitos em v",
-  "titulo": "Festa das Orquídeas começa nesta sexta-feira com shows e passeios gratuitos em Várzea Paulista",
-  "fonte": "TVS+ SBT",
-  "fonteUrl": "https://www.tvsmais.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUhXYjhWbjhOT2dIZWhKS1duQ3BWek8xWXFFVXlTQWJQZmdIVGhndGpPNWdWT05IZHpKTXgyQk5KMEVPOTY3YWhJNE1mb0RxZ1Q0RnE5amU0S1FZUU4wczBpNS16NTB1ZWVfcXJjWGNjN2twZ28tUWc3X2ZmblNuUXNFRkVlbU14RUxNQnJqemNVZ2RZRkI3dkdtQmJUa3J4bkZwM1MtUnNBbkFNNVBzYjRlTjZfeUhqNXQ0Q3pVbw?oc=5",
-  "publicado": "2026-11-27T19:34:03+00:00",
-  "prioridade": "CRITICO",
-  "rotulo": "🚨 MEGASHOW / PAULISTA",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-11-27T21:00:42.294842+00:00",
-  "linkReal": "https://www.tvsmais.com.br/festa-das-orquideas-comeca-nesta-sexta-feira-com-shows-e-passeios-gratuitos-em-varzea-paulista/",
-  "enviado": true
- },
- {
   "id": "jam do bem leva maneva nasi e clemente a show beneficente em sao paulo",
   "titulo": "Jam do Bem leva Maneva, Nasi e Clemente a show beneficente em São Paulo",
   "fonte": "Espaço do Povo",
@@ -26498,6 +26484,26 @@
   "tags": [
    "l-grandesp",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "g7news sam marshall chaos el nino a rodovia rachid rayes sp 333 foi totalmente i",
+  "titulo": "G7News. Sam Marshall · Chaos. EL NINO | A Rodovia Rachid Rayes (SP-333) foi totalmente interditada nos dois sentidos, na altura do km 379, em Echaporã, no interior de São Paulo, após o rompimento da canalização do Ribeirão Taquaral comprometer a estrutura do asfalto. Problemas no trecho já haviam sido identificados no início de novembro, quando foram realizados reparos superficiais. Com as fortes chuvas dos últimos dias, o processo de erosão se intensificou.\n\nO Instituto Nacional de Meteorologia (Inmet) emitiu um alerta de chuvas intensas nesta quinta-feira (10), com previsão de acumulados entre 50 e 100 milímetros por dia, ventos de até 100 km/h e possibilidade de queda de granizo. O aviso também aponta riscos de alagamentos, quedas de árvores, danos em plantações e interrupções no fornecimento de energia elétrica.\n\nEm pronunciamento, a Entrevias, concessionária responsável pela rodovia, informou que equipes especializadas trabalham na recuperação da estrutura e que a interdição será",
+  "fonte": "Facebook",
+  "fonteUrl": "https://www.facebook.com",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM21rYXFDdDR2Mjh2M3Noa19TN2pkVG1Ea0dndE5Yd1RaNU1jVkVXM2tNb1ExN3dQMXFRZTVrSUlBQW9SUEFPc2kzQjN0S053NnhkOWVneTBOY3NPTzFpX2V5M0wzUnJ1bTE1N1lfSnVvWDJWdGdIek80b1FsMVNLcnNlNXNuMzV2T0VkTVFaYVNzNUxxYTBRX1paTTJ2aFU3VzVrYWZ3MXY2djI2bWJGZWZZRmh0a3hKMWhlRGthakxZdUwyRjdXaHBYTHBCWlhIWERodnBrN3M?oc=5",
+  "publicado": "2026-12-10T19:45:54+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-12T15:21:00.676914+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "interdicao",
+   "rodovia",
+   "chuva",
+   "l-interior"
   ],
   "enviado": false
  }
