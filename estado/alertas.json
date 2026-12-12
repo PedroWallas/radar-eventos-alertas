@@ -1,19 +1,5 @@
 [
  {
-  "id": "atibaia no interior de sp registra ruas tomadas pela agua apos temporal",
-  "titulo": "Atibaia, no interior de SP, registra ruas tomadas pela água após temporal.",
-  "fonte": "Metrópoles",
-  "fonteUrl": "https://www.metropoles.com",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcjJueUJSb3VZQXlSUGZGXzc2SzV6aWk0LWxxckdUaXNkZFFXOXBaNEFuZ1YyWXA0OEkteW56UTFvQmh6Yl9vXzU5TzF2N0R1M3hwY3FlTVcyU3NnVFY5dlpvdWNhd0pBVnF1QlJwX1ZCLTFrdXJIcEQ5Y1VJOGNuM3V4RjFNVnNhaHlhMk5RR2tDRW52NjFSdjFDeTNrY0JKNXZKNVhuZDRiSWZs?oc=5",
-  "publicado": "2026-11-26T18:43:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-11-28T11:00:48.319993+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
   "id": "natal gratuito do ctn de sao paulo mistura show de neve papai noel na casa de ta",
   "titulo": "Natal gratuito do CTN de São Paulo mistura show de neve, Papai Noel na Casa de Taipa, baião de dois e até sorteio de moto elétrica",
   "fonte": "São Paulo Secreto",
@@ -26556,6 +26542,23 @@
   "artista": "Sandy e Junior",
   "tags": [
    "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "partiu brasil eagles embarcam rumo a sao paulo para enfrentar os packers no prim",
+  "titulo": "Partiu Brasil! Eagles embarcam rumo a São Paulo para enfrentar os Packers no primeiro jogo da NFL",
+  "fonte": "Gazeta Esportiva",
+  "fonteUrl": "https://www.gazetaesportiva.com",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUTVEWERldGRtWjFUMkZzQWlCY0hTVHpsQWZkbDlfY2kwSUp0UWV5UWw0WmNFYjNHYnBDel9BcUNya3hGZXhmbFVUYVNIVFRhMGg2bTlCY2xwUXBnRzF2VjRHdTdpNnJPU2VSQ2swSXl6MmRneEZRZW5waEU5UkxQX19aWXhPMk1LM05xV3VZUHFLYmJNaGg1M21nN0RtRVpXMFB4TllnWnpuN3d5Wi1yU0Rrd1BZMVNXOEdYaEJjNjRENXR2cjNZWXd3NDRCbGI1WlRzRVpQUdIB1wFBVV95cUxOUTVEWERldGRtWjFUMkZzQWlCY0hTVHpsQWZkbDlfY2kwSUp0UWV5UWw0WmNFYjNHYnBDel9BcUNya3hGZXhmbFVUYVNIVFRhMGg2bTlCY2xwUXBnRzF2VjRHdTdpNnJPU2VSQ2swSXl6MmRneEZRZW5waEU5UkxQX19aWXhPMk1LM05xV3VZUHFLYmJNaGg1M21nN0RtRVpXMFB4TllnWnpuN3d5Wi1yU0Rrd1BZMVNXOEdYaEJjNjRENXR2cjNZWXd3NDRCbGI1WlRzRVpQUQ?oc=5",
+  "publicado": "2026-12-12T12:56:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "NBA jogo Brasil São Paulo",
+  "detectadoEm": "2026-12-12T20:51:24.441670+00:00",
+  "tags": [
+   "nfl",
+   "l-capital"
   ],
   "enviado": false
  }
