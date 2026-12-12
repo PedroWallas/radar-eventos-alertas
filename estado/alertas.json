@@ -1,18 +1,5 @@
 [
  {
-  "id": "22 mil estudantes de sp precisam escolher cursos do provao ate esta sexta feira ",
-  "titulo": "22 mil estudantes de SP precisam escolher cursos do Provão até esta sexta-feira; 93,2% da rede já registrou candidatura",
-  "fonte": "BOM DIA SOROCABA",
-  "fonteUrl": "https://bomdiasorocaba.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdHZKTjZZN01wel9ERnBPRDR2TE8tVE9WaDhmLWg1dkhicGZvNVFxNTlnc09ITFVYaTVMMmdzVTNMbTkzWkxVRWt0NVN3VXY4NGVvbUdrY1N5azcwY1ZNMUxOajBtZzlLdzdhZXVlWGVtS2dfa0phbHp1ZHBUZnFrbW4zYjYwQmpXWHl6NHJhX0FhLTZ6dkxPQXZXLU5Rc1ZoZXJCbXJFbWl2cDhRZzc4ekxQbDFPaDNlUXZCME54YlpRZUd5VlE5ZTZjMnpyNDl1RGtXSlZUU2dEMHhLTW1yRHFUN1Y1N2tEX1I2cXpQZkZHcm15?oc=5",
-  "publicado": "2026-11-27T14:11:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-11-27T20:40:54.496551+00:00",
-  "enviado": true
- },
- {
   "id": "festa das orquideas comeca nesta sexta feira com shows e passeios gratuitos em v",
   "titulo": "Festa das Orquídeas começa nesta sexta-feira com shows e passeios gratuitos em Várzea Paulista",
   "fonte": "TVS+ SBT",
@@ -26494,6 +26481,23 @@
    "pop-br",
    "f-venda",
    "l-pacaembu"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "vocal livre faz show com entrada solidaria em barueri neste sabado",
+  "titulo": "Vocal Livre faz show com entrada solidária em Barueri neste sábado",
+  "fonte": "jornaldebarueri.com.br",
+  "fonteUrl": "https://jornaldebarueri.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yclRfbFRWV1Zza2hhazJtZzEzeGtZeDIwQWJ1LWtFTFh1R01ad3BTYzRkWHY1SG1MangweTVmWWNJTnFkbVRkRUJ2eERJZjgtM2h6QW9HQ2JYX1l3ekJ3NU1meEVobFdES0E?oc=5",
+  "publicado": "2026-12-12T10:01:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-12T15:10:42.831523+00:00",
+  "tags": [
+   "l-grandesp",
+   "show-outros"
   ],
   "enviado": false
  }
