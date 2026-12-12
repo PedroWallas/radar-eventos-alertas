@@ -1,18 +1,5 @@
 [
  {
-  "id": "megashow de carnaval na paulista tera trios eletricos e musica eletronica diz nu",
-  "titulo": "Megashow de Carnaval na Paulista terá trios elétricos e música eletrônica, diz Nunes",
-  "fonte": "Folha de S.Paulo",
-  "fonteUrl": "https://www1.folha.uol.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT1pxYm9XNDhvUkdkdlpWTkxRWlJLUUtLOXZPeVNrcW5yVzcwQ0NleHozVjNMVEU2ZFFTZHZmNXNhcGRScUVNUkFXM29yT003MzRHSl94cDBJcjc0dkYwSGhncmcxd1hMM3JYaEQ4Ynd4bHZ4TzFIck5qR1Z5ZHIxWGhEaERpUDNJZzJuWGpqSWYwQ3pKUVI1SUJrbXhEVkNoQmtNLTktUnFXSW9DZVZjYWFfcnh2ckh2YWM4c0pJNEhyZDJGMlRCbFZfUDFJaG9ENjVB?oc=5",
-  "publicado": "2026-11-27T18:25:00+00:00",
-  "prioridade": "CRITICO",
-  "rotulo": "🚨 MEGASHOW / PAULISTA",
-  "busca": "Ricardo Nunes megashow",
-  "detectadoEm": "2026-11-27T18:30:35.995569+00:00",
-  "enviado": true
- },
- {
   "id": "fonte:saopauloexpo|expo revestir 2027|2027-02-22",
   "titulo": "São Paulo Expo: EXPO REVESTIR 2027",
   "fonte": "São Paulo Expo",
@@ -26473,6 +26460,23 @@
   "tags": [
    "sertanejo",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sorriso maroto faz show em sao jose dos campos neste sabado",
+  "titulo": "Sorriso Maroto faz show em São José dos Campos neste sábado",
+  "fonte": "Espaço do Povo",
+  "fonteUrl": "https://espacodopovo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zbHRhd3R4OVZUdERZY3pEWlJfY01MdmdIT1ViUXo3NFlKNjB1QzVpd3ZUSXdMdlQtQXFFWE96RjJCdDNSYnVsNzJLSVlJaHNaYjlvRDAxYlhCZzFyaHNKT1NsRl94TmZyY1Q0RXk0YnVwV2F4ZUFkeG9fdHd1dw?oc=5",
+  "publicado": "2026-12-12T10:15:18+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival sertanejo São Paulo 2027",
+  "detectadoEm": "2026-12-12T10:31:39.953707+00:00",
+  "tags": [
+   "samba",
+   "l-interior"
   ],
   "enviado": false
  }
