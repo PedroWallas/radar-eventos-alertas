@@ -1,18 +1,5 @@
 [
  {
-  "id": "porsche cup veja o que disseram os pilotos apos o primeiro dia de atividades em ",
-  "titulo": "Porsche Cup: Veja o que disseram os pilotos após o primeiro dia de atividades em Interlagos - Motorsport.com",
-  "fonte": "Motorsport.com - Fórmula 1, NASCAR, MotoGP, Fórmula Indy",
-  "fonteUrl": "https://motorsport.uol.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNby05d2JJcThRRS1naUxQZkdCTFlCTzFzSXVVb3RIMWpjSXR3Mi1udWdwYlNFWHRUN05IMTlBY2tCYjhIcnhSYXFxUFJEVHFHZVU2NGpYY2ZLRXl6YUpIQUU5UUVibjJsUFR5VVhkckVIemk0bUNXMHJwY2xXbGVQR3pkNlFuR180SHc3MUtOZ0taT0dWWkNnMkNpZjR4b29GZ3EyZVNTaW55ZWRzMkx6OXpaOFFzV080TVBmNV9oNHF0RG5teE1SemFIb194RjVaWHY2OHQzUDVRTXM?oc=5",
-  "publicado": "2026-11-27T14:42:46+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Porsche Fest Interlagos",
-  "detectadoEm": "2026-11-27T15:11:23.378420+00:00",
-  "enviado": true
- },
- {
   "id": "ccxp26 topps anuncia estande proprio e distribuicao de mais de 30 mil cards no e",
   "titulo": "CCXP26: Topps anuncia estande próprio e distribuição de mais de 30 mil cards no evento",
   "fonte": "Rádio Itatiaia",
@@ -26445,6 +26432,24 @@
    "f-anuncio",
    "l-grandesp",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa volta ao estadio velez palco de seu show de 1991 veja a data e a venda de i",
+  "titulo": "Xuxa volta ao estádio Vélez, palco de seu show de 1991; veja a data e a venda de ingressos",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZzVZaXJfNTFWZDlOREJJRW9YYzhxblEtS04yU1BGRlFVU2xTUWE3RzBnZm13UFlpSEJuVnY5WE4wNWp5LXFoSHNjdEF2bklXdi1rMDduejdLZFdYSlNXYVJkbHJDYjlhZHpKMVBSMVMxZ3g4RUZUUkdZZnpXTmdFTWFVbjB0TWtmU2paM0RYN2Rfem1rMXpuSC1nai1xUXNJTzI2N0t6aVpURG5QVmZQazk4WQ?oc=5",
+  "publicado": "2026-12-12T01:45:04+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-12T02:22:14.011051+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda"
   ],
   "enviado": false
  }
