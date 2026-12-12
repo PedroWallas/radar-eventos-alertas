@@ -1,18 +1,5 @@
 [
  {
-  "id": "ccxp26 topps anuncia estande proprio e distribuicao de mais de 30 mil cards no e",
-  "titulo": "CCXP26: Topps anuncia estande próprio e distribuição de mais de 30 mil cards no evento",
-  "fonte": "Rádio Itatiaia",
-  "fonteUrl": "https://www.itatiaia.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXg1eExWSEt4M3BHdGJCeE44T0tPcVBzX3dlVS1jNGloOEJPXzgxYkN5TUR4RDNDTk95UjBYTTBNTlJJaUE3UV9vNGoyMkhDM0ZvSGt6U2RZWVIyVDEyZGJzanhESnQybEljVDJIei1KazNYSnEtZTZjNzBJSXpYbHZiclY0S3dNdEtwVk1Ycmx5dWZsUGVmQmNxQ0VvaEFIajB4SHJZR2lLdjFIN1c0bUxBOUVrZWlzQm9kNV8zMUhIZnJEOUtVNQ?oc=5",
-  "publicado": "2026-11-27T15:23:25+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-27T15:30:43.243868+00:00",
-  "enviado": true
- },
- {
   "id": "of monsters and men em sao paulo fotos do show na audio",
   "titulo": "Of Monsters and Men em São Paulo: fotos do show na Audio",
   "fonte": "Moodgate",
@@ -26450,6 +26437,23 @@
   "tags": [
    "pop-br",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "conheca cinco feiras artesanais para garimpar presentes de natal em sao paulo",
+  "titulo": "Conheça cinco feiras artesanais para garimpar presentes de Natal em São Paulo",
+  "fonte": "Guia Folha",
+  "fonteUrl": "https://guia.folha.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2hJeXEwZnViTkhjZzVvZjI5d195RjVCazBINklpUEVzZzFWT0RESEFfVmlDdzhfOUhoblJGMWpqSm90Zk1kaG5xNVhLbmtpcTdjSXhaQTd0a2V0dXdEeEJyaUxENU1GMUI5YTRmS0NGSGl4WGwyN1hiOG5BSF9HTEJMd0M1ZE9kaHFjVW9TMFJpc1F6WU84LXFKd3kxUnVBTWpPdkdFLU11Nm9Sal9oZ0FPeDBpZ05IdkJzdkpiVFZ4SFItcFF0TlVB?oc=5",
+  "publicado": "2026-12-12T02:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agências de viagem evento São Paulo",
+  "detectadoEm": "2026-12-12T02:41:18.405342+00:00",
+  "tags": [
+   "natal",
+   "l-capital"
   ],
   "enviado": false
  }
