@@ -1,31 +1,5 @@
 [
  {
-  "id": "ivete sangalo lamenta adiamento de show em sao paulo",
-  "titulo": "Ivete Sangalo lamenta adiamento de show em São Paulo",
-  "fonte": "www.parquedoibirapuera.org",
-  "fonteUrl": "https://www.parquedoibirapuera.org",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS0dZRW41dGxyemU0UTZqZy1IVTFwRzFUMzQ2MlRHVTVRZmIxb3RqQk9Xb1ZiUlMwY0RlSkh6SllyTGpoa2hxMUh0NW9iM0laaWthX0FSd1BEOEdYMWZrWURVT0NMNTA1bF8yTmdCdnJ5a0puU0dXc0hIWDJ5OFV1aElTdXhkWWxqU2xTRXVEZFZTUQ?oc=5",
-  "publicado": "2026-11-28T13:47:35+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival São Paulo 2027",
-  "detectadoEm": "2026-11-28T15:01:28.756468+00:00",
-  "enviado": true
- },
- {
-  "id": "ronaldo fenomeno ganha chamego de celina locks em torneio de tenis em sao paulo",
-  "titulo": "Ronaldo Fenômeno ganha chamego de Celina Locks em torneio de tênis em São Paulo",
-  "fonte": "Gshow",
-  "fonteUrl": "https://gshow.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOExUMThCSGtvMmlxenBfODJnSVZCNzY2RVBNTUprT1FKZEhZVGtfV1F0RDdyWHZubTRUMUFVM09SYkNWTGVLVTFqRTc0MWZ1b2JmeTk0MDhhRVBmcWM3OFNIckNRM0VmdjNZWVoxNUx4TjBaMzFHZXJMWTRPcjJLR1JrT19KYmtjUzc3aFNDSC03aU0xWmJEZHlxUVNDQUhfV3VUYWNNMzZ3WjdMcExCNXEwMEFOcmhRQjEyOTZFNDlNTmVrMUNhdtIB1wFBVV95cUxOMDBnVWxtMDdoaVllOHo3SDN0Wmh6NFdPMWNfRTg0UENodzYtY0NHWl9USHhHOF9uM3o0aDRXVVpBczMxb3dnZzJXT2tYRTZzY2Q3RTNmZFJWNnlEQ2o5YkJ2VDBEc3RyazRGZ2Q5Q0ZNeDhpbVhCS2w4SncwVndHWE1CZTVEeWg1Wm1rd1BTZU8wOUZRYTBHN2RuNEs4RmdnS2tYN0J6dmN5NmEzMTNGNE9hRkJDT0RLMTlRMThJT2pUQ0FkanprNlE3YU8wTXBKOGtEeHhRNA?oc=5",
-  "publicado": "2026-11-26T20:25:02+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-11-28T16:51:10.777168+00:00",
-  "enviado": true
- },
- {
   "id": "papai noel chega ao shopping com show gratuito para toda a familia personagens i",
   "titulo": "Papai Noel chega ao shopping com show gratuito para toda a família, personagens infantis, música ao vivo e efeitos especiais",
   "fonte": "Gazeta de São Paulo",
@@ -26566,6 +26540,44 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "don toliver vem ao brasil em 2027 com turne pela america latina",
+  "titulo": "Don Toliver vem ao Brasil em 2027 com turnê pela América Latina",
+  "fonte": "Rap Mais",
+  "fonteUrl": "https://portalrapmais.com",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0tSamR4anh6SDJjdEZSS0M4R2VpdWo4amhwdF8wTER0cDF3TEpXTDRmaE1iUjNnemxORUE4ek9JRUViUzRMVXVUTGRFbFVKQjVRcmkwMlVmeUZOakNZclRCcDhLR0NST0htTk5uckh2Rm5KWHZheXRsRWQyMDRCZjBOeHVkR0Rmamd3SlNZc3hhZ1pw?oc=5",
+  "publicado": "2026-12-11T02:53:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia turnê no Brasil 2027",
+  "detectadoEm": "2026-12-12T21:31:19.113163+00:00",
+  "anuncio": true,
+  "linkReal": "https://portalrapmais.com/don-toliver-vem-ao-brasil-em-2027-com-turne-pela-america-latina/",
+  "tags": [
+   "f-anuncio",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "exposicao revista raca brasil 30 anos em sao paulo ingressos r 15 00",
+  "titulo": "Exposição Revista Raça Brasil – 30 Anos em São Paulo: Ingressos R$ 15,00",
+  "fonte": "Espaço do Povo",
+  "fonteUrl": "https://espacodopovo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVlIbzE0WXZ1LUhZMkVZMG5HN2ctaGxBVlJSZUFtaWtuY1JzQkxxUkRGZFFHOWlxdERaald2RU5uSzJfUW0yQklDZEJTOWliZndEWlpzZTBmWGw4MVExNkpyS21UTy1adk1leE5iUjJibWVVUE5MYnJxOFdLWkZqZXdzWmpXNlhPR1drVUp4a09xNVg1c3k2aXZxZ1o2ckZZaG5Dejl3UQ?oc=5",
+  "publicado": "2026-12-11T19:37:54+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-12T21:31:25.017342+00:00",
+  "anuncio": true,
+  "tags": [
+   "exposicao",
+   "f-venda",
+   "l-capital"
   ],
   "enviado": false
  }
