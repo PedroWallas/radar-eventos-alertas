@@ -1,18 +1,5 @@
 [
  {
-  "id": "empresarios produtores e representantes de artistas da bahia marcaram presenca n",
-  "titulo": "Empresários, produtores e representantes de artistas da #Bahia marcaram presença na 11ª edição do Congresso Brasileiro dos Promotores de Eventos (CBPE), realizado nesta quarta-feira (25) e quinta-feira (26), no Distrito Anhembi, em São Paulo. O encon",
-  "fonte": "Instagram",
-  "fonteUrl": "https://www.instagram.com",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EYVRubFZLNXdvTktZczJwUEs5eF95QUtlMk9PSjFZTWtVa1hlT2Exal8tWC1IWWxwMlZvTVJXODhJVHNtX3o0XzkwNmdKVnB2UVE?oc=5",
-  "publicado": "2026-11-27T16:17:34+00:00",
-  "prioridade": "COMERCIAL",
-  "rotulo": "💼 Feira / congresso em SP",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-11-27T16:21:08.526970+00:00",
-  "enviado": true
- },
- {
   "id": "faith no more tem ingressos a venda para show em sao paulo diario do grande abc ",
   "titulo": "Faith No More tem ingressos à venda para show em São Paulo | Diário do Grande ABC - Notícias e informações",
   "fonte": "Diário do Grande ABC",
@@ -26458,6 +26445,24 @@
   "tags": [
    "l-santos",
    "festival-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "djavan volta a sp para 2 shows de turne de 50 anos de sucessos",
+  "titulo": "Djavan volta a SP para 2 shows de turnê de 50 anos de sucessos",
+  "fonte": "Portal Lineup",
+  "fonteUrl": "https://portallineup.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWEtZZllYNGExNThGazFPbFBJSWZwNWtmWUlzT1FIU3MyUzNKcXliR1RoZFNGQXRNQjl1VUt4QVdWaGZnMHROVjNtNzZmcnNseWtTYWozd2RzbXJ1dkliZGVWR25fUFRzT01XZjQ0VUU1S05lbDU5a0xuZVAtc0tSRHEzX25ia19ld1dkZ2hzNWFPNzNQNkROcnF3SF93SXNqellCQ3pQbzVWTjA?oc=5",
+  "publicado": "2026-12-12T02:03:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-12T03:00:53.600267+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-br",
+   "l-capital"
   ],
   "enviado": false
  }
