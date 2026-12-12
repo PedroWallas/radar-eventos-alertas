@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:suhaimusichall.com.br/evento/australian-crawl",
-  "titulo": "Suhai Music Hall: Australian crawl",
-  "fonte": "Suhai Music Hall",
-  "link": "https://suhaimusichall.com.br/evento/australian-crawl/",
-  "publicado": "2026-11-27T20:31:30.373245+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: suhai",
-  "detectadoEm": "2026-11-27T20:31:30.373245+00:00",
-  "enviado": false
- },
- {
   "id": "22 mil estudantes de sp precisam escolher cursos do provao ate esta sexta feira ",
   "titulo": "22 mil estudantes de SP precisam escolher cursos do Provão até esta sexta-feira; 93,2% da rede já registrou candidatura",
   "fonte": "BOM DIA SOROCABA",
@@ -26487,6 +26475,25 @@
    "f-venda",
    "f-esgotado",
    "f-balanco"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "djavan lota pacaembu no sabado e ainda tem ingressos para domingo",
+  "titulo": "Djavan lota Pacaembu no sábado e ainda tem ingressos para domingo",
+  "fonte": "tmc.com.br",
+  "fonteUrl": "https://tmc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOekZvd0dSMWsxck5mZnV0TzZ2dGE2RzFmSjFRZVJ5V3hZMXZvNEJ0WGVWTzNQXzJ2SXVNSmFPck9ZdjNLdHM3ZFprT3BtREFXelM2dDZqT01DQzIzNjY0eDRUSjFKUTV3bl9aUExSeGRmYjM5N2tBYk10RURQN0daODdlMXFtXzlwaEx3M2hTLVBySzA?oc=5",
+  "publicado": "2026-12-10T15:18:49+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Djavan\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-12T14:02:40.915232+00:00",
+  "artista": "Djavan",
+  "tags": [
+   "pop-br",
+   "f-venda",
+   "l-pacaembu"
   ],
   "enviado": false
  }
