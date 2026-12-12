@@ -1,18 +1,5 @@
 [
  {
-  "id": "ccxp26 programacao completa por dia horarios e convidados",
-  "titulo": "CCXP26: programação completa por dia, horários e convidados",
-  "fonte": "Game Overdrive",
-  "fonteUrl": "https://gameoverdrive.com.br",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jcF9oRlp4dmRuektCRlhoWHNjN1ZhS0tJVmZrdFpDYllBdTNwN2NIVUJQZmR2UGp3TERua0JmYlNOOGZRMGVzbVI5cUZldTFqb2tfX0NlaXFuUmF4dG9zX25DUUNaNl83aTB3VG9tMDdKQ3R3?oc=5",
-  "publicado": "2026-11-27T10:24:06+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-11-27T10:40:56.877222+00:00",
-  "enviado": true
- },
- {
   "id": "agenda cultural em sp musical de gil festival gratis e teatro imersivo",
   "titulo": "Agenda cultural em SP: musical de Gil, festival grátis e teatro imersivo",
   "fonte": "viva.com.br",
@@ -26417,6 +26404,23 @@
   "tags": [
    "pop-br",
    "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "jogo das estrelas botafogo alega clima rubro negro ao vetar nilton santos",
+  "titulo": "Jogo das Estrelas: Botafogo alega clima rubro-negro ao vetar Nilton Santos",
+  "fonte": "Jogada 10",
+  "fonteUrl": "https://jogada10.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9DNnRoOHJPbm5IV0g4cWpvbXYzM3c3bzExU2dCZThIVmZES19IRlRiektPY0ptTFRIWDdmb05IMC12WHZISTJOUTVn0gGkAUFVX3lxTE5fOF9mc3ZUcG1NWHlFUkptaS16Rmg5eWNpakZTS2dDeVo3bGJkV2R3TGM5aVRFRjQ0OEpybkNzZ2kteVdlMlQ5dHlacjRBSnZKX25DU1I5N044RDFRRTJSZkwtcTFPbWxoUzFQWkRIdW1iaTlVc3ZPUUJRa281SUs4X3hIeVhZeWNkSnBYOTlIcWdtRm9Jc0JsOWhKTlp0ZXh1RE1Q?oc=5",
+  "publicado": "2026-12-10T21:53:38+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-12T00:21:23.346233+00:00",
+  "tags": [
+   "l-santos",
+   "outros"
   ],
   "enviado": false
  }
