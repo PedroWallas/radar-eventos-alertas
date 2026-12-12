@@ -1,18 +1,5 @@
 [
  {
-  "id": "o ministerio publico de sao paulo recebeu nesta quarta feira 25 uma representaca",
-  "titulo": "O Ministério Público de São Paulo recebeu, nesta quarta-feira (25), uma representação que pede a investigação dos R$ 19,7 milhões gastos pela Prefeitura na decoração de Natal deste ano. Segundo a @cnnbrasil, os projetos contemplam o Centro Histórico",
-  "fonte": "Instagram",
-  "fonteUrl": "https://www.instagram.com",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WeEZweEJoV3FSOGE2RER3b19kb25LejV4ZzFTckVCNl9LWEo5U2NPZGdZN1QzemlNMzFHc0owdDdDM1JzUHQ0aDE1SVlLTTVILVE?oc=5",
-  "publicado": "2026-11-28T03:33:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-11-28T09:30:50.161618+00:00",
-  "enviado": true
- },
- {
   "id": "atibaia no interior de sp registra ruas tomadas pela agua apos temporal",
   "titulo": "Atibaia, no interior de SP, registra ruas tomadas pela água após temporal.",
   "fonte": "Metrópoles",
@@ -26552,6 +26539,23 @@
    "eletronica",
    "f-venda",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "fas realizam sonho e se preparam para nova turne de sandy e junior",
+  "titulo": "Fãs realizam sonho e se preparam para nova turnê de Sandy e Junior",
+  "fonte": "O Estado Online",
+  "fonteUrl": "https://oestadoonline.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZXBZLWpUNEp1bk1MSW16eE5VWlIwakFFd0xhdXdMVmJuc2FLVHAzZzFpNEc1TGxkV0Mxc0tFRmVfNGRUQXZuOUlVTHQ4d1l3dzVCVnJmeDNLaXZBMTBac2pYekJ4UGdFOF8xdEJCeUVIVlBRM3B4R0VkR19RT2prT0Y1WGZVbFkyZXgyN1h6VFF1enI3a3puTnM0WFg3cjA1ZENQclNqSUNPMnhwNGc?oc=5",
+  "publicado": "2026-12-12T15:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-12T19:02:27.087795+00:00",
+  "artista": "Sandy e Junior",
+  "tags": [
+   "pop-br"
   ],
   "enviado": false
  }
