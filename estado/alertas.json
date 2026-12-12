@@ -1,18 +1,5 @@
 [
  {
-  "id": "papai noel chega ao shopping com show gratuito para toda a familia personagens i",
-  "titulo": "Papai Noel chega ao shopping com show gratuito para toda a família, personagens infantis, música ao vivo e efeitos especiais",
-  "fonte": "Gazeta de São Paulo",
-  "fonteUrl": "https://www.gazetasp.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQzRvUW8xSGNHNDRDa0NYV25SQ1psdmt3RllVOTRGQW5wZUd2bU05V1hNeGFpdEtCUnBnWTBDajNhTzA5ZTBGeUpQMWl6U0JwS1NhNlVBYzhudEhRVmg2YWwyaU5zOWg5WmlGNi1uWHhWTXpvQXJrSVp6V1FMdWYzSm14NXhaRjZtOXl4YllOc0x3YWMzSnlxQ1Z0WEdlZHZFb2czNGtyUG42ZVd3SVpvOGo5a0ZKVVc5MzBhRnNQRUI2YzZCSy00SEhEaGRTS2kyNlZSWm9ZaFJ0T3JjM1N4eWZQd0FUSXpQLUpuaGpJTDY5RzVkeFJqTnRR?oc=5",
-  "publicado": "2026-11-27T23:30:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-11-28T16:51:10.777618+00:00",
-  "enviado": true
- },
- {
   "id": "final da libertadores e show de seal no nubank parque mobilizam esquema especial",
   "titulo": "Final da Libertadores e show de Seal no Nubank Parque mobilizam esquema especial de segurança na Zona Oeste de SP",
   "fonte": "G1",
@@ -26578,6 +26565,23 @@
    "exposicao",
    "f-venda",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "smt de feira de santana inicia adaptacao de radares na rua olney sao paulo e ave",
+  "titulo": "SMT de Feira de Santana inicia adaptação de radares na Rua Olney São Paulo e Avenida Presidente Dutra; Fiscalização começa em janeiro de 2027",
+  "fonte": "Jornal Grande Bahia",
+  "fonteUrl": "https://jornalgrandebahia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxObjBsQkpMa2RxcGpqdFJ6TVJQcGpUenNkMXNoN1l5XzdrVE5aaW8wd0hZc20wSGhtdEMxN0hLWDZiWGRfZmdLS1B6b2VfTFNDMlk4TlA4Mmg5bUVWMUNLRVZFNEJ4N2RCSkNQVk5zQ0xDc05hZnptRHRSN1RVZUhHd0ZyZVp6X1NIcjlKOVJYdDBWdHRFeGI3Mnpxemk5a284N0I0eU9JYTNLUDNhVXJ5ek1FLXZ2MFJPM3dlTFBjMTFITVpIZjZBN3J3NlFHN2d2eVA5eDZFbG1RcXRDV1NUWVBpYUtKRnhZZnRRa0M3bW9ZajZjM1hIT2QyNVpPT3VQNFh6MWpkbXp5cFBCeGpj?oc=5",
+  "publicado": "2026-12-11T22:45:43+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2026-12-12T21:41:07.421793+00:00",
+  "tags": [
+   "l-norte",
+   "outros"
   ],
   "enviado": false
  }
