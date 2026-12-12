@@ -1,18 +1,5 @@
 [
  {
-  "id": "turismo promove nesta sexta feira primeiro festival do hamburguer de aracatuba",
-  "titulo": "Turismo promove nesta sexta-feira primeiro Festival do Hambúrguer de Araçatuba",
-  "fonte": "BOM DIA GUARULHOS",
-  "fonteUrl": "https://bomdiaguarulhos.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU2g0VEZhbGVFdGhWZUdXZldFbFN0S0E2RGxFajAxZnFKQjAyOWVEaTdUOHFNU2JtdEJoWHBMaUx3UGltblJjUThZRXI2NXd2OUl5U2FnakV3R3FvSUNGTHhtLUxHdUxtQlBxYW5rSHVxS0YyN2ZqaHVpWVJGamk5bExZMWE3Rmt3VnY4enI2VTlXMUVSNElBWjdLcjhqaUVpZHlZbGo3Z0N1Q3lFQXFBRFQtakdDMTNsaHdjTUZfZnQ?oc=5",
-  "publicado": "2026-11-27T13:47:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-11-27T14:21:06.015015+00:00",
-  "enviado": true
- },
- {
   "id": "falhas em trens provocam atrasos e lotacao nas linhas 8 9 e 11 na grande sp",
   "titulo": "Falhas em trens provocam atrasos e lotação nas linhas 8, 9 e 11 na Grande SP",
   "fonte": "G1",
@@ -26432,6 +26419,23 @@
   "tags": [
    "esporte-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "pacaembu recebera edicao do jogo das estrelas em dezembro",
+  "titulo": "Pacaembu receberá edição do Jogo das Estrelas em dezembro",
+  "fonte": "SpaceMoney",
+  "fonteUrl": "https://www.spacemoney.com.br",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzV2RsZmZOamgzZERUR3NSc3o4ZWd5Yk9lUEluX3ZaNXlWaW1fLVNXMXFOc1Y0bm16WU14cDF6S21relZHWENJVFVYTFRJV0ZIX2x3azhYQnBmaFV2UGFHdlBUWUxEdjcxeXp2LVh6bw?oc=5",
+  "publicado": "2026-12-12T00:30:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "NBA jogo Brasil São Paulo",
+  "detectadoEm": "2026-12-12T00:51:23.331407+00:00",
+  "tags": [
+   "l-pacaembu",
+   "outros"
   ],
   "enviado": false
  }
