@@ -1,19 +1,5 @@
 [
  {
-  "id": "faith no more tem ingressos a venda para show em sao paulo diario do grande abc ",
-  "titulo": "Faith No More tem ingressos à venda para show em São Paulo | Diário do Grande ABC - Notícias e informações",
-  "fonte": "Diário do Grande ABC",
-  "fonteUrl": "https://www.dgabc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON2hnNWJlcFBvX0tJTWdqRVBNcTI4cHZYYUhvVlllbExXbDVSVkZwcXBwY29sUy1GY1hibS0wWVUtMTYtcEtleFVvZ0c3OTBpTTFpVUlfYnNZdGtYT2ZIaTlMUWg2TVFVeWluekxGdjdLXzRoZWk2b0FBd2ttSm90azVoWTFOSlQ4SGo2bkEwSVk4Mk80OTBneUdacHpkQjJk?oc=5",
-  "publicado": "2026-11-27T16:12:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-11-27T16:30:57.777171+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "grand magus confirma estreia brasileira com apresentacao exclusiva em sao paulo ",
   "titulo": "Grand Magus confirma estreia brasileira com apresentação exclusiva em São Paulo em 2027",
   "fonte": "Mundo Metal",
@@ -26463,6 +26449,25 @@
   "tags": [
    "pop-br",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "linhas 1 azul 3 vermelha e 13 jade tem falhas veja situacao no transporte de sp",
+  "titulo": "Linhas 1-Azul, 3-Vermelha e 13-Jade têm falhas; veja situação no transporte de SP",
+  "fonte": "tmc.com.br",
+  "fonteUrl": "https://tmc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rdXp4d2NWLUlyRDZMbzZYek5PQjIxa1dLT2Q1bENJbUk5NGhzQl9IUFRpbURrWHNvMmV1SEZLVjg2dnZJZ0lRbTg2aDZnTmtEM0hPd0x5cjU4V3IzcU9DaVlTQ1BjMUc1WjZKUUczeUNfVlhjUVNr?oc=5",
+  "publicado": "2026-12-11T15:05:49+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve CPTM ônibus São Paulo",
+  "detectadoEm": "2026-12-12T03:11:02.196461+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://tmc.com.br/brasil/falhas-linha-1-azul-3-vermelha-12-jade-sp/",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
