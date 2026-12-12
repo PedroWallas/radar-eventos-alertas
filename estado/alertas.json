@@ -1,19 +1,5 @@
 [
  {
-  "id": "lollapalooza brasil 2027 7 atracoes do festival que concorrem ao g",
-  "titulo": "Lollapalooza Brasil 2027: 7 atrações do festival que concorrem ao G...",
-  "fonte": "Alpha FM 101.7",
-  "fonteUrl": "https://www.alphafm.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNajlUZzVlcTZZaGlQNUZlSUJkX3ZRaGhJZE1pTS1LelUxUXJLZWc1Y25xVV80aVJNdDF1bmJnTVY1QVQ1Rlo0Z003a1kyZEEyVnBIdmN5Z056aXVtZ3NFRV96RHQxaVBYR3lYY3NTSVNnR3g3eGZkZEdqNGx6NC1wME84dUV6V3pGOENQUmhzWm5ZLXp3VXdDTDdPaGFlUFhnWHN6S1EzYjVrdw?oc=5",
-  "publicado": "2026-11-27T17:39:08+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "festival Interlagos 2027",
-  "detectadoEm": "2026-11-27T18:01:02.476640+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "megashow de carnaval na paulista tera trios eletricos e musica eletronica diz nu",
   "titulo": "Megashow de Carnaval na Paulista terá trios elétricos e música eletrônica, diz Nunes",
   "fonte": "Folha de S.Paulo",
@@ -26470,6 +26456,23 @@
   "tags": [
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ana castela promete agitar o estacao verao show 2027 em praia grande",
+  "titulo": "Ana Castela promete agitar o Estação Verão Show 2027 em Praia Grande",
+  "fonte": "Globo",
+  "fonteUrl": "https://redeglobo.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOb2VjcjNvN1hvZUxwM21kZlJsTTJEWFZRNEFvQ2VQV1hGblRWMF9rR2ZFRXpjSkdRVGlXTlNXS3B2ZmlwU1h5ZHJ0UmZlVEZOZVg5YmZheUxjQTkwODFMY2FuVTIySXJiaFlaS1M1aFk0ZmpQdnl1ejQ4WnF5MEZNeC00a3RKZ0liRWU2S2pjYlRvU0hFV1U3SVdzU2pOY0dmQU1PbXd1QXQ5QU10TVhjOG53VGVMa2FibUNQQ01lRm5oM01WXzdacGdyakFxS1Mtb3phMUtCaWtYcEZObXJxOFRSdkxHRzREQkxOV1d1UzRLRGx5VTZna25hOS02NFg2QldB0gGSAkFVX3lxTE5jV1AxX3RaT2Y2WmdpODRybnVCRWs3ZzFKenBYTWpORWl4Wl9yZFNCMmt2cTZJaTRSRFlSZ2xHYUthUGhOeEo4RV9YTTBRSW5tekNKbjJJbnczZ2c2eHYwNlVHTUVxb2NaMjduY0xBNm53NDkzeFIwU19XeVJNb3hsUGZDblBKb3dtVjhmcjc5ODVQUHVGcC1keXo1b0puQ1J3U2szczhsR1BxR052V2F5cXZwWVF2NGtFOW5iSlg5VWoyYmpDMFVncVljOFByZjFHOWZpdThoSWNFZmZ2UGdBYUxoYWVjLVU4dGVFQ3o4ejFJeXM2dEgyMUtwTnhVQ0Rpc1UyeVpKbFM5aGJFNXhEWlE?oc=5",
+  "publicado": "2026-12-11T21:12:32+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival música eletrônica São Paulo 2027",
+  "detectadoEm": "2026-12-12T06:21:44.051810+00:00",
+  "tags": [
+   "sertanejo",
+   "l-santos"
   ],
   "enviado": false
  }
