@@ -1,20 +1,5 @@
 [
  {
-  "id": "menos calor e mais chuva veja previsao do tempo em sp para o fim de semana",
-  "titulo": "Menos calor e mais chuva: veja previsão do tempo em SP para o fim de semana",
-  "fonte": "Metrópoles",
-  "fonteUrl": "https://www.metropoles.com",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdVNwbmJfN0ZFTWpmRGNtX2tRYVYtOUFMdGF1ZENuTkFYay0wcWxMN0tLcHFEUHJXMVNnTHprQjhVcFhBWHd1eUJ4amtGNGN0bmxsc1pHZ1FXb1dGOHBtSGNhVjhYZ29iaTN1anhHZXFTZlI1RnBpN2VpLXJCZVVReS1McVhnMzBQU2ZaaTE4bmEtQVg3RmNnblppMlhHanNGeTBOdUNXTUJGYmF5LWZUQg?oc=5",
-  "publicado": "2026-11-27T17:27:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-11-27T19:50:53.435486+00:00",
-  "tipoAlerta": "ruptura",
-  "linkReal": "https://www.metropoles.com/sao-paulo/menos-calor-e-mais-chuva-veja-previsao-do-tempo-em-sp-para-o-fim-de-semana",
-  "enviado": true
- },
- {
   "id": "vila historica perto de sao paulo tera festival medieval com duelos arquearia e ",
   "titulo": "Vila histórica perto de São Paulo terá festival medieval com duelos, arquearia e música",
   "fonte": "Viagem e Turismo",
@@ -26477,6 +26462,24 @@
   "tags": [
    "natal",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "bertverao 2027 esquenta janeiro com seis noites de shows gratuitos em bertioga",
+  "titulo": "Bertverão 2027 esquenta janeiro com seis noites de shows gratuitos em Bertioga",
+  "fonte": "REDE BRASIL DE TELEVISÃO",
+  "fonteUrl": "https://rbtv.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaUR3Wk5JeGVSN0VNaU9VdmQ4MkpOUnFjZnlTSXMzQTBiRjZaZHhXeE1PNTJfcGFVWlg2SnREZjNNSE9kVkg4MUx6Q0t1eHhka3o4LUl0M2Q0akluY3JkeHVQWkJDOGhsSGlWdUhWR2E5bEsxN1laVE1wempkcm4zNktDQkJhcnY2OEtwTGVwQk9leC1uUkJzWEx3RE5yQndaRzMtM3dFakRHVWUwanNBa2N3?oc=5",
+  "publicado": "2026-12-12T12:17:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "evento de turismo São Paulo 2027",
+  "detectadoEm": "2026-12-12T12:41:12.048982+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "l-santos"
   ],
   "enviado": false
  }
