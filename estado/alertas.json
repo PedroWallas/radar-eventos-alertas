@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:saopauloexpo|feira plastico brasil 2027|2027-03-15",
-  "titulo": "São Paulo Expo: FEIRA PLÁSTICO BRASIL 2027",
-  "fonte": "São Paulo Expo",
-  "link": "https://www.saopauloexpo.com.br/pt/evento-spe/feira-plastico-brasil-2027/?occurrence=2027-03-15",
-  "publicado": "2026-11-27T19:01:28.521707+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: saopauloexpo",
-  "detectadoEm": "2026-11-27T19:01:28.521707+00:00",
-  "evento": {
-   "nome": "FEIRA PLÁSTICO BRASIL 2027",
-   "inicio": "2027-03-15",
-   "fim": "2027-03-19",
-   "local": "São Paulo Expo · Pavilhões 1 a 6",
-   "tipo": ""
-  },
-  "enviado": true
- },
- {
   "id": "menos calor e mais chuva veja previsao do tempo em sp para o fim de semana",
   "titulo": "Menos calor e mais chuva: veja previsão do tempo em SP para o fim de semana",
   "fonte": "Metrópoles",
@@ -26478,6 +26459,23 @@
   "tags": [
    "natal",
    "l-interior",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "parisi recebe show da dupla gabriel santiago neste sabado em celebracao ao natal",
+  "titulo": "Parisi recebe show da dupla Gabriel & Santiago neste sábado em celebração ao Natal",
+  "fonte": "Jornal A Cidade de Votuporanga",
+  "fonteUrl": "https://acidadevotuporanga.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbXRZekVHNGt1OGo5QmdMWVJFcklianVUbjlGd0NzcFctd3huN1d4b3pncGpQalRSTzdIN3d0cXQ2LXJOeTVSZnpFQndwYXJZMDhJWHg5NDRUbGs5Nmk5bkhselBmT2RJZUpTSmp0X0dUZjgzSTlEaC0ybnhad3VLeFlFX2NxNlhrRGk0OU9VN3BNRkE0LUJsVndpaHNFRWZKUlZzZFNNWjBwamd1TFhDUmRGazBIWkIwZE1INl9NaVZoNU5JSE0tRnF2TTNCM1V6M1pSaUR3?oc=5",
+  "publicado": "2026-12-12T12:18:32+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Prefeitura de São Paulo show internacional gratuito",
+  "detectadoEm": "2026-12-12T12:20:38.401834+00:00",
+  "tags": [
+   "natal",
    "show-outros"
   ],
   "enviado": false
