@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:saopauloexpo|expo revestir 2027|2027-02-22",
-  "titulo": "São Paulo Expo: EXPO REVESTIR 2027",
-  "fonte": "São Paulo Expo",
-  "link": "https://www.saopauloexpo.com.br/pt/evento-spe/expo-revestir-2027/?occurrence=2027-02-22",
-  "publicado": "2026-11-27T18:41:20.917959+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: saopauloexpo",
-  "detectadoEm": "2026-11-27T18:41:20.917959+00:00",
-  "evento": {
-   "nome": "EXPO REVESTIR 2027",
-   "inicio": "2027-02-22",
-   "fim": "2027-02-26",
-   "local": "São Paulo Expo · Pavilhões 1 a 6",
-   "tipo": ""
-  },
-  "enviado": true
- },
- {
   "id": "fonte:saopauloexpo|haus decor show 2027|2027-02-22",
   "titulo": "São Paulo Expo: HAUS DECOR SHOW 2027",
   "fonte": "São Paulo Expo",
@@ -26477,6 +26458,23 @@
   "tags": [
    "samba",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "preco do milho cai nas bolsas de chicago e de sao paulo nesta sexta feira",
+  "titulo": "Preço do milho cai nas bolsas de Chicago e de São Paulo nesta sexta-feira",
+  "fonte": "bra1.com.br",
+  "fonteUrl": "https://www.bra1.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWHVTYjRWOVRhU2x0aHBDYTVoNjByallTdlp3REYtSk5td250SGtnQXh3Mi05WDVzZWlkdDZEbUktU2MyN3ktSnk3eXBlQTlKSHBXLXRSRHJTelluSEVJcm9SSUswR3laNzNMaGlvRnNmUklwOHIwTnJGaEN5b210eDZISmMyTUtVd01DcTlQQkp0YlhITGpvYm54S1BwWWNLV0Y5RFNlN3JXVV8yQnNMNjV4eGVybFU?oc=5",
+  "publicado": "2026-12-12T10:30:12+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "congresso internacional São Paulo 2027",
+  "detectadoEm": "2026-12-12T10:51:07.494206+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
