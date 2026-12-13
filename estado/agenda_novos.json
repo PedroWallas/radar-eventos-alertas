@@ -4971,5 +4971,20 @@
 "m":"3550308",
 "nome":"Summer Reggae",
 "url":"https://www.ticketmaster.com.br/event/summer-reggae-the-wailers-pato-banton-maneva-suhai-music-hall"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-13T03:52:22+00:00",
+"fim":"2027-02-02",
+"fonteNome":"Eventbrite",
+"fontes":[
+"eventbrite"
+],
+"id":"atividade-da-orm-rapazes-e-mocas-ala-v-e-morumbi-2027-02-02-3550308",
+"inicio":"2027-02-02",
+"local":"A Igreja de Jesus Cristo dos Santos dos Últimos Dias",
+"m":"3550308",
+"nome":"Atividade da ORM Rapazes e Moças Ala V e Morumbi",
+"url":"https://www.eventbrite.com/e/bilhetes-atividade-da-orm-rapazes-e-mocas-ala-v-e-morumbi-2004420905887"
 }
 ]
