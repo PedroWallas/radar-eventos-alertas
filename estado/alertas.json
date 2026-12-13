@@ -1,18 +1,5 @@
 [
  {
-  "id": "belo explica por que chorou no show somos 90 em sp",
-  "titulo": "Belo Explica Por Que Chorou No Show Somos 90 Em SP",
-  "fonte": "InMagazine",
-  "fonteUrl": "https://inmagazine.ig.com.br",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TQ0hmcURwVUJKVjh6NGpEbG4zQXBaT2Fzbms1dVlmbnN3ZHFFcnU1WkdxaGJzRGdXdjFmQkZ0ZHRBSHNVNFV1dmpscFE1VEFBZ05YUFV3WW1ScElqVU8zRWdrRnJwUV9IWms1U29UTi1CUklnLXlRbQ?oc=5",
-  "publicado": "2026-11-29T20:01:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-11-29T20:30:57.782838+00:00",
-  "enviado": true
- },
- {
   "id": "jao fara show gratuito na grande sao paulo antes do natal veja data e local",
   "titulo": "Jão fará show gratuito na Grande São Paulo antes do Natal; veja data e local",
   "fonte": "Observatório dos Famosos",
@@ -26728,6 +26715,25 @@
   "tags": [
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "de shakira a foo fighters os grandes shows internacionais ja confirmados no bras",
+  "titulo": "De Shakira a Foo Fighters: os grandes shows internacionais já confirmados no Brasil em 2027",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUJhaGRneEY1RkdfeVdBTXBDb2FOMU03bWRwOEE5OWF2WVFIV1MwSlR3eV9zX1Y5a2VPN1V4dFdtSFdPS3JYMjBHQzlUM3Vqc1dYWHNJdklNajl3bnROdU9ZSkx1T3hHSlZtRTlTS0xFUHE3elJSRUExdUpFbElCWVE1eUlBZ21hcWlZSlB4MC1rNkswa2x1TlZ6RF9pek1fVHJkcDBPQ3VJcmlocThVbmVlZGZJQQ?oc=5",
+  "publicado": "2026-12-13T19:56:24+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "show Espaço Unimed 2027",
+  "detectadoEm": "2026-12-13T20:01:12.585263+00:00",
+  "anuncio": true,
+  "tags": [
+   "rock",
+   "pop-inter",
+   "f-anuncio"
   ],
   "enviado": false
  }
