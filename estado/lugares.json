@@ -916,6 +916,11 @@
 "v":2,
 "x":"2026-12-07"
 },
+"bar do capone|sao paulo":{
+"b":"Liberdade",
+"lat":-23.5714,
+"lng":-46.63251
+},
 "bar do chico|sao paulo":{
 "b":"Canindé",
 "lat":-23.52642,
@@ -1465,6 +1470,11 @@
 "b":"Jardim Europa",
 "lat":-23.56793,
 "lng":-46.69076
+},
+"casa nua|sao paulo":{
+"b":"República",
+"lat":-23.55198,
+"lng":-46.63925
 },
 "casa osten|sao paulo":{
 "b":"Vila Madalena",
@@ -2783,6 +2793,11 @@
 "b":"Campos Elísios",
 "lat":-23.53422,
 "lng":-46.63983
+},
+"estacao coronel shopping oriente|sao jose dos campos":{
+"b":"Jardim América",
+"lat":-23.2316,
+"lng":-45.89709
 },
 "estacao marques|sao paulo":{
 "b":"Barra Funda",
