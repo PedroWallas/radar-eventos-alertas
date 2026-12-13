@@ -1,18 +1,5 @@
 [
  {
-  "id": "rodobens levou 300 clientes na fenatran 2026 em programacao de negocios e relaci",
-  "titulo": "Rodobens levou 300 clientes na Fenatran 2026 em programação de negócios e relacionamento",
-  "fonte": "Jornal do Brás",
-  "fonteUrl": "https://jornaldobras.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzJabEgtd0NPTUxsOGpGZnVTTDk4Q3U4ZUNRT21xZVhlS01vQlRLdmltMWhqM0UtemNYUEtHR3dzTXJraEpVYlZtSGRPVVhLb05YWmF3TDVsRHZCRXFZQ2hzcFhScmJVSmhnLWN4Y1NMRGZxSlF1OWRpV2hMVjZCdG81Z0RJWXM4Y1hnQmFxNmY3RVBjSWRZUWxzcl90R2N2ampCcEVGa0JkRkhHczhGRlJxUGxoQW5uTEttTWJKNnA0d3hRRDZ1VGRETQ?oc=5",
-  "publicado": "2026-11-27T18:55:50+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-11-28T23:10:53.845280+00:00",
-  "enviado": true
- },
- {
   "id": "fonte:ticket360.com.br/evento/34564/ingressos-para-bloco-do-silva",
   "titulo": "Ticket360: Domingo · 17 Janeiro · 19h Bloco do Silva Espaço Unimed São Paulo / SP",
   "fonte": "Ticket360",
@@ -26627,5 +26614,24 @@
    "l-santos"
   ],
   "enviado": true
+ },
+ {
+  "id": "agenda:atividade-da-orm-rapazes-e-mocas-ala-v-e-morumbi-2027-02-02-3550308",
+  "titulo": "Atividade da ORM Rapazes e Moças Ala V e Morumbi · 02/02/2027 · A Igreja de Jesus Cristo dos Santos dos Últimos Dias, São Paulo",
+  "fonte": "Eventbrite",
+  "link": "https://www.eventbrite.com/e/bilhetes-atividade-da-orm-rapazes-e-mocas-ala-v-e-morumbi-2004420905887",
+  "publicado": "2026-12-13T03:52:22+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-13T04:02:09.203895+00:00",
+  "evento": {
+   "nome": "Atividade da ORM Rapazes e Moças Ala V e Morumbi",
+   "inicio": "2027-02-02",
+   "fim": "2027-02-02",
+   "local": "A Igreja de Jesus Cristo dos Santos dos Últimos Dias",
+   "tipo": ""
+  },
+  "enviado": false
  }
 ]
