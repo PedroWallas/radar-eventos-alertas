@@ -1,19 +1,5 @@
 [
  {
-  "id": "athletico x sao paulo socios do setor cel dulcidio inferior devem resgatar ingre",
-  "titulo": "Athletico x São Paulo: Sócios do Setor Cel. Dulcídio Inferior devem resgatar ingressos para o jogo",
-  "fonte": "Athletico Paranaense – Site Oficial",
-  "fonteUrl": "https://www.athletico.com.br",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTkFnSjVndUtDZW9aaTZWaGFFNWk5NVhTWEg4SGxJanEtQkRNNDVZbVJzU1VPQlpyaXRpVk5heEFhc3dyZWNzQUo1TnhrZUlqQkRlNWVGNE1OUk1WVkl1VFVheUVuZE1XVzBUOW5YMERxUF9jajVPRW5fWDJ2RHJ0MXJ4bFlEckZQc2N6WlNUcjhYSXY3UEZnX2F4UHNPOEU4YzhiVEhVbC1MRlFZRElKQThnWm9HTDFpazJoR0pzbV9pWkpWRG0yVHNMZWtsNXc?oc=5",
-  "publicado": "2026-11-28T12:40:10+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-28T23:01:15.306774+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "flow sao paulo 2026 franky rizardo estreia no brasil",
   "titulo": "FLOW São Paulo 2026: Franky Rizardo estreia no Brasil",
   "fonte": "topingressos.com.br",
@@ -26609,6 +26595,25 @@
    "f-guia",
    "festival-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo muda regra e corta ingressos para conselheiros",
+  "titulo": "São Paulo muda regra e corta ingressos para conselheiros",
+  "fonte": "ABCD Jornal",
+  "fonteUrl": "https://abcdjornal.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1Ridk9XM2Q5cC1aQlhsRXFZMlVRU3NXakpQRFVuSzgtejJQQlN2N2VtTGFiNWo0NjN0MWV2OTVtX1lWcS1vT2hGNTFQVGNhTy12dEllRVJJZmhFdUg5RENaUDdzRi1IM0pXRUFPdF9NRzRJejFZdWpQNHRsY0pwOHk5MG1kVHZqNjgtX1A0VmlXRWZPSWViM1FBVW5fVHlZYkVzSjJtcklZTVlJTzZB0gG0AUFVX3lxTFBZd0FGS0U3bnljRGt1S1JNeFNRS3ZqZm5iSEhxWGozaGRjOWVXald5Y1NtOVF3c2tUWi1aM2F6ck1EZ3ctMVBzeU1sTnBzSGROd21Ub2RTT1NlcDUySXc2bUk3bUlqZXNDNS1qZldqNV9neWlNQ29pYWNSN3NNT1BKT041bkJpenhyeVFnRDBkYVVBcE5HUnF0c3JMd3I0QndwSHg5UGhjb2JST3ZGRnJWSkFkMw?oc=5",
+  "publicado": "2026-12-11T22:52:05+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-13T01:41:17.354607+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
