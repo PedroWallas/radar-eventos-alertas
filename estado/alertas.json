@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/34394/ingressos-para-baco-exu-do-blues",
-  "titulo": "Ticket360: Sexta · 22 Janeiro · 23h Baco Exu do Blues Espaço Unimed São Paulo / SP",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34394/ingressos-para-baco-exu-do-blues",
-  "publicado": "2026-11-29T17:11:21.097579+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-11-29T17:11:21.097579+00:00",
-  "enviado": false
- },
- {
   "id": "prefeitura de sao paulo abre inscricoes para a feira de artesanato na leroy merl",
   "titulo": "Prefeitura de São Paulo abre inscrições para a feira de artesanato na Leroy Merlin Interlagos",
   "fonte": "Prefeitura",
@@ -26698,6 +26686,24 @@
   "anuncio": true,
   "tags": [
    "l-interior",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "motorista em marcha a re atinge motociclista apos show de manu batidao e e agred",
+  "titulo": "Motorista em marcha à ré atinge motociclista após show de Manu Batidão e é agredido em frente ao Sambódromo",
+  "fonte": "Portal Remador",
+  "fonteUrl": "https://remador.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY2U5WklWXzBmWUVFZ2xIXzNvNFVfYlpKMWpqREF6Z3BvSnpNUWlubFlhQk5lUS1lZUMxbGxnOEtzcXpkNDN4cndsUGNFU2lTUV9kakhNbTF4QnhlQzVTTXEtU25Dajc4cm1BTXZnUWdjOXRRRk5HZ21VcHY4WWFsbUFEYWNNMFFRZ0ZvUlBvZmp6Tk1LQXotVkNYRFV4ajlEQ0djZUtwT015Z1E?oc=5",
+  "publicado": "2026-12-13T14:51:21+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Hospitalar 2027",
+  "detectadoEm": "2026-12-13T16:01:13.424546+00:00",
+  "tags": [
+   "carnaval",
+   "l-anhembi",
    "show-outros"
   ],
   "enviado": false
