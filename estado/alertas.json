@@ -1,19 +1,5 @@
 [
  {
-  "id": "ingressos para jogo contra coritiba no nubank parque havera setores com visibili",
-  "titulo": "Ingressos para jogo contra Coritiba no Nubank Parque; haverá setores com visibilidade parcial",
-  "fonte": "Palmeiras",
-  "fonteUrl": "https://palmeiras.com.br",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMmV3enFkQ3ZhRGtLcC1xVlhzUFdkMENSRWRoM3RJbWRKOGVnTGkzRVgtTTZrNnhjZF9vSnZJN2ROWmN2UkJEaWhfVWZLWWNBSk9lT2MwRkF3RGVldHJWeG0yNHBBalNaaDZOWEJkeGF4MkI2MjlGeHJRd3BGRWZ4c0lDV09MV3Z3Tkw1ODZGbnJKYnJ3R3llX2t2Ulo4eXdDT2lHT2t3MEpSckQ1NFhzSVlSTXd3YW85VnRpZ3hMVjhjRmtudHc?oc=5",
-  "publicado": "2026-11-29T13:06:03+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "pré-venda ingressos São Paulo show",
-  "detectadoEm": "2026-11-30T01:31:16.496039+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "vanessa da mata confirma show da turne todas elas no festival da primavera de mo",
   "titulo": "Vanessa da Mata confirma show da turnê “Todas Elas” no Festival da Primavera de Morro de São Paulo em dezembro",
   "fonte": "Jornal Grande Bahia",
@@ -26746,6 +26732,25 @@
    "f-cancel",
    "l-interior",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "o principio do mundo em sao paulo ingressos r 30 00",
+  "titulo": "O Princípio do Mundo em São Paulo: Ingressos R$ 30,00",
+  "fonte": "Espaço do Povo",
+  "fonteUrl": "https://espacodopovo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQamk4V3NmNzgwZ3lSVDFLS09BZGswOUYwN2F6ekQyZk14eGRVMEgzRU9FNkI3RUVoZ0Q3dzZ3TGwxMzY3VkRPMVdVTWtncjlhTEFrOEh1QzhxRm1xOEVrN1RoMGhzWEc5Y3Y5VW41SDZwRUxDRGlxaUFsTlJ2cVBDcmtNejhkQTRUUWFqRG9lQ2g?oc=5",
+  "publicado": "2026-12-12T08:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-13T22:31:22.313262+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
