@@ -1,18 +1,5 @@
 [
  {
-  "id": "flopou show de saulo em sao paulo tem ingresso distribuido de graca",
-  "titulo": "Flopou? Show de Saulo em São Paulo tem ingresso distribuído de graça",
-  "fonte": "Bnews",
-  "fonteUrl": "https://www.bnews.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRHFIUWo4VzIxYkpKb01QZzc0bFpvZFU4UnhGYk5LUXFJNmxpYXY2OExfbWo3dmdHQWVCX2tfQjR2QkdmdjFxb09LSzZuZlg0S1M0QzkwWnlmLU1zMHAybUhfTXVlTjVRdnVfQ0YzZ2E0VzJiN3ZrcWNBd1hPeEJLR21FVXo4LUdiQUFLSjR3WmJlNG9GMjBSekd6dFIwUG93X0p6Ul9adnFmMkxId1RmRVZtc0tZcHNRZk41RXZB0gHDAUFVX3lxTE56UVhUem9nUDh2YXl4aVlzMHBZNmllUHZzbkp0QTdITklBR3hocWZlQVlwemRIOFd4RmQ3QU5LdnM2cFptUE9BSTZVZ2I5ZTEwWThqVFFobk02eU9mZ29NbnJnY3NuMVRMYjNGQ2hIbjhOSTI4NmxYWUpTQzZDX1JfcXdSV0gyX3hhOEQ4U3puZmg3THNzZFd6RWFqWDJqTFptbnlyTUYxOF9TRkJyYS1GU2NXLVBiUmNQc1NPcEVjQjNwSQ?oc=5",
-  "publicado": "2026-11-28T19:07:45+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-28T19:31:15.907554+00:00",
-  "enviado": true
- },
- {
   "id": "sao paulo e o estado de fora do am que mais comprou ingressos para o 60o festiva",
   "titulo": "São Paulo é o estado de fora do AM que mais comprou ingressos para o 60º Festival de Parintins",
   "fonte": "Rede Onda Digital",
@@ -26593,6 +26580,24 @@
   "tags": [
    "l-interior",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "australian crawl retorna ao brasil com turne apos 40 anos",
+  "titulo": "Australian Crawl Retorna ao Brasil com Turnê Após 40 Anos",
+  "fonte": "ingressomais.com.br",
+  "fonteUrl": "https://ingressomais.com.br",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53N2tKNXZxSlk4RjhDQ2haT1ZPZG1wYkpEby1KQUNmb1VydnNfZEpmTWF2UTBVMXVkamRXT29fR2pyMnY5eEZSSUxXTERLMmZCMUVfVGlZMzJXVWxXeXJ3RHZ0Z3JRTjBHU2xqemtETQ?oc=5",
+  "publicado": "2026-12-12T21:44:40+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-13T00:51:20.927583+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros"
   ],
   "enviado": false
  }
