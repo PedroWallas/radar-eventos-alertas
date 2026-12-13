@@ -1,18 +1,5 @@
 [
  {
-  "id": "renan barbosa e mario martinez estreiam em sao paulo show que celebra 30 anos de",
-  "titulo": "Renan Barbosa e Mário Martinez estreiam, em São Paulo, show que celebra 30 anos de parceria artística: Trinta em dois",
-  "fonte": "onstage.mus.br",
-  "fonteUrl": "https://onstage.mus.br",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOREYzTDhnY0k2dVAzV2hVbGtmRTZ1RlhtaUZ6dzdEQ2l1TU01NEFmblRBcHpWbG0zVzMzTEZzT3JXaXRYQXo0a0d3RGZWRG50NUlLaXNybk9mSF9WOTA4anN6X1NOLUxINUFYenVxVWhFX3h4Si1ueTc1aUNKejBuNk1YSVMxdEVIWk5tOVdmOUlxeUlpMFpVMFVrdDdhNUczOFhBMjNjZmQxdkR1Zndta2phaVRTbzJidGEydExGZ2d3eExBN3Zxa0FaUFNYeDNhMFpQem53R3lNLXZUZVNv?oc=5",
-  "publicado": "2026-11-27T19:41:37+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Suhai Music Hall",
-  "detectadoEm": "2026-11-29T08:01:06.346233+00:00",
-  "enviado": true
- },
- {
   "id": "dia nacional do samba sao paulo tera 17 shows e rodas veja a agenda",
   "titulo": "Dia Nacional do Samba: São Paulo terá 17 shows e rodas; veja a agenda",
   "fonte": "Billboard Brasil",
@@ -26649,6 +26636,23 @@
   "tags": [
    "l-pacaembu",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "festival villa country com luan pereira ayala julio cesar em sao paulo",
+  "titulo": "Festival Villa Country com Luan Pereira, Ayala & Julio Cesar em São Paulo",
+  "fonte": "topingressos.com.br",
+  "fonteUrl": "https://topingressos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEx0WXFuRHRDTGJLTjVjYnNvcGVkNFRGdHBJRmljTGhiYjVEUzZFS2xVZVhMMmlISGxVZjNpX0tnU1lqTjcxa2dYMTk5QUhGREQxcEoyOFNCSmtFQ0hRQ2xJS1hwQzlWUDRoNzFtWmNxWFdjQzBqMU5ndUxMNW5XaU1QVi1LWEEtV3ZzSXJZM3QzSVV2TlVFOEFGVjlrR2c5?oc=5",
+  "publicado": "2026-12-13T00:57:56+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-13T11:10:51.700096+00:00",
+  "tags": [
+   "festival-outros",
+   "l-capital"
   ],
   "enviado": false
  }
