@@ -1,18 +1,5 @@
 [
  {
-  "id": "temporais colocam sp em alerta ate terca feira e defesa civil indica areas com r",
-  "titulo": "Temporais colocam SP em alerta até terça-feira e Defesa Civil indica áreas com risco de enchentes, rajadas de vento e queda de granizo",
-  "fonte": "Gazeta de São Paulo",
-  "fonteUrl": "https://www.gazetasp.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVWZLTXFvQ3lLMzUyWWFvTnJNaDV6VU5UVzdITTVhYTBrOEdnOE1BUV82bkMwLU5pVHF4eDVwMllSeWhoMmhmbXFNNjJxMDlfcHVUc05TdzJlOHJTaVpZS1RlV3VfSFpFRmdOWS1IX0NoeV9wY0lQd3QyNG93WTEwblVZZGpBYWFvMGh0clJZMV9tY2U5Z3BVRlNTQnN1SWFtY0ppTlI3QTdpbk11MmFTWmZSSzdTTVZPSWJ5S3hUTUxVQkxYNHhhYUIzY3BFbk94QWt4ZE5zemdZLUFDcUszeDRqVnlabTZYbktDQXZPYW5PNHc5bGY3T0tUbTY4QQ?oc=5",
-  "publicado": "2026-11-29T18:35:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-11-29T18:40:48.410937+00:00",
-  "enviado": true
- },
- {
   "id": "santos abre a venda de ingressos para jogo contra o botafogo",
   "titulo": "Santos abre a venda de ingressos para jogo contra o Botafogo",
   "fonte": "Diário do Peixe",
@@ -26716,6 +26703,23 @@
   "detectadoEm": "2026-12-13T18:31:32.253554+00:00",
   "tags": [
    "motor"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "babymonster no brasil grupo fara apresentacao unica em sao paulo em 2027",
+  "titulo": "BABYMONSTER no Brasil: grupo fará apresentação única em São Paulo em 2027",
+  "fonte": "Revista KoreaIN",
+  "fonteUrl": "https://revistakoreain.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3pSUlpndFNHUDROb0FQaEJUR0VoSWRMeWNfVVBWdjVVZElJeko5WDhrRl9IOWFsbTdxNVpieVdEeHlZaUpLMnNlMFVMdXloTmRrX2FOaDEwbGVobzBLNTVEby1CM3EtZmNtQ0ZKY0ZZSnQ3U09CRmNfME5JZ3kyczcwTFlkMjZCczNsd2tGZkxlby00bUhwYUc1Rk1ybWtkQkROck1MSG1OV0YtT2xIbExzLUJNVnA10gG4AUFVX3lxTE5DelJSWmd0U0dQNE5vQVBoQlRHRWhJZEx5Y19VUFZ2NVVkSUl6SjlYOGtGX0g5YWxtN3E1WmJ5V0R4eVlpSksyc2UwVUx1eWhOZGtfYU5oMTBsZWhvMEs1NURvLUIzcS1mY21DRkpjRllKdDdTT0JGY18wTklneTJzNzBMWWQyNkJzM2x3a0ZmTGVvLTRtSHBhRzVGTXJta2RCRE5yTUxIbU5XRi1PbEhsTHMtQk1WcDU?oc=5",
+  "publicado": "2026-12-13T16:12:05+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anuncia turnê Brasil",
+  "detectadoEm": "2026-12-13T18:50:54.515950+00:00",
+  "tags": [
+   "kpop",
+   "l-capital"
   ],
   "enviado": false
  }
