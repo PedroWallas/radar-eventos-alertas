@@ -1,18 +1,5 @@
 [
  {
-  "id": "jao fara show gratuito na grande sao paulo antes do natal veja data e local",
-  "titulo": "Jão fará show gratuito na Grande São Paulo antes do Natal; veja data e local",
-  "fonte": "Observatório dos Famosos",
-  "fonteUrl": "https://observatoriodosfamosos.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYTAwUUltOXFMeUlnaVkwVDVncWphZXFPRm5fVk5WWF9sWFF6QS1Cc1RUZlJDYWZyRFpiQVlEbVlSZk43SS11aGJrX0x5enBSamtVbzdJRW5hY25LdUdtR0RsNUVvQ19OczJKZzVtYk5mM1Y3LWRxd1c3YWgzUy1ZY1F1WWI5MmJZNm93LTlPQzkyLXVQelVWMWFwdFlOLUNPeUxmaUJXbk43TVZSZVZwejNvLWpfZDFYQjIwaGRsR0NnMWItMWNJVnN3aF9EWFZTSGZxanJ3?oc=5",
-  "publicado": "2026-11-29T21:34:37+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-11-29T21:40:33.798828+00:00",
-  "enviado": true
- },
- {
   "id": "lionel richie volta a sao paulo com show repleto de hits no nubank parque",
   "titulo": "Lionel Richie volta a São Paulo com show repleto de hits no Nubank Parque",
   "fonte": "VEJA SÃO PAULO",
@@ -26734,6 +26721,24 @@
    "rock",
    "pop-inter",
    "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "bienal de sp anuncia curadoria para veneza 2027",
+  "titulo": "Bienal de SP anuncia curadoria para Veneza 2027",
+  "fonte": "Canal Tadeu Ramos",
+  "fonteUrl": "https://www.canaltadeuramos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORGVxMUdGam94RTNLU2RxcmdOWXphTWxubF9DcmNmSENONGZqVjBDZGRXSDVsNVB5RVJSVXNmNTgwdHhacTRzMUV2ekNzT0xIYTR1bHdCY3hxZFRwbEpXUFpYUk05VmNvY3gxdkRKMlYxXzhkVzNqMWRjemthd1Y1SGhVRFBqS19YWDVCRjE1bE9LbWVqRXdkbWk0UkQ4dG9LR1Y4MldyU2RzSjFyYjl2U0gwLXQxamxMNmhj?oc=5",
+  "publicado": "2026-12-13T16:32:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-13T20:30:42.216590+00:00",
+  "tags": [
+   "f-anuncio",
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
