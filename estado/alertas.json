@@ -1,18 +1,5 @@
 [
  {
-  "id": "lionel richie volta a sao paulo com show repleto de hits no nubank parque",
-  "titulo": "Lionel Richie volta a São Paulo com show repleto de hits no Nubank Parque",
-  "fonte": "VEJA SÃO PAULO",
-  "fonteUrl": "https://vejasp.abril.com.br",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kdUVsVGxyTmZ3VXBvOF9BRkpqOVFEei0zNHpqRDVTNUFBM3QySk5qZ0hWZUdsT3I1eURYUmhkeDhDMlpSSGhqZHdvcVhxLW92MXJPMzJwbFNoSmgzcjZZc0dzSUI0aFZpZDJ2MzE2TFBqVlBtaFhteHZWMnFOYW8?oc=5",
-  "publicado": "2026-11-29T22:00:18+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-11-29T22:30:57.426435+00:00",
-  "enviado": true
- },
- {
   "id": "ingressos para jogo contra coritiba no nubank parque havera setores com visibili",
   "titulo": "Ingressos para jogo contra Coritiba no Nubank Parque; haverá setores com visibilidade parcial",
   "fonte": "Palmeiras",
@@ -26739,6 +26726,26 @@
    "f-anuncio",
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "campinas cancela show de leo lins por falta de alvara em video humorista fez pia",
+  "titulo": "Campinas cancela show de Leo Lins por falta de alvará; em vídeo, humorista fez piadas sobre a cidade e a Prefeitura",
+  "fonte": "TODODIA",
+  "fonteUrl": "https://tododia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcEFVV2ttWWhXS2c2azlqTUM0ZnljdjNFU1pVRFNabDVIYTFPNVJLRWhYTEhmOGppczhNUVhQbXl6dGx4ekVfaXE3ZkxsdC1QWGhHUFZ2SjFneWJOVEdBQS15d19LOVMzVUpQYVRaQXdtNGFxSzVJbkhVbHdnVTBVRy16dUc5dGlHX2FqSjdhYVk0M2RWUTJ4S2Q3cnNBaERsTGYxSHpBYTRWclkzcFhtLWJyY1ppbmhEOW04YXJEMnBPQjhmRGJfSEFGV2RONlFVQ3VjZDgzeXcxOEFjLUFhd1BWRUI?oc=5",
+  "publicado": "2026-12-13T15:29:50+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2026-12-13T22:11:15.500831+00:00",
+  "tags": [
+   "standup",
+   "prefeitura",
+   "f-cancel",
+   "l-interior",
+   "show-outros"
   ],
   "enviado": false
  }
