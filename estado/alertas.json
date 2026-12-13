@@ -1,19 +1,5 @@
 [
  {
-  "id": "santos abre a venda de ingressos para jogo contra o botafogo",
-  "titulo": "Santos abre a venda de ingressos para jogo contra o Botafogo",
-  "fonte": "Diário do Peixe",
-  "fonteUrl": "https://www.diariodopeixe.com.br",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQU9FRWxWclpDc284WXhRQmFQUW1VZVFYaVc1YVZMM0ZkZko4eGQtaUd2X3lqdEJTNzNxc1JPaERWYUdaTjk5STFUbTZ3MFliUURyM0RqOHNUc000cUVCRmpNRnJmR2JFeWVsRkZpbEl6dkZqWU9xVF85TzNXUVVUaXVZdG0ySmFTTkJ0UG5WZHpTS0NHdmV1emNzVzB2eERIRU1sSjhn?oc=5",
-  "publicado": "2026-11-29T13:53:51+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-11-29T19:01:12.777677+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "babymetal volta ainda maior a sp e entrega show irresistivelmente divertido",
   "titulo": "Babymetal volta ainda maior a SP e entrega show irresistivelmente divertido",
   "fonte": "Igor Miranda",
@@ -26720,6 +26706,24 @@
   "tags": [
    "kpop",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "em ritmo de treino alcaraz vence guto em jogo com apagao no nubank parque",
+  "titulo": "Em ritmo de treino, Alcaraz vence Guto em jogo com apagão no Nubank Parque",
+  "fonte": "UOL",
+  "fonteUrl": "https://www.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPREVHNk45dUlFVHJIQzV3ZWRQSmxqVmluSVpKRDZOM2NhN2JXa0h3YUF2MXFZVVlDS2RTemp2RENiUHlTcVRWNEYwM3ZFVHk2RjJnaUNZLWtOdVlnWl92aExWYThxWjBxWW9ka1VFVUljd1BKam1WZS1lM3U0SG45ZVpQX196NEd0NGVEUnVLajFhTUtHcHV0ZnpHcGNZZG5qTXRkM2FBR01xVjhSZG5NZW9JMEp0ZHFLMnFOMHdFcnMyamc?oc=5",
+  "publicado": "2026-12-13T01:06:32+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-13T19:30:55.764357+00:00",
+  "tags": [
+   "parques",
+   "energia",
+   "l-allianz"
   ],
   "enviado": false
  }
