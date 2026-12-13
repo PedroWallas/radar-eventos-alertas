@@ -1,18 +1,5 @@
 [
  {
-  "id": "a linha 3 vermelha do metro de sao paulo tera a operacao retomada as 10h deste d",
-  "titulo": "A linha 3-vermelha do Metrô de São Paulo terá a operação retomada às 10h deste domingo (29), duas horas antes do horário inicialmente previsto. A mudança foi anunciada nesta sexta-feira (27) pela companhia, que reprogramou os testes do novo sistema",
-  "fonte": "Instagram",
-  "fonteUrl": "https://www.instagram.com",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uYnBKUl9kSVN3cVZCX2NvbzRfX3V2Y0djLWhCUWFTRnNsWmhTMEk5NHpDeTlSLTZRblY1cTlMUFh3ajVQaHVTX043LUNDZXl5Rmc?oc=5",
-  "publicado": "2026-11-27T21:55:16+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "greve metrô São Paulo",
-  "detectadoEm": "2026-11-28T22:10:45.722059+00:00",
-  "enviado": true
- },
- {
   "id": "athletico x sao paulo socios do setor cel dulcidio inferior devem resgatar ingre",
   "titulo": "Athletico x São Paulo: Sócios do Setor Cel. Dulcídio Inferior devem resgatar ingressos para o jogo",
   "fonte": "Athletico Paranaense – Site Oficial",
@@ -26603,6 +26590,25 @@
    "pop-br",
    "chuva",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "festival iluminado encontro com o grinch e neve artificial veja a agenda cultura",
+  "titulo": "Festival Iluminado, encontro com o Grinch e neve artificial: veja a agenda cultural natalina do centro-oeste de SP",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU0c1MGc1ZW02WTlZamNPRWk3M0JOX0p5RTlleDY4TmtMU1EwbVNlbWJvU180ZzdtUHFGUzE3QURTQnJoOHFvZWJJZlRlYi1aUXFVU1ZaYi1BOWg3c2FlSEd3S3hMYzJKZE9PLWhYX1NqeGFSenRtNC1pQk9pcUFCMUIzaFBYWWM3VG9JOUdiY0t5MTZkLTJXZGFqM1NJMUlkYXEzYWotOXhBQkZJRGIwWGxWTkF6UUZfRUtGcjBIbEVSd3RsdkHSAcYBQVVfeXFMTVNHNTBnNWVtNlk5WWpjT0VpNzNCTl9KeUU5ZXg2OE5rTFNRMG1TZW1ib1NfNGc3bVBxRlMxN0FEU0JyaDhxb2ViSWZUZWItWlFxVVNWWmItQTloN3NhZUhHd0t4TGMySmRPTy1oWF9TanhhUnp0bTQtaUJPaXFBQjFCM2hQWFljN1RvSTlHYmNLeTE2ZC0yV2RhajNTSTFJZGFxM2FqLTl4QUJGSURiMFhsVk5BelFGX0VLRnIwSGxFUnd0bHZB?oc=5",
+  "publicado": "2026-12-11T20:28:21+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival música eletrônica São Paulo 2027",
+  "detectadoEm": "2026-12-13T01:31:43.890487+00:00",
+  "tags": [
+   "natal",
+   "f-guia",
+   "festival-outros",
+   "l-capital"
   ],
   "enviado": false
  }
