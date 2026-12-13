@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/34564/ingressos-para-bloco-do-silva",
-  "titulo": "Ticket360: Domingo · 17 Janeiro · 19h Bloco do Silva Espaço Unimed São Paulo / SP",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34564/ingressos-para-bloco-do-silva",
-  "publicado": "2026-11-29T00:21:31.620088+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-11-29T00:21:31.620088+00:00",
-  "enviado": false
- },
- {
   "id": "johnny hooker antecipa o show no primavera sound sp as proprias cancoes sao cine",
   "titulo": "Johnny Hooker antecipa o show no Primavera Sound SP: “As próprias canções são cinematográficas”",
   "fonte": "POPLine",
@@ -26632,6 +26620,23 @@
    "local": "A Igreja de Jesus Cristo dos Santos dos Últimos Dias",
    "tipo": ""
   },
+  "enviado": false
+ },
+ {
+  "id": "um lugar que voce ja foi brasilia e o lobinho e a voz do brasil urias foi a conv",
+  "titulo": "Um lugar que você já foi? Brasília! É o lobinho e a voz do Brasil! Urias foi a convidada surpresa de Jão no show da turnê “Memórias Póstumas”, neste sábado (12), no Ginásio Nilson Nelson, em Brasília. A artista fez sua entrada triunfal durante “Meninos e Me",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52YWd0cWtCZFNUdWMzVzJ4VzRGZW1tT1pEdEJuOWVqSUNvSHlCWE16R2hXcW53c2RTSUQ0UUtVZE5yQmdmNlFqbEVCS0t4VGxjbFRRa2dR?oc=5",
+  "publicado": "2026-12-13T03:40:23+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Jão\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-13T04:12:16.737388+00:00",
+  "artista": "Jão",
+  "tags": [
+   "pop-br"
+  ],
   "enviado": false
  }
 ]
