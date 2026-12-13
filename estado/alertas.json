@@ -1,18 +1,5 @@
 [
  {
-  "id": "johnny hooker antecipa o show no primavera sound sp as proprias cancoes sao cine",
-  "titulo": "Johnny Hooker antecipa o show no Primavera Sound SP: “As próprias canções são cinematográficas”",
-  "fonte": "POPLine",
-  "fonteUrl": "https://portalpopline.com.br",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xLVpxRWZnRllCR0QyemNDcU5UWTJ0dk9XOHU5NEJhTm5tVDF2SFRRTjhjdmlGakJ5U1RpeFpyODNzbDlFU0FnOUdTd0QxVHZyZXI5bkRTUjFiYUxxRGVveHJvUWJtdnY1N1RmQ3l0S3Q4RXZWbUE?oc=5",
-  "publicado": "2026-11-28T13:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Primavera Sound São Paulo 2027",
-  "detectadoEm": "2026-11-29T01:01:31.201071+00:00",
-  "enviado": true
- },
- {
   "id": "a perfect circle e puscifer proibem celulares e fazem otimos shows complementare",
   "titulo": "A Perfect Circle e Puscifer proíbem celulares e fazem ótimos shows complementares em SP",
   "fonte": "Igor Miranda",
@@ -26636,6 +26623,23 @@
   "artista": "Jão",
   "tags": [
    "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ed sheeran comprou terras agricolas cavou um lago e plantou mais de 14 mil arvor",
+  "titulo": "Ed Sheeran comprou terras agrícolas, cavou um lago e plantou mais de 14 mil árvores para compensar a poluição causada pelas turnês",
+  "fonte": "Super Rádio Tupi",
+  "fonteUrl": "https://www.tupi.fm",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSW9Oa3BOamFDVUJLMjNNblk4VjBUZDU3ZmlzZksxOEJtWjJVSGRPaG84T09DSWh2eVBGUDVKN0c2ZzRiaWZ4MmJveXBBYnVGV0ZqMXVBdjNQRWFvUFFGXzhGemlHNkF3SGJqWnFjajJ1c21TcFloVlJ6Qm42c0psLV9nR2VBWExPRkE2VTA2MERVeVh6?oc=5",
+  "publicado": "2026-12-13T04:50:25+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Ed Sheeran\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-13T05:51:39.593299+00:00",
+  "artista": "Ed Sheeran",
+  "tags": [
+   "pop-inter"
   ],
   "enviado": false
  }
