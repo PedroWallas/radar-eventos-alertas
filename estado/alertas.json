@@ -1,33 +1,5 @@
 [
  {
-  "id": "dia nacional do samba sao paulo tera 17 shows e rodas veja a agenda",
-  "titulo": "Dia Nacional do Samba: São Paulo terá 17 shows e rodas; veja a agenda",
-  "fonte": "Billboard Brasil",
-  "fonteUrl": "https://billboard.com.br",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WXzZrWXIxa0E4U0poNnFnT29mOW0ta2gxRGt6Q0kxVGllVldNZEtnbGx0OGZUdXgyRHl0dGg1WVFMYkJ2elhXVHZ6WHliaURzRzNUYVZ0Z1AyMjAxWkJnME0tN0t2Ni1LRHRmQUZsQ3pMQjU5N3ZsZDcxM2lGUVU?oc=5",
-  "publicado": "2026-11-29T09:00:17+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Primavera Sound São Paulo 2027",
-  "detectadoEm": "2026-11-29T09:31:26.879053+00:00",
-  "enviado": true
- },
- {
-  "id": "take 6 anuncia cancelamento de show em sao paulo entenda o caso",
-  "titulo": "Take 6 anuncia cancelamento de show em São Paulo; entenda o caso",
-  "fonte": "VEJA SÃO PAULO",
-  "fonteUrl": "https://vejasp.abril.com.br",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd3VTcl9udnZNeDJTV09mempYRDB1OS1ZUW1JVVlabERIU1hac094RndUdy1lSlZXLXNyeVhaTWctcl9McF9lM0k0N1NZa1BtNW5vcmI4SXNIa0JLZ3c2RlZJbGlfWGhSREhiMkxjcVZ5WFhzM1VJNFhlU0tIdjBYM09ubVR0M1pqQTdUTkJJTzJPNmJTdmg3elcxYzZVMjRabFRDQng3Q3ZhMS1xeV9qTw?oc=5",
-  "publicado": "2026-11-29T11:00:09+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-29T11:10:41.668298+00:00",
-  "tipoAlerta": "mudanca-data",
-  "linkReal": "https://vejasp.abril.com.br/coluna/tudo-de-som/take-6-anuncia-cancelamento-de-show-em-sao-paulo-entenda-o-caso/",
-  "enviado": true
- },
- {
   "id": "virada inclusiva 2026 sao paulo celebra a diversidade com grande festival de ace",
   "titulo": "Virada Inclusiva 2026: São Paulo Celebra a Diversidade com Grande Festival de Acessibilidade",
   "fonte": "Jornal Digital da Região Oeste",
@@ -26653,6 +26625,43 @@
   "tags": [
    "festival-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "pacaembu pode virar a segunda casa do sao paulo gouvea quer manter jogos na capi",
+  "titulo": "Pacaembu pode virar a segunda casa do São Paulo! Gouvêa quer manter jogos na capital",
+  "fonte": "SPFC.net",
+  "fonteUrl": "https://spfc.net",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcXRVTDdYeGd2UllMTVlVcVdWY0pnb0xsN3F3b1Q2Y05ia0taVlRldEUzVm9WaVdJeUpqeGJqQV90X3dLdE5USlBKYnpsSFVWajN1NG80S2puWmtsdldEQXNvcEFHckh4UDdrZDRlcGlHOVhrdlZCTFRkLTZHa052RmVWY0UxT0IydlJHa2VHR0lDdGFfZVhFOXREU0NTd2VhTmh5SWo0VWVFMmJJV2c0MTZn?oc=5",
+  "publicado": "2026-12-13T13:04:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Live Nation Avenida Paulista",
+  "detectadoEm": "2026-12-13T13:10:43.466866+00:00",
+  "tags": [
+   "l-pacaembu",
+   "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "trofeu brasil de triathlon interdita vias de santos neste domingo confira rotas ",
+  "titulo": "Troféu Brasil de Triathlon interdita vias de Santos neste domingo; confira rotas alternativas",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMXRNLW9XNHpmZ3ppRGplQUpjeUxScmhNWml2bjBRbjktemFZS1hJdTZSY3BQbHNHVzZCM1NvdE1hSzJpYTFzYURhZDNfcFF4UndCOFJid2V3MlpGcmlKZ0tzcWZfeW4xSzZEeE14VWd4NDJKZGVvbG9SQTVvUE9zM3FzcGpHS3h4SThRZEt6NkZ1YzdtdTNnLXJGRFRqTE5wREtzbzVkLWZ2c3ZrZEwwcjNhUkczSFJsRjVocVZpOTFTdUVPdGlNTnBKOG01WVFMVFl5ZWNuS0NqRzFZWXNXQXhRYkdZc2FjNWFJ0gH6AUFVX3lxTE94Tk5KZG9XWHdDXzg4YW5OSzYzX0hSVFE0ZndnaFI3NVRqdHFkZXUwNlBnLUVSZjFSOTltWFZMZ1hocmc0Q3EzMVM3V1pQY1FtdGJQVGo3LU92emVYNGNNdkxyc21tLVZ6N2tFRWpkaGxHU0lLaG1GWVB2MW1XOGM5dGl4ZU9Rd0xMQ19pZGdFVC0yd3RwR1NGeEUtaWJGcGZLYXVDY1pVemxFeWUxYVYtcUtQMnBJbUpRSVlMSVhSSjN3RTR6RG5jQnoya3ctX19aQTkxdThVT1FtejUtaUdaQkpEVkNBUXB0ZlRGVFdMMDlBeks0UEVQYlE?oc=5",
+  "publicado": "2026-12-12T22:24:17+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "triathlon Santos 2027",
+  "detectadoEm": "2026-12-13T13:11:14.346203+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/trofeu-brasil-de-triathlon-interdita-vias-de-santos-neste-domingo-confira-rotas-alternativas.ghtml",
+  "tags": [
+   "triathlon",
+   "interdicao",
+   "l-santos"
   ],
   "enviado": false
  }
