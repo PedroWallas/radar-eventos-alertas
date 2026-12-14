@@ -1,30 +1,5 @@
 [
  {
-  "id": "fonte:ticketmaster.com.br/event/daniel-boaventura-tokio-marine-hall",
-  "titulo": "Tokio Marine Hall: Daniel boaventura tokio marine hall",
-  "fonte": "Tokio Marine Hall",
-  "link": "https://www.ticketmaster.com.br/event/daniel-boaventura-tokio-marine-hall",
-  "publicado": "2026-12-01T15:51:37.553134+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: tokiomarine",
-  "detectadoEm": "2026-12-01T15:51:37.553134+00:00",
-  "enviado": false
- },
- {
-  "id": "explosao dos anos 2000 companhia do calypso volta a sao paulo com show gratuito",
-  "titulo": "Explosão dos anos 2000, Companhia do Calypso volta a São Paulo com show gratuito",
-  "fonte": "ncnews.com.br",
-  "fonteUrl": "https://ncnews.com.br",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUlRWjhGcURIa2J2cnh4SllJc2t4WTdEaGVLdlJqbUQ2SW9JVjdHQVlZbktWSm9JMWJMYTRpcFFuS01oMEZaYU81bjBPS3hacnpxMkJEeGRjQmxzZ29BRDFFYng3TXlSV2YwYlNTbzZDZ2x6Sy1wdWNfZVE5Wk1veTJlV1V5UGZXN2xCbTByTGpUQUpK?oc=5",
-  "publicado": "2026-12-01T15:42:21+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-12-01T15:50:36.756333+00:00",
-  "enviado": true
- },
- {
   "id": "imagens registradas na manha desta terca feira 1o mostram um galpao no bairro bo",
   "titulo": "Imagens registradas na manhã desta terça-feira (1º) mostram um galpão no bairro Bonsucesso, em Guarulhos, na Grande São Paulo, completamente coberto por lama após os alagamentos provocados pela forte chuva da tarde de segunda-feira (30). Carros",
   "fonte": "Facebook",
@@ -26881,6 +26856,42 @@
    "teatro",
    "danca",
    "gratuito"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "zoologico de sao paulo volta a vender ingresso anual com visitas ilimitadas",
+  "titulo": "Zoológico de São Paulo volta a vender ingresso anual com visitas ilimitadas",
+  "fonte": "Portal Tela",
+  "fonteUrl": "https://www.portaltela.com",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcVM4SWFZQU1aVjkzQlR3bnZfOE1XR0k5MkRkR0c0cDQtS1I4SVVTS3JfN0dvRXYtQWc2YTkzQ0N1N09YLUc2bTlEeGcyUmVxUXNlUkRjMlI0aU0zSzhNNl80d1NsS1Y1MHJEeGNWN3VZZ3RjclFNS25mdWN5cWZLa1FsRUMxeEtvR3ZHcWxHSExfS1Nzcy1QZTRUanJ2QUZYQmlieFlpODRkeHZoeTZ4UWZtZ0lXdDZWWUVFdW9n?oc=5",
+  "publicado": "2026-12-14T19:50:23+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-14T21:01:18.202975+00:00",
+  "tags": [
+   "f-venda",
+   "l-capital",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sandy e junior tem ingressos disponiveis para todas as datas de sua turne",
+  "titulo": "Sandy e Junior tem ingressos disponíveis para todas as datas de sua turnê",
+  "fonte": "O Tempo",
+  "fonteUrl": "https://www.otempo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdk5tTFZZeWhNNEh6TUJ2NTJBV3dVUkhjLUl2el9MdllCM2pBemlIajVDX0tIOG9XeHBfa3UyOWNlc2VBMjhtcmNtRl90ZlJOem55THUxN0NkUkw5Xzd1VVpMeDZKODFVZFVsTjYxcGFndktlRmJXRlNiMjl1N3E5ZEFnd2dPeEJtOW14eHJ1SWVuazRZLWhwaFlSN2ZIMmJhaFFzYWh2bU1CY0JmdUNfaFBMbGRlblFrZEtIT0J2SEJsSm8?oc=5",
+  "publicado": "2026-12-14T20:17:44+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-14T21:02:15.643182+00:00",
+  "artista": "Sandy e Junior",
+  "tags": [
+   "pop-br",
+   "f-venda"
   ],
   "enviado": false
  }
