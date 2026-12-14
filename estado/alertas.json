@@ -1,20 +1,5 @@
 [
  {
-  "id": "fas de sandy e junior enfrentam fila de ate tres horas em bilheteria para compra",
-  "titulo": "Fãs de Sandy e Junior enfrentam fila de até três horas em bilheteria para comprar ingressos em SP após atraso na pré-venda",
-  "fonte": "G1",
-  "fonteUrl": "https://g1.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOT1phVEV4QWhGdmozYkRCaGtLSjdsOGlYMl82WEg5LWZ1aGhBcGZNdVllOGMzWU5fdlY3b1ZYNFo2MVJBMURyWGN0LWlaOU9aRGxyU3FmNkgtajRJY1R5VDdaTHpDUElTQzlmNFNrM0xKSHNLeHVaejllcGhiVDlreGNMeEZlaG1pTlE2dWQxbnZQallXMWtGM3ZWenpjbHNKaTFkSEtlZnppSEtIQll3VFBYVHIyeTZTYWVEZjIxYWhpcmhNd0p0dmFYWVR0Z2lESGN6NmVwRXU5bnVsN0toV1Y2WnVVU1hGQ3VFV280eExEMUJab1dZNDZOcS1YQzFQYWFzZGUzc25kaFlwbUHSAZwCQVVfeXFMTVlOeHoyRTZKWmNFZjlKTXNkMXh1WGUwTGRnVGNoU0hocXI1UHk2ZnBsUm90dk5sWkVGQjdyMXo3VVE3TEhrMjdBdl84a2RISUdvSkpUVW91RDFjX1dOU0hIaUcwekR4XzI4azg0bXZzSjBJWUFELTVsOFFFZ1ZhTFBpa2JUS0k0WkstazFrNU5QZURYTFg0dlBFaEk3dE9VVDk1Wk1wbHVweXM3UjVrdElLNF93YVdFeEVVQWJGSi1WS2NkLUp6TnFWay1iNm15ZVRTdHd4UkdqdFh5ck9VM3lQSXJLZWtPYlpOS25OZnh4d3hKaEx3TEZYUk5NRkVqOUNDcGVtV3RXdExDWkRqV011b1NzV1UwRmtBZlA?oc=5",
-  "publicado": "2026-12-01T16:35:57+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-12-01T17:31:13.844175+00:00",
-  "anuncio": true,
-  "linkReal": "https://www.msn.com/pt-br/entretenimento/musica/f%C3%A3s-de-sandy-e-junior-enfrentam-fila-de-at%C3%A9-tr%C3%AAs-horas-em-bilheteria-para-comprar-ingressos-em-sp-ap%C3%B3s-atraso-na-pr%C3%A9-venda/ar-AA2iD3Y4",
-  "enviado": true
- },
- {
   "id": "lionel richie se apresenta na sala sao paulo veja data e precos dos ingressos",
   "titulo": "Lionel Richie se apresenta na Sala São Paulo; veja data e preços dos ingressos",
   "fonte": "Exame",
@@ -26914,6 +26899,27 @@
    "pop-br",
    "rh",
    "f-balanco"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "fas do mc livinho pedem retirada de mc daniel da line up de show em sao paulo",
+  "titulo": "Fãs do MC Livinho pedem retirada de MC Daniel da line-up de show em São Paulo",
+  "fonte": "Vanity Brasil",
+  "fonteUrl": "https://vanitybrasil.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWlQ0X21oMVg0X29RTEVVLVJQTktBSENCRGIyVHhJZDM5OGtuQlVNN1pYaVNNRkRnZllSTDFocExnb0FoZlpYSVBrY1hwQkEyZEhuSTdfTjhTX081SENIRFEtSGI5NWpuLVZKekppdUs4RFpad3ZpRGZUZmhqWWd2TlNHam1QQWFvMWhGSUhNYS1wRE9fSFZiYVJqSVZqWWRvVEVDSUFRQjJpUQ?oc=5",
+  "publicado": "2026-12-14T22:24:12+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-14T22:30:51.540168+00:00",
+  "anuncio": true,
+  "tags": [
+   "sertanejo",
+   "funk",
+   "festival-musica",
+   "f-atracoes",
+   "l-capital"
   ],
   "enviado": false
  }
