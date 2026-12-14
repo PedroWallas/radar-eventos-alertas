@@ -1,19 +1,5 @@
 [
  {
-  "id": "vanessa da mata confirma show da turne todas elas no festival da primavera de mo",
-  "titulo": "Vanessa da Mata confirma show da turnê “Todas Elas” no Festival da Primavera de Morro de São Paulo em dezembro",
-  "fonte": "Jornal Grande Bahia",
-  "fonteUrl": "https://jornalgrandebahia.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMGRuU3loZEpsSktRSDVOU3pfYlpzcC0xRkRuUk1JZWxGQXZyN1lRQ2t5RW9RSEhEZmpld2E4cFBaTGhGcWtDUERNTkc0S2Q4UUNlcndKanJVODRqUTU5T3hBS3AzQ1RFSXdjMUlyS1RwTkkzNFA5R1RWZUVTZ2N1Z2tFOUVaUzlMaUJDeHhJOC1rNXNWbk1TTnZSekVsZk5BRzU4MHp6ZnU1eGtmRkViNU1Tb3VkOThFX2lEMC04bE1YNnlsdmtzcjNudi1aMUFpWDZicC0taVhmTDViLWJ3Nk1kYU0?oc=5",
-  "publicado": "2026-11-30T04:00:43+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-11-30T04:20:44.901250+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "gui santos decide no estouro do relogio e warriors vencem clippers na nba",
   "titulo": "Gui Santos decide no estouro do relógio, e Warriors vencem Clippers na NBA",
   "fonte": "ge",
@@ -26751,6 +26737,25 @@
    "f-venda",
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "gavin james volta ao brasil em marco com shows em curitiba sao paulo e belo hori",
+  "titulo": "Gavin James volta ao Brasil em março com shows em Curitiba, São Paulo e Belo Horizonte",
+  "fonte": "Rato de Show",
+  "fonteUrl": "https://www.ratodeshow.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWDJMR3BLZldYeEZkbFBKNkJZSURxVkRzMGlSbnNBTFNLTWVDem9uY1E2UGgwVnJWX01vbDE0UlVqQmNiWFVkenJFZ2o4LVB0TlNsSWlTTklaNnlrcW00Rlh0dUVJczN3STM4Ui1QaDJnWlVfanlLaV9rY3ktWGk5eDFLSFRvOWRSRUN2TGJBeXZtek1EczRadzEyQy1XMzZ5Q1RISl80YXlQLUs1ZWNkNFJXcnVBdw?oc=5",
+  "publicado": "2026-12-14T00:38:10+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "Eventim show São Paulo",
+  "detectadoEm": "2026-12-14T01:01:23.632936+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
