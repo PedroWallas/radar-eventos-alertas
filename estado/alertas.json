@@ -1,19 +1,5 @@
 [
  {
-  "id": "imagens registradas na manha desta terca feira 1o mostram um galpao no bairro bo",
-  "titulo": "Imagens registradas na manhã desta terça-feira (1º) mostram um galpão no bairro Bonsucesso, em Guarulhos, na Grande São Paulo, completamente coberto por lama após os alagamentos provocados pela forte chuva da tarde de segunda-feira (30). Carros",
-  "fonte": "Facebook",
-  "fonteUrl": "https://www.facebook.com",
-  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMFM2VlhybXdaVC16OGJGQVA4M3E2Rkk2U0p6NldxWlprV2N6bXI2b1UwWkR0ZTAtYjd0bVpndXdFT0szMXdGa1FDTUtPWktvX3RYb25naGtMdzRyeVZ0QzVMYlQ4WDdYYWVOSEFKbVlvZm11QTN6RDJRWmo4M2JkVndqUlV1TnFONU5kOXhkeS02YW1vcnRNQ2FKUDU5a0tQUHAydDR1SnFnY21DbG9ocWtlbkNNLW5XbXFMb1EyX3dPbkZ5S2VkNW01b29GUUFoOE9Bb0o3VWdMNERLdkFEdHZmRmFTSUN5THc4?oc=5",
-  "publicado": "2026-12-01T15:26:42+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-12-01T16:00:51.562332+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
   "id": "febre e o tema da nova bienal de sao paulo prevista para setembro de 2027",
   "titulo": "‘Febre’ é o tema da nova Bienal de São Paulo, prevista para setembro de 2027",
   "fonte": "VEJA SÃO PAULO",
@@ -26892,6 +26878,24 @@
   "tags": [
    "pop-br",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "warlock corpse anuncia turne pela america latina com seis shows no brasil em fev",
+  "titulo": "Warlock Corpse anuncia turnê pela América Latina com seis shows no Brasil em fevereiro de 2027",
+  "fonte": "Agenda Metal",
+  "fonteUrl": "https://agendametal.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOclNWZy03REpDdEl3YjZGcEZKeUtTMlRQQ0g1Y3huZVdwZnI2QlYxeEJTVUQ4UU43dG4xdDJIYkpuVUNOOEFWU2x2MC12M1lOMDd4MUU0RnVPS0JhX0UybGI0ZnpfcjBXSzE0dE1kS2wwY0VtYV8tcWpLSFZDMVNSUlZqOUxrVjJFZ1VZR1RzUHZ2SGFpQnBkeXE5MDhtZ0xwNUl6VElOU3FuVUVLejdOc29fd01XcGp5bHNGRC1SOA?oc=5",
+  "publicado": "2026-12-14T21:17:45+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-14T21:20:47.454423+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros"
   ],
   "enviado": false
  }
