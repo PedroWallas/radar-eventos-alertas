@@ -1,31 +1,5 @@
 [
  {
-  "id": "fonte:ticketmaster.com.br/event/queens-of-the-stone-age",
-  "titulo": "Live Nation Brasil: Queens of the Stone Age PERFECTH WORLD TOUR Pré-Venda Live Nation: 02/12 | Venda Geral:…",
-  "fonte": "Live Nation Brasil",
-  "link": "https://www.ticketmaster.com.br/event/queens-of-the-stone-age",
-  "publicado": "2026-11-30T14:21:35.474825+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: livenation",
-  "detectadoEm": "2026-11-30T14:21:35.474825+00:00",
-  "enviado": true
- },
- {
-  "id": "greve de onibus afeta mais de 150 mil pessoas na grande sao paulo",
-  "titulo": "Greve de ônibus afeta mais de 150 mil pessoas na Grande São Paulo",
-  "fonte": "O Dia",
-  "fonteUrl": "https://odia.ig.com.br",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUHZadFZPZnVacmdmZnZPa3ZRT3UwX3Z3cncwRi1KOENHcndLRDJlTDVyRmJIeUJ2aHNVaG5WVzZOLTgyY3pKRTY0OHFjeUpqR2hDSlZiRWpVY0NlYjdnM3E5SUxkVXBDSVZEZEJZSklvTTFCNEladHRGeE9XbktZNnhhLWViQ0VZQktrRWxVdVpIandHWm5ZU28xSU9vamVyRlFCQUtfN2VhUnNycklSMFBhdDFoZ1XSAbwBQVVfeXFMTkJ4MGxSZEp4MDc4aVRfWmdJRFpYa2syN1Q5TlZZNW9FUm5Kb0FkcHA3Ym5SdWtETDdEcEpWRGYxR3pXdDh1blYxWVNKY2hscjRNR0kyZ0F3QktyWWhWLVA0QlRLN19Rc0NzTjN2dXlma3ZFSTN2T08wRVc5MmdUbWQzaUpxZlFZQm56TFV5WU5FQU95ejFiVUlDOTJvOVpoWDlHYVFNN3MxV0RtcHdaaTF2SW81ZklSNWZsVEQ?oc=5",
-  "publicado": "2026-11-30T14:36:49+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "greve CPTM ônibus São Paulo",
-  "detectadoEm": "2026-11-30T14:50:47.700555+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
   "id": "atracao do lollapalooza queens of the stone age anuncia show em curitba",
   "titulo": "Atração do Lollapalooza, Queens Of The Stone Age anuncia show em Curitba",
   "fonte": "Wikimetal",
@@ -26813,6 +26787,43 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "titas anuncia turne do acustico mtv em 2027 com estreia em sao paulo",
+  "titulo": "Titãs anuncia turnê do ‘Acústico MTV’ em 2027 com estreia em São Paulo",
+  "fonte": "VEJA SÃO PAULO",
+  "fonteUrl": "https://vejasp.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOXk5QUFQOTBBcThxQ2w4SkJDSXduZmRXaVJ5T0c2Ym0yUG44OU1hZFdDd2tOLXhrTS10VXBBRFFzNmlVS2U5Q3gwTWZKUFFLaHJJV2hhclJETjBUUVRZSEFRXzhpU245MVpYRVc1dHNUUEhfZ3lGdURvV0RuX3pXNjNLdnEzZ0RuWnc0?oc=5",
+  "publicado": "2026-12-14T14:46:47+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-14T14:50:42.796894+00:00",
+  "anuncio": true,
+  "tags": [
+   "rock",
+   "f-anuncio",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "confira o transito nas avenidas e rodovias da regiao de campinas nesta segunda f",
+  "titulo": "Confira o trânsito nas avenidas e rodovias da região de Campinas nesta segunda-feira",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQd0o5dk55TFVRTGNhbVVZRkFxRDVPbl9reEhsY3NKWnZ3eHNMc1htVU5fV2FCbW0wN0h3U2NiX0hjY29PdXZaaUFfelNhdGhfQkN3enJuQ0VZNS1YQVotSWNIb2xYVFFZYll1ZnFGcG1BLTR2ZVBTTzltTjBjckRtclVNZnZSaG1TdWQ1UUx3VERkamZ0cnVBc09nTjQySEpmTHprVWdFd0FxcmxOWDdPX1F3NzFUcjZrSkRQcUc0ZGtmXy1lNm9wZWhtOHF4dWxxUmotNGJxdDR5aE13Z1ZxQlV0RmZrdm90N3A4MVNVenBKYnV0UjZtYVZLdFUzOFI5TnV3bFUwcnVUd3BFRVZuSlBTNVhkaUZVUkpJVkUtR0NiSFU1Nzcw0gGnAkFVX3lxTFB3Sjl2TnlMVVFMY2FtVVlGQXFENU9uX2t4SGxjc0padnd4c0xzWG1VTl9XYUJtbTA3SHdTY2JfSGNjb091dlppQV96U2F0aF9CQ3d6cm5DRVk1LVhBWi1JY0hvbFhUUVliWXVmcUZwbUEtNHZlUFNPOW1OMGNyRG1yVU1mdlJobVN1ZDVRTHdURGRqZnRydUFzT2dONDJISmZMemtVZ0V3QXFybE5YN09fUXc3MVRyNmtKRFBxRzRka2ZfLWU2b3BlaG04cXh1bHFSai00YnF0NHloTXdnVnFCVXRGZmt2b3Q3cDgxU1V6cEpidXRSNm1hVkt0VTM4UjlOdXdsVTBydVR3cEVFVm5KUFM1WGRpRlVSSklWRS1HQ2JIVTU3NzA?oc=5",
+  "publicado": "2026-12-14T12:23:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2026-12-14T14:51:18.164999+00:00",
+  "tags": [
+   "transito",
+   "rodovia",
+   "l-interior"
   ],
   "enviado": false
  }
