@@ -1,19 +1,5 @@
 [
  {
-  "id": "sp tem estragos apos fortes chuvas e 2 pessoas arrastadas por enxurrada",
-  "titulo": "SP tem estragos após fortes chuvas e 2 pessoas arrastadas por enxurrada.",
-  "fonte": "Metrópoles",
-  "fonteUrl": "https://www.metropoles.com",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcGdadEdvSE1iWE5DUDhzTHUwc2hWTUFBTlphd3hSY2x5SEVYMFQycXNBTTNRT3dfZ21nSUY2b01ORXowVzBra0gwcXFzX1V0ZXZuVWN3RmFpYm9VcGNLdWNUQVhkS0xKdkN3dndZMEtzYUdUUGJCLU9ieGw0UGtlanlBODd6THdpbWlXamhGUzZpV0NGN0laVklpR0ZBVzBfSDN2N0M0NzlsZm1J?oc=5",
-  "publicado": "2026-12-01T11:22:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-12-01T11:40:55.403845+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
   "id": "ubrafe e associacao global ufi realizam encontros ineditos da industria de feira",
   "titulo": "UBRAFE e associação global UFI realizam encontros inéditos da indústria de feiras de negócios em São Paulo",
   "fonte": "Brasil Inovador",
@@ -26831,6 +26817,25 @@
    "chuva",
    "calor-frio",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "rio folia 2027 com ivete sangalo garanta ingressos com 20 de desconto do popline",
+  "titulo": "Rio Folia 2027 com Ivete Sangalo: garanta ingressos com 20% de desconto do POPline",
+  "fonte": "POPLine",
+  "fonteUrl": "https://portalpopline.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUktFdjdfMGl3QTFBbG1CbWJtNnVNM0FoN0tIdTdMZ2JVUUZtRncxQ1h3aHFNOU9MYWJVSm50N0dLb1VPQ0xKLXladlpaMXE2eDM5N1BUWG81dC1vaDQxZk42aDlaSmUyQUZyVExUVndSeFR1RWpQTTJpZk1PTHl0elp5MEl0UDZkRXVMVTV3?oc=5",
+  "publicado": "2026-12-14T17:28:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Ivete Sangalo\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-14T17:42:13.239317+00:00",
+  "artista": "Ivete Sangalo",
+  "tags": [
+   "pop-br",
+   "carnaval",
+   "f-venda"
   ],
   "enviado": false
  }
