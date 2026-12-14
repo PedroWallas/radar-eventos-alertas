@@ -1,18 +1,5 @@
 [
  {
-  "id": "cinema de graca tera filmes de natal aos fins de semana veja datas horarios e co",
-  "titulo": "Cinema de graça terá filmes de Natal aos fins de semana; veja datas, horários e como retirar o ingresso gratuito",
-  "fonte": "Gazeta de São Paulo",
-  "fonteUrl": "https://www.gazetasp.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQ01mT2JUdU1fdEFtS2syRllHZVZtUktlSUxVUEtMQXBqX1RTbzRMekE0LXBmRnN2VUtIR2hFY0U0VEVWMkJ0SVBGeUJMaHJLc1dOeUhubW9FYTNjUEIzeXVfV19KR1NlMXppQ2xJQmp3NktidmI0cUU0a0k4bmZoMnk5OVdZMmF5Ri1RV28yZDBsT0J5aG1HcTRtTndWRjJhZGk5Y1ZTenJ6cjRGdWJ5ZUpJR2F0eV9tNjZiTWo0aFI3Y1VSa1ZjbUdCb3VRVkxnZUFuTjlOa0p5c1E5Z0NheTRvMEh0RndLNmc?oc=5",
-  "publicado": "2026-12-01T17:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-12-01T17:40:37.412907+00:00",
-  "enviado": true
- },
- {
   "id": "a febre instala se na proxima bienal de sao paulo",
   "titulo": "A Febre instala-se na próxima Bienal de São Paulo",
   "fonte": "Público",
@@ -26932,5 +26919,23 @@
    "f-venda"
   ],
   "enviado": true
+ },
+ {
+  "id": "bar brahma paulista abre espaco para ver jogos em sao paulo",
+  "titulo": "Bar Brahma Paulista abre espaço para ver jogos em São Paulo",
+  "fonte": "Catraca Livre",
+  "fonteUrl": "https://catracalivre.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNZDBOSnNjVUM2dHFLWkVXQjVGNmhkbUFYTG1CMzEybGVkdEFONm8wc0V6LWQ3RFl6dklId1RaM2VPam9hRFZPbm12cXFnanNybkJDVXA0Q1N4RndNY1dxYmwtTDNKUXFEaWhHVXREUEJhVFhybm1Ec08zcXNSeVVSYUh5bVJCUXp4NEV2VlFCdTBCRllHck1yUzVpZ0ZDa28xQmRVMFR1emdPZkFzaGk0NHdnMmctU1B2c3FFVDk3aE8yZ0RsZENrRFVkUWNteEVtUmRsc3dyTHJHS1AyWGJodzB6N3RiMXdkNy1PNXFmdE9aT3ZwMDVHRG5LSW9pc3lwSS03MVVJcTVjNHFsMHltYWxUQXJoWTc1QU1oM1dtU1RGdURRRHZtRURRQTZSRkh0cHk5cVd4MHFZbXNmc21iZmVMZ3p1MW8yRlBQOHpCNHpKR2dEU2RJRUJFcEFhWjZR?oc=5",
+  "publicado": "2026-12-14T23:09:39+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Avenida Paulista evento 2027",
+  "detectadoEm": "2026-12-14T23:51:19.511784+00:00",
+  "tags": [
+   "restaurantes",
+   "esporte-outros",
+   "l-capital"
+  ],
+  "enviado": false
  }
 ]
