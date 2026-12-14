@@ -5001,5 +5001,292 @@
 "nome":"3ª Summer Run - Etapa Autódromo de Interlagos",
 "tipo":"Corrida de rua",
 "url":"https://www.corridasbr.com.br/sp/mostracorrida.asp?escolha=66713"
+},
+{
+"cidade":"Americana",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2027-06-20",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"39a-festa-do-peao-de-americana-2027-06-11-3501608",
+"inicio":"2027-06-11",
+"m":"3501608",
+"nome":"39ª Festa do Peão de Americana",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"cidade":"São Carlos",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2027-08-14",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios",
+"zig"
+],
+"id":"sao-carlos-rodeio-fest-2027-2027-08-06-3548906",
+"inicio":"2027-08-06",
+"m":"3548906",
+"nome":"São Carlos Rodeio Fest 2027",
+"tipo":"Shows e Festivais",
+"url":"https://zig.tickets/eventos/sao-carlos-rodeio-fest-2027"
+},
+{
+"cidade":"Cotia",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2027-08-28",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios",
+"zig"
+],
+"id":"cotia-rodeio-fest-2027-2027-08-20-3513009",
+"inicio":"2027-08-20",
+"m":"3513009",
+"nome":"Cotia Rodeio Fest 2027",
+"tipo":"Shows e Festivais",
+"url":"https://zig.tickets/eventos/cotia-rodeio-fest-2027"
+},
+{
+"cidade":"Glicério",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2026-12-19",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"festa-do-peao-de-boiadeiro-de-glicerio-2026-12-17-3517109",
+"inicio":"2026-12-17",
+"m":"3517109",
+"nome":"Festa do Peão de Boiadeiro de Glicério",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"cidade":"Álvaro de Carvalho",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2026-12-19",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"5o-alvaro-de-carvalho-rodeio-festival-2026-12-17-3501400",
+"inicio":"2026-12-17",
+"m":"3501400",
+"nome":"5º Álvaro de Carvalho Rodeio Festival",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"cidade":"Avanhandava",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2026-12-28",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"39a-festa-do-peao-de-avanhandava-2026-12-26-3504404",
+"inicio":"2026-12-26",
+"m":"3504404",
+"nome":"39ª Festa do Peão de Avanhandava",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"cidade":"Iporanga",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2027-01-10",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"expo-iporanga-rodeio-municipal-2027-2027-01-08-3521200",
+"inicio":"2027-01-08",
+"m":"3521200",
+"nome":"Expo Iporanga / Rodeio Municipal 2027",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"cidade":"Fartura",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2027-04-11",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"1a-feira-de-agronegocio-e-33a-expofar-2027-04-03-3515400",
+"inicio":"2027-04-03",
+"m":"3515400",
+"nome":"1ª Feira de Agronegócio e 33ª Expofar",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"cidade":"Paulínia",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2027-04-17",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"festa-do-peao-de-paulinia-2027-04-09-3536505",
+"inicio":"2027-04-09",
+"m":"3536505",
+"nome":"Festa do Peão de Paulínia",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"cidade":"Olímpia",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2027-05-08",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"11o-olimpia-rodeo-festival-2027-05-06-3533908",
+"inicio":"2027-05-06",
+"m":"3533908",
+"nome":"11º Olímpia Rodeo Festival",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"cidade":"Tietê",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2027-05-08",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"ii-x-treme-rodeo-show-2027-05-06-3554508",
+"inicio":"2027-05-06",
+"m":"3554508",
+"nome":"II X-treme Rodeo Show",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"cidade":"Jaboticabal",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2027-05-22",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"rodeio-show-jaboticabal-2027-05-20-3524303",
+"inicio":"2027-05-20",
+"m":"3524303",
+"nome":"Rodeio Show Jaboticabal",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"cidade":"Fernandópolis",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2027-05-30",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"expo-fernandopolis-2027-05-20-3515509",
+"inicio":"2027-05-20",
+"m":"3515509",
+"nome":"Expô Fernandópolis",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"cidade":"Indaiatuba",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2027-08-14",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"faici-festa-do-peao-de-indaiatuba-2027-08-06-3520509",
+"inicio":"2027-08-06",
+"m":"3520509",
+"nome":"FAICI — Festa do Peão de Indaiatuba",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"cidade":"Araras",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2027-08-15",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"festa-do-peao-de-araras-2027-08-12-3503307",
+"inicio":"2027-08-12",
+"m":"3503307",
+"nome":"Festa do Peão de Araras",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"cidade":"Itu",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2027-09-11",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"rodeio-itu-festival-2027-09-03-3523909",
+"inicio":"2027-09-03",
+"m":"3523909",
+"nome":"Rodeio Itu Festival",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"cidade":"Urupês",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2027-09-25",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"53a-festa-do-peao-de-urupes-2027-09-23-3556008",
+"inicio":"2027-09-23",
+"m":"3556008",
+"nome":"53ª Festa do Peão de Urupês",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"cidade":"Jaguariúna",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2027-09-25",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"38o-jaguariuna-rodeo-festival-2027-09-24-3524709",
+"inicio":"2027-09-24",
+"m":"3524709",
+"nome":"38º Jaguariúna Rodeo Festival",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"cidade":"Novo Horizonte",
+"em":"2026-12-14T16:42:18+00:00",
+"fim":"2027-10-10",
+"fonteNome":"Calendário de Rodeios",
+"fontes":[
+"rodeios"
+],
+"id":"novo-horizonte-rodeo-2027-10-06-3533502",
+"inicio":"2027-10-06",
+"m":"3533502",
+"nome":"Novo Horizonte Rodeo",
+"tipo":"Rodeio",
+"url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
 }
 ]
