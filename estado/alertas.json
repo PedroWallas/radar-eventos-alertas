@@ -1,18 +1,5 @@
 [
  {
-  "id": "monica bergamo blocos pedem que prefeitura mude megashow na paulista da abertura",
-  "titulo": "Mônica Bergamo: Blocos pedem que prefeitura mude megashow na Paulista da abertura do pré-Carnaval",
-  "fonte": "Folha de S.Paulo",
-  "fonteUrl": "https://www1.folha.uol.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY0tib0JUNVNCNWlsMTBON2RFeVdHZGRYRTBWb2ZZTGFtcUxnMC1VZmZ3VWJfT3p6Nkh5Rmh0RUdUaWp1bG1hc2E0QlBOdklqVkJmT0dxVnlPWUkxS3dqOFRWRzJ2bHpoWmxnT2M0X0xfR2JLRkhRZkF5SjlFV28wczZHVGJfR2JlVmFWb0Noa0JnQVJ4LVQzQW5UOWp5eUw0NzA3VVFzUWgyMnFHOGw4MExMaTIwMTJFdTRMVzBqY2VVbTNsSEJmVWJfZTVla2stNDdZdHFtWkx3NHZaZ3k1Mg?oc=5",
-  "publicado": "2026-12-01T17:28:00+00:00",
-  "prioridade": "CRITICO",
-  "rotulo": "🚨 MEGASHOW / PAULISTA",
-  "busca": "megashow Avenida Paulista",
-  "detectadoEm": "2026-12-01T17:40:34.417250+00:00",
-  "enviado": true
- },
- {
   "id": "cinema de graca tera filmes de natal aos fins de semana veja datas horarios e co",
   "titulo": "Cinema de graça terá filmes de Natal aos fins de semana; veja datas, horários e como retirar o ingresso gratuito",
   "fonte": "Gazeta de São Paulo",
@@ -26926,5 +26913,24 @@
    "l-interior"
   ],
   "enviado": false
+ },
+ {
+  "id": "the town 2027 que horas comecam as vendas e valores de ingressos",
+  "titulo": "The Town 2027: que horas começam as vendas e valores de ingressos",
+  "fonte": "Capricho",
+  "fonteUrl": "https://capricho.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZURiSnYxMG95aXpFVUpwQ1hRRmdsUlg2MDg1ZDNNZkVCcWdtaGl6clRUYl9XbU5tWno5ZWR1cUIzRUktVFJGeXd1VTByVm5reEFuNm9ZX3BnaW1mQnhNNExvbmlOTEp6c19tb2k0d2tONWtjSWxlZ2VzdnhfR0VsWmtPVVVhMDR6cXNHMnFUWkJzX250NGZqV2FLaGtmYVZmRkdkRlJyRGNkSE13VVQ4?oc=5",
+  "publicado": "2026-12-14T23:01:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "The Town 2027 line-up",
+  "detectadoEm": "2026-12-14T23:31:25.657080+00:00",
+  "anuncio": true,
+  "linkReal": "https://capricho.abril.com.br/entretenimento/the-town-2027-que-horas-comecam-as-vendas-e-valores-de-ingressos/",
+  "tags": [
+   "the-town",
+   "f-venda"
+  ],
+  "enviado": true
  }
 ]
