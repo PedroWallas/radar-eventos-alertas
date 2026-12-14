@@ -1,19 +1,5 @@
 [
  {
-  "id": "courtney barnett volta ao brasil apos sete anos para show no primavera sound sao",
-  "titulo": "Courtney Barnett volta ao Brasil após sete anos para show no Primavera Sound São Paulo",
-  "fonte": "Rock On Board",
-  "fonteUrl": "https://www.rockonboard.com.br",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdnNkRVdESXdWd2N3aEN6WE8tc2xsaTVzeUwzTFdLZGFIME13TFMxMkxfZndSajctYlFFVE4yUHhDc096RW94eUFZLWIzNTUyVUZmb0hyZG9ZbjZKRV9YVmNLdFI1T2w5dWJlZ1hQRFFZX21OZjE0T0hySUVPWUV2RGtiSzk3NDJES2FnZXhsUjB5b3RhUjNQdVBmTUZnMlFU?oc=5",
-  "publicado": "2026-11-30T22:53:00+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-01T11:30:42.869525+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "its now or never apos oito anos bon jovi retorna ao brasil em 2027 como headline",
   "titulo": "It’s now or never! Após oito anos, Bon Jovi retorna ao Brasil em 2027, como headliner do dia 5 de setembro do #TheTown, em São Paulo. A apresentação que faz parte da “Forever Tour” será o único show da banda no país! A venda geral de ingressos para o",
   "fonte": "Instagram",
@@ -26824,6 +26810,23 @@
    "f-anuncio",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "unesp tem segundo dia da 2a fase nesta segunda feira 14 em ribeirao preto sp",
+  "titulo": "Unesp tem segundo dia da 2ª fase nesta segunda-feira (14) em Ribeirão Preto, SP",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONE9NUGl4Z2wzeW9Mb0RoWkt2VVdTQlVubkpnaU1EQVp3T2ctbXAtNVhGSldKcGhScTRqS2doQWdxREdDeV8zZDhiLUxGbGxFUVVNcjRNSFl5TjRQWmhsNzZCUVJsZDVHV1pqbUNJN1ptTUN3Q09LRHhkYkhOckxZa2xKb1ZoMk9FcTE4bTVfR1NxQ1U1Q2pJdjVILXc2UXU1ZTVQeEVzREItOHhfMjFBMjRiWC1Yb0RETEVTb0ctaXNNMXNCbFNPOTBGVXhGTWt1NEhQbjhOQnM3X3BWc04wRWZtb01tNHJnWWxGbm4zRERKRVVqT2FzTtIBhwJBVV95cUxOS01ySTlRV3Q3dWZPU2hkbjBSTXQ0MmRYdFhVZjZnYVJyUWkyUzdPX1pXT0Nib3BuZWdtSzU5aVhETmtmbjlsMFlTSC1ZcW5LbTlnZ05vZGRKak9DUXpzQ2hGRUhYeEltRTY3SnUxVk4tYWRMVmhQV1Jybl9LSmx6TzBVbVA2Wmg4bFVsaGJJcER1QUJzTERUMDRmUE14ZnJmSUE4VFl5Z3JOSXlrUDAzbEY1Z1hEZGpCQ2VERXNaMEQ1Wk5odzF5ckxEWGh5TTFjSThjUlhEXzZ5VHdmNlgxaWhkMzJ4RGdOZG5ZQ1FqQVZkXy1qM0ZUQVJqUjBKQ2x4YzdpZU42VQ?oc=5",
+  "publicado": "2026-12-14T11:26:17+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Ribeirão Preto 2027",
+  "detectadoEm": "2026-12-14T17:21:31.580817+00:00",
+  "tags": [
+   "l-interior",
+   "outros"
   ],
   "enviado": false
  }
