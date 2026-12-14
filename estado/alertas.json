@@ -1,19 +1,5 @@
 [
  {
-  "id": "lionel richie anuncia show intimista na sala sao paulo saiba como comprar",
-  "titulo": "Lionel Richie anuncia show intimista na Sala São Paulo; saiba como comprar",
-  "fonte": "Billboard Brasil",
-  "fonteUrl": "https://billboard.com.br",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1obHlTOHpNSG1jZ243ZkZ1Y2JydE1PTGZRWlpfaHI2RloxTTFIN3luY0ktbzhBeVlIUHJkRUxQZ0RhcWdmRU9uZnJ6V3hqM3Z5RjBsN0JaRWFoZFhxZkFRQ2h3TkxhZ3pNUC1hT2VxcXMtUQ?oc=5",
-  "publicado": "2026-12-01T15:25:17+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-01T15:30:43.281810+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "com pista premium e area vip the town revela precos dos ingressos para 2027",
   "titulo": "Com Pista Premium e área VIP, The Town revela preços dos ingressos para 2027",
   "fonte": "Exame",
@@ -26873,6 +26859,25 @@
    "f-esgotado",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "lorena cristine e a nova atracao confirmada da 14a cavalgada tuia veia que ja es",
+  "titulo": "Lorena Cristine é a nova atração confirmada da 14ª Cavalgada Tuia Véia, que já está nos últimos ingressos do 2º lote",
+  "fonte": "Sertanejo Hits Brasil",
+  "fonteUrl": "https://www.sertanejohitsbrasil.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdXQtTnRJakZWU3VRM1lDLUZ1a0Fyc2RSS3R2TzNVV3FRbnlZMlVxaGZfSHB0d0xkeVctcHphTkUxU3VIajBoczZ4SWxlZGJZTUhiZTVacFFKZjh4MG95SWRkeVJyazUtZFJJY0Z4b0p1MzNadTBmTXF5Uzk4aXAyanhldnh4RGh2V1Fhd0lZNFNRQUVpRWRjWXlsTm9QWlJqcVRVeXJuVVhnOFZGa2o1NFZ0cDctWHg0MGNKcTBObEJYZWRpQXBDUloxVFk5eVNXVy0wd3YwcndMbXRwdEtPLTVCZ1Fva1VVU3haQS1n?oc=5",
+  "publicado": "2026-12-14T20:26:05+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-14T20:30:55.307945+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "f-venda",
+   "outros"
   ],
   "enviado": false
  }
