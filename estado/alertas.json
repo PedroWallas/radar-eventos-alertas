@@ -1,18 +1,5 @@
 [
  {
-  "id": "the town 2027 bon jovi e anunciado como atracao principal",
-  "titulo": "The Town 2027: Bon Jovi é anunciado como atração principal",
-  "fonte": "tmc.com.br",
-  "fonteUrl": "https://tmc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaVhHSER6TEt5OGU1bm5WVDk4YWI0SVB2czNmZjlQTEZQczhjZkp5MVdSb0ZfWFh5M2Y5dlBDX0k4V1h1MGFNeHdCbHlTRmJYY0phWEl4RjJvZllUeTBTSWdEUW5DVm1PNU0tT2FKM3FKQ2UwRzlUQ0RrN3duN0w4TjNDalRYT2U1OG4ya0lUSGhndUpOYVIxdlJ3b2lBQQ?oc=5",
-  "publicado": "2026-12-01T11:15:54+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-12-01T11:20:46.195523+00:00",
-  "enviado": true
- },
- {
   "id": "courtney barnett volta ao brasil apos sete anos para show no primavera sound sao",
   "titulo": "Courtney Barnett volta ao Brasil após sete anos para show no Primavera Sound São Paulo",
   "fonte": "Rock On Board",
@@ -26817,6 +26804,25 @@
   "tags": [
    "infantil",
    "festival-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "wu tang clan anuncia show de turne de despedida em sao paulo veja os precos",
+  "titulo": "Wu-Tang Clan anuncia show de turnê de despedida em São Paulo; veja os preços",
+  "fonte": "Billboard Brasil",
+  "fonteUrl": "https://billboard.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HTzBtcVB3ME84T05vc21RSTZfcGlfbnRFV2FhX2kyZGRBN3FhY0xMUGE5Zi1xYmNnTkFUMHBveU9BVXZCUmRrRWpjOEdybXVma0JQN0xyQkdoa2gxWlRtbGdoVUQwdw?oc=5",
+  "publicado": "2026-12-14T17:00:54+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-14T17:10:44.207956+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros",
    "l-capital"
   ],
   "enviado": false
