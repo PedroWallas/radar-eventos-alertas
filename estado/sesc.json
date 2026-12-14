@@ -1,4 +1,4 @@
-{"geradoEm":"2026-12-14T20:25:21+00:00","eventos":[
+{"geradoEm":"2026-12-14T21:57:33+00:00","eventos":[
 {"nome":"Tênis de Mesa","inicio":"2026-10-10","fim":"2027-01-23","local":"Sesc Guarulhos","cidade":"Guarulhos","uf":"SP","tipo":"Esporte e Atividade Física","url":"https://www.sescsp.org.br/programacao/tenis-de-mesa-47/","segmento":"Gratuito"},
 {"nome":"Futsal","inicio":"2026-10-11","fim":"2027-01-17","local":"Sesc Santana","cidade":"São Paulo","uf":"SP","tipo":"Esporte e Atividade Física","url":"https://www.sescsp.org.br/programacao/recreacao-orientada-de-futsal/","segmento":"Gratuito"},
 {"nome":"AmanheSer – Yoga","inicio":"2026-10-18","fim":"2026-12-27","local":"Sesc Santo André","cidade":"Santo André","uf":"SP","tipo":"Esporte e Atividade Física","url":"https://www.sescsp.org.br/programacao/amanheser-dancas-circulares/","segmento":"Gratuito"},
@@ -217,6 +217,7 @@
 {"nome":"Além do Tempo","inicio":"2026-12-17","fim":"2026-12-17","local":"Sesc 24 de Maio","cidade":"São Paulo","uf":"SP","tipo":"Encontros e Palestras","url":"https://www.sescsp.org.br/programacao/alem-do-tempo/","segmento":"Gratuito"},
 {"nome":"Baile de Tango – Milonga na Leste","inicio":"2026-12-17","fim":"2026-12-17","local":"Sesc Belenzinho","cidade":"São Paulo","uf":"SP","tipo":"Esporte e Atividade Física","url":"https://www.sescsp.org.br/programacao/baile-de-tango-milonga-na-leste/","segmento":"Gratuito"},
 {"nome":"Bordado Esplendoroso","inicio":"2026-12-17","fim":"2026-12-29","local":"Sesc Pompeia","cidade":"São Paulo","uf":"SP","tipo":"Cursos e Oficinas","url":"https://www.sescsp.org.br/programacao/bordado-esplendoroso/","segmento":"Gratuito"},
+{"nome":"Covarde","inicio":"2026-12-17","fim":"2026-12-17","local":"Sesc CineSesc","cidade":"São Paulo","uf":"SP","tipo":"Cinema","url":"https://www.sescsp.org.br/programacao/covarde-2/","segmento":"Gratuito"},
 {"nome":"CrochETA","inicio":"2026-12-17","fim":"2026-12-20","local":"Sesc Santos","cidade":"Santos","uf":"SP","tipo":"Encontros e Palestras","url":"https://www.sescsp.org.br/programacao/crocheta/","segmento":"Gratuito"},
 {"nome":"Ecos da Natureza: arte, cor e conservação","inicio":"2026-12-17","fim":"2026-12-17","local":"Sesc Franca","cidade":"Franca","uf":"SP","tipo":"Cursos e Oficinas","url":"https://www.sescsp.org.br/programacao/ecos-da-natureza-arte-cor-e-conservacao/","segmento":"Gratuito"},
 {"nome":"Eu, Designer: Introdução ao Design Digital","inicio":"2026-12-17","fim":"2026-12-22","local":"Sesc Belenzinho","cidade":"São Paulo","uf":"SP","tipo":"Cursos e Oficinas","url":"https://www.sescsp.org.br/programacao/eu-designer-introducao-ao-design-digital-3/","segmento":"Gratuito"},
