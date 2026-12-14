@@ -1,18 +1,5 @@
 [
  {
-  "id": "cesta de gui santos e responsavel por vitoria do warriors na nba veja video",
-  "titulo": "Cesta de Gui Santos é responsável por vitória do Warriors na NBA; veja vídeo",
-  "fonte": "LANCE!",
-  "fonteUrl": "https://www.lance.com.br",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRlo3NUZveHZqcnBVTEdRU2R0Vmc0ZGwxTGVDUV92SzVIcTlxRFB2MFNsblZrMWRCTUZlUzNxZGF5TnpQLXI1SVlzQzI5WFFQS2NKamN3ZjBnRFpLTnpUSENvdmRyZEM2dHFfQk1pbGpjT2s3WjNBRFdmMTg0aFhJWHdYalBfZEh2MEYtNzRjSDRUbU9yblFlNzhmakEzQ1pxRjZsZTlvZWdmdEkxWGc?oc=5",
-  "publicado": "2026-11-30T11:49:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "NBA jogo Brasil São Paulo",
-  "detectadoEm": "2026-11-30T12:41:16.692691+00:00",
-  "enviado": true
- },
- {
   "id": "paralisacao interrompe 24 linhas de onibus na grande sp",
   "titulo": "Paralisação interrompe 24 linhas de ônibus na Grande SP",
   "fonte": "SBT News",
@@ -26806,6 +26793,23 @@
    "metro",
    "aeroporto",
    "falha",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "karnaval sp 2027 shows de adam ten damian lazarus e lu cian",
+  "titulo": "Karnaval SP 2027: Shows de Adam Ten, Damian Lazarus e Lu.cian",
+  "fonte": "ingressomais.com.br",
+  "fonteUrl": "https://ingressomais.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtRG1acXFLQ3FOSzk5OUQ0MTZXdTZLanB4TE1zUU9tQjh3dlFjMjltN2IwTl9DSEM5V3hDSE5HSU50UWhfY0Fpcmx3RG9CaUZUNlp4NEVWMUgyT0w1T1dr?oc=5",
+  "publicado": "2026-12-14T13:26:33+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-14T13:30:49.898920+00:00",
+  "tags": [
+   "show-outros",
    "l-capital"
   ],
   "enviado": false
