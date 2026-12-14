@@ -1,32 +1,5 @@
 [
  {
-  "id": "gui santos decide no estouro do relogio e warriors vencem clippers na nba",
-  "titulo": "Gui Santos decide no estouro do relógio, e Warriors vencem Clippers na NBA",
-  "fonte": "ge",
-  "fonteUrl": "https://ge.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOGJQM3B3YlNrSlprNmUtTEpzbE9OM1lJX00tOGtpd3hTWG4zamt6YzdBZFRoVlFNb3ZNV1E0TlMxTGtoa3Q0Vl9GaEVPSTI2eWotMmx0U3R6bE12UnhtTVhkTXRCY09JSVJtMXNMSTE1ZHo4ZlYwOEJuSzhuTVZPa1RoQW1mMlN4dFN5Y3dlR093TW00TklhYkY3V1JqLXFPM0pDRVhfTVgxclRQTzFTOEpldkRPaFJBLURXY2dkZHNjWk55UzRUUGdZR1HSAdsBQVVfeXFMUHlNempnN01WM2tfUnB0NWlYVE95eDFBQUxYWm9BVkNtZURJVHE5WjBLQ3FEN2FVR3JfdHBCNFpMcGlJTEVkdjQtc3NoNWxrLTQ4MzExVWNhU1RZNUIxd0VENkk5a2VpN0ppN2VocjNGdGg5MUdsSnJLZGJnN09JU2E5dWNTZHM0Si1HVXpHYUFNTHJxUmM4RGlpRURVVWxvUzhQTTVoUkpzOXJtYnFmejlfOW5Oa3VCbFEzVFRHcDZWbXA3ZDJ3NDlNV3lkU2c5aVpuTUtBa1U1MzBj?oc=5",
-  "publicado": "2026-11-30T04:21:10+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "NBA jogo Brasil São Paulo",
-  "detectadoEm": "2026-11-30T08:41:12.631695+00:00",
-  "enviado": true
- },
- {
-  "id": "protesto de sindicalistas bloqueia garagem e paralisa onibus em sp",
-  "titulo": "Protesto de sindicalistas bloqueia garagem e paralisa ônibus em SP",
-  "fonte": "band.com.br",
-  "fonteUrl": "https://www.band.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaURiRXFva3JhMmI3ZEJBU05oMUotUEMtZWMwa1BIOWtwemV5RWFJdmpTTThhNEZ0N2JkWUQ4djE3eFh6eWZnZDZQMFhVZTVDbnhjS2xaZ0IyOHBKV3oyYnhrbE9tY1NjN2FkLUpRT2JpYThEMlRFOUZxa0oycDRzbW1qUmgtTjU0bDFrWUxEZXJ5T3lTRTJCSmpaOXRteGtqelh3TzRJeldmUQ?oc=5",
-  "publicado": "2026-11-30T09:48:29+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "protesto bloqueio Avenida Paulista",
-  "detectadoEm": "2026-11-30T10:00:49.600603+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
   "id": "paralisacao interrompe atendimento de linhas intermunicipais da viacao miracatib",
   "titulo": "Paralisação interrompe atendimento de linhas intermunicipais da Viação Miracatiba nesta segunda (30)",
   "fonte": "Metrô CPTM",
@@ -26754,6 +26727,47 @@
   "anuncio": true,
   "tags": [
    "f-anuncio",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "uol sorteia ingressos para shows de rush e ney matogrosso em sao paulo",
+  "titulo": "UOL sorteia ingressos para shows de Rush e Ney Matogrosso em São Paulo",
+  "fonte": "Trambicast",
+  "fonteUrl": "https://www.trambicast.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQXy1LR195azhLUUJyY3pyVC1QWDJKb1JzSWd3SllPelNBX2FCVEQteWdNQThxbVBIUlM2aHRDUUY5eGxiOFdBWDdrM0lYRzlqTkE1NldvbkdqdlBNdzVueHI2VHZvUjBSaEw1TTVJNHFFc3dqVkF2VC01cXF4VWxadjFCLXZTZkY2ZzB2LWNrNVdrdTA?oc=5",
+  "publicado": "2026-12-14T03:13:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Nubank Parque",
+  "detectadoEm": "2026-12-14T04:21:03.939316+00:00",
+  "anuncio": true,
+  "tags": [
+   "rock",
+   "pop-br",
+   "f-venda",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "depois de esgotar ingressos em santiago ai builder tour da hostgator chega a sao",
+  "titulo": "Depois de esgotar ingressos em Santiago, AI Builder Tour da HostGator chega a São Paulo com foco em IA aplicada aos negócios",
+  "fonte": "Terra",
+  "fonteUrl": "https://www.terra.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOTFdCMnNoRDh4bFI4TjU2N1l0VkhiSEhkb0sxdnQ1ZTlSVEtVQ0xlWTZmZXlKU2NfajE1LUdHRUJ5MnM3LXdDdzM5eVpIYUdFTDFNaUVoTlF1TmRGSkdvcDFoLXN1dDZqNkRKdTBHVHZfQlF3SmYtZU5kZmFyaFhwekpLVHIzTjZsSWc5bVVwYU5IRHpybjRUdmVsSkNaTVl6OGJ1Q0pMalRIdE01Qy1udDZzajlSUmpsM2dsekZ1N01vRklyZEt3bkttWFNsUVZkX3FyM2NWd3ZtaGI5ak9jWHBFRW1RQkRsdm5SSnJWaTFyZHk4OVB5SFV4X0ZTT3ZSZ0t2c3llVFBmckRZd0ZMV0NiVW9qak5MYlFKUmNSV01obk0wdE9HSzVoWQ?oc=5",
+  "publicado": "2026-12-12T18:50:05+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-14T04:21:20.379076+00:00",
+  "anuncio": true,
+  "tags": [
+   "tecnologia",
+   "f-venda",
+   "f-esgotado",
    "show-outros",
    "l-capital"
   ],
