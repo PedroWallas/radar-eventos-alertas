@@ -1,20 +1,5 @@
 [
  {
-  "id": "com pista premium e area vip the town revela precos dos ingressos para 2027",
-  "titulo": "Com Pista Premium e área VIP, The Town revela preços dos ingressos para 2027",
-  "fonte": "Exame",
-  "fonteUrl": "https://exame.com",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZHNJdjcySmJUb19JS0Y4UFZ4LWlCbWR5bVVuaGpCRkVXc0lPeVY3V09NRVMxcU5IbkttNHRqeHdHMjhTa1dwU08tbmt5ZXVWUjhMNVdEOVA0aHNTREwtamhaQVRlVGlqYzlBQ1dTN1FjYWdyRHgxaDJvNlJRakhvUjhCTW5GNk9NeWh3Nm4wX0FrQVk3bDVwOWhqZi1OWkU?oc=5",
-  "publicado": "2026-12-01T15:11:37+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "The Town 2027 line-up",
-  "detectadoEm": "2026-12-01T15:31:27.836889+00:00",
-  "anuncio": true,
-  "linkReal": "https://exame.com/pop/com-pista-premium-e-area-vip-the-town-revela-precos-dos-ingressos-para-2027/",
-  "enviado": true
- },
- {
   "id": "fonte:ticketmaster.com.br/event/daniel-boaventura-tokio-marine-hall",
   "titulo": "Tokio Marine Hall: Daniel boaventura tokio marine hall",
   "fonte": "Tokio Marine Hall",
@@ -26878,6 +26863,24 @@
    "f-anuncio",
    "f-venda",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "espetaculo de danca vira lata do lixo tem apresentacao gratuita no centro cultur",
+  "titulo": "Espetáculo de dança “Vira Lata do Lixo” tem apresentação gratuita no Centro Cultural Casarão",
+  "fonte": "Campinas.com.br",
+  "fonteUrl": "https://campinas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbmktaWtEMG4xRTY1elpraVVWRlNya1Q1ZEtoOGgxcW9TbVMzQ2RMckdRRjZoeHdsU2VIVEFPQW1YWnFwSU1uTGktZHBYX01xd1dZLVpIYTBhaXpUN3o4Yl8xQ0M5QkRlakpOdWdESExlSnZ6cDN0bnNsVGdvdUlOcmcwbkhNM1hWb3RhVFlWbS1xU0pheHlEUGROYzBvZ1dCRXdHZzg4Z3F1UXBVSWRpTUNVSjg1ZXJsYXozUkIxZw?oc=5",
+  "publicado": "2026-12-14T20:34:28+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2026-12-14T20:41:15.145709+00:00",
+  "tags": [
+   "teatro",
+   "danca",
+   "gratuito"
   ],
   "enviado": false
  }
