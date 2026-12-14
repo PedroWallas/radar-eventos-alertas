@@ -2383,6 +2383,10 @@
 "lat":-23.58333,
 "lng":-46.67939
 },
+"dream cars automoveis|dutra":{
+"v":2,
+"x":"2026-12-14"
+},
 "dream car|sao roque":{
 "b":"Jardim Santa Maria",
 "lat":-23.56052,
@@ -2735,6 +2739,11 @@
 "b":"Piraporinha",
 "lat":-23.69239,
 "lng":-46.58167
+},
+"espaco taverna|centro historico de sao paulo":{
+"b":"Centro",
+"lat":-23.80202,
+"lng":-45.40152
 },
 "espaco toque natural|osasco":{
 "v":2,
@@ -3737,6 +3746,10 @@
 },
 "hopi hari|sao paulo":{
 "x":"2026-12-03"
+},
+"horta das flores|sao paulo":{
+"v":2,
+"x":"2026-12-14"
 },
 "hospital a c camargo auditorio senador jose ermirio de moraes|sao paulo":{
 "b":"Liberdade",
