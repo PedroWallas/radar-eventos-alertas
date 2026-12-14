@@ -1,19 +1,5 @@
 [
  {
-  "id": "lionel richie se apresenta na sala sao paulo veja data e precos dos ingressos",
-  "titulo": "Lionel Richie se apresenta na Sala São Paulo; veja data e preços dos ingressos",
-  "fonte": "Exame",
-  "fonteUrl": "https://exame.com",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRk9tSThZTS1oNXdkRnFUYk9jalBYRXFqX09FRWRGMWU4ak8wYWlJQzJodjlWRzVVcEVHS0dGWThKaUo1emh3N0pGRDAtWXhhal9fMy1YUmk2QWVId3VENjFpZXBwcjF5WEhHa1c0aW8xbmcyLU5GMXQtQWhGS3VuRmY3cjVhUk1YZUVCRlZIUFBmamJqandNQ01xOVg3YVBjekE?oc=5",
-  "publicado": "2026-12-01T17:26:43+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-12-01T17:31:15.188822+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "monica bergamo blocos pedem que prefeitura mude megashow na paulista da abertura",
   "titulo": "Mônica Bergamo: Blocos pedem que prefeitura mude megashow na Paulista da abertura do pré-Carnaval",
   "fonte": "Folha de S.Paulo",
@@ -26920,6 +26906,24 @@
    "festival-musica",
    "f-atracoes",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "feira de mulheres empreendedoras encerra 2026 em campinas",
+  "titulo": "Feira de Mulheres Empreendedoras encerra 2026 em Campinas",
+  "fonte": "Portal Hortolândia",
+  "fonteUrl": "https://portalhortolandia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU21YbVJBNUYtR1BBNWZfNXlvdDY4R3Y5QjJUMUhCS3ZBbDBwZTRVOF9NYzJGeWV3M01rcTZiV19TR3l4a2tsbXNjV2EtODBndEpGN3JtSG1EaTUtUjJKVlNZU18ycnhaY0p3MkVmWXowUTZaZVotYk9hT3o2bDJWTG1YcG83TTZuaWNNRG9jZ21yR1I1YS0zZnlzZmNzYXNydTdrU2VMZVNvcGVKZ0E3a3RQTmc4aXc?oc=5",
+  "publicado": "2026-12-14T16:15:16+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2026-12-14T23:11:14.760296+00:00",
+  "tags": [
+   "startups",
+   "f-balanco",
+   "l-interior"
   ],
   "enviado": false
  }
