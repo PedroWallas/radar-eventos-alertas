@@ -6676,6 +6676,10 @@
 "v":2,
 "x":"2026-12-08"
 },
+"sesc cinesesc|sao paulo":{
+"v":2,
+"x":"2026-12-14"
+},
 "sesc consolacao|sao paulo":{
 "b":"Vila Buarque",
 "lat":-23.54607,
@@ -6792,6 +6796,11 @@
 "b":"Casa Verde",
 "lat":-23.50143,
 "lng":-46.64712
+},
+"sesc sao caetano|sao caetano do sul":{
+"b":"Santa Paula",
+"lat":-23.61916,
+"lng":-46.5661
 },
 "sesc sao carlos|sao carlos":{
 "b":"Jardim Gibertoni",
@@ -7908,6 +7917,11 @@
 "b":"Sé",
 "lat":-23.54552,
 "lng":-46.63674
+},
+"vandeck pub|francisco morato":{
+"b":"Centro",
+"lat":-23.28019,
+"lng":-46.74565
 },
 "varanda estaiada|sao paulo":{
 "b":"Brooklin Novo",
