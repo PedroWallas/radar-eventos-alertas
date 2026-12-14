@@ -1,19 +1,5 @@
 [
  {
-  "id": "greve de onibus atinge grande sp e deixa passageiros sem transporte nesta segund",
-  "titulo": "Greve de ônibus atinge Grande SP e deixa passageiros sem transporte nesta segunda",
-  "fonte": "ncnews.com.br",
-  "fonteUrl": "https://ncnews.com.br",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGxrRlVCTnRacVQ3cTFGR3pGYXZDUDNrYXNqbTh1UEMwNjVWcGlWUUItQjFDbnUtNGpYeUdwbmd1Q21kWTZ2SEkyYXBoOGNtM3lxUDBYdXRPZTlHeGxYMUliU0puSktiVXpkZzZYLU15eDNxYXB5YS1Wdm03TWJCcjJaU3RTSUxyaWV4ZW1RT3BQa3AzYm5z?oc=5",
-  "publicado": "2026-11-30T11:05:09+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "greve metrô São Paulo",
-  "detectadoEm": "2026-11-30T11:10:45.931854+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
   "id": "nba gui santos decide e garante vitoria do warriors no ultimo lance",
   "titulo": "NBA: Gui Santos decide e garante vitória do Warriors no último lance",
   "fonte": "CNN Brasil",
@@ -26773,6 +26759,24 @@
   "tags": [
    "l-santos",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "do bts a djavan tres turnes que reuniram publicos diferentes em 2026",
+  "titulo": "Do BTS a Djavan, três turnês que reuniram públicos diferentes em 2026",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXd0UDlFeWxBOV9sdGZPZEluSHluWDFMclZuNm5LZUw2U1pjMkxjVG1lZ1B0cUg5NkYxa09vSk5qTElQdlRwUGltOW1FRWpVRERaSUZNUl90elNOV2pQRURXT25Gd1c0Y09NVlE5WjBzTEFEYlU4QlNNZklvNElnMXhZU3JGMFBDdUprUURqRTZqM0lEd0c2WQ?oc=5",
+  "publicado": "2026-12-14T07:10:11+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Djavan\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-14T07:42:55.792172+00:00",
+  "artista": "Djavan",
+  "tags": [
+   "pop-br",
+   "kpop"
   ],
   "enviado": false
  }
