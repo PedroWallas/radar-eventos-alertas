@@ -1,33 +1,5 @@
 [
  {
-  "id": "incendio na rede aerea provoca paralisacao da linha 11 coral e assusta passageir",
-  "titulo": "Incêndio na rede aérea provoca paralisação da Linha 11-Coral e assusta passageiros na região do Brás",
-  "fonte": "Diário da CPTM",
-  "fonteUrl": "https://diariodacptm.blogspot.com",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGxPOE9zd25BMFM5bUhQbHZqUlFYZC02ZlVlazUzT3Zxd3RqaEdCNFdMVFluTGxCMXVkRjhld1NYVlBZcy1NRkhzTzk0S0xfRE1WSTFnN1FHR3BNRFdFMDlnYk91YWJVem53dGdkLXlpbmt1R3pqV0xReFI3V1JaclNONUJZR19o?oc=5",
-  "publicado": "2026-11-29T23:41:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "greve metrô São Paulo",
-  "detectadoEm": "2026-11-30T11:50:47.348583+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
-  "id": "linha 11 coral e interrompida por falha eletrica perto do bras operacao retomada",
-  "titulo": "Linha 11-Coral é interrompida por falha elétrica perto do Brás; operação retomada à noite",
-  "fonte": "Diário da CPTM",
-  "fonteUrl": "https://diariodacptm.blogspot.com",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZkZ2Q2tfbVkxR1lZejVIb25YR1J4MG91OXdkWlVkdUFxYUZSSm9lV0JES2hNckhOM2ZXMTBMMDduemNJeGFmSWJVS1lvaWpFcWZMVHJ1eHUtUlVPSDJQN0Fqd25Pby0yNFd0X005ZEp1YnNVb3pwX3lNSmtiYzVabG9TSjhqUHVtUzIwQzVoQQ?oc=5",
-  "publicado": "2026-11-30T11:51:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "greve metrô São Paulo",
-  "detectadoEm": "2026-11-30T12:10:57.658948+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
   "id": "gui santos decide jogo da nba com cesta de milesimos de segundo no fim",
   "titulo": "Gui Santos decide jogo da NBA com cesta de milésimos de segundo no fim",
   "fonte": "bra1.com.br",
@@ -26786,6 +26758,41 @@
   "tags": [
    "f-atracoes",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "gabigol abre o jogo sobre futuro e fala de permanencia no santos em 2027",
+  "titulo": "Gabigol abre o jogo sobre futuro e fala de permanência no Santos em 2027",
+  "fonte": "Jornal da Orla",
+  "fonteUrl": "https://jornaldaorla.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY1FVb2V0MHRjMEJ6ODdyMmFObW5aN1ZMUmFLeHhLRGEyeDQxTjJ5Y1gtZENDMS1LNU5BT0NBN25mMXJTdXY5LV8xNVozdGg4Ui10MjZuMjVJTExPTGhhcnhtcGxER0RuRHVvMWNoVE5yTDVfd0J2R0xHbnRvVXRjZUY4SXVMUkNzSFJOanpDQ1NFYi15c3RqOW5NZ3Z3X3pMcVh4WW5vVGUyRXI4VFhv?oc=5",
+  "publicado": "2026-12-14T11:39:24+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-14T11:50:49.830706+00:00",
+  "tags": [
+   "l-santos",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "enel apresenta dados sobre apagao com 1 800 placas fora da frota e 640 sem regis",
+  "titulo": "Enel apresenta dados sobre apagão com 1.800 placas fora da frota e 640 sem registro",
+  "fonte": "BNews SP",
+  "fonteUrl": "https://www.bnewssaopaulo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZVRaNHUwaXBHSjFMa3h4cXJ0cW5KWWZscjV5bXFjTTNtVlhFcDdQYmZFcmlWTTN4dVZHSjB6QnNFT01ZRGhZeERGQ2N0T3lvTjY3bGFRbktoRGM3aXZOelF0VDkwZk1SNkVhMVpfWmVoMGhBXzM5VE9SSmtUM2lLRTIxendTemhYaFF5dXh3cGpLcXoydWJvMnNsTm1ydjJaamR0QjBCb3VwZ3dGVV9ZVGZVZk1ndGlmSmJxN1YxMXhyblVfVGVMbmxDR1poUmpQRXFtS3BGY2JGWVNLblhxMGpYZmxGaFh4MmRfWUNn0gHzAUFVX3lxTFBYa1l6Tnp4aEU0aTk3NDl4aS11b284WUMydVJzMVBySUtDZlZBMVhZSlRsa04wMHJ1VE04WjY2RTc4Rk9WX2wxektjMTQ0THl4cGYwT0pKeHpZSkNXUl91Znd6am5oay1kbWVFbVVFSFRiS2hXXzFJLUh2OWpqSmtiT0lGU0RkM2VCaHU0cXJZY2c0M0h4MWcxOW1acWhIVThpdzNYTWRoQWtJcFRjTExOdkg5aTNPRTBJOVFZWEE1VG9RcVJ0dW1RLWxXZV92X2g2LXJGdHhwREpMaGU4dnU0M1JkTHVtVHF5bFB4cHVsSFNwYw?oc=5",
+  "publicado": "2026-12-14T10:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-14T11:50:57.229558+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.bnewssaopaulo.com.br/noticias/politica/veiculos-fantasmas-enel-apresenta-dados-sobre-apagao-com-1800-placas-fora-da-frota-e-640-sem-registro.html",
+  "tags": [
+   "energia"
   ],
   "enviado": false
  }
