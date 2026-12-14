@@ -1,19 +1,5 @@
 [
  {
-  "id": "its now or never apos oito anos bon jovi retorna ao brasil em 2027 como headline",
-  "titulo": "It’s now or never! Após oito anos, Bon Jovi retorna ao Brasil em 2027, como headliner do dia 5 de setembro do #TheTown, em São Paulo. A apresentação que faz parte da “Forever Tour” será o único show da banda no país! A venda geral de ingressos para o",
-  "fonte": "Instagram",
-  "fonteUrl": "https://www.instagram.com",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aY1M4TFpHQ3JRQVByS0t0X0hxdjdqSnNVVzVHLWJHdW5XR19HWWlWZVVpdWhVQzJzYnVDR3BQNEFvZDk2MUgtR04zRlNEdmNZYWc?oc=5",
-  "publicado": "2026-12-01T11:34:35+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-12-01T11:40:49.761599+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "sp tem estragos apos fortes chuvas e 2 pessoas arrastadas por enxurrada",
   "titulo": "SP tem estragos após fortes chuvas e 2 pessoas arrastadas por enxurrada.",
   "fonte": "Metrópoles",
@@ -26827,6 +26813,24 @@
   "tags": [
    "l-interior",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo tem semana de calor de 34c e chuva forte a partir de terca feira",
+  "titulo": "São Paulo tem semana de calor de 34°C e chuva forte a partir de terça-feira",
+  "fonte": "Diário de São Paulo",
+  "fonteUrl": "https://spdiario.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTkRkR3NiblhwRzFRamZrSnhRX005VjB0RFNUYThUZDhld2pZLUFRQzY0MWRGOXpLeWp2UTJIM3pTc0NzWXVmLTlWS3VvQkpCRFNJS1J2YXJNVERzaS1FaHpCTDlCaWhIeWFJWVVHVVV0MFh0MGYybWh0N0dYQTVlV0FRNFhqMnRMSUFONW51Ml9yN1k1TGgxN2RJVEo3blVxV21ndGt4c1lVaElOTmRudmQwWURSRXBvanMzUjg4ODRYUDFDd0HSAcsBQVVfeXFMUFJmX2tGRU1NT3drVmpJV3MtZ3FmOWJ3cGlNamFsWGh1UFhuOW5KWUVGMGtfRzJFdnc5NjYwSzhMWVNnTGNEdnYtcldja2pGVGwxM2dyX3FiSWdObG1DN0JsYTc2MHVfRnM1MXRBQXBDV1hrNHVMR2VSdUZhWXNxSVl1NmIwdnNOVmVGZTlmNjhPRWxDWl9FVU9Qcnp1enB1U05pRE1nRmlMbU9CNHhQTHBzbjBOM3k2aGl4U0ZvQlJKWnkzNDdVTWVTbDA?oc=5",
+  "publicado": "2026-12-14T11:26:06+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-14T17:30:54.943679+00:00",
+  "tags": [
+   "chuva",
+   "calor-frio",
+   "l-capital"
   ],
   "enviado": false
  }
