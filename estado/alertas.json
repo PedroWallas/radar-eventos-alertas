@@ -1,20 +1,5 @@
 [
  {
-  "id": "paralisacao interrompe 24 linhas de onibus na grande sp",
-  "titulo": "Paralisação interrompe 24 linhas de ônibus na Grande SP",
-  "fonte": "SBT News",
-  "fonteUrl": "https://sbtnews.sbt.com.br",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV1ZzYkVXa3c2azl3WC1vNk5fWHlvN1lKYkZHT3JCNnBTQllKRGMwOW9uWGcyX0sxaTN5WkxjYmxQd0xxV1dlVG9WWFFmblVabXB4LW93c3BuT1ZKX0VvOWl5UWJwbnAyU0Jkb3lENklKTXhCNGRsRTRZaW9pb1dmcjJvZW9qTlF3Y2d1dnRsWWdoS1p1V1JLek14WnA2Zw?oc=5",
-  "publicado": "2026-11-30T11:09:36+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "greve CPTM ônibus São Paulo",
-  "detectadoEm": "2026-11-30T13:00:54.335337+00:00",
-  "tipoAlerta": "ruptura",
-  "linkReal": "https://sbtnews.sbt.com.br/noticia/brasil/paralisacao-interrompe-24-linhas-de-onibus-na-grande-sp",
-  "enviado": true
- },
- {
   "id": "fonte:ticketmaster.com.br/event/queens-of-the-stone-age",
   "titulo": "Live Nation Brasil: Queens of the Stone Age PERFECTH WORLD TOUR Pré-Venda Live Nation: 02/12 | Venda Geral:…",
   "fonte": "Live Nation Brasil",
@@ -26811,6 +26796,23 @@
   "tags": [
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo inicia transicao de gestao nesta segunda feira",
+  "titulo": "São Paulo inicia transição de gestão nesta segunda-feira",
+  "fonte": "tmc.com.br",
+  "fonteUrl": "https://tmc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMUFlNQVk4cFBFSlNvMlJlQnFJYVZReXRZX3RsdEpodENVd0V1UTdZQVF3RkM0dm10STYxY19LT2NvUzBEZldTN2U0a185d0dJeGFMcGZUS3lpM0VlMFhmMUctcVRKdE9leEFpcm1n?oc=5",
+  "publicado": "2026-12-14T13:25:06+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2026-12-14T13:41:10.271648+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
