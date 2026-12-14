@@ -1,32 +1,5 @@
 [
  {
-  "id": "febre e o tema da nova bienal de sao paulo prevista para setembro de 2027",
-  "titulo": "‘Febre’ é o tema da nova Bienal de São Paulo, prevista para setembro de 2027",
-  "fonte": "VEJA SÃO PAULO",
-  "fonteUrl": "https://vejasp.abril.com.br",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTdLS3VMdnVDQVNQYV95em9Ga0IzWEVwbk9Tb3R6ejc0bEJSN3J0QV9KcGVDbmJ0MzBEbTYwVHZiNV9vYUdhWlljQ0txRDRaWHo4WTRsNkJWSFltLUZVQmdwWERiOFFDWmlZQmdmZmhMSnJuWWw4NmxDUHA4ZUotd29HNGZQNTJMMGVuOGln?oc=5",
-  "publicado": "2026-12-01T16:01:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-12-01T16:10:55.472681+00:00",
-  "enviado": true
- },
- {
-  "id": "sandy junior pre venda esgota em 1h30 veja quando abrem a nova venda de ingresso",
-  "titulo": "Sandy & Junior: pré-venda esgota em 1h30; veja quando abrem a nova venda de ingressos",
-  "fonte": "São Paulo para crianças",
-  "fonteUrl": "https://saopauloparacriancas.com.br",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQVFHS25OWXUtVlFVRmFfZnFVQU1nZ0t6Und2Smwwdms1TmJUNkJPUFZEU2owclMxR3EwSTVSVnhEeVU3b3VjSVF0ZHhwSk9UM2hUa3p5V09keWdYRHFKNGlmZWZ2NWVQNXhMdDFCWWRlV3hwS0xCNWFwSnVTTTgzV2FESWdYT3Yzc0xQMHRzSQ?oc=5",
-  "publicado": "2026-12-01T16:18:15+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "show Allianz Parque 2027",
-  "detectadoEm": "2026-12-01T16:30:58.396477+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "37a bienal de sao paulo escolhe febre como metafora para investigar como a arte ",
   "titulo": "37ª Bienal de São Paulo escolhe 'febre' como metáfora para investigar como a arte responde ao presente",
   "fonte": "O GLOBO",
@@ -26896,6 +26869,40 @@
   "tags": [
    "f-anuncio",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao bernardo pode chegar a 35c na terca feira e ter queda de 14c ate quinta",
+  "titulo": "SÃO BERNARDO PODE CHEGAR A 35°C NA TERÇA-FEIRA E TER QUEDA DE 14°C ATÉ QUINTA",
+  "fonte": "TV São Bernardo",
+  "fonteUrl": "https://tvsaobernardo.com",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDIyQzhid0dLaTZhUkI1aE5fOTRrM19nM2U5YThKSzFaMFllSW0wZ3VGWDBJdXpSSFZzdWU2S0p3T3gtZUZaSzF4Um42MXkyeVF1SzJicTV6eUw0V2xKMVo4ZldFdnpiSGROcndjQzRRNng2N3hFN1l5NndVWnUyOGdJbWZfaFpHZ3dHeFE5SmlmOThuN2JxVWM1TlZvRDM1a0xmLQ?oc=5",
+  "publicado": "2026-12-14T08:53:36+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2026-12-14T21:31:32.805420+00:00",
+  "tags": [
+   "l-grandesp",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "claudia leitte e simaria juntas em show em sp portal in",
+  "titulo": "Claudia Leitte e Simaria juntas em show em SP - Portal IN",
+  "fonte": "Portal IN - Pompeu Vasconcelos",
+  "fonteUrl": "https://www.portalin.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcV9WM1BwWTl3ZllsRmFNem9Mb0VXUk5BdGpDX2EtU2Z5RXhnR0lvR19GUkRMSUI2emxwWm50OXlPdnBFWTUwbkFBTjMwQnpSWHJWZ0hSb0tHN1k4VHlhRnNOc25pR1BLRVFpYXJXZDVhMm8tOXdIUVJEcTMxZHNsUV9jRUVMUkJBeHdPT1BYMWk0Z2FqWmJaUkQ2YU80ZUlYUlBnbm5xRzhSc21zbld4Mk9WLVRKU1ZXWnp5dGlsY2ZUVTl0cjMxWGMybkltX29ZcElhaG5od1BtUQ?oc=5",
+  "publicado": "2026-12-14T20:53:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Carnaval 2027 interior de São Paulo",
+  "detectadoEm": "2026-12-14T21:31:44.012669+00:00",
+  "tags": [
+   "nordeste",
+   "l-capital"
   ],
   "enviado": false
  }
