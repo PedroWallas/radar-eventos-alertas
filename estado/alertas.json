@@ -1,19 +1,5 @@
 [
  {
-  "id": "paralisacao de onibus deixa 24 linhas fora de operacao na grande sao paulo e afe",
-  "titulo": "Paralisação de ônibus deixa 24 linhas fora de operação na Grande São Paulo e afeta passageiros de oito cidades e quem depende de viagens até a capital",
-  "fonte": "Gazeta de São Paulo",
-  "fonteUrl": "https://www.gazetasp.com.br",
-  "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPSWxpdkhHTDNXYkpYQWI1V3pBb1MtV2NTYWdCX0k4SWpxOURpWFBqLW9KclFFVmNlYUV6ZWxRQnJXMmZhNWJodlllRzJDUGlVZnFnZW40Rk1rSHJIcmItM2g4SXV0bnhTdG5lUlFRLW1reHdrTVJYb1lPdXYyV1pqclBnaDRGZGNqVzNBcmdQek1MUnhRTERva25KRkNINWJxdkJLQjV4ZE55YTNRb3kyVUlTa2VYUndHX1VwbFhmV3VXT2ZsbmNBLUk4c3Blb1lyOE85dkpZcHBFUzBON0tzUHEtaG1IZ09JNU0wS3duYVBYWTEtbnNiN1NPcFVoNE5IdXduRGJTTWcxVFZydDk4R0xfQ20?oc=5",
-  "publicado": "2026-11-30T11:06:56+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-11-30T11:21:05.973217+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
   "id": "incendio na rede aerea provoca paralisacao da linha 11 coral e assusta passageir",
   "titulo": "Incêndio na rede aérea provoca paralisação da Linha 11-Coral e assusta passageiros na região do Brás",
   "fonte": "Diário da CPTM",
@@ -26782,6 +26768,24 @@
   "tags": [
    "pop-br",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "verao show sao sebastiao 2026 2027 veja as atracoes e as datas dos shows",
+  "titulo": "Verão Show São Sebastião 2026/2027: veja as atrações e as datas dos shows",
+  "fonte": "Passeios.org",
+  "fonteUrl": "https://www.passeios.org",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQWkyejhUZzltUUZaVHBlWG9PaWtqbWhuUlRjbmxaZnI2Z1FPNDJSQUt2WUY4Rmt2VE9uOHhNMk5xem5HMEtiRmJad0xZeWhXWXlsNXpyYmMwM0Uwa2ZXb0RTTDFKM0RwSjFqcERfRXJ4b2syRmU3eVZxcEhjYkxfSw?oc=5",
+  "publicado": "2026-12-14T11:26:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Jundiaí 2027",
+  "detectadoEm": "2026-12-14T11:31:28.088592+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-atracoes",
+   "show-outros"
   ],
   "enviado": false
  }
