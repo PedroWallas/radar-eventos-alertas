@@ -1,20 +1,5 @@
 [
  {
-  "id": "the town anuncia tres modalidades de ingresso para edicao de 2027 veja precos",
-  "titulo": "The Town anuncia três modalidades de ingresso para edição de 2027; veja preços",
-  "fonte": "NSC Total",
-  "fonteUrl": "https://www.nsctotal.com.br",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVdFR2hLaWd6UnJQRDh2MUN3OFJ5eGNlNEVfc2lHdkc3dFl6Y2VjalBaX0ZiY3FyWUtIcGFCV3I2bmdrZ1FGWGhrM29zMHhNRE1sMnRrQXZ0MG5UMVZiQWItQW9hZnJSUXZXSVV2eGg1cXRpblRRRl9BTnloNWpmNkZIbHBKR0pOdlQ1UVota3M2YnhzY0pZ?oc=5",
-  "publicado": "2026-12-02T21:24:29+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "The Town 2027 line-up",
-  "detectadoEm": "2026-12-02T21:31:25.955916+00:00",
-  "anuncio": true,
-  "linkReal": "https://www.nsctotal.com.br/entretenimento/the-town-2027-modalidades-ingressos-precos-vendas",
-  "enviado": true
- },
- {
   "id": "fonte:ticket360.com.br/evento/34600/ingressos-para-milsinho-toque-dez-e-netto-brito",
   "titulo": "Ticket360: Terça · 20 Abril · 22h Milsinho Toque Dez e Netto Brito Espaço Unimed São Paulo / SP",
   "fonte": "Ticket360",
@@ -27297,6 +27282,24 @@
   "tags": [
    "f-anuncio",
    "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "claudia leitte abre turne com show de quatro horas em sp",
+  "titulo": "Claudia Leitte abre turnê com show de quatro horas em SP",
+  "fonte": "Billboard Brasil",
+  "fonteUrl": "https://billboard.com.br",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IeUlVaFhUdFpORUdjeXVEN3V3cmw5eFM0VWRmLVp1ejRuX1BJbFNhUjlDZ2liZy1wbExCcnB2R0FtRUlweVNSaVRHNXFWSG05QTZJaVdSM1pjNW1VQnFyOThuY1FIYmdKVkxEVQ?oc=5",
+  "publicado": "2026-12-15T17:33:09+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Claudia Leitte\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-15T17:51:42.387842+00:00",
+  "artista": "Claudia Leitte",
+  "tags": [
+   "nordeste",
    "l-capital"
   ],
   "enviado": false
