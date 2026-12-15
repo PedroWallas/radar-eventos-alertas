@@ -1,19 +1,5 @@
 [
  {
-  "id": "bruna biancardi arma mutirao para comprar ingressos de sandy junior fiz cartao p",
-  "titulo": "Bruna Biancardi arma 'mutirão' para comprar ingressos de Sandy & Junior: 'Fiz cartão para a pré-venda'",
-  "fonte": "Gshow",
-  "fonteUrl": "https://gshow.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcTBOOTFLaTh2U1ZRSDhFbk1tMzR6d29OcTZmTVVxZ1FzTFBnRDRwSE1hVTBad1Eyd3M4N1NjY1dVTWRrS0w3emNocEIweTduOHBHeFhsbG9GaTVpaVFSZ1ZZNXpHMzRjTmJETU9yZk9QUEh0dHMyT1VQcW1NZnFSNzZqRHptcHVWb1h3VXZqUk9lbThrQW54bldIUkY3TkR6QkdXb1lSd3BJVjEzNVpWNnpXXzV4NDN4d2RsdWxnU244ZUxudVAwTkZOeGpnYnFXSFZWNEhOTzJPUW14UU5oZnZ4N1BuYU12YVBJcXFB0gH8AUFVX3lxTE1nSnpQdFhuMVljLWJaM1hNdURyaFdVQzZsTDY2SjhNUV82cnZWMHo4MkdmbnJHUGNTbnhXT3NQYU11c2lUSXl5YXEtclNyWVlTcmZWUXZQWHhqdUdBZ3phY2lfc1lXdlB5Sk1icWlPV1l5Vm5CcHlGZ29NRHhYMm9tNEswWFM4eU0yUkljVTlvOGR3a0dLY1dzNTFCckwtYW9NX2hrQUkyQTkzM3doeTktYW5ldXU5WjdvbUwxQzBVNVgyWG5MZldIMmlUMVpObE1WcS1DcTF3ekE0NVhsU3NOTV9mN3g1ajhtUXRESlRKdERwZXVibk9ZdmlhTw?oc=5",
-  "publicado": "2026-12-01T13:26:58+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T02:32:33.464442+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "procura por ingressos de sandy e junior tira site da ticketmaster do ar e adia p",
   "titulo": "Procura por ingressos de Sandy e Junior tira site da Ticketmaster do ar e adia pré-venda",
   "fonte": "BPMoney",
@@ -27394,5 +27380,24 @@
    "f-venda"
   ],
   "enviado": false
+ },
+ {
+  "id": "carnaval 2027 na avenida paulista tera megashow internacional gratuito em trio e",
+  "titulo": "Carnaval 2027 na Avenida Paulista terá megashow internacional gratuito em trio elétrico inspirado em Copacabana e oito dias de folia oficial em São Paulo",
+  "fonte": "São Paulo Secreto",
+  "fonteUrl": "https://saopaulosecreto.com",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMzNxZTJWMlJ3WGtia0tvYmczOFZHTE9tTTQ1V0FzNFNhdFMxRlE0NnRhSy1oR21LTno4WWVGd09hR1JrUXViTFRFRFZMTmtxVXR2b09pN1hDTURxQzhIZ3htU0t5NlA3anZWQnBkTFoxRGRkWFRhc09SNi11dzhJSkhfNmN0aGtUcVhBdzB5V25HbFVCcDhRd1FvWURPQk9feUFESlhvNA?oc=5",
+  "publicado": "2026-12-15T19:29:00+00:00",
+  "prioridade": "CRITICO",
+  "rotulo": "🚨 MEGASHOW / PAULISTA",
+  "busca": "megashow Avenida Paulista",
+  "detectadoEm": "2026-12-15T19:50:35.073894+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "carnaval",
+   "l-paulista"
+  ],
+  "enviado": true
  }
 ]
