@@ -1,18 +1,5 @@
 [
  {
-  "id": "cabore 2026 anuncia vencedores nesta quarta feira no vibra sao paulo",
-  "titulo": "CABORÉ 2026 ANUNCIA VENCEDORES NESTA QUARTA-FEIRA NO VIBRA SÃO PAULO",
-  "fonte": "Fernando Vasconcelos",
-  "fonteUrl": "https://fernandovasconcelos.com",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUVV0elpYX2pHbE9xaE52VXFxOXRrQkxfWW5CeGkyUjBWd19xOWFIQzMwLTE1NHZzNGduaEtxd1RpN2ZFVzJUb05sRU9oMmdRN0JwYzJ5c25aTUxCcU5RMl92LXBwdXJ2RVNNenFocFNRbkpRbVpnVGdhVE1JZmlUQmxpamd5U1dHa3p5LVdoXzZ1dUxFMnVXY1Z1dl9Ga1J5MXhR?oc=5",
-  "publicado": "2026-12-02T21:20:59+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Live Nation Brasil anuncia",
-  "detectadoEm": "2026-12-02T21:31:21.476880+00:00",
-  "enviado": true
- },
- {
   "id": "the town anuncia tres modalidades de ingresso para edicao de 2027 veja precos",
   "titulo": "The Town anuncia três modalidades de ingresso para edição de 2027; veja preços",
   "fonte": "NSC Total",
@@ -27289,6 +27276,26 @@
   "anuncio": true,
   "linkReal": "https://vejasp.abril.com.br/coluna/tudo-de-som/alanis-morissette-show-brasil-sp-2027/",
   "tags": [
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "thrice volta ao brasil em 2027 com shows em sao paulo e curitiba",
+  "titulo": "Thrice volta ao Brasil em 2027 com shows em São Paulo e Curitiba",
+  "fonte": "Terra",
+  "fonteUrl": "https://www.terra.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaTlvSGFNQWJyMjJKTmxmd1R6elFSWm9aNG4zSWM3NzcwYlh6YW1YSHotMHo3WjVrZktyRElLUmR5SmNaYUtFN2hVSDJULTZZOUFhWHREZU90eGdZQUdxVWhVU3RvYUJjRUhjTnhwbkxvamx1TFhBOUxFckViVW16MFgxd3lpaUUyczRZWUppX2tpelNndDZMX3VTdlNPdVVuVVRGNTNTS1RVUXZxSmFZNHR4VXUwenMtVUc1UDFNV1VMSkN2Z0xBY05ZVDIwUTQ5T3RYQndoNlZKcEk3Q0xCeW1rdml5V0ZkaVEwbzdwMWtyTjB0LUFpOXFIQQ?oc=5",
+  "publicado": "2026-12-15T17:35:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show no Brasil 2027",
+  "detectadoEm": "2026-12-15T17:40:44.329173+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.tenhomaisdiscosqueamigos.com/2026/12/15/thrice-shows-brasil-2027/",
+  "tags": [
+   "f-anuncio",
    "show-outros",
    "l-capital"
   ],
