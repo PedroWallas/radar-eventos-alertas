@@ -1,38 +1,5 @@
 [
  {
-  "id": "babymonster em sao paulo data local e ingressos",
-  "titulo": "BABYMONSTER em São Paulo: data, local e ingressos",
-  "fonte": "Moodgate",
-  "fonteUrl": "https://moodgate.com.br",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQamppa2tjR0tLYk4xSVdwYzFtY056emVxekZlaDZ4T1N3ZDgtVTJSeFF2U01KX19zdXZuRHBMSmNOT2xHZ2p6Y1RWTkUwLUFuSmZ1b3E2c19SY3Fid0tBVTFGSnktSTJvNFVQSDRqSWk4ZmlhN25FTXhoN2owbWtLcjJkMjE1QlRUd3hnMy1YV2pFT3RGWWtxSHg1bzdjRVE?oc=5",
-  "publicado": "2026-12-02T18:06:30+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Suhai Music Hall",
-  "detectadoEm": "2026-12-02T18:31:10.224985+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
-  "id": "fonte:visitesp:azaleia-oriental-o-povo-yi-e-a-memoria-viva-da-china",
-  "titulo": "Visite São Paulo (calendário de eventos): Azaleia Oriental – O Povo Yi e a Memória Viva da China (12/12 a 16/12) · Memorial da América Latina",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/azaleia-oriental-o-povo-yi-e-a-memoria-viva-da-china/",
-  "publicado": "2026-12-02T18:41:23.572135+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-02T18:41:23.572135+00:00",
-  "evento": {
-   "nome": "Azaleia Oriental – O Povo Yi e a Memória Viva da China",
-   "inicio": "2026-12-12",
-   "fim": "2026-12-16",
-   "local": "Memorial da América Latina",
-   "tipo": "Shows e Festivais"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:expocenternorte.com.br/eventos/circuito-doutor-ie-2027",
   "titulo": "Expo Center Norte: Circuito Doutor-IE 2027 O Circuito Doutor-IE é um evento técnico automotivo voltado a…",
   "fonte": "Expo Center Norte",
@@ -27232,6 +27199,44 @@
    "natal",
    "hotel-novo",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "churrasco on fire anuncia edicao em santo antonio da platina com show de fernand",
+  "titulo": "Churrasco On Fire anuncia edição em Santo Antônio da Platina com show de Fernando & Sorocaba",
+  "fonte": "Tá No Site",
+  "fonteUrl": "https://www.portaltanosite.com",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUWMxZ3ZYMEw0d0htM21tYV9WSkFSUkNMZFdzSVFRa0lsa1ZHX0lWRVcxcTJWb3VzN0xwbkNka2NzNzI5bDc0M3NYNUFLOW5TWkRDd1pacWwwTlRKc1hVLV9lSDJ0cjVrZEZoVWZybkFnMU9OWTlxMGJVQXhvbml4T3N0d0Rtamdwak83cjZfUXUzTXQ0YWtMUi1vTkpPRDVRMy1Fb3gtRnFfbjlJNEtpSW9TNXFlRHVmTUZCUVE5S21nZ3VEMXQ4QVA5Vlg0THR1TGdHbg?oc=5",
+  "publicado": "2026-12-15T14:44:31+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Sorocaba 2027",
+  "detectadoEm": "2026-12-15T16:41:21.019998+00:00",
+  "anuncio": true,
+  "tags": [
+   "sertanejo",
+   "festival-comida",
+   "f-anuncio",
+   "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "maskavo celebra 25 anos com show em jundiai confira a programacao do jumpbarbecu",
+  "titulo": "Maskavo celebra 25 anos com show em Jundiaí; confira a programação do Jumpbarbecue",
+  "fonte": "Tribuna de Jundiaí",
+  "fonteUrl": "https://tribunadejundiai.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQUJzd1RsM1VfcWNXNC15MW5ydVBYdlktc1k3VlJwNHhJSExfT3o0a0FYTWcxbWY5MTg5WGhtLXpMVVZyRmg3ZXJ2aXM1S1JtVUlZU3FFVEV1OWFlTWVZWUh1TlY1U3dxVUVyRHlsR2RUdEpFWXctWS03ekZ3bWFxWENxNVI0Sk5NUzlpbE9nOTV1QXFJU2VFX21WOHJHRVp2VVNFcg?oc=5",
+  "publicado": "2026-12-15T16:24:36+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Jundiaí 2027",
+  "detectadoEm": "2026-12-15T16:41:28.940935+00:00",
+  "tags": [
+   "f-guia",
+   "l-interior",
+   "show-outros"
   ],
   "enviado": false
  }
