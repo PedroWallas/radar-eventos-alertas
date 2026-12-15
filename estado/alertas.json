@@ -1,18 +1,5 @@
 [
  {
-  "id": "fernatal tera shows gratuitos de sergio britto os originais do samba e renato te",
-  "titulo": "Fernatal terá shows gratuitos de Sérgio Britto, Os Originais do Samba e Renato Teixeira em Fernandópolis",
-  "fonte": "Região Noroeste",
-  "fonteUrl": "https://regiaonoroeste.com",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQVF5bW4tblVCSHZhbnZjZmdDaHF5VThfOHpoalJoNEJmNnNmMFlWM05iYzZsc2hUYjMyNWxJa0pyOUNkWFFEcTM1WGhiVjJoTUh6TGhvZ2c0Q1JDS3VjTzAwRnJEczFTamlmdlhPcFRCSjRyeFpxMXNPQm9nUmRKQ0U0Um9WcVRBdVc2THczZmxDQUIzR184ZlE4NWJKSDhBemtta205cDVkS1VEc1VVUFpsTFFiYnZ6UHV1YVBHRkROOG1sS0tncTd6RQ?oc=5",
-  "publicado": "2026-12-02T19:04:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-12-03T03:20:39.489650+00:00",
-  "enviado": true
- },
- {
   "id": "foo fighters pode entrar em hiato apos fim de turne diz dave grohl",
   "titulo": "Foo Fighters pode entrar em hiato após fim de turnê, diz Dave Grohl",
   "fonte": "Estadão",
@@ -27453,5 +27440,25 @@
    "tipo": ""
   },
   "enviado": false
+ },
+ {
+  "id": "the town 2027 ingressos do the town card esgotam em menos de duas horas",
+  "titulo": "The Town 2027: ingressos do The Town Card esgotam em menos de duas horas",
+  "fonte": "tmc.com.br",
+  "fonteUrl": "https://tmc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvWmNDUzJIRkNWNTR5ZGIzMVprdjVSbkRmZUlEMlZENDFzRmtwWEs3MkdjSzlVcWdrZk9xdWp6RkZfU0hJUEhzWUpIWGRYYmc1UGlGZnZFRFlhWnRsUEltVkh6MkVHX0U4RF9Xb0RROFo2RWxtNV9oQTYtdi0?oc=5",
+  "publicado": "2026-12-15T15:33:57+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "Ticketmaster Brasil anuncia show",
+  "detectadoEm": "2026-12-15T22:01:23.887268+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.portaltela.com/entretenimento/2026/12/15/venda-de-ingressos-the-town-fila-espera-mais-uma-hora/",
+  "tags": [
+   "the-town",
+   "f-venda",
+   "f-esgotado"
+  ],
+  "enviado": true
  }
 ]
