@@ -1,29 +1,5 @@
 [
  {
-  "id": "fonte:expocenternorte.com.br/eventos/smart-city-business-congress-2027",
-  "titulo": "Expo Center Norte: Smart City Business Congress 2027 O encontro que conecta lideranças, soluções e…",
-  "fonte": "Expo Center Norte",
-  "link": "https://www.expocenternorte.com.br/eventos/smart-city-business-congress-2027",
-  "publicado": "2026-12-02T18:51:35.531331+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: expocenternorte",
-  "detectadoEm": "2026-12-02T18:51:35.531331+00:00",
-  "enviado": true
- },
- {
-  "id": "fonte:expocenternorte.com.br/eventos/abf-expo-frachising",
-  "titulo": "Expo Center Norte: ABF Expo Frachising A ABF Expo é a maior feira de franquias do Brasil e uma das mais…",
-  "fonte": "Expo Center Norte",
-  "link": "https://www.expocenternorte.com.br/eventos/abf-expo-frachising",
-  "publicado": "2026-12-02T19:11:26.016212+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: expocenternorte",
-  "detectadoEm": "2026-12-02T19:11:26.016212+00:00",
-  "enviado": true
- },
- {
   "id": "fonte:expocenternorte.com.br/eventos/abcasa-fair-agosto-2027",
   "titulo": "Expo Center Norte: ABCASA FAIR AGOSTO 2027 A ABCasa Fair é a maior feira B2B de Casa e Decoração da América…",
   "fonte": "Expo Center Norte",
@@ -27247,5 +27223,42 @@
    "f-esgotado"
   ],
   "enviado": true
+ },
+ {
+  "id": "ele esta de volta jao anuncia nova data do show memorias postumas no rio",
+  "titulo": "Ele está de volta! Jão anuncia nova data do show Memórias Póstumas no Rio",
+  "fonte": "VEJA RIO",
+  "fonteUrl": "https://vejario.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnU1TEo3YzZJWjhkVUxqcTkteXJIQ0JIRm9jZXd0eEJPUWhZUzJqdWEzTDhtMkQ2X0tWLWN6LW5IREVJd1BCUWRQRzZyMHFNaXBRZ2hET0ktdG1mNUZVaGFpVEdTeGZmRnVCWEZ1Y09JbnFqMjRwTElCUXg1b1NMa3U0SW9Pel9rcm1zSGRCYzlpdw?oc=5",
+  "publicado": "2026-12-15T16:11:05+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Jão\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-15T17:02:06.825467+00:00",
+  "artista": "Jão",
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-extra"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "show de andrea bocelli em fortaleza abre venda geral com ingressos a partir de r",
+  "titulo": "Show de Andrea Bocelli em Fortaleza abre venda geral com ingressos a partir de R$ 319",
+  "fonte": "Diário do Nordeste",
+  "fonteUrl": "https://diariodonordeste.verdesmares.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMWRvel9zNHhRM1IxS2xuZGlMOWlPUWg2MzZweWF4TWs4T2xtVUp0ZUMzWUt0M0ZYd1hfczdfUzVNZEZDOWVJOHNQMzV5dnFiNGJ4b1pZb1pTYlFnTThPV2ZEQm1ZY2xFVFZ2TV9ueUFsSnBqUXV5VHJmN1NZc295WGJIVHo2U09YV2xOdzZhZktlNWtYSW9uX1NkMVZsdEZ4WV9ySXB6Q1kzbF9kRmhWVUcxX0dybzRjblI2OEpqRjlUTWpTcGZjX2NGX3o2bGF6MnVHT3hTdVdTNjc0?oc=5",
+  "publicado": "2026-12-15T16:31:42+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Andrea Bocelli\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-15T17:02:27.588028+00:00",
+  "artista": "Andrea Bocelli",
+  "tags": [
+   "classica",
+   "f-venda"
+  ],
+  "enviado": false
  }
 ]
