@@ -144,6 +144,10 @@
 "lat":-23.50937,
 "lng":-46.63934
 },
+"aeroporto internacional de campinas viracopos|campinas":{
+"v":2,
+"x":"2026-12-15"
+},
 "ai house brasil|sao paulo":{
 "b":"Moema",
 "lat":-23.5832,
@@ -1566,6 +1570,11 @@
 "lat":-22.92572,
 "lng":-47.04642
 },
+"cemiterio sao paulo|sao paulo":{
+"b":"Vila Madalena",
+"lat":-23.55819,
+"lng":-46.68483
+},
 "cemur taboao da serra|taboao da serra":{
 "v":2,
 "x":"2026-12-08"
@@ -2895,6 +2904,10 @@
 "b":"Aldeia de Carapicuíba",
 "lat":-23.56182,
 "lng":-46.83156
+},
+"estr do itaim 407|guarulhos":{
+"v":2,
+"x":"2026-12-15"
 },
 "estr dr altino bondesan 500|sao jose dos campos":{
 "v":2,
