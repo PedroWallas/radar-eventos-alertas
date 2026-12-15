@@ -1,19 +1,5 @@
 [
  {
-  "id": "fas reclamam de malabarismo entre vendas de ingressos de sandy e junior e da cop",
-  "titulo": "Fãs reclamam de malabarismo entre vendas de ingressos de Sandy e Júnior e da Copa Feminina",
-  "fonte": "VEJA",
-  "fonteUrl": "https://veja.abril.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeUZhang0WFNRcXFxc1pYWmRnMVRfcEhKVWZLWjVvS3VxMGNpUXZNc2VLOVZobmxMR2RBUzdUaFdCV0N1SXVxVVU5N0pQYThLWUxVcGxlNXhlX2FxUDg2cldNUFhYT3IzSHdiSGI0dEVOZWpCUVJwY2VfMEdNLU5Cc0sxRjUwSlZ1N2RvSkI2SklsUHV1R0hKSmNUUHZLc2wybDZ1U1dPRTJlSmNoLUxJTG1JY0J5MUtnYWZLU1N0TlVCdw?oc=5",
-  "publicado": "2026-12-01T15:39:56+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T02:32:33.463755+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "bruna biancardi arma mutirao para comprar ingressos de sandy junior fiz cartao p",
   "titulo": "Bruna Biancardi arma 'mutirão' para comprar ingressos de Sandy & Junior: 'Fiz cartão para a pré-venda'",
   "fonte": "Gshow",
@@ -27388,6 +27374,24 @@
    "f-venda",
    "f-guia",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa em belem ingressos vao de r 80 a r 1 300 para show no mangueirao em 2027",
+  "titulo": "Xuxa em Belém: ingressos vão de R$ 80 a R$ 1.300 para show no Mangueirão em 2027",
+  "fonte": "Diário do Pará",
+  "fonteUrl": "https://diariodopara.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVENfMFBVbWRsLXFRc3loTXE2NVVEaVFERGxQM09LY09JWnRZT2xUdXh1bDJuLVhCMm85RzlDN1Zjb3lEM2JxQks5M2VsSjBOaWF1ZXJkYUVYRmthb21Rc2dJSC1ibVNic29pVEdmZzIwZjF0R3JoVWg1N0ZRX0pXSEdaSktYOHVialRCQ1VxOHBNTnpJT1ZMZGNXRTVCeTZucy02T09QNzRNVmp4MWRVUHR0U0NOeGtZbnhTV3B1UFFiTmY0U2c?oc=5",
+  "publicado": "2026-12-15T19:17:17+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-15T19:32:10.893869+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda"
   ],
   "enviado": false
  }
