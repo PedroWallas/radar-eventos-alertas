@@ -1,19 +1,5 @@
 [
  {
-  "id": "sandy e junior esgotam pre venda de seis shows em sao paulo venda geral comeca n",
-  "titulo": "Sandy e Junior esgotam pré-venda de seis shows em São Paulo; venda geral começa nesta quinta (3)",
-  "fonte": "Imirante.com",
-  "fonteUrl": "https://imirante.com",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0pYRzVsb3Y4MTNzUTBfQWFSRjhvUVpsRFpFVFR0TE9nM081VjR5SEozQWlKd19wOVVLNmRHRlV0LTRyc3h6SDBraC03SGp1bnhUc1BubVdoU2ZlS0diaGVXamY2NUNndTYxa2lOMG1yV2hEZ0Q4N19sM0JPVU8zSkQ2SXdmYWNZaGI1SU9pME5YZFVXcGlWUWhSdGN4cEnSAaQBQVVfeXFMT1M0eU5BYkRhVmlRZ2M1WHAzZFdrSkFPRXNybEFhdThmMG4xT1NFYWF4YzB5SW5JNUdBcVoyVGdRS1daRTAwak9SME1qZUx2MHZFdTUxREdHZEtuUkM2ZVlTVEx1cDdZdC1wa2lDT2JCT1ZuUWtCYTZBUGF5UjFxWXBhemxRTERiRnlwaXdUeFdGYWs0eFZoamtlTlF2RUVjN3VNXzc?oc=5",
-  "publicado": "2026-12-02T12:54:24+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "pré-venda ingressos São Paulo show",
-  "detectadoEm": "2026-12-02T15:31:17.279041+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "37a bienal de sao paulo anuncia titulo e conceito curatorial",
   "titulo": "37ª Bienal de São Paulo anuncia título e conceito curatorial",
   "fonte": "Dasartes",
@@ -27176,6 +27162,24 @@
    "festival-musica",
    "gratuito",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "natal iluminado de lorena tem corais shows e auto de natal ate dia 21 veja a pro",
+  "titulo": "Natal Iluminado de Lorena tem corais, shows e Auto de Natal até dia 21; veja a programação",
+  "fonte": "NetCampos",
+  "fonteUrl": "https://www.netcampos.com",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWZtX1c3OHJoRFdCVWZkWHdUcFIyYVVjVkZqRkRCUEZyaFdwVFVDbGFEU3FkREpJOGtaZk41NzJrNmo0SG1ld2hHRjhmbGdHN25uU1EyNURqZU0yNk5lZFZ1SzlxN0tOM2RNUUgxcWZxcmZmbVVZM1BBekp4bEd0ZTkzLUVNRnhIQ0d4QXo0THkxQmJoWmRwLUhqYW9GQjZmZnB5SA?oc=5",
+  "publicado": "2026-12-15T15:25:38+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de hotelaria São Paulo",
+  "detectadoEm": "2026-12-15T15:41:03.545951+00:00",
+  "tags": [
+   "natal",
+   "f-guia",
+   "show-outros"
   ],
   "enviado": false
  }
