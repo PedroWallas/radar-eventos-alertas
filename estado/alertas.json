@@ -1,19 +1,5 @@
 [
  {
-  "id": "procura por ingressos de sandy e junior tira site da ticketmaster do ar e adia p",
-  "titulo": "Procura por ingressos de Sandy e Junior tira site da Ticketmaster do ar e adia pré-venda",
-  "fonte": "BPMoney",
-  "fonteUrl": "https://bpmoney.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa25PaEVuSEFraWNfQlJQRFFqZy1oLU14MEVsYkNaT0lJSzlFdGRzUHdhaW9xUEhoVjN6eDRxUTJrLTBNMUg2a09wNWhOSVNEMFBGNkpIWWQyWDZiaUlYRWtBZjltWU1zYk1XVzdneTV2Ml80MmwzT3ZkeElKMDZRaFdIdlBiZ29pMVE?oc=5",
-  "publicado": "2026-12-01T19:43:33+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T02:32:33.464886+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "sandy e junior venda de ingressos comeca nesta semana veja como comprar",
   "titulo": "Sandy e Junior: venda de ingressos começa nesta semana; veja como comprar",
   "fonte": "Band",
@@ -27399,5 +27385,21 @@
    "l-paulista"
   ],
   "enviado": true
+ },
+ {
+  "id": "servidores municipais tem ate sexta feira para participar de pesquisa sobre ambi",
+  "titulo": "Servidores municipais têm até sexta-feira para participar de pesquisa sobre ambiente de trabalho",
+  "fonte": "Prefeitura de Campinas",
+  "fonteUrl": "https://campinas.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdjUxV3pBM2lBNFZzMTJXMFdFZ0RJVUpaV2tjQjJ2VzczOUpwWGp5STE1blVtdGUtb2VDMHY3ckxWNV9ZRkdheXNMOWhTSzFHMmdmS2xSYVF5UTVlMDJBbDJHV1JpbVZTZ1dHeUhmZkJ3NUY1dkFpYjZFYkhvbTdoUDZYZnd6ZlR1bUcxZUMxbWYzbDNqbC16cXBOUlcwTzJKTEFPSUVnVDB4UE0ySUtxenRSWkljRjZwUlZhUG1sMXdVcFBKOU85WWxHbWgxbG1McFZWUkVB?oc=5",
+  "publicado": "2026-12-15T19:33:43+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival Campinas 2027",
+  "detectadoEm": "2026-12-15T20:01:27.350303+00:00",
+  "tags": [
+   "outros"
+  ],
+  "enviado": false
  }
 ]
