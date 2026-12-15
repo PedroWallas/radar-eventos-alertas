@@ -1,18 +1,5 @@
 [
  {
-  "id": "alok e emicida levam musica e anime com shows da ccxp26",
-  "titulo": "Alok e Emicida levam música e anime com shows da CCXP26",
-  "fonte": "Portal Lineup",
-  "fonteUrl": "https://portallineup.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1BWZl9OYldjLU9NUGdkckJ6a1NpNVdBaFNCWHVNcHBnY0o5aTlFVllyZ19BTFl1Y1k0SUdMcDhUWW0zcGFDOTNRT0RQXzdzUGpxRExkRDJ1c1FMczBKQW04X0k3aTRyOEplWld3bXVCOXBQalpOcWJhX2FLMTVETFpPN3JNd1JQN1YtbXdmRGthZkVEZEFNRnhVbEQyUmVwNWc?oc=5",
-  "publicado": "2026-12-02T01:16:00+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "CCXP 2027",
-  "detectadoEm": "2026-12-02T01:41:10.955687+00:00",
-  "enviado": true
- },
- {
   "id": "ccxp26 sony anuncia painel e vinda de diretores de homem aranha alem do aranhave",
   "titulo": "CCXP26 | Sony anuncia painel e vinda de diretores de Homem-Aranha: Além do Aranhaverso",
   "fonte": "ArrobaNerd",
@@ -27089,6 +27076,26 @@
   "detectadoEm": "2026-12-15T11:11:07.516049+00:00",
   "tags": [
    "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "video passageiros ficam ilhados dentro de onibus alagado durante temporal em sp ",
+  "titulo": "Vídeo: Passageiros ficam ilhados dentro de ônibus alagado durante temporal em SP; 16 são resgatados",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNDh5UUVpck04bjlKdjhKXzljNTRYQkRkRnpMRzlXdnVNWXFKTmllTFgzLVUwQ0wxSndUWW9xbzlQNXZmVUxPdnNrRjFCVUV4NEUteG9FdUIwQlQzR3dXNzNYa1YtTF9uQkx2WV9vVENYX3dzMVJvS0lETE5mQl84ODRyQ21pZGxvRUo3VnlHT1g1UFF1UG9nczI2ZjNTM2twaVBWVTNPck1WZnozMXVUQWEyS0xSWFlwMmtzeGxlb2F4dmpPenJKalA1U2xtdzVUWlFENEMtekdVQ2dVYXYxdkZiVmlpQ0dEZ0xnTdIB-wFBVV95cUxPR0RGd1J3UlJKU3FHQjU1OUhvYUtjcEhwQlI5OFFFaXUyYTZwa2tielA2c2tERnpFaHcwYk5scnVFS1BEX3BGLWRmbUo5N1BvVnlLeTItVVBzMV81VndObmxaRk11eEJNMlp5eVFHb09OOG9Xa3ZTMllWcExvNGZpams5dEJuZzB5R2JoU193VGlUdDhLODNwWjBZcG5xUDlUUWJRVXJmbmtUMW41aVFvUFBlYkNfektUZHNqcFg0anYzUzdyd2RoN3BGZHFJRTg5NFZmMnU4STZYd2dYSDViN25QSVZyakp2cXo5ZVkxSW5nRl96UzllTFBjaw?oc=5",
+  "publicado": "2026-12-15T11:53:44+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-15T12:00:54.086901+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/video-passageiros-ficam-ilhados-dentro-de-onibus-alagado-durante-temporal-em-sp-16-sao-resgatados.ghtml",
+  "tags": [
+   "onibus",
+   "chuva",
+   "l-capital"
   ],
   "enviado": false
  }
