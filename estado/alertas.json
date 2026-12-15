@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/34584/ingressos-para-ballet-de-kiev-world-ballet-tour-apresenta-o-lago-dos-cisnes",
-  "titulo": "Ticket360: Domingo · 7 Março · 20h Ballet de Kiev World Ballet Tour apresenta O Lago dos Cisnes…",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34584/ingressos-para-ballet-de-kiev-world-ballet-tour-apresenta-o-lago-dos-cisnes",
-  "publicado": "2026-12-01T19:41:22.968253+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-12-01T19:41:22.968253+00:00",
-  "enviado": false
- },
- {
   "id": "fonte:ticket360.com.br/evento/34303/ingressos-para-gravacao-de-dvd-rick-e-renner-pra-sempre-o-legado",
   "titulo": "Ticket360: Quarta · 24 Março · 22h Gravação de DVD Rick & Renner Pra Sempre O Legado Espaço Unimed…",
   "fonte": "Ticket360",
@@ -27025,5 +27013,25 @@
    "l-capital"
   ],
   "enviado": false
+ },
+ {
+  "id": "zeca pagodinho anuncia show extra no espaco unimed",
+  "titulo": "Zeca Pagodinho anuncia show extra no Espaço Unimed",
+  "fonte": "OFuxico",
+  "fonteUrl": "https://ofuxico.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXRhV01WYW9YQ0c4cmstb2p5UW5ZWmtmdVBMeGUzajlwbXpodVo2RVI2amIxajRCVmtqSU8td05rSEUtNkh3aUMxdEVZYUhtZ0NsSHdSS2tyWV8tS3FzWnZfem5xNlpjdDh3UXIxMlluV3k3bEp5MmVqYmFPbm5feUlIV2d0UTVTTGJiUHJFVHJCMVRiODU4WF90X3JJUThETzJMY2tJSQ?oc=5",
+  "publicado": "2026-12-14T21:50:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-15T07:20:42.156939+00:00",
+  "anuncio": true,
+  "tags": [
+   "samba",
+   "f-anuncio",
+   "f-extra",
+   "l-unimed"
+  ],
+  "enviado": true
  }
 ]
