@@ -1,19 +1,5 @@
 [
  {
-  "id": "sandy e junior venda de ingressos comeca nesta semana veja como comprar",
-  "titulo": "Sandy e Junior: venda de ingressos começa nesta semana; veja como comprar",
-  "fonte": "Band",
-  "fonteUrl": "https://www.band.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3pJM0pmX1B4ZGVCb0xyU2xYX3NPendjOXE4aFZ5YkI4NmhaN1U2UjlyaS13M3ZtM2tfWU1TeTlsV2xUNlRGcjUyaGhCV3RuSGppYmwwazJnNWxwNU1GTWZTcnVuOHdJbEtoMjlFZldsUFBNbVBzR29zdFhaU3Rkb3c1aHJHM0pzRmVqMlVxVjNCSVg1V1NmcVBNTlA2NHMzYS1jcVJnT0k1b0tBc0lIbHBLYUlCbldP?oc=5",
-  "publicado": "2026-12-01T13:10:42+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T02:32:33.465233+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "fas de sandy e junior enfrentam fila de 3h apos atraso na venda",
   "titulo": "Fãs de Sandy e Junior enfrentam fila de 3h após atraso na venda",
   "fonte": "tmc.com.br",
@@ -27399,6 +27385,24 @@
   "detectadoEm": "2026-12-15T20:01:27.350303+00:00",
   "tags": [
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ultima chance venda geral de ingressos para shows extras de sandy e junior comec",
+  "titulo": "Última chance: Venda geral de ingressos para shows extras de Sandy e Junior começa hoje",
+  "fonte": "Estadão",
+  "fonteUrl": "https://www.estadao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSmlIOTFzY0lMaU15RlI4aHhNV1B1dHlZUnZnRHhnQXhjaWNIaEVraDllQUJGd1FaM0Y3bGdtWDdOOWlCVWJBcTQ2aUJmb3ZOeXhWck9RalRUYlMteC1OQ0gxcFlyaVFMLXFmb1NYbW9DVzhNUjlSRkNxSk41REJLNmJVMkNNSURpVWQ4UGFRb05XT1Q5dVlXRjU3ckk5cEdmNlpZZnRJekhJRVRTYi1Nbko5amxwWHpnTGY2cVhqemlXQS1NQ0cwOTdab0hJRmJiandZ?oc=5",
+  "publicado": "2026-12-14T11:58:03+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-15T20:22:35.271746+00:00",
+  "artista": "Sandy e Junior",
+  "tags": [
+   "pop-br",
+   "f-venda"
   ],
   "enviado": false
  }
