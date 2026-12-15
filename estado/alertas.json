@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/34569/ingressos-para-stewart-copeland-police-deranged",
-  "titulo": "Ticket360: Quinta · 14 Outubro · 21h Stewart Copeland Police Deranged Espaço Unimed São Paulo / SP",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34569/ingressos-para-stewart-copeland-police-deranged",
-  "publicado": "2026-12-01T21:31:29.669986+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-12-01T21:31:29.669986+00:00",
-  "enviado": false
- },
- {
   "id": "crypta anuncia dois shows em sao paulo para se despedir de shades of sorrow",
   "titulo": "Crypta anuncia dois shows em São Paulo para se despedir de “Shades of Sorrow”",
   "fonte": "89 A Rádio Rock",
@@ -27056,6 +27044,23 @@
    "agua",
    "f-esgotado",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "paulo ricardo apresenta show reinventar em sao paulo",
+  "titulo": "Paulo Ricardo apresenta show “Reinventar” em São Paulo",
+  "fonte": "Trambicast",
+  "fonteUrl": "https://www.trambicast.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdV9BSlQwM2FCZ0NXdHNwVDBvZ0QyNm5CTGVFcXRRcGk1TjBNdUxiWWtqZVZ5dGNVQWhsYXhoZmk2eExCNVdRMGo1NTNLY2FETzVqbVRuNnJIZHZzcnY0YXpHRTI5TTBobkMtQ1hneUNTa1pmd1RES0VBT3k5UUFtLTdhUF9UYlh0Qlpha0tHV0lPUQ?oc=5",
+  "publicado": "2026-12-15T03:09:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-15T09:31:19.264357+00:00",
+  "tags": [
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
