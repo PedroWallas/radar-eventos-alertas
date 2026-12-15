@@ -1,29 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/34303/ingressos-para-gravacao-de-dvd-rick-e-renner-pra-sempre-o-legado",
-  "titulo": "Ticket360: Quarta · 24 Março · 22h Gravação de DVD Rick & Renner Pra Sempre O Legado Espaço Unimed…",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34303/ingressos-para-gravacao-de-dvd-rick-e-renner-pra-sempre-o-legado",
-  "publicado": "2026-12-01T19:41:22.968253+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-12-01T19:41:22.968253+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:ticket360.com.br/evento/33896/ingressos-para-samba-sampa-2027-com-ferrugem-e-sorriso-maroto",
-  "titulo": "Ticket360: Sábado · 8 Maio · 12h Samba Sampa 2027 com Ferrugem e Sorriso Maroto Sambódromo do…",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/33896/ingressos-para-samba-sampa-2027-com-ferrugem-e-sorriso-maroto",
-  "publicado": "2026-12-01T19:41:22.968253+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-12-01T19:41:22.968253+00:00",
-  "enviado": false
- },
- {
   "id": "fonte:ticket360.com.br/evento/33174/ingressos-parafarraial-2027-com-ana-castela-simone-mendes-matheus-e-kauan-dennis-dj-",
   "titulo": "Ticket360: Sábado · 15 Maio · 12h Farraial 2027 com Ana Castela, Simone Mendes, Matheus & Kauan,…",
   "fonte": "Ticket360",
@@ -27033,5 +27009,43 @@
    "l-unimed"
   ],
   "enviado": true
+ },
+ {
+  "id": "xuxa anuncia quinto show em sao paulo com ingressos a partir de r 97 50",
+  "titulo": "XUXA ANUNCIA QUINTO SHOW EM SÃO PAULO COM INGRESSOS A PARTIR DE R$ 97,50",
+  "fonte": "TV São Bernardo",
+  "fonteUrl": "https://tvsaobernardo.com",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcmk0Mkpqbm1oNmoteXlXRE5VV1EyNTgxeVpsdUlwcDBIZlh2OFZWN3p6eTBmZnRpeE13bU5GUnFyV1dpb2s3VmZndDA5SlhYWFBNYUZVc1JhbmUxa2hFdHBxU2UwYUpjbGEtV21yeXNnWlV4SVhvM19KUE5wa1NXbFlpWldfUGN2cUdQa2U1YjlwOC0yMFhRN3JJamp3UQ?oc=5",
+  "publicado": "2026-12-15T07:31:12+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-15T07:40:41.949083+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-venda",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ed sheeran canta suceso shape of you e anima fas sob chuva em show em sp",
+  "titulo": "Ed Sheeran canta suceso ‘Shape of You’ e anima fãs sob chuva em show em SP",
+  "fonte": "Portal Lineup",
+  "fonteUrl": "https://portallineup.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTFNVUFdWYWxkcjBhR2g1NXoxa3paM2Zxd3o1SldPdElKbDFhUnRRNVctZ2Z0a0F6UHNrMkppemE5QmxiOGtDMEpCMHpTYUFBanFOc1V0eGJXNUEzc211YkZ2dTBNYndFanB1U0RBMWRzbEUxYUw0OFVIZ3FIQnozMkZrY1N2NjlHY0VmYzhxaUo1ekpJU0FmVlJVelhGUkZlQUVWa0QyUE1tNkx1eXNyeE9PdXgwSFhG?oc=5",
+  "publicado": "2026-12-13T22:46:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-15T07:40:50.969185+00:00",
+  "tags": [
+   "pop-inter",
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
  }
 ]
