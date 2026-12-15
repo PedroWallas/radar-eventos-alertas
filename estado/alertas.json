@@ -1,19 +1,5 @@
 [
  {
-  "id": "pre venda para residencia inedita de sandy e junior em sao paulo ja esta aberta",
-  "titulo": "Pré-venda para residência inédita de Sandy e Junior em São Paulo já está aberta",
-  "fonte": "onstage.mus.br",
-  "fonteUrl": "https://onstage.mus.br",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2xkRGt4b0lieTlidkdrMzR5RDdzUGU2Ykw1Q2Rsb3RBOHp6NlB2RkFCdWIxN0ZrSWtEZ2ExNmUxUVVIZ1FhbXIxZ09jUG41cHdmelljT1l3dXg0aEszM0E0MmhqcUR1cm5teTVUeWs4Q0tickVpM2tCRXRONHNRNDJrVHZCbXFHa2VUanVFa0NQa2Q5R3J0NTlLUFBTZ2FGR05qSXpKNXhULTl0a0FRSQ?oc=5",
-  "publicado": "2026-12-02T14:02:20+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "show Vibra São Paulo 2027",
-  "detectadoEm": "2026-12-02T14:31:07.651144+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "sao paulo apresenta atrativos e empresas paulistanas em road show na iltm cannes",
   "titulo": "São Paulo apresenta atrativos e empresas paulistanas em Road Show na ILTM Cannes 2026",
   "fonte": "Prefeitura de São Paulo",
@@ -27163,5 +27149,22 @@
    "outros"
   ],
   "enviado": false
+ },
+ {
+  "id": "the town 2027 vendas iniciam nesta terca feira 15",
+  "titulo": "The Town 2027: vendas iniciam nesta terça-feira (15)",
+  "fonte": "Rádio Itatiaia",
+  "fonteUrl": "https://www.itatiaia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUFkxaENJeEVIOFowdTAxVllGSWo2RFdxVTZKRDIyNldIX3RHSlNNQTVxSGtjLW5fQ193ekxEVzF6TlpSUE95eFN5NDhGS0V6TE5jazlvbzgzSzlpT1NkNWswRUg3T2pEOEVkdFZTdURwWHRTZk1JYXAtdnNJeVRRMFE1M093dV9BejNfeG9Qbl9Zb1duWlN5Zw?oc=5",
+  "publicado": "2026-12-15T14:52:08+00:00",
+  "prioridade": "COMERCIAL",
+  "rotulo": "💼 Feira / congresso em SP",
+  "busca": "festival gastronômico São Paulo 2027",
+  "detectadoEm": "2026-12-15T15:11:40.836776+00:00",
+  "linkReal": "https://www.itatiaia.com.br/entretenimento/the-town-2027-vendas-iniciam-neste-terca-feira-15/",
+  "tags": [
+   "the-town"
+  ],
+  "enviado": true
  }
 ]
