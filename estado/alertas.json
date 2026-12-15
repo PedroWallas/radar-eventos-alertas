@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/33174/ingressos-parafarraial-2027-com-ana-castela-simone-mendes-matheus-e-kauan-dennis-dj-",
-  "titulo": "Ticket360: Sábado · 15 Maio · 12h Farraial 2027 com Ana Castela, Simone Mendes, Matheus & Kauan,…",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/33174/ingressos-parafarraial-2027-com-ana-castela-simone-mendes-matheus-e-kauan-dennis-dj-e-mais",
-  "publicado": "2026-12-01T19:41:22.968253+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-12-01T19:41:22.968253+00:00",
-  "enviado": false
- },
- {
   "id": "lollapalooza brasil 2027 abre venda do lolla transfer transporte oficial com des",
   "titulo": "Lollapalooza Brasil 2027 abre venda do Lolla Transfer, transporte oficial com desembarque dentro de Interlagos",
   "fonte": "rocknbold",
@@ -27045,6 +27033,22 @@
    "pop-inter",
    "chuva",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "catanduva tera feira de tecnologia no primeiro semestre de 2027",
+  "titulo": "Catanduva terá feira de tecnologia no primeiro semestre de 2027",
+  "fonte": "Portal Revista Kdea 360",
+  "fonteUrl": "https://revistakdea360.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObjl2aGZGM3NiSU5NMG9PWEJKR1RnX3dham5ESVMxWFNXQjQ2Q285ejUxLWVWWV8xZnBmT3FXMkVXdk53ZFo5ZjlVTGU4eFVoX0xab05FcWJiRVl5Q2lselM5YUhScFZSYklkQUNtNktfZS03VWFUZUl0MlFLUEpBZmZoaEtISWFuQldQVHc5eW9PQjVraldiZnU0YUxkdmtrVW94SXZ2VE5HeVp3RW5SYmhB?oc=5",
+  "publicado": "2026-12-15T05:38:06+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2026-12-15T08:01:09.482108+00:00",
+  "tags": [
+   "tecnologia"
   ],
   "enviado": false
  }
