@@ -1,18 +1,5 @@
 [
  {
-  "id": "sakura encerra serie de roadshows pelo brasil em 2026 com evento em sp veja foto",
-  "titulo": "Sakura encerra série de roadshows pelo Brasil em 2026 com evento em SP; veja fotos",
-  "fonte": "Panrotas",
-  "fonteUrl": "https://www.panrotas.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNam80WGx0YXpGWE1RN1g4WnlCYXoybHV5bjQ5b1ZLV1J1RUduU3FCZ2s2Vmh6WGNGM2dOYUVuOFFUSkxyWGNkVmZSQzU0MFljMUYtYUJYRndNVXlEUHZWU0J3amJNMXFfY2hzLVN3TlhPNTR3bEZGZHVDSF93M0FEaVVBRC1FOHdLNGdZOW45d0poY3JobjdXLXZGSjROUDJJSDZIMEh4UTMzQTNEbF95S01kbkdrWjE4b1ROWmpidVlUVzl3c180cl9xaU92MUhoT09Kc24zUzRxX1U2WGlUOVlJdXhCbzZVbXBSdU5oRQ?oc=5",
-  "publicado": "2026-12-02T00:44:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "evento de turismo São Paulo 2027",
-  "detectadoEm": "2026-12-02T00:51:15.795691+00:00",
-  "enviado": true
- },
- {
   "id": "a selecao brasileira masculina de basquete esta classificada para a copa do mund",
   "titulo": "A Seleção Brasileira masculina de basquete está classificada para a Copa do Mundo de 2027. A vaga foi confirmada nesta segunda-feira (30), após a vitória por 85 a 71 sobre o México, no Ginásio do Ibirapuera, em São Paulo, pelas Eliminatórias das Améric",
   "fonte": "Instagram",
@@ -27072,6 +27059,24 @@
    "sesc",
    "chuva",
    "l-oeste"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chuva em sao paulo alagam ruas e casas na capital e regiao metropolitana",
+  "titulo": "Chuva em São Paulo alagam ruas e casas na capital e Região Metropolitana",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS2xMZGVEdUVROU16ci1WYXZXRzBIU2VFeWtneGUzaEN0bUs1cVJPUzljX1VoZVE4OFFpakpMOHNQWGRXMWV2OHJXZ3lIVXp2SldxOTE2RmUxRy1fRDVZYTV3SDVYUHRnSmRMaFdPNi0ydFh5Rk9IZkItUTRkaEpueHR0bFY2WkJ3VkhnMXlSdURra2FlX3ZPUmdvR2RaeEoyS0JfWmVLYlpyVWVqM1pkZ2owd0s3TUQtNUFPZ1BRMF9vYXRpWFHSAdQBQVVfeXFMTy1QOE5GcW0xTE80ZExfQjd3Q2d5TlkwRXR6amd2eE1ROU9GbzdNVkdCZzVGOGlUXzhaMFlFRVhoYzJkdUItcldXQWwtYjR0Z29NNnQ5TFFjbHVvbHN1bTV3cGZyY293VGFjN2dVTjNDU2xPOUJJUDVBYzBSNk1Jd19aSTZzRzN2bkZnaHlVQmp2LXRtVi0xbW1lNktxMzlMa2tXRWtLMzN2WXNPdGtXcUR3T2VCZ2tGNmJqNkFmQmRVZzhZU2M0NnA0M0s2NmdZaHR2dVc?oc=5",
+  "publicado": "2026-12-15T09:53:46+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-15T10:20:57.937775+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "chuva",
+   "l-capital"
   ],
   "enviado": false
  }
