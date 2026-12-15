@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:expocenternorte.com.br/eventos/abcasa-fair-agosto-2027",
-  "titulo": "Expo Center Norte: ABCASA FAIR AGOSTO 2027 A ABCasa Fair é a maior feira B2B de Casa e Decoração da América…",
-  "fonte": "Expo Center Norte",
-  "link": "https://www.expocenternorte.com.br/eventos/abcasa-fair-agosto-2027",
-  "publicado": "2026-12-02T19:31:35.116802+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: expocenternorte",
-  "detectadoEm": "2026-12-02T19:31:35.116802+00:00",
-  "enviado": true
- },
- {
   "id": "ccxp26 anuncia ativacao do universo de batman saiba mais",
   "titulo": "CCXP26 anuncia ativação do universo de Batman; saiba mais",
   "fonte": "Conexão POP",
@@ -27258,6 +27246,25 @@
   "tags": [
    "classica",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "santana anuncia dois shows no brasil para 2027",
+  "titulo": "Santana anuncia dois shows no Brasil para 2027",
+  "fonte": "Rolling Stone Brasil",
+  "fonteUrl": "https://rollingstone.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbU4zZVJWYVlBSjdLbGVOWWdFNktORnVIQ3lacktYREE2amJJSnREVmZDNTNTSENFYjhad1Q1QUdRSFFQLVFQTHZtZ2hpUzRzcms0YlFkelNVeWZqWWhNRDV5MnoyRWswTUI3eFpNMV9XTk00dTNlZDM5QTlFbW5rZlNlQU9yMklTMUE?oc=5",
+  "publicado": "2026-12-15T17:03:38+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-15T17:10:43.955907+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "l-norte",
+   "show-outros"
   ],
   "enviado": false
  }
