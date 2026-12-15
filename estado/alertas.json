@@ -1,34 +1,5 @@
 [
  {
-  "id": "the town 2027 quando comecam as vendas de ingressos e quais atracoes estao confi",
-  "titulo": "The Town 2027: quando começam as vendas de ingressos e quais atrações estão confirmadas?",
-  "fonte": "BNews SP",
-  "fonteUrl": "https://www.bnewssaopaulo.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdHZyVTE2R0pqNDFHSml3aDdhN2M3UjU4dUFpUkcyZmhqVmV1ZEJqV19BUDh6OG1Pc2t5d2J0Q1BORW1FY0pVU21jamJzeHpqY180ZXN4VnF3SU1RNVJWSEM0QXFPRFVxVnFLY01QYVFPRElyM1Z0a3FlRS11S3J5MWdyUzhyWm1sQUFLNEZiTElBWXBxX3FqeWh1OW1IaE5adXNybFlOM1RZaHZPczhMb1F4OTR5Mjk4N25TMWZSTm5ObGRkT2hhQUVBZ2RBOU93YzIyUVEwVUhzYmp2N3RHUWRn0gHnAUFVX3lxTE1JZEloMUhKb3ZNMHRLMnVTWlg2NmhSenc2RjlVUm83bGdGOFNEczhHWlFPUVVxNlpXLTdBWEEyWkswUjVEbHRsWDdSamVKckh4REpUTDlLbWczVmZBanFnQnNxSFVJVDBDVzhCdkFBdmt4TExVb1k3enl6dlBuVnUtTFpnWjBMSHpwLXVZZlJRMVRyMTNCbzMtNkJUeFNuUHZ1REJTblVUQktnT3VSVWJJa0JDbGtnNWNBLTYzdHJ6cGZOSEJyb3dNcExxVjZSQ2xpX04wUURzeXE0N0MwUmVVX2NPRGp3Yw?oc=5",
-  "publicado": "2026-12-02T22:15:00+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-12-02T23:01:12.550798+00:00",
-  "anuncio": true,
-  "linkReal": "https://www.bnewssaopaulo.com.br/noticias/entretenimento/the-town-2027-quando-comecam-as-vendas-de-ingressos-e-quais-atracoes-estao-confirmadas.html",
-  "enviado": true
- },
- {
-  "id": "avenida brasil 2 copa feminina e novas series estao entre as atracoes da globo n",
-  "titulo": "Avenida Brasil 2, Copa Feminina e novas séries estão entre as atrações da Globo na CCXP26",
-  "fonte": "O Universo da TV",
-  "fonteUrl": "https://www.ouniversodatv.com",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVlQ2YmZpZGdwY0ZXUEk1ckdQdU9sTFNuOFVNbkZpbG0zdkNKdU9NR2RCWElIc280SldzQ0VDd2xrdkFfNHNGb2VLdDI1Z1FYVWNhcW0ySW5EallPZzNuR3Y0RlRUMk9CZ04zT0o2MVZwLUVlN29nRmRuMzhoLXp2eTltZU02YzBR?oc=5",
-  "publicado": "2026-12-02T23:01:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "CCXP 2027",
-  "detectadoEm": "2026-12-02T23:11:09.439273+00:00",
-  "linkReal": "https://www.ouniversodatv.com/2026/12/avenida-brasil-2-copa-feminina-e-novas.html",
-  "enviado": true
- },
- {
   "id": "primavera sound sao paulo detalha acoes de acessibilidade acolhimento e sustenta",
   "titulo": "Primavera Sound São Paulo detalha ações de acessibilidade, acolhimento e sustentabilidade",
   "fonte": "Rato de Show",
@@ -27307,6 +27278,41 @@
   "tags": [
    "f-venda",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "elymar santos faz show no natal da cidadania de volta redonda neste sabado 19 12",
+  "titulo": "Elymar Santos faz show no Natal da Cidadania de Volta Redonda neste sábado (19/12), na Praça Brasil - ABIH-RJ",
+  "fonte": "ABIH-RJ",
+  "fonteUrl": "https://abihrj.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjhicUd0b3dEdlFPdHdMa2xDRmZuMGVNdXduYV8ySUpXYWhRa1RSZXBHTnBnRjNVTkVfUWtLVWlJYzRhbnFtZDdPbEhfM1BkOHRkSEdmREpiM1VPdkVHQnNZSUZEdEE3LXJCUk1Fb2JtcHFjTXJLU0VxUHFreUp6Z1ZLOUczUVhCMGIxTUxKdmNvcHpqSnZkZy1B?oc=5",
+  "publicado": "2026-12-15T18:19:04+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-15T18:21:23.714763+00:00",
+  "tags": [
+   "natal",
+   "ocupacao",
+   "l-santos",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "votuporanguense divulga tabela de jogos em casa",
+  "titulo": "Votuporanguense divulga tabela de jogos em casa",
+  "fonte": "Jornal A Cidade de Votuporanga",
+  "fonteUrl": "https://acidadevotuporanga.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd1RGNExNTkpMdjVIRk4wM0N5SUttY2JzNGUxd1AtcEllYTl5aTdodlptZEhsYy14aGpVX0IyM0dMOU9sNlZTOTdUZDVoUUhnd2wtV29hUTFqNDV3dnNSWlQ5bXlYLVhqd3FaaE83MGw5VmVTaVYtRnRtOWx3aXFYTWFRMWhfdVhWRXJaRVR4UlEwU2E2QXBfNmI1aFM2X0hTNmJpLTRJOA?oc=5",
+  "publicado": "2026-12-15T10:00:28+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santo André 2027",
+  "detectadoEm": "2026-12-15T18:21:32.995983+00:00",
+  "tags": [
+   "esporte-outros"
   ],
   "enviado": false
  }
