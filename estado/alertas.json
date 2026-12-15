@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/34600/ingressos-para-milsinho-toque-dez-e-netto-brito",
-  "titulo": "Ticket360: Terça · 20 Abril · 22h Milsinho Toque Dez e Netto Brito Espaço Unimed São Paulo / SP",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34600/ingressos-para-milsinho-toque-dez-e-netto-brito",
-  "publicado": "2026-12-02T21:41:25.961685+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-12-02T21:41:25.961685+00:00",
-  "enviado": false
- },
- {
   "id": "the town 2027 quando comecam as vendas de ingressos e quais atracoes estao confi",
   "titulo": "The Town 2027: quando começam as vendas de ingressos e quais atrações estão confirmadas?",
   "fonte": "BNews SP",
@@ -27301,6 +27289,24 @@
   "tags": [
    "nordeste",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "carlos santana voltara a fazer shows no brasil apos mais de 20 anos veja como co",
+  "titulo": "Carlos Santana voltará a fazer shows no Brasil após mais de 20 anos; veja como comprar ingressos",
+  "fonte": "Estadão",
+  "fonteUrl": "https://www.estadao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNFEtMWdFb25ZSmZfMkZtQnpOU0VQLURHVjcxQXZrSmpHNVptSDlOWFRrRlBQUVI2VUlLZDY0VVNGSGdGcU12MjFQOExTZW1ybE5TbDV2OVo2TmNkQVpibUpNX1ptclEzcWVvdEdmand1NTNseU5tRmFhZ2xjZ3kyZGtsakdyNTktS2lDWWg1SXlPQ3I4cDAzTk13QVg0b1I3SmVQbWlER1Jfa3pFeUhRZ3VHam9aTDJOSDNMRlZmdC1YRjl2TVItOTlwR3RUQl9uTm1fWtIB2gFBVV95cUxPb0tjNTd4N2M1S1FwOFlqNml1c0dVdksxMHl5LThDRHZ4T3BBUC12X2Q4a3ptclQ2d3hJcU1FMEpPSWtPWms4X0dBVXJXdTJ6LUVCVjJVVU9KRmpaNUpRVWxPNVdPakdYZG1xOVRISy1QVDZoUE13Y1h3SHpHV2xCbzk1WnJyMklLdzBRZThQRklwa3F0dWN3MklEMkFyQTdmNko3YlhjbXUwYml3bTFOVFprXzh0OHJJaGJBeDJWWHFYdzZmcmxRVVdVY1dsUmJyQXBFYW43M1Y0Zw?oc=5",
+  "publicado": "2026-12-15T17:47:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia turnê Brasil",
+  "detectadoEm": "2026-12-15T18:00:47.323287+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "show-outros"
   ],
   "enviado": false
  }
