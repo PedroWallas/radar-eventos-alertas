@@ -1,18 +1,5 @@
 [
  {
-  "id": "sao sebastiao inicia formacao em proteses e abre semana da pessoa com deficienci",
-  "titulo": "São Sebastião inicia formação em próteses e abre Semana da Pessoa com Deficiência com show de talentos",
-  "fonte": "BOM DIA GUARULHOS",
-  "fonteUrl": "https://bomdiaguarulhos.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYjFkOExHX1NqQWRIWjZVZHVSZHhUNmZqMWEwSlNMQTFYMzJ6aGhxY1E0WmJzT0p1dTRWV1lvQnBfR1NaYnNpR1FLMzdhXzFoNzBLRWJyVUVjRDF2YUFzYlVGck4yVmtGd3lkblM1VWtkU3NiX2F2MGFMMTBvdXFwVFBtVlNxQmV4SkJjYmtCUy1hWHFab1hfRk44bHUyYkNwLUNmV3VwMENPN2ZUNE5tU09xNEFOWnMyZ3pNYjF4MGx6ZTdOVzdjOXRWcENacXBBaWpCTWlESGloSlptVWJINw?oc=5",
-  "publicado": "2026-12-02T20:49:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-12-02T21:10:41.097085+00:00",
-  "enviado": true
- },
- {
   "id": "cabore 2026 anuncia vencedores nesta quarta feira no vibra sao paulo",
   "titulo": "CABORÉ 2026 ANUNCIA VENCEDORES NESTA QUARTA-FEIRA NO VIBRA SÃO PAULO",
   "fonte": "Fernando Vasconcelos",
@@ -27285,6 +27272,25 @@
    "f-anuncio",
    "l-norte",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "alanis morissette faz show unico no brasil em 2027 em sao paulo",
+  "titulo": "Alanis Morissette faz show único no Brasil em 2027, em São Paulo",
+  "fonte": "Viva a Cidade",
+  "fonteUrl": "https://vivaacidadenews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTE02UldjMG43UVRfNHUyQ0tJMzlkYW9ZdTdBUVZHdDFhU2RPSElRWUlQbFJNRjBtQXhuN1Z6aFZ4UVBybVFtX2h4ak1lRjNxeVdkcHNpVnJEMnY2dnVrb3I5b1hDZHlmZDI5ZXRvRnJmLVpTeGpuYmg3WC1Ddjlod2c3N0lYbldiZFJHTUd5aw?oc=5",
+  "publicado": "2026-12-15T17:23:33+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-15T17:30:55.025579+00:00",
+  "anuncio": true,
+  "linkReal": "https://vejasp.abril.com.br/coluna/tudo-de-som/alanis-morissette-show-brasil-sp-2027/",
+  "tags": [
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
