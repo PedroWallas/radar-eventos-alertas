@@ -1,33 +1,5 @@
 [
  {
-  "id": "ccxp26 sony anuncia painel e vinda de diretores de homem aranha alem do aranhave",
-  "titulo": "CCXP26 | Sony anuncia painel e vinda de diretores de Homem-Aranha: Além do Aranhaverso",
-  "fonte": "ArrobaNerd",
-  "fonteUrl": "https://www.arrobanerd.com.br",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMENNd0tUWUxKYjRjN3UzYUFkYjFtWFdRZFl4aEFBSlkyR0p5XzJXbXNIZFBsN2J0OG5IQ1RnQ0lLZmtxMDM0eFBOeDVVcE9RRzJSQ19wNlJka1pCXzZHQWhyemhoZEdZcXVBOW1RUlJfTXh6M25zaVdXNVNwX2FEMmpEaW12QkdUcWk3bEJKWFphZmlSZlMxd0ZXZDhLYTBZejE5UjNYTjlKMlZYVnp3cUhFdFbSAboBQVVfeXFMTU1YZHI4VGdUMkRQa2ZjeUx1Y1BOcVAyS0hCMXJYS3JmRDZkYmtZakNadWtiWXhNWHJWc29Na3FEQ2l6SkhJRTRwSE9XZmRYQXVRZ05HaDB2a0dCMWZuUWVPQ2JtWVRReTdZZUN0RGJFVTU2Y2cyNVdvNndmOGhLU0Nvc00wNndWakU5N3V4VFc0Ni1ZXzFSc3lhZVVQLW85aDNLYlhFcnBPTWNvdkhONmdMOGlqckd3T2RB?oc=5",
-  "publicado": "2026-12-01T22:15:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-12-02T03:10:57.694641+00:00",
-  "linkReal": "https://www.arrobanerd.com.br/ccxp26-sony-anuncia-painel-e-vinda-de-diretores-de-homem-aranha-alem-do-aranhaverso/",
-  "enviado": true
- },
- {
-  "id": "ccxp26 comeca nesta quarta mirando alto com line up surpresa e projecao bilionar",
-  "titulo": "CCXP26 começa nesta quarta mirando alto com line-up surpresa e projeção bilionária",
-  "fonte": "tmc.com.br",
-  "fonteUrl": "https://tmc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTDVsZUN3TzJDQ2szaU10ZkU4RDYwekdGdUZkcWhrOFcyTTdzbmt1Q2tIdEZEQXlPT0NJcVZGRV9DM2VIU0tTR21SSnQ2VjdVbi16VjdmQnQyVW5JT0IxZVlPZ0o4d3BwWkE4bktwdFpjYm5tUk9QRTBqbVRacFA5M0RTenpmQUZTRGI0V1JaV1NlOHBzNklj?oc=5",
-  "publicado": "2026-12-02T09:00:00+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-12-02T09:10:56.402394+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "ingressos do carnaval 2027 retornam a venda nesta quarta as 18h com precos que v",
   "titulo": "Ingressos do Carnaval 2027 retornam à venda nesta quarta às 18h com preços que vão de R$ 125 a R$ 10.200 e limite por CPF",
   "fonte": "Gazeta de São Paulo",
@@ -27098,5 +27070,39 @@
    "l-capital"
   ],
   "enviado": false
+ },
+ {
+  "id": "e hoje vendas para o the town card comecam 12h exclusivamente no site da ticketm",
+  "titulo": "É hoje: Vendas para o The Town Card começam 12h, exclusivamente no site da Ticketmaster",
+  "fonte": "Sopa Cultural",
+  "fonteUrl": "https://sopacultural.com",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEdfc29rZF9xVDByZXlfeUh0UGlYT0xhM3k3ZUJCWlFLVmtxZUkzb05uQUZ0Qi1ubnBpZldXdkpmdnlqRi1hYnBwV2pwNFlmUzI2NF92OXY4dHZHNE5telROLWV6a214UTc4aHF6anlzeEp2c1RUR0VOZ3F6MlExMHdhQ0U5NjE1NzM2VHZXaUI5ZFRpdGE1M01oMmdVaHpFSzFXMFFiWlJhdzV0YU03cQ?oc=5",
+  "publicado": "2026-12-15T12:33:50+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "festival gastronômico São Paulo 2027",
+  "detectadoEm": "2026-12-15T12:41:36.311021+00:00",
+  "tags": [
+   "the-town"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "the town 2027 abre venda de ingressos nesta terca",
+  "titulo": "The Town 2027 abre venda de ingressos nesta terça",
+  "fonte": "Surgiu",
+  "fonteUrl": "https://surgiu.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWTZJNlJ2N0doZ2ZBdDAyU0YyNnZJeG44VEZoN3owdDJYRGFOSDVTNWRMbEpycGdxV2tPMlVXZWhUei1iMkJJbUJ2alJFWmE3VU9heV9pbllra0s4QzRjenBXdU9BeThSR3hEN2htZ0FxdzljYUpSVnFIT0dOempMaHl1aU5uVGc0STVZ?oc=5",
+  "publicado": "2026-12-15T12:24:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "festival música eletrônica São Paulo 2027",
+  "detectadoEm": "2026-12-15T12:41:45.136393+00:00",
+  "anuncio": true,
+  "tags": [
+   "the-town",
+   "f-venda"
+  ],
+  "enviado": true
  }
 ]
