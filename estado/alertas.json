@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/33921/ingressos-para-simone-mendes-intimidade",
-  "titulo": "Ticket360: Sexta · 29 Janeiro · 22h Simone Mendes Intimidade Espaço Unimed São Paulo / SP",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/33921/ingressos-para-simone-mendes-intimidade",
-  "publicado": "2026-12-01T19:41:22.968253+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-12-01T19:41:22.968253+00:00",
-  "enviado": false
- },
- {
   "id": "fonte:ticket360.com.br/evento/662/ingressos-para-camarote-essepe-2027/composto",
   "titulo": "Ticket360: 5 FEV – 13 FEV 4 datas Camarote Essepê 2027 Sambódromo do Anhembi São Paulo / SP",
   "fonte": "Ticket360",
@@ -26989,6 +26977,23 @@
   "tags": [
    "interdicao",
    "f-esgotado"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "imagens do treino do sao paulo desta segunda feira",
+  "titulo": "Imagens do treino do São Paulo desta segunda-feira",
+  "fonte": "Gazeta Esportiva",
+  "fonteUrl": "https://www.gazetaesportiva.com",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWg5NER5Vjg1NEp1TGR4RzJlMlhHRjhhRGJhOVlaTk84VGQ4b3EwRURDMzZNRDZJeVk1dnpMNlhCcDdWZ2tvSlN6cXlSTFFLRlFQajF5RFExZlptSEMxWTlMRHpHVVBXVTdpZmFrZ2V5QlE2dFpXWVdnajBXZ3RTR1dwRGVkT2Fsa00zbHZTVFl0ZlFxVHFVX3NpelrSAZwBQVVfeXFMUHloOTREeVY4NTRKdUxkeEcyZTJYR0Y4YURiYTlZWk5POFRkOG9xMEVEQzM2TUQ2SXlZNXZ6TDZYQnA3Vmdrb0pTenF5UkxRS0ZRUGoxeURRMWZabUhDMVk5TER6R1VQV1U3aWZha2dleUJRNnRaV1lXZ2owV2d0U0dXcERlZE9hbGtNM2x2U1RZdGZRcVRxVV9zaXpa?oc=5",
+  "publicado": "2026-12-15T04:04:17+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Copa do Mundo Feminina 2027 São Paulo",
+  "detectadoEm": "2026-12-15T05:11:14.779241+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
