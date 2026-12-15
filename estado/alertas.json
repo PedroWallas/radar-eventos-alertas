@@ -1,18 +1,5 @@
 [
  {
-  "id": "37a bienal de sao paulo anuncia titulo e conceito curatorial",
-  "titulo": "37ª Bienal de São Paulo anuncia título e conceito curatorial",
-  "fonte": "Dasartes",
-  "fonteUrl": "https://dasartes.com.br",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNk12ZVhzTkhPT3JsZGk1RzJMa0RrMnIwS3BIMzZlbWhvcXhDMEpWYzNST0RjRmFsVjdES0NBaWtoNHNaeVJHOW8yQVZjeHhhdmRac084WWtsekxwU2x5dl9LeS1oOHRzSFB6T0p6eGQ1U210aDF4Q2RrNHhORXMxdVl2ZGZGNkZFOXV3Y2hYMzNqV3BhMENzUGJncnBKZw?oc=5",
-  "publicado": "2026-12-02T15:11:19+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-12-02T15:40:54.448052+00:00",
-  "enviado": true
- },
- {
   "id": "spcine lanca canal com demos de jogos paulistanos jogaveis no navegador sem down",
   "titulo": "Spcine lança canal com demos de jogos paulistanos jogáveis no navegador, sem download",
   "fonte": "GameVicio",
@@ -27182,5 +27169,24 @@
    "show-outros"
   ],
   "enviado": false
+ },
+ {
+  "id": "venda de ingressos para the town tem fila de espera de mais de uma hora",
+  "titulo": "Venda de ingressos para The Town tem fila de espera de mais de uma hora",
+  "fonte": "Portal Tela",
+  "fonteUrl": "https://www.portaltela.com",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTYyR3ZtblIwck14STdVZndUZTR3cGtmTFJpdVpQS2Z1amtLTXBoZlp0VmE2YVFqVW5VRXdkTm9WdjZmdnRXV2VMRHNvMHZOZ2hJUVhnZUZZR0RJbnhoLU9UZkxwNnFETkVrTUxvOEJnZ0N6VjJyMzBNM0NWVTZfVXphUlVKWi1qQlp3QnZUXzNnM0lRbjRrdE42Tlk5dmhpZjFCLWJOcUNURm8?oc=5",
+  "publicado": "2026-12-15T15:43:17+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-15T15:50:48.127854+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.portaltela.com/entretenimento/2026/12/15/venda-de-ingressos-the-town-fila-espera-mais-uma-hora/",
+  "tags": [
+   "the-town",
+   "f-venda"
+  ],
+  "enviado": true
  }
 ]
