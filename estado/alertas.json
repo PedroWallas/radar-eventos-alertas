@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:expocenternorte.com.br/eventos/abcasa-fair-fevereiro-2027",
-  "titulo": "Expo Center Norte: ABCASA FAIR FEVEREIRO 2027 A ABCasa Fair é a maior feira B2B de Casa e Decoração da…",
-  "fonte": "Expo Center Norte",
-  "link": "https://www.expocenternorte.com.br/eventos/abcasa-fair-fevereiro-2027",
-  "publicado": "2026-12-02T13:11:23.810027+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: expocenternorte",
-  "detectadoEm": "2026-12-02T13:11:23.810027+00:00",
-  "enviado": true
- },
- {
   "id": "fonte:expocenternorte.com.br/eventos/expo-optica-2027",
   "titulo": "Expo Center Norte: Expo Óptica 2027 A Expo Óptica é o maior evento do setor óptico da América Latina.…",
   "fonte": "Expo Center Norte",
@@ -27117,6 +27105,23 @@
    "l-interior",
    "festival-outros",
    "hotel-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "lionel richie os hits do commodores a we are the world no show em sp",
+  "titulo": "Lionel Richie: os hits do Commodores a We Are the World no show em SP",
+  "fonte": "Moodgate",
+  "fonteUrl": "https://moodgate.com.br",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQk5hOVZDSU9WUVpzWGxibE9vdEw5LVNoOWw2ZF9IamJ5NnZTWUFkOGFWMm5TaVY1UnpsZVozYXJlS2MxQllPX3dId2JsSjhPTDhWRFNwRHZ6czdPS19nUzh3WWhOcjA0WWtBb0ZVLVhQd2ZzaEhIX3I3T0YycHJxa0NDdFBCUWRUV2t2NGFtYkZYdTY3XzFNenVJM2E?oc=5",
+  "publicado": "2026-12-15T13:14:09+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-15T13:20:45.432130+00:00",
+  "tags": [
+   "pop-inter",
+   "l-capital"
   ],
   "enviado": false
  }
