@@ -256,6 +256,11 @@
 "lat":-23.54144,
 "lng":-46.73427
 },
+"arca|vila leopoldina":{
+"b":"Vila Hamburguesa",
+"lat":-23.54144,
+"lng":-46.73427
+},
 "arena 3|guaratingueta":{
 "v":2,
 "x":"2026-12-07"
@@ -1105,6 +1110,10 @@
 "boteco do elton|barueri":{
 "v":2,
 "x":"2026-12-08"
+},
+"boteco do simas|suzano":{
+"v":2,
+"x":"2026-12-15"
 },
 "boteco do tiberio 2|diadema":{
 "v":2,
@@ -6948,6 +6957,10 @@
 "b":"Cidade Mãe do Céu",
 "lat":-23.54169,
 "lng":-46.57705
+},
+"shopping parque da cidade|vila cruzeiro":{
+"v":2,
+"x":"2026-12-15"
 },
 "shopping patio higienopolis|sao paulo":{
 "b":"Higienópolis",

@@ -5333,5 +5333,20 @@
 "nome":"Festa do Peão de Americana 2027",
 "tipo":"Rodeio",
 "url":"https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-15T18:32:41+00:00",
+"fim":"2027-02-14",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"nfl-super-bowl-experience-2027-2027-02-14-3550308",
+"inicio":"2027-02-14",
+"local":"Arca",
+"m":"3550308",
+"nome":"NFL Super Bowl Experience 2027",
+"url":"https://www.ticketmaster.com.br/event/super-bowl-experience-2027"
 }
 ]

@@ -299,6 +299,14 @@
 ],
 "em":"2026-12-08"
 },
+"casa:boteco do simas":{
+"e":[
+"Rua Quinze de Novembro, 191 - Centro",
+"Suzano",
+"SP"
+],
+"em":"2026-12-15"
+},
 "casa:boteco do tiberio 1":{
 "e":[],
 "em":"2026-12-15"
@@ -35069,6 +35077,21 @@
 }
 ],
 "em":"2026-12-11"
+},
+"https://www.ticket360.com.br/evento/34515/ingressos-para-mari-fernandez-e-val-pinheiro":{
+"e":[
+{
+"cidade":"São Paulo",
+"endereco":"Av. Almirante Delamare, 3013",
+"fim":"2026-12-19",
+"inicio":"2026-12-19",
+"local":"Brasas SP",
+"nome":"Mari Fernandez e Val Pinheiro",
+"uf":"SP",
+"url":"https://www.ticket360.com.br/evento/34515/ingressos-para-mari-fernandez-e-val-pinheiro"
+}
+],
+"em":"2026-12-15"
 },
 "https://www.ticket360.com.br/evento/34516/ingressos-para-sexta-feira-no-villa-country":{
 "e":[
