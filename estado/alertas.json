@@ -1,29 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/662/ingressos-para-camarote-essepe-2027/composto",
-  "titulo": "Ticket360: 5 FEV – 13 FEV 4 datas Camarote Essepê 2027 Sambódromo do Anhembi São Paulo / SP",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/662/ingressos-para-camarote-essepe-2027/composto",
-  "publicado": "2026-12-01T19:41:22.968253+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-12-01T19:41:22.968253+00:00",
-  "enviado": false
- },
- {
-  "id": "fonte:ticket360.com.br/evento/661/ingressos-para-camarote-samba-2027/composto",
-  "titulo": "Ticket360: 5 FEV – 13 FEV 4 datas Camarote Samba 2027 Sambódromo do Anhembi São Paulo / SP",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/661/ingressos-para-camarote-samba-2027/composto",
-  "publicado": "2026-12-01T19:41:22.968253+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-12-01T19:41:22.968253+00:00",
-  "enviado": false
- },
- {
   "id": "fonte:ticket360.com.br/evento/34587/ingressos-para-belo-in-concert",
   "titulo": "Ticket360: Sexta · 26 Fevereiro · 22h Belo In Concert Espaço Unimed São Paulo / SP",
   "fonte": "Ticket360",
@@ -26996,5 +26972,44 @@
    "outros"
   ],
   "enviado": false
+ },
+ {
+  "id": "slowdive volta ao brasil em 2027 confira a data e como comprar ingressos",
+  "titulo": "Slowdive volta ao Brasil em 2027; confira a data e como comprar ingressos",
+  "fonte": "VEJA SÃO PAULO",
+  "fonteUrl": "https://vejasp.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPczZ5M2RRcUJnNjFzZWduNUxMNnFCMFJCdy1tS1FXZ1g2anQySjdyRHZNdDZsZGM1MVlYSTBpa3ZtdWdMWHVpRng0U1FEM3E3X29lNHVCRXhwWEw5eGFOM1dHeThKUDJHX2xFLXNGLXpFWEdtbDVZcG5ZSU11WENWTU1CbGRyRjJEZUQ4?oc=5",
+  "publicado": "2026-12-14T13:01:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-15T05:20:52.511520+00:00",
+  "anuncio": true,
+  "linkReal": "https://vejasp.abril.com.br/coluna/tudo-de-som/slowdive-show-brasil-2027-ingressos/",
+  "tags": [
+   "f-anuncio",
+   "f-venda",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "the town 2027 inicia venda de ingressos com precos a partir de r 470 saiba como ",
+  "titulo": "The Town 2027 inicia venda de ingressos com preços a partir de R$ 470; saiba como comprar",
+  "fonte": "Agenda do Poder",
+  "fonteUrl": "https://agendadopoder.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNWRfX1BGX3J3UXVNS3Y3T0M3Sl9oSzNMeUs2QVpoUmt5emhoUG1kRmJsNFZwZkEtX3pVQUtZNEY0NzhIaUFrdVQwdzdWLU5nQ3BCMXpfaU9Xd0lVTEticDgyaWx3bHpPbjZHcFdaVnBlVF83SjNNclJEdlR2NkVqb0ljR2U1SGdiTmJiblZZUU5Zc2t2NVN4REptNENGX3RTY0EtdXAxMV9scjVDRzZzMmZvdC1wa2c2?oc=5",
+  "publicado": "2026-12-15T04:57:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "festival Interlagos 2027",
+  "detectadoEm": "2026-12-15T05:21:12.672836+00:00",
+  "anuncio": true,
+  "linkReal": "https://agendadopoder.com.br/the-town-2027-inicia-venda-de-ingressos-com-precos-a-partir-de-r-470-saiba-como-comprar/",
+  "tags": [
+   "the-town",
+   "f-venda"
+  ],
+  "enviado": true
  }
 ]
