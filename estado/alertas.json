@@ -1,32 +1,5 @@
 [
  {
-  "id": "crypta anuncia dois shows em sao paulo para se despedir de shades of sorrow",
-  "titulo": "Crypta anuncia dois shows em São Paulo para se despedir de “Shades of Sorrow”",
-  "fonte": "89 A Rádio Rock",
-  "fonteUrl": "https://www.radiorock.com.br",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UYWNpd1BPelgtQUNvLUtNV0RmYUVUU0FqeWR6VXI5b1ZfaFEwSWtGTm0tdjh6Q1g1cHhqSloySzI1OHp4dUFCSTZEbWNLelZ6dHVjUVU4NzVTcm1nYi1mZHlYa25QX3F6N2RvSDFNdENELXg4UVF0UHNwYlRWQQ?oc=5",
-  "publicado": "2026-12-01T21:55:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-01T22:10:43.149212+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
-  "id": "tarja turunen apresenta the spirit of christmas em sao paulo neste sabado",
-  "titulo": "Tarja Turunen apresenta The Spirit Of Christmas em São Paulo neste sábado",
-  "fonte": "Rato de Show",
-  "fonteUrl": "https://www.ratodeshow.com.br",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMjZ6WVhEaVlDX1Y1Qm1Yc2RsTFo5UWdlaEdBRGZNbmktVjlNX2ZVRGgzZEp0OVl3U2k2VkF5MXRxOGE3UU1OQ1Y0bE5pMDdIeVphckt4RmI1VGZiWnZEc25tMzV1MVNLLUJJQXpBVVp0QkVPM2ROZ1N1VU5IbkdTbTRybnhubmJ5azdNUDE0eDVtVEIxRGdfNVFRVzBNY210cGY3RmNB?oc=5",
-  "publicado": "2026-12-02T00:23:34+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-02T00:28:37.022942+00:00",
-  "enviado": true
- },
- {
   "id": "sakura encerra serie de roadshows pelo brasil em 2026 com evento em sp veja foto",
   "titulo": "Sakura encerra série de roadshows pelo Brasil em 2026 com evento em SP; veja fotos",
   "fonte": "Panrotas",
@@ -27061,6 +27034,44 @@
   "tags": [
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chuva causa mortes alagamentos desabamentos e deixa passageiros ilhados em onibu",
+  "titulo": "Chuva causa mortes, alagamentos, desabamentos e deixa passageiros ilhados em ônibus em SP",
+  "fonte": "Folha de S.Paulo",
+  "fonteUrl": "https://www1.folha.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWWppYTRQbnptX2sta3ZxWWFGOEY1ZXVDb0pSbF9VdGxuNFk5TXNqTlJOdXVfOTlPR2htblVleG9Ua1ptNnZrR1ItUlBaeVNhdkppUjZNVEstdXptNjdQR3BZRG1Kd2dCeG5QU3NxNUlvaS0taVE4MkZGb1J6dlVzVjNZdU1uU0pzUzNJMHFIUGg4elVNWFd5Slgwd1VPNjhyMzJISV92TkZtUDZXVWRaYXlLbmI5RnplNHBMd2w2M3IxUWJXbHlsRHctTk9mSWVzVm1vVjNFalVGcy1zMk03OURHcDA?oc=5",
+  "publicado": "2026-12-15T02:07:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-15T09:50:55.337965+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "onibus",
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "estacao sesc pompeia fica ilhada em meio alagamento externo",
+  "titulo": "Estação SESC Pompéia fica ilhada em meio alagamento externo",
+  "fonte": "Metrô CPTM",
+  "fonteUrl": "https://www.metrocptm.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcS03T09sdzUyVDZOSWgxcUU3N2FSaWV2MVNCNTdPWE51NkJvZFZLZjNGVmlzU05obTBfMUMtQjZPekJVR0FfMnlmUnB4RW45NnpvNTlTTk1kQjh4ZVZoVm1VX2VNVzRtNllVUk4yd0RPd3gyMUlzbEFnaHZuNkFqVTlzUjVab3FTNldNTlVBc2J6R0U?oc=5",
+  "publicado": "2026-12-15T09:45:51+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-15T09:50:56.613668+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "sesc",
+   "chuva",
+   "l-oeste"
   ],
   "enviado": false
  }
