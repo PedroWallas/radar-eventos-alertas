@@ -1,19 +1,5 @@
 [
  {
-  "id": "sandy e junior provocam loucura entre fas filas ingressos disputados e pre venda",
-  "titulo": "Sandy e Junior provocam loucura entre fãs: filas, ingressos disputados e pré-venda é marcada por confusão",
-  "fonte": "ncnews.com.br",
-  "fonteUrl": "https://ncnews.com.br",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zYkJZb3pVeWwzOERkNGp0UDlhdlVnTTdQT0RFX0k5SUc5Z1JVMkc4Q09lUXNHV0Y4dlJHN3hxTFdXRUpESnpWVjFoTjF2VENmbnBpd0tMU2tzZXJ3Y05md0xGSGkwaGpmckFDUFZhWXgzdThTVjlj?oc=5",
-  "publicado": "2026-12-01T18:03:23+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T03:22:33.651644+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "coral villa voice faz apresentacao gratuita na programacao de natal do polo shop",
   "titulo": "Coral Villa Voice faz apresentação gratuita na programação de Natal do Polo Shopping Indaiatuba",
   "fonte": "Campinas.com.br",
@@ -27466,6 +27452,26 @@
    "transito",
    "chuva",
    "l-oeste"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "santana anuncia shows no brasil com a planet of free will global tour 2027",
+  "titulo": "Santana anuncia shows no Brasil com a \"Planet of Free Will Global Tour 2027\"",
+  "fonte": "Itapema FM",
+  "fonteUrl": "https://itapemafm.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVFBNnowdWFZd0Fzb3JzTXAwSTh0Um5TQTg0cHFuVU15MXkzajVMRXB2T2FPQzRTZnhHM3hKS0tPOXJWNmFmcndQd1RJMFBmYUZfTVRwUGhYQThmQlV3clZnRVE1dFRUSk45X0NfVFVxbzRDQVgwSnRaY1Y1RXVfYWFHOU5GT3NDMGI0ZTBDdGhsVTRKWEYyRkM5Vks5Ri1IR0E?oc=5",
+  "publicado": "2026-12-15T20:03:39+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia turnê Brasil",
+  "detectadoEm": "2026-12-15T22:50:47.003524+00:00",
+  "anuncio": true,
+  "linkReal": "https://sonoridadeunderground.com.br/2026/12/15/santana-anuncia-shows-em-sao-paulo-e-no-rio-de-janeiro-com-a-planet-of-free-will-global-tour-2027/",
+  "tags": [
+   "f-anuncio",
+   "l-norte",
+   "show-outros"
   ],
   "enviado": false
  }
