@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:expocenternorte.com.br/eventos/expo-optica-2027",
-  "titulo": "Expo Center Norte: Expo Óptica 2027 A Expo Óptica é o maior evento do setor óptico da América Latina.…",
-  "fonte": "Expo Center Norte",
-  "link": "https://www.expocenternorte.com.br/eventos/expo-optica-2027",
-  "publicado": "2026-12-02T13:31:34.296813+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: expocenternorte",
-  "detectadoEm": "2026-12-02T13:31:34.296813+00:00",
-  "enviado": true
- },
- {
   "id": "falha de sinalizacao afeta linha 5 lilas do metro de sp horas apos descarrilamen",
   "titulo": "Falha de sinalização afeta Linha 5-Lilás do Metrô de SP horas após descarrilamento na Linha 9-Esmeralda",
   "fonte": "G1",
@@ -27121,6 +27109,25 @@
   "detectadoEm": "2026-12-15T13:20:45.432130+00:00",
   "tags": [
    "pop-inter",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "artesp exige melhorias nos trens da trivia apos sucessivas falhas em sao paulo",
+  "titulo": "Artesp exige melhorias nos trens da Trivia após sucessivas falhas em São Paulo",
+  "fonte": "Plox",
+  "fonteUrl": "https://plox.com.br",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQclBxd0kxVU83dmNqemJ3MzI0QUJ6bkYxdG1vMGRDc1Y1akpaRTRkRnlyT1RGSU1TV251V2UwR0J2cnk5T0ZINDNvS0Vkc1J5X2NKaXdDa3B0ZzE4R0h6MWU4cFlUaEp2RlRxMEdpQUdiYTRHTE5HcWhJY1o2LVNBeHFFQ1BTd2xQR253UWprZEdjRlVmTDRKZVd5d3U?oc=5",
+  "publicado": "2026-12-15T12:49:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "data extra show São Paulo",
+  "detectadoEm": "2026-12-15T13:41:23.610853+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://exame.com/brasil/artesp-exige-melhorias-imediatas-em-trens-da-trivia-apos-serie-de-falhas/",
+  "tags": [
+   "trem",
    "l-capital"
   ],
   "enviado": false
