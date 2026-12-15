@@ -1,29 +1,5 @@
 [
  {
-  "id": "fonte:ticketmaster.com.br/event/babymonster",
-  "titulo": "Live Nation Brasil: BABYMONSTER 2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN SÃO PAULO Pré-Venda Weverse e…",
-  "fonte": "Live Nation Brasil",
-  "link": "https://www.ticketmaster.com.br/event/babymonster",
-  "publicado": "2026-12-02T15:11:23.375163+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: livenation",
-  "detectadoEm": "2026-12-02T15:11:23.375163+00:00",
-  "enviado": true
- },
- {
-  "id": "fonte:ticketmaster.com.br/event/simone-tokio-marine-hall",
-  "titulo": "Tokio Marine Hall: Simone tokio marine hall",
-  "fonte": "Tokio Marine Hall",
-  "link": "https://www.ticketmaster.com.br/event/simone-tokio-marine-hall",
-  "publicado": "2026-12-02T15:31:31.306909+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: tokiomarine",
-  "detectadoEm": "2026-12-02T15:31:31.306909+00:00",
-  "enviado": false
- },
- {
   "id": "sandy e junior esgotam pre venda de seis shows em sao paulo venda geral comeca n",
   "titulo": "Sandy e Junior esgotam pré-venda de seis shows em São Paulo; venda geral começa nesta quinta (3)",
   "fonte": "Imirante.com",
@@ -27170,6 +27146,36 @@
    "pop-br",
    "aeroporto",
    "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "fonte:ticketmaster.com.br/event/nazareth-white-lion--tokio-marine-hall",
+  "titulo": "Tokio Marine Hall: Nazareth white lion tokio marine hall",
+  "fonte": "Tokio Marine Hall",
+  "link": "https://www.ticketmaster.com.br/event/nazareth-white-lion--tokio-marine-hall",
+  "publicado": "2026-12-15T15:31:29.527765+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: tokiomarine",
+  "detectadoEm": "2026-12-15T15:31:29.527765+00:00",
+  "enviado": false
+ },
+ {
+  "id": "ubatuba celebra o verao com festival gratuito de musica",
+  "titulo": "Ubatuba celebra o verão com festival gratuito de música",
+  "fonte": "Viagem e Turismo",
+  "fonteUrl": "https://viagemeturismo.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDdYMmhWVzdIRnJmelNTWkZ5SV9WeVVUNVNEZTVhOENvLWc2N3pwRHpvLUVVdDcwX0lkWmpicm4td3lqYTQxajM1M3Z5WlhhUkJiSXVLU0FUVmlYWkc0YzVzTEk2LUJaQU93RDRWWm9MSzRuSlJSeGxfMl9YY3BpdTJmVXpGcWlNQ05KTUdEamxFNjhPNXNpNnpEcm00N3Ay?oc=5",
+  "publicado": "2026-12-15T15:19:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-15T15:30:42.099781+00:00",
+  "tags": [
+   "festival-musica",
+   "gratuito",
+   "l-santos"
   ],
   "enviado": false
  }
