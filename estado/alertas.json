@@ -1,32 +1,5 @@
 [
  {
-  "id": "ingressos do carnaval 2027 retornam a venda nesta quarta as 18h com precos que v",
-  "titulo": "Ingressos do Carnaval 2027 retornam à venda nesta quarta às 18h com preços que vão de R$ 125 a R$ 10.200 e limite por CPF",
-  "fonte": "Gazeta de São Paulo",
-  "fonteUrl": "https://www.gazetasp.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSGowb0QzZEp4eHRYMWJILXdDZzFONzVsY29idVNVcmVPNUNUOGlFSmlhcXBxcHJKaVprd05kLTRIYkZqa1AzNTdzVUJnTGFpVlNPMWhWRGpUMkRjdEc2eUVhMlQtSFJLQkxjMzF0UHo4X3dSNFhucjFISk03NEhMV2xfbUROc3NTdTkxbndONUxnSWs5X1BlZWNURXVLRExEMTN4NmtfR2tDYWdoUm9yYXJ1VlRZcmtDMXZ5cmtpR0dsWVVzQm9nY1BaVF9TSWtfSGppcHQ5X1R0UlZZVDJGM1NBSnVQSUdNUEdFN3dORWt2TVBUSWc?oc=5",
-  "publicado": "2026-12-01T23:37:56+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "evento de turismo São Paulo 2027",
-  "detectadoEm": "2026-12-02T10:21:05.933981+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
-  "id": "rolex 6 horas de sao paulo tera show do barao vermelho",
-  "titulo": "Rolex 6 Horas de São Paulo terá show do Barão Vermelho",
-  "fonte": "Portal ABC do ABC",
-  "fonteUrl": "https://www.abcdoabc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2MzRFNBZExlcl81YXhJVUg5Y3djN21nM0JtdU9CUXBOYjFRdXJMV2I5bkczV05wSGlOM0hfODduTHd3ZmJLLXZYY0hJSVlwMGQ5ZU1BdUdLMV91eXBXMW1MNkJPaF9waWhMb0VGNHlwWm1IckdNV2haNFBCWXFycQ?oc=5",
-  "publicado": "2026-12-02T11:11:17+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "calendário de eventos São Paulo 2027",
-  "detectadoEm": "2026-12-02T11:21:20.866502+00:00",
-  "enviado": true
- },
- {
   "id": "agenda cultural de sp exposicoes de futebol 100 anos de macunaima e feiras de na",
   "titulo": "Agenda Cultural de SP: Exposições de Futebol, 100 anos de Macunaíma e Feiras de Natal",
   "fonte": "MT HOJE",
@@ -27104,5 +27077,41 @@
    "f-venda"
   ],
   "enviado": true
+ },
+ {
+  "id": "latam cancela ao menos 16 voos em congonhas e confirma instabilidade nos sistema",
+  "titulo": "Latam cancela ao menos 16 voos em Congonhas e confirma instabilidade nos sistemas",
+  "fonte": "Plox",
+  "fonteUrl": "https://plox.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHFhU21zZnhfUW5Zd01PdGdLdDduaDF3YmVsd0tNRlN6bHB2bUdlNW1nZ2V4TExNYTZyZXZXeDJENFY1QWJjTF90U2MwWk1CaWJ4SmVIYWgzZzl3UkVTdHRCejJnZi1wTy1VaXowLW9KbEJrUG1QNnlkbkhsdlNjZ2t1bHBTd0ZnR25ENXVXTUZJVUkw?oc=5",
+  "publicado": "2026-12-15T12:20:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "data extra show São Paulo",
+  "detectadoEm": "2026-12-15T12:51:15.755476+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "aeroporto",
+   "f-anuncio",
+   "f-cancel"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "djavan se despede de turne e sugere novidades para 2027",
+  "titulo": "DJAVAN SE DESPEDE DE TURNÊ E SUGERE NOVIDADES PARA 2027",
+  "fonte": "Bahia Econômica",
+  "fonteUrl": "https://bahiaeconomica.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2ZKWFpjbWplWWhtaU40Z1ZOZU91eHJWbTRfaWpJSFM5Um92aUdzMFczbHhTbHc5NFU5aVNmcUdiYmVqdzUwNXB2UzFncVNBdjBTR2h3eWtiTW9GMlNHNXJObFkxN1NTeUNGQ0FVRHp0RzNyaERqMmhlNU9zUkdOc0QtRmUwU2hFZHNHRXVXVVRJdlJjOGUzMURfM2RqM1dDWThVaGxZQ1VSR2c?oc=5",
+  "publicado": "2026-12-15T12:38:40+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Djavan\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-15T12:52:54.419555+00:00",
+  "artista": "Djavan",
+  "tags": [
+   "pop-br"
+  ],
+  "enviado": false
  }
 ]
