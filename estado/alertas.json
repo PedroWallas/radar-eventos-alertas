@@ -1,19 +1,5 @@
 [
  {
-  "id": "sandy e junior abrem venda geral de ingressos nesta quinta",
-  "titulo": "Sandy e Junior abrem venda geral de ingressos nesta quinta",
-  "fonte": "Vitória News",
-  "fonteUrl": "https://vitorianews.com.br",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ0plcktGZEZIUF8wMlZCaV9QTUhtQUFjaGFSVm56QmlSVmdHRjN3ZzQxaHBUSmoxbTNvSjV6XzRPbENzVkk5Mk1qcFVmcWhYUnFVdC1IYzZyb0tramp2QVhpbTNmcVBoSnZ3ZURyZWdVVFlMcDlZeFhUTjdBbDd2ZHVLSFM4Q3Mybk9vNE93?oc=5",
-  "publicado": "2026-12-02T16:02:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T02:32:33.463382+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "fas reclamam de malabarismo entre vendas de ingressos de sandy e junior e da cop",
   "titulo": "Fãs reclamam de malabarismo entre vendas de ingressos de Sandy e Júnior e da Copa Feminina",
   "fonte": "VEJA",
@@ -27383,6 +27369,25 @@
    "f-venda",
    "f-atracoes",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "slayer em sao paulo horarios ingressos e guia do show com kreator e korzus",
+  "titulo": "Slayer em São Paulo: horários, ingressos e guia do show com Kreator e Korzus",
+  "fonte": "MND Metal Never Die",
+  "fonteUrl": "https://metalneverdie.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNHQtRFpzV1pUaFZqSkNXaUdIZXlzNHI3Qk1zbkNkMVpuQmQ2ajRBdUxQcm1QLUlyTWV5WWp5Vk1tM3JQRWVZaWc2ZVZFZ2U0bXhCcmVRV0ZfNGR5UGZubjUyNHVZR0RxWWEyRlE3eGZaUFhfbV85MWhBQWJoTmpEcXBDMHIwM3l3T1VzRGo0bFJ1MlNuRjdKOUlBQTlZY2RuZGkwLWE0MA?oc=5",
+  "publicado": "2026-12-15T17:55:44+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-15T19:20:46.921561+00:00",
+  "tags": [
+   "rock",
+   "f-venda",
+   "f-guia",
+   "l-capital"
   ],
   "enviado": false
  }
