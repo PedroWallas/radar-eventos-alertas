@@ -1,18 +1,5 @@
 [
  {
-  "id": "rock na concha faz edicao especial de natal em campinas",
-  "titulo": "Rock na Concha faz edição especial de Natal em Campinas",
-  "fonte": "Rato de Show",
-  "fonteUrl": "https://www.ratodeshow.com.br",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWmVyX0Mta0pPS1N2ZmFsVDBUcFhaVDJjSTFhcTNaXzRNWVZEMVp6OWV3eUxIemFMeG5mSXZYaTJaVUFYUUMzSzVFNHVuVW85VlJfQmR3el9UWDlKRWI1Y1hGSVEzemsyYTVfbUFDTGhXRWRDWERTVDhvWkczODVTQWNibXV6WGtCS01nUVZR?oc=5",
-  "publicado": "2026-12-02T00:58:44+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Campinas 2027",
-  "detectadoEm": "2026-12-03T03:51:11.453699+00:00",
-  "enviado": true
- },
- {
   "id": "chitaozinho xororo anunciam show de despedida em campinas",
   "titulo": "Chitãozinho & Xororó anunciam show de despedida em Campinas",
   "fonte": "TV Jaguari",
@@ -27475,6 +27462,26 @@
   "detectadoEm": "2026-12-15T23:30:35.654615+00:00",
   "tags": [
    "show-gratis"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "the town esgota o the town card em 87 minutos antes de fechar o line up",
+  "titulo": "The Town esgota o The Town Card em 87 minutos, antes de fechar o line-up",
+  "fonte": "Live MKT News",
+  "fonteUrl": "https://livemarketing.com.br",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zNnlyVHc3Z2U0cURRS0gydnZaS0hablNlbGFlU3JHNWxTU2N4SDhvcXZFNUZLYkcyRGFWZ3p6NFVNQWxYOTU1YUw5MWt2UW5HNkkyQ3oxeURYU1o5OWJwZkRvTTR4Sy1QQ1BGbS1XZ0tFZFRyS1E?oc=5",
+  "publicado": "2026-12-15T23:30:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-15T23:50:50.259900+00:00",
+  "anuncio": true,
+  "tags": [
+   "the-town",
+   "festival-musica",
+   "f-esgotado",
+   "f-atracoes"
   ],
   "enviado": true
  }
