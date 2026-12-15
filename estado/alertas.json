@@ -1,18 +1,5 @@
 [
  {
-  "id": "lollapalooza brasil 2027 abre venda do lolla transfer transporte oficial com des",
-  "titulo": "Lollapalooza Brasil 2027 abre venda do Lolla Transfer, transporte oficial com desembarque dentro de Interlagos",
-  "fonte": "rocknbold",
-  "fonteUrl": "https://rocknbold.com",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMzBGVzIxZm9oTlFyT2h0MERCS0N0SHJhcFo5R3k2TjNDOXdWN0RURUVyamlsMGN3NExkd2ljSXlQSG1vWW1VVDFVdVY5YWdwZDRJV1ltNG4wQjFyQVg1NVFER3BkYmlQdjU2QTd2UXYyeVlGWUFKTllDZlRYMHBXYi12Zk5pYnJnZm10YXoxVXlNSGtNSjExb0VIS3dmVmNsVEU2Z1lEOV94eFhmUUZWOTZXMnBETVprYkFzbEx4NEF2YUYwTG5ROEdzaDFTdkFfbHZTRkxqOA?oc=5",
-  "publicado": "2026-12-01T20:19:55+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "festival Interlagos 2027",
-  "detectadoEm": "2026-12-01T20:31:02.173333+00:00",
-  "enviado": true
- },
- {
   "id": "sandy e junior 46 das compras na pre venda foram de fora de sp",
   "titulo": "Sandy e Junior: 46% das compras na pré-venda foram de fora de SP",
   "fonte": "UOL",
@@ -27049,6 +27036,23 @@
   "detectadoEm": "2026-12-15T08:01:09.482108+00:00",
   "tags": [
    "tecnologia"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "veja quem visitou o treino do sao paulo nesta quarta feira",
+  "titulo": "Veja quem visitou o treino do São Paulo nesta quarta-feira",
+  "fonte": "Gazeta Esportiva",
+  "fonteUrl": "https://www.gazetaesportiva.com",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ1lNcmxDWFUtTUNmTTJyQkV6eWN2RHpsYzVZOV9wd1NDQmQxWF9mS0xPRkRhcGFpbWljd240dU1pUW4yZ3I3bUZFOTl2LU83b0JwNHVVdnRCNTNpVU9mTkVJYTlXOW5pSGM5WVJudXVFczlCd0JCbFJBclZzQ2hDTmhCOFhCRW1vQXdJQ2UwSGhPUW9RaU9QU3V3OTlNT2FNVXlIUNIBpAFBVV95cUxQZ1lNcmxDWFUtTUNmTTJyQkV6eWN2RHpsYzVZOV9wd1NDQmQxWF9mS0xPRkRhcGFpbWljd240dU1pUW4yZ3I3bUZFOTl2LU83b0JwNHVVdnRCNTNpVU9mTkVJYTlXOW5pSGM5WVJudXVFczlCd0JCbFJBclZzQ2hDTmhCOFhCRW1vQXdJQ2UwSGhPUW9RaU9QU3V3OTlNT2FNVXlIUA?oc=5",
+  "publicado": "2026-12-15T06:18:16+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Copa do Mundo Feminina 2027 São Paulo",
+  "detectadoEm": "2026-12-15T08:31:09.842984+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
