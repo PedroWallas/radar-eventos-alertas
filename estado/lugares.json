@@ -65,6 +65,11 @@
 "lat":-23.63353,
 "lng":-46.77182
 },
+"a igreja de jesus cristo dos santos dos ultimos dias|campinas":{
+"b":"",
+"lat":-22.89624,
+"lng":-47.00087
+},
 "a igreja de jesus cristo dos santos dos ultimos dias|sao paulo":{
 "b":"Jardim Peri",
 "lat":-23.46709,
@@ -5925,6 +5930,11 @@
 "b":"Jardim Imperador (Zona Sul)",
 "lat":-23.64626,
 "lng":-46.60587
+},
+"r jose domingos 50|sao paulo":{
+"b":"Grajaú",
+"lat":-23.73187,
+"lng":-46.66302
 },
 "r lavradio 426|sao paulo":{
 "b":"Santa Cecília",
