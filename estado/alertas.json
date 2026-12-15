@@ -1,31 +1,5 @@
 [
  {
-  "id": "spcine lanca canal com demos de jogos paulistanos jogaveis no navegador sem down",
-  "titulo": "Spcine lança canal com demos de jogos paulistanos jogáveis no navegador, sem download",
-  "fonte": "GameVicio",
-  "fonteUrl": "https://www.gamevicio.com",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ1pOOExPUGh4SmI2MzVxOUdXRUNjZURYUHBwd3Y0Wk5nazhzdDZLQldiVDI1d3E5YXR6Rm9TakNxbkVScldzbkdWRV9DeGVSblB2S1BrbFBVOTBmclRfU1cyb2xWcjVzRWtCYnROM3JRRFpMdnpxWEs2VDdHalBpNWJya1kyXzc2NEVJZkJXTG5WQzlT?oc=5",
-  "publicado": "2026-12-02T15:15:37+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "CCXP 2027",
-  "detectadoEm": "2026-12-02T15:41:09.191020+00:00",
-  "enviado": true
- },
- {
-  "id": "o mundo esta com febre conheca o tema da 37a bienal de sp",
-  "titulo": "O mundo está com febre: conheça o tema da 37ª Bienal de SP",
-  "fonte": "www.chnews.com.br",
-  "fonteUrl": "https://www.chnews.com.br",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX05QUEo0cXVCVnUwMlo2TktPR011dllkUkpWWjVra2luWHVrVDdxLVVOQUlTdzc4eGVObzZRR0g0OEJ0Nzd0Zi1ndHYzcVFjRWRMb0JScGdfaGxpM0FTWHdTVWx5VVhlZWw3YzFsNWpHT25Td0lxY0JzUWlIRWJYeXNwYzRpUEJBNHlWOQ?oc=5",
-  "publicado": "2026-12-02T15:40:57+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Bienal do Livro São Paulo 2028",
-  "detectadoEm": "2026-12-02T16:11:04.194710+00:00",
-  "enviado": true
- },
- {
   "id": "ccxp26 comeca nesta quarta feira 2 saiba horarios como chegar e atracoes confirm",
   "titulo": "CCXP26 começa nesta quarta-feira (2); saiba horários, como chegar e atrações confirmadas",
   "fonte": "Conexão POP",
@@ -27188,5 +27162,41 @@
    "f-venda"
   ],
   "enviado": true
+ },
+ {
+  "id": "the town 2027 qual o valor do ingresso e shows confirmados",
+  "titulo": "The Town 2027: qual o valor do ingresso e shows confirmados?",
+  "fonte": "Quero Bolsa",
+  "fonteUrl": "https://querobolsa.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLWhDa05tMy1oeVJwd3JkbGtYV2xKcmg3R1JpV3EtYnUycDlfUkhYR2VBVXB1TC02VEdrOU5sMjluT2YxaW5VNG1ld0RIem1hczBpQVhSUTF1Y1p0UGdWeURMXzY4Q3hDSEFWQzNzeDdxOXhwRG91Y09ja1drSEZhUms1OHNXXzZoZ0lB?oc=5",
+  "publicado": "2026-12-15T15:23:27+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "festival música eletrônica São Paulo 2027",
+  "detectadoEm": "2026-12-15T16:01:44.448591+00:00",
+  "anuncio": true,
+  "tags": [
+   "the-town",
+   "f-anuncio",
+   "f-venda",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "5 melhores shows que voce nao viu em 2026",
+  "titulo": "5 melhores shows que você não viu em 2026",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSEc2cmtSMWNhd1dwdWpvaFdHcGp5VDcxSXhVQTl1UmpVQ1lIeGYzWjJYOUozM0tIMlFvNk11UnZTT2lMU3EwU0lUNWJZVlpabERUQ2RLMkM1bng1M2hGX2E2VU82VUpMakVJVzRiSjluQTBfSlRPd1Q2WlhDUlFzbHBUdWxEdW1udko5VTc1Y3ZzUDNfeTZLQnlxMEYxc1FQMWc?oc=5",
+  "publicado": "2026-12-15T15:53:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival música eletrônica São Paulo 2027",
+  "detectadoEm": "2026-12-15T16:01:45.710727+00:00",
+  "tags": [
+   "show-outros"
+  ],
+  "enviado": false
  }
 ]
