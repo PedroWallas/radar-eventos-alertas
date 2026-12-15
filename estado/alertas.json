@@ -1,41 +1,5 @@
 [
  {
-  "id": "fonte:expocenternorte.com.br/eventos/celebra-show-2027",
-  "titulo": "Expo Center Norte: CELEBRA SHOW 2027 A Celebra Show é uma feira de negócios B2B (Business-to-Business), ou…",
-  "fonte": "Expo Center Norte",
-  "link": "https://www.expocenternorte.com.br/eventos/celebra-show-2027",
-  "publicado": "2026-12-02T17:41:24.672514+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: expocenternorte",
-  "detectadoEm": "2026-12-02T17:41:24.672514+00:00",
-  "enviado": true
- },
- {
-  "id": "fonte:expocenternorte.com.br/eventos/cooptech-credito-2027",
-  "titulo": "Expo Center Norte: Cooptech Crédito 2027 O Cooptech Crédito é o maior congresso independente do…",
-  "fonte": "Expo Center Norte",
-  "link": "https://www.expocenternorte.com.br/eventos/cooptech-credito-2027",
-  "publicado": "2026-12-02T18:01:32.312059+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: expocenternorte",
-  "detectadoEm": "2026-12-02T18:01:32.312059+00:00",
-  "enviado": true
- },
- {
-  "id": "fonte:expocenternorte.com.br/eventos/ifat-brasil",
-  "titulo": "Expo Center Norte: IFAT Brasil A IFAT Brasil 2027 – Feira Internacional de Tecnologias Ambientais conecta…",
-  "fonte": "Expo Center Norte",
-  "link": "https://www.expocenternorte.com.br/eventos/ifat-brasil",
-  "publicado": "2026-12-02T18:21:42.079173+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: expocenternorte",
-  "detectadoEm": "2026-12-02T18:21:42.079173+00:00",
-  "enviado": true
- },
- {
   "id": "babymonster em sao paulo data local e ingressos",
   "titulo": "BABYMONSTER em São Paulo: data, local e ingressos",
   "fonte": "Moodgate",
@@ -27208,6 +27172,65 @@
    "f-venda",
    "f-esgotado",
    "f-extra",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa anuncia shows em belem e brasilia alem de nova data em sao paulo",
+  "titulo": "Xuxa anuncia shows em Belém e Brasília, além de nova data em São Paulo",
+  "fonte": "Maior Viagem",
+  "fonteUrl": "https://www.maiorviagem.net",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vZEphTHYzMnZtYllsdmdXNUNuZjNRVHRRdmFlLXB1Y3hQa0NKc1FIaU0wSkxsWkZ4R3B3X3c2a0doQXhqQ0t0S3ZzVmdjdkduLWxqajlaX3Q2ejNkN0EyN1ozaE0?oc=5",
+  "publicado": "2026-12-15T16:20:20+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-15T16:30:44.461134+00:00",
+  "tipoAlerta": "mudanca-data",
+  "anuncio": true,
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-extra",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "primeiros ingressos para area vip do the town esgotam em pouco mais de 30 minuto",
+  "titulo": "Primeiros ingressos para área VIP do The Town esgotam em pouco mais de 30 minutos",
+  "fonte": "Maior Viagem",
+  "fonteUrl": "https://www.maiorviagem.net",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXUUNObVBNRUdFUHg4dFFLMUNaTTdmZ2J5TjdoLWtYcE14c1VsYkFKeGdaSmUzYkdjeUp4TXI4NnZyUkwzMGpCZjVMMW8wY3VMN3NsZGxVZnlIamdrQWZnXzZLTEVrb2JrdF9PWFhZM3hiUQ?oc=5",
+  "publicado": "2026-12-15T16:25:18+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-15T16:30:53.905889+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.maiorviagem.net/ingressos-area-vip-the-town-esgotam/",
+  "tags": [
+   "the-town",
+   "f-venda",
+   "f-esgotado"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "rosewood sao paulo tera nova edicao de sua feira de natal",
+  "titulo": "Rosewood São Paulo terá nova edição de sua Feira de Natal",
+  "fonte": "Revista Hotéis",
+  "fonteUrl": "https://revistahoteis.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPck1QNWhYN2lSV3B4V3lIV0JtNXl1dTJVdWJHQU1Yd0JYV3E4TnRnVV9XaWc2dGk1c0JVMUd6TENSN3dlQTFqenVHZEdfTldZYU55dkU3S2E5TDkwWGVzdFJ1UkdoYmw1WHlpOXVfVXpFejIxQk1kQ1JSVmR2aHNncmJJaWcxTnRVVEx1R1Jub1Y?oc=5",
+  "publicado": "2026-12-15T16:01:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de hotelaria São Paulo",
+  "detectadoEm": "2026-12-15T16:31:05.501321+00:00",
+  "tags": [
+   "natal",
+   "hotel-novo",
    "l-capital"
   ],
   "enviado": false
