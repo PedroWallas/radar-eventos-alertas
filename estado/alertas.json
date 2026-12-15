@@ -1,59 +1,5 @@
 [
  {
-  "id": "ccxp26 anuncia ativacao do universo de batman saiba mais",
-  "titulo": "CCXP26 anuncia ativação do universo de Batman; saiba mais",
-  "fonte": "Conexão POP",
-  "fonteUrl": "https://conexaopop.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSXFwMXZwV2RtSEJjUkxRczlZY0NhUHJRQlJfNy03VTJoajBKMXFOTUNTVG9tUmtTcWVIS2dlZ3E1eUFQdWtpT1lYaS1xQXNzWURxNHN4T3I4NDZmYzUzbkVpaG1IVFlPamk4YUJaY292cG5hRTEtd09OcmUtWUpjSE5rMVJqOXF4TENr?oc=5",
-  "publicado": "2026-12-02T18:55:08+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-02T19:40:45.744360+00:00",
-  "enviado": true
- },
- {
-  "id": "feira de alta decoracao confirma edicao de janeiro de 2027 no sao paulo expo e f",
-  "titulo": "Feira de alta decoração confirma edição de janeiro de 2027 no São Paulo Expo e foca em expansão internacional",
-  "fonte": "Brasil Inovador",
-  "fonteUrl": "https://brasilinovador.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOay1XYk5GUU94UkZWRXZ1cHh4NDVUam5STFJlTkVpdXNNRmhTaE1VSVB2cHlvbFdhWFJsaEE3VmRfS1p2U1l1NlhlWnlDOEFjb2I1UmRiTTh0cWlIRVFhWFRDMDJjMDdHR1llaThCWEplVE9qWUxoX2J6M1lERV8xYVFyaFYzRE5xRlJfRW1kWVpxWGx2dldJXzhHZ1JYVHdFNDQxT1FGQ0N5clpObjdDTW9JY1ZvcnREem9OcjUzRFMtR1VnanB5ekY3UTVZcm9jT2o4RGRxdw?oc=5",
-  "publicado": "2026-12-02T20:20:07+00:00",
-  "prioridade": "COMERCIAL",
-  "rotulo": "💼 Feira / congresso em SP",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-12-02T20:40:57.254366+00:00",
-  "enviado": true
- },
- {
-  "id": "obra em sp prometido para ser entregue em marco de 2026 o boulevard que liga a a",
-  "titulo": "OBRA EM SP | Prometido para ser entregue em março de 2026, o boulevard que liga a Avenida Paulista ao megacomplexo de luxo Cidade Matarazzo ainda não foi concluído. A Prefeitura de São Paulo havia autorizado a prorrogação do prazo até esta segu",
-  "fonte": "Instagram",
-  "fonteUrl": "https://www.instagram.com",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OT2ZpdnBweDRrZmw5OHpaNGpMUW9TbTVJVGszTDE2T2wwMWo2UGdGa21IWDVCQXF2cTV0U1NUTmFfYldZckdRWmpNMjlZSHVkc3JnLXB3?oc=5",
-  "publicado": "2026-12-02T20:31:31+00:00",
-  "prioridade": "CRITICO",
-  "rotulo": "🚨 MEGASHOW / PAULISTA",
-  "busca": "feira de negócios São Paulo 2027",
-  "detectadoEm": "2026-12-02T20:41:05.909948+00:00",
-  "enviado": true
- },
- {
-  "id": "babymonster no brasil confira os detalhes sobre a turne show em sao paulo e prec",
-  "titulo": "BABYMONSTER no Brasil: confira os detalhes sobre a turnê, show em São Paulo e preços",
-  "fonte": "Entretetizei",
-  "fonteUrl": "https://entretetizei.com.br",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOGRPU0dJdHVwYWU0N21YRFhUWXZwNVVDVExESlpCZ2dZN193X2lqNUY0MTBLekpBZ0ZBU051aEVwLWdROFNBZUZ2UFVTd2I1MWZiblV5eDRjODlhZm9TcUhudml0UENUdmp2M2ZiQ3VTM3FUYkpOanJFZnAxVFJlVHpYM1p2YU9meUNRMGdPRUxEMU1Db3J6a1NOdTdLbFRnQ3JBcG5seGtUblJkRE9Icg?oc=5",
-  "publicado": "2026-12-02T20:55:37+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Show internacional em SP",
-  "busca": "Live Nation Brasil anuncia",
-  "detectadoEm": "2026-12-02T21:01:18.833379+00:00",
-  "anuncio": true,
-  "linkReal": "https://entretetizei.com.br/babymonster-no-brasil-confira-os-detalhes-sobre-a-turne-show-em-sao-paulo-e-precos/",
-  "enviado": true
- },
- {
   "id": "sao sebastiao inicia formacao em proteses e abre semana da pessoa com deficienci",
   "titulo": "São Sebastião inicia formação em próteses e abre Semana da Pessoa com Deficiência com show de talentos",
   "fonte": "BOM DIA GUARULHOS",
@@ -27260,6 +27206,80 @@
   "rotulo": "🌎 Show no Brasil (confira a cidade)",
   "busca": "anuncia show em São Paulo",
   "detectadoEm": "2026-12-15T17:10:43.955907+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "l-norte",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "thrice anuncia dois shows no brasil",
+  "titulo": "Thrice anuncia dois shows no Brasil",
+  "fonte": "89 A Rádio Rock",
+  "fonteUrl": "https://www.radiorock.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3YzdNdXY5VXQ3X3dvci1NQTBRNnhXS2ZINEs2ZHRDWEt5dW5Ybk5DMjEwbTlYRjBzUVpEYVBYeUtUYU5pTjNqclhYSHBxUTAwQTA1cjROYTdPeVRxbXFxdGxVYWVNdTBlc01UVWVZWmtYNzVNV0oteF9B?oc=5",
+  "publicado": "2026-12-15T17:05:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-15T17:20:44.648183+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "em tempo recorde todos os ingressos do the town card foram esgotados em apenas 8",
+  "titulo": "Em tempo recorde: Todos os ingressos do The Town Card foram esgotados em apenas 87 minutos",
+  "fonte": "Sopa Cultural",
+  "fonteUrl": "https://sopacultural.com",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdVBhMEoyVU9kX1RTM3JueUFkOXQwa1VpNno5eFY2cnRNdDR5UExBdHgzNE5YOXEtVlJwNEhJZ1ZzMm1VTDR1Wk95ODZadWR0UWpXUmluckw1TnRvWnQ5SUVRZFJUUHBkdzE4UllpODg3NVVtQ2NTZl9ENVpCbHdaZnFPbXB4djRXWGNWM3BNTG1GcW9hQTFJT1ktV2hkd2FwV3VSaWVZODFnZktad1dVYjVYVk0yZw?oc=5",
+  "publicado": "2026-12-15T17:18:02+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-15T17:20:54.074606+00:00",
+  "anuncio": true,
+  "tags": [
+   "the-town",
+   "f-venda",
+   "f-esgotado",
+   "f-balanco"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "salvador ocupou a terceira posicao entre as cidades brasileiras que mais receber",
+  "titulo": "#Salvador ocupou a terceira posição entre as cidades brasileiras que mais receberam participantes de congressos associativos internacionais em 2025, ficando atrás apenas de São Paulo e do Rio de Janeiro. Os nove eventos realizados na capital baiana q",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3OFlZcUtxQXhRUmt1SlRtRFFEVDEwUlR3MmRwTmJSUnJTcThRRnU5UERHYVQ0eTYxOTRaclVaa3FjR19CU2M2b0w1eHZ4X3JJaUkzSDR3?oc=5",
+  "publicado": "2026-12-15T17:10:23+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de hotelaria São Paulo",
+  "detectadoEm": "2026-12-15T17:21:04.596130+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "santana anuncia shows em sao paulo e no rio de janeiro em 2027 veja precos",
+  "titulo": "Santana anuncia shows em São Paulo e no Rio de Janeiro em 2027; veja preços",
+  "fonte": "Billboard Brasil",
+  "fonteUrl": "https://billboard.com.br",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91TE9JWHRSaS1vYXBOZGZ4c000SVFnY3NRU0hhMEYzem8tODMyRDVNQmx2aEpWN3FDWXdtY0FkMi1iNlJsNUJLbE51bl8xNGkxeE5saGQ4SldkcWxqQU9rR1g0cXl0dDJBOTZIMmJMa1d1T1Ewc0kyZQ?oc=5",
+  "publicado": "2026-12-15T17:16:04+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "Festival do Japão 2027",
+  "detectadoEm": "2026-12-15T17:21:37.172750+00:00",
   "anuncio": true,
   "tags": [
    "f-anuncio",
