@@ -1,18 +1,5 @@
 [
  {
-  "id": "festival de cultura asiatica tera k pop cosplay e gastronomia no litoral de sp v",
-  "titulo": "Festival de cultura asiática terá K-pop, cosplay e gastronomia no litoral de SP; veja a programação",
-  "fonte": "G1",
-  "fonteUrl": "https://g1.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxORUotSlp3M0phTDl5SnJ2ZUZWR3dwRVN0aFVuRExtNjFNSlBBcG1LZUM1eGVqdWplbEdxZEFYY0EzWkZWT3I4LUFEYlAzVlhIQlJUWW5yTU4tZ015aXk3dlllNnJLMDIyWHBubFZFTVVUVnFJS2tDeEV3VjctZ2VjNEtad2hzcVNPTmxVOFJleW8xeFczZW0zalU5bzR4Uk5XYnk2NjQxUTBfQUQ4N3B6dEdJdmtzM2RqZEJEcndjVVM3WURHWEREMlBvdE5oWjg4a0k2UVoyQWRvU3dPRE95djFibWppZndDcFBrX09oclZ5VGptRHFOSWN2Z1RPRkhhS1VpdWRyYjBVRXQ4MnFOdGZmSjd2M2FhVFhqMU5B0gGeAkFVX3lxTE5FSi1KWnczSmFMOXlKcnZlRlZHd3BFU3RoVW5ETG02MU1KUEFwbUtlQzV4ZWp1amVsR3FkQVhjQTNaRlZPcjgtQURiUDNWWEhCUlRZbnJNTi1nTXlpeTd2WWU2ckswMjJYcG5sVkVNVVRWcUlLa0N4RXdWNy1nZWM0S1p3aHNxU09ObFU4UmV5bzF4VzNlbTNqVTlvNHhSTldieTY2NDFRMF9BRDg3cHp0R0l2a3MzZGpkQkRyd2NVUzdZREdYREQyUG90TmhaODhrSTZRWjJBZG9Td09ET3l2MWJtamlmd0NwUGtfT2hyVnlUam1EcU5JY3ZnVE9GSGFLVWl1ZHJiMFVFdDgycU50ZmZKN3YzYWFUWGoxTkE?oc=5",
-  "publicado": "2026-12-02T19:39:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival gastronômico São Paulo 2027",
-  "detectadoEm": "2026-12-03T03:15:51.810395+00:00",
-  "enviado": true
- },
- {
   "id": "fernatal tera shows gratuitos de sergio britto os originais do samba e renato te",
   "titulo": "Fernatal terá shows gratuitos de Sérgio Britto, Os Originais do Samba e Renato Teixeira em Fernandópolis",
   "fonte": "Região Noroeste",
@@ -27446,6 +27433,25 @@
    "l-interior",
    "outros"
   ],
+  "enviado": false
+ },
+ {
+  "id": "agenda:ze-ramalho-temporada-de-sucessos-2027-05-29-3550308",
+  "titulo": "Zé Ramalho Temporada de Sucessos · 29/05/2027 · Espaço Unimed, São Paulo",
+  "fonte": "Ticket360",
+  "link": "https://www.ticket360.com.br/evento/34757/ingressos-para-ze-ramalho-temporada-de-sucessos",
+  "publicado": "2026-12-15T21:42:32+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-15T21:52:30.573709+00:00",
+  "evento": {
+   "nome": "Zé Ramalho Temporada de Sucessos",
+   "inicio": "2027-05-29",
+   "fim": "2027-05-29",
+   "local": "Espaço Unimed",
+   "tipo": ""
+  },
   "enviado": false
  }
 ]
