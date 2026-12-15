@@ -1,60 +1,5 @@
 [
  {
-  "id": "gusttavo lima anuncia retorno do buteco a sao paulo com shows de leonardo e calc",
-  "titulo": "Gusttavo Lima anuncia retorno do Buteco a São Paulo com shows de Leonardo e Calcinha Preta",
-  "fonte": "Metropolitana",
-  "fonteUrl": "https://www.metropolitana.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYXRHdGY2UkNnNTBnS0ZLa3V6czZERThoU2t6Wm8wZFljX0V6VWJGbzRBTmp0Q1FORnY2ZzNJRzhvZGxiVXFKUEFzYWQwQ1hYcFhhM2diSV9TMEY1azNhblN5NDdaRFdyWDV0M3lPQ0JFV0c5aVBNdEpZX0dLeTN2WXFOanM0N2tESS1iVENOcmMyWmR1TVFjLTl2bElqdlJueFRUcjZya3ZMNFBJMll3ZEF0WkRrZTFWQ2RMS25QQzB2NElPLU12NTZJS3dzMGgzWk1TU0cyNFJJNzQ?oc=5",
-  "publicado": "2026-12-03T01:30:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-03T01:50:49.708213+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
-  "id": "antes de shows em sp ed sheeran joga bola com amaral e ganha camisa do palmeiras",
-  "titulo": "Antes de shows em SP, Ed Sheeran joga bola com Amaral e ganha camisa do Palmeiras",
-  "fonte": "Vagalume",
-  "fonteUrl": "https://www.vagalume.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYTI3NEtNUzVnWWFpR2J4ZGJiV19IdzlsWkdxU2oxYnVCU0FzWFliZWREUkt2ZWFhSjlNNVpvTk04eURTalVDUXc4b3RNdG1jcTlNZ210MUhTejcwNng0bkZtLTAycVRKVHU5TkNZZ1JpYTJZRHNBeWxIRU53WmlIQk1mSUZUMXB6MWRZNTlXQWVBT0hmbzFkRTJCVGZhQ3ZLbUNOS29tSmNkSFJhd255RmJMa0FBTnU4cTNjamFwcTNydWV1NXJSOQ?oc=5",
-  "publicado": "2026-12-03T02:20:54+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-12-03T02:31:01.854389+00:00",
-  "enviado": true
- },
- {
-  "id": "deep purple anuncia turne apos problemas de saude de ian gillan",
-  "titulo": "Deep Purple anuncia turnê após problemas de saúde de Ian Gillan",
-  "fonte": "Terra",
-  "fonteUrl": "https://www.terra.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOek9yYkZtblp3azdVUFA1SUhvMVpGdTJBM2JBbVZ3bkduSDNXRzF5aTRsOWhhcVBMUlFkS3FEU1pLNGQzcElXWTJacjBYR2FuSWJWVU1jMlM4eHpUeGtQOUZpd2tFUHkxSnlQMUVHSld5Q1FlNGpMR3FCTXpyT2tScDdvdEJ4b3FzWTNiSURRdjNqSEZtSVdRdEdzVHJVdk9SOWxneTNuMkZwejNGZkVoQ2JwVVFoMnRJSnpMUlV4aWswZ2VLdU1CVTh0cTVGaV9sQmRmQ3dIOS1iU2NEMlVOYTFvVm9vUzlFSmx6SXBvb29ITUlKVWRkNk1R?oc=5",
-  "publicado": "2026-12-01T13:11:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Deep Purple\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T02:31:40.285594+00:00",
-  "artista": "Deep Purple",
-  "enviado": true
- },
- {
-  "id": "arena rio verde recebe turne de despedida de mc livinho em dezembro",
-  "titulo": "Arena Rio Verde recebe turnê de despedida de MC Livinho em dezembro",
-  "fonte": "rioverdeagora.com.br",
-  "fonteUrl": "https://www.rioverdeagora.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSmVHakU3bHVmZnZ3cGJRSDYtbFdQWDNGX00yUlZqb2RCdzBoY2pYNzhFRGczNE9SRG5POGlxb2xaT3JVNDkxZFlKV3lQQVpQVjJ1MEZPNFE1OUx2ckZ6MkFINkxJdDZ6Zm1tSXdTRUxKcldpNm9OV3hUSFpVU1I4MjJDbnN1ZHRhNzJaZGNMMHAtUEIwNmRjWVl5UFRiZTlSdTNLZ1FObmZuaVZLYmZUQ2toWFVzbmZVdnh6LXR3?oc=5",
-  "publicado": "2026-12-02T14:54:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Livinho\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T02:31:51.009164+00:00",
-  "artista": "Livinho",
-  "enviado": true
- },
- {
   "id": "jao recebe erika hilton liniker pabllo vittar e anavitoria como convidados em sh",
   "titulo": "Jão recebe Erika Hilton, Liniker, Pabllo Vittar e ANAVITÓRIA como convidados em shows da turnê",
   "fonte": "Agora RN",
@@ -27339,6 +27284,81 @@
    "gratuito",
    "f-guia",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "agenda:nfl-super-bowl-experience-2027-2027-02-14-3550308",
+  "titulo": "NFL Super Bowl Experience 2027 · 14/02/2027 · Arca, São Paulo",
+  "fonte": "Ticketmaster",
+  "link": "https://www.ticketmaster.com.br/event/super-bowl-experience-2027",
+  "publicado": "2026-12-15T18:32:41+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-15T18:43:45.646416+00:00",
+  "evento": {
+   "nome": "NFL Super Bowl Experience 2027",
+   "inicio": "2027-02-14",
+   "fim": "2027-02-14",
+   "local": "Arca",
+   "tipo": ""
+  },
+  "enviado": false
+ },
+ {
+  "id": "reveillon iluminado tera shows e queima de fogos na lagoa do interlagos em monte",
+  "titulo": "Réveillon Iluminado terá shows e queima de fogos na Lagoa do Interlagos, em Montes Claros",
+  "fonte": "Rádio Itatiaia",
+  "fonteUrl": "https://www.itatiaia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYWQtMi1vaXpwb3Npc2F4eHpjYWYtWlhYTXhfLWVMa0lGSzVMX0pFR0NyZUUwYVBxM19rU2E0dERVLTBmemxDT3Y5anVpMkh4bHZXcmZPZ2JpV0NGamFEVmxLY19sY3pBYjhlY0hmRXZ0emlvdGxidVk3aVhJeGVGZ01yanJwVlY2YllVZjNWQXA4b0ROTmlsSkI4S0NsNWVaRWdIaGJaN2p6MXoyaWlRSU1HZnpGQndfanJqd3lwbEtHbXUyNnJoQlBR?oc=5",
+  "publicado": "2026-12-15T18:25:33+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "festival Interlagos 2027",
+  "detectadoEm": "2026-12-15T18:41:27.437311+00:00",
+  "linkReal": "https://www.itatiaia.com.br/montesclaros/reveillon-iluminado-tera-shows-e-queima-de-fogos-na-lagoa-do-interlagos-em-montes-claros/",
+  "tags": [
+   "reveillon",
+   "l-interlagos",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "the town card esgota em 87 minutos festival ainda tera venda geral de ingressos",
+  "titulo": "The Town Card esgota em 87 minutos; festival ainda terá venda geral de ingressos",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQalNLOUJlMXZ5RHB2UE53Z0FLS0k1Y2E1VUFEZHpsQlJ0bTNiMWxkeUJ4Tnc2OHBxUGxGOFp5YmMwS0dZVF9lRTJaOWhibnNKT1pDQWhiS0ZqTWFxT05ob19OWmViVnRnc1dMcno4NkxBdFk2VlNVaXJwZ3VoSHJVTlEwOWh0emVxdHNKdzl0MG9ubUJNcm94UmhudEttOUNWN09vcGpucENURENMSlJB0gG-AUFVX3lxTE5FOFc4cm5MWHB3TE1jN2RJak1WZzZhQlVvenNyUFNGdVhYOV9aak56V2M5Y2VVYlFDWUhRZGNRTUh6ZktyMEFtYmpDa1RscjYwSnY5Wlc4cG9yTDA5NmZJVWdTVjJRMHVfMGlObGVBWm11cU1sYlZTYkx3SnEtZjJWUGJsenItX093NkhCZG42SkJCOFVfbGYwbDBhTkRsek40QS1VdjhQbG93TXF3QWY5aHhYU2RQbVJjcUtMOHc?oc=5",
+  "publicado": "2026-12-15T17:08:34+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "The Town 2027 line-up",
+  "detectadoEm": "2026-12-15T18:41:54.515793+00:00",
+  "anuncio": true,
+  "linkReal": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/15/ingressos-do-the-town-card-esgotam-em-87-minutos.ghtml",
+  "tags": [
+   "the-town",
+   "f-venda",
+   "f-esgotado"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "jao conta como foi a entrada de isabel teixeria na turne memorias postumas",
+  "titulo": "Jão conta como foi a entrada de Isabel Teixeria na turnê Memórias Póstumas",
+  "fonte": "Maior Viagem",
+  "fonteUrl": "https://www.maiorviagem.net",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OS3pqZEZNYmNjMk4zdGxKTkRNeVgybTJMTG1JTFRKWmFEYm51WTI5ekRpc096YVlWdzJONWtKWFJSb3BpZnpqamVXajFTaUJLVGU5ekMxb3kwdnF2WVRnazVpWkNnYVZmRmhEN0lfcjJyYjJ3UFY0?oc=5",
+  "publicado": "2026-12-15T18:20:15+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Jão\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-15T18:42:39.472194+00:00",
+  "artista": "Jão",
+  "tags": [
+   "pop-br"
   ],
   "enviado": false
  }
