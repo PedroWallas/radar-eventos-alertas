@@ -1,19 +1,5 @@
 [
  {
-  "id": "de martinho da vila a ivete sangalo samba e pagode dominam turnes",
-  "titulo": "De Martinho da Vila a Ivete Sangalo: samba e pagode dominam turnês",
-  "fonte": "Billboard Brasil",
-  "fonteUrl": "https://billboard.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0NzRIOUwybTBnNk52ZzBYeW5kTzJGVWNUQ2dVS1pEd0JqT3FpRDBMUThUWlhOamxKbVdmWkZ0TmlDdkpzQlZRSWJVeF9ZWHhHVU1KUHBITHcwT3Fra05yX2I2d056VkFvX2xoUk50bDFLNTlJZ3hwMDN3?oc=5",
-  "publicado": "2026-12-02T18:00:21+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Ivete Sangalo\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T03:22:14.917797+00:00",
-  "artista": "Ivete Sangalo",
-  "enviado": true
- },
- {
   "id": "sandy e junior provocam loucura entre fas filas ingressos disputados e pre venda",
   "titulo": "Sandy e Junior provocam loucura entre fãs: filas, ingressos disputados e pré-venda é marcada por confusão",
   "fonte": "ncnews.com.br",
@@ -27461,6 +27447,25 @@
   "tags": [
    "lolla",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chuva coloca zonas sul e oeste de sp alem da marginal pinheiros em estado de ate",
+  "titulo": "Chuva coloca Zonas Sul e Oeste de SP, além da Marginal Pinheiros em estado de atenção para alagamentos",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQM0lUMk0zNGtrUlBtXzA1aUxzbHRHeUhnQzMtZGdhakJmZXVEbkp2QTBWdFpxTGoxbGNFVVpFVUxCS1NXSFNSeVpTVnJUWU05RmJReHFUQmJUZW1mczdOSWg4czRfWXJLRjRGeGRrUFdNY0JVZWw0MWRYN2JweExMbXMyS1M3OWJXZ1hMM1hxNk1YZEFndUh6STk3VkNwV3hxWGU5UDQ4bm5yd0pHcG9xVHNXbzlqMHFHRFgzTFd4U1I0ODQxSlYtVUFqeTQwUVdWTW9GUUlvMEg5bFQzWWNJY0pXaHdfMG9qWEZVZ2NfNjkxQdIBgAJBVV95cUxQTURhbFNsV0k4OXJla1g2cTdMUzBWWFJTNWRJc2RJYnRfYWVPdlZYUXREU3pSY1l2R3dYWnN6NkN4eWRHM1NOYml3eS13TldQeG9DN1B3Y180bGphTHhYWHpqQmtQSmMtZFFLbWp0c3hJUWRQVnFnUlZSbjZwcjJzcUl5dWlkaGRxUmNERjc5THBCdjZ2SnN5ZWRuQjItS1FRN3BILWNBTWNFcUF5YndZRExBdm00UVNqQ1BpWjhsampnWm90OHVaTWdVUnpYUlE4SFhRZ0tKVVFrNDBoOW5mN19Sc3lodUNlNXJjeWw4S1JLSG9WS0R5ei1fOFNqU0ND?oc=5",
+  "publicado": "2026-12-15T22:23:36+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-15T22:30:57.064351+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "transito",
+   "chuva",
+   "l-oeste"
   ],
   "enviado": false
  }
