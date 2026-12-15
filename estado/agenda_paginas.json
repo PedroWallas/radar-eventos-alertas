@@ -15,6 +15,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:a casinha bar":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:a definir":{
 "e":[
 "À Definir, s/n - À Definir",
@@ -71,6 +75,18 @@
 ],
 "em":"2026-12-03"
 },
+"casa:am2 centro esportivo":{
+"e":[],
+"em":"2026-12-15"
+},
+"casa:america eventos":{
+"e":[],
+"em":"2026-12-15"
+},
+"casa:antigo bar do jaba":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:arena belmira show":{
 "e":[
 "Avenida Dona Belmira Marin, 4591 - Parque Brasil",
@@ -94,6 +110,10 @@
 "SP"
 ],
 "em":"2026-12-03"
+},
+"casa:arena itapecerica":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:arena maoli pinheiros":{
 "e":[
@@ -142,6 +162,14 @@
 "SP"
 ],
 "em":"2026-12-03"
+},
+"casa:associacao cultural de mizuho":{
+"e":[],
+"em":"2026-12-15"
+},
+"casa:athenas bar":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:audio":{
 "e":[
@@ -207,6 +235,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:bar do major":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:bar do zeca pagodinho arena corinthians":{
 "e":[
 "Avenida Miguel Ignácio Curi, 111 - Vila Carmosina",
@@ -247,6 +279,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:bhut boteco":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:blues bar":{
 "e":[
 "Rua 15 de Novembro, 1186 - Centro",
@@ -262,6 +298,10 @@
 "SP"
 ],
 "em":"2026-12-08"
+},
+"casa:boteco do tiberio 1":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:boteco do tiberio 2":{
 "e":[
@@ -351,6 +391,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:cantinho gastrobar":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:carioca club pinheiros":{
 "e":[
 "Rua Cardeal Arcoverde, 2899 - Pinheiros",
@@ -390,6 +434,14 @@
 "SP"
 ],
 "em":"2026-12-03"
+},
+"casa:casa velha beer":{
+"e":[],
+"em":"2026-12-15"
+},
+"casa:cassasp":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:cemur taboao da serra":{
 "e":[
@@ -431,6 +483,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:centro de eventos pedro bortolosso":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:cervejazul":{
 "e":[
 "Praça Ciro Pontes, 26 - Moóca",
@@ -463,6 +519,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:cine ita cultural":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:cine teatro shopping sao pedro":{
 "e":[
 "Rua. João Teixeira da Frota, 1184 - Santa Cruz",
@@ -470,6 +530,10 @@
 "SP"
 ],
 "em":"2026-12-03"
+},
+"casa:circo spacial":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:clube ascade":{
 "e":[
@@ -495,6 +559,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:clube floresta":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:clube fonte sao paulo campinas":{
 "e":[
 "Rua José Paulino, 2138 - Vila Itapura",
@@ -519,6 +587,14 @@
 ],
 "em":"2026-12-03"
 },
+"casa:clube praia taboao":{
+"e":[],
+"em":"2026-12-15"
+},
+"casa:clube recreativo assoc aposentados":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:coletivo cafundo":{
 "e":[
 "Rua Teodoro Sampaio, 2785 - Pinheiros",
@@ -530,6 +606,10 @@
 "casa:coliseun club":{
 "e":[],
 "em":"2026-12-03"
+},
+"casa:comodoro mairipora":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:comunidade do samba maria cursi":{
 "e":[
@@ -555,6 +635,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:depois do fim do mundo":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:downtown pub zn":{
 "e":[
 "Rua Conselheiro Portela, 560 - Espinheiro",
@@ -571,6 +655,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:drakkar rock bar":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:dream car":{
 "e":[
 "Estrada do Vinho (SPV-077), 7901 - Centro (Canguera)",
@@ -578,6 +666,18 @@
 "SP"
 ],
 "em":"2026-12-03"
+},
+"casa:e c v g salao nobre":{
+"e":[],
+"em":"2026-12-15"
+},
+"casa:eazy club":{
+"e":[],
+"em":"2026-12-15"
+},
+"casa:escadao show":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:escobar pub":{
 "e":[
@@ -603,6 +703,14 @@
 ],
 "em":"2026-12-03"
 },
+"casa:espaco boca do rio":{
+"e":[],
+"em":"2026-12-15"
+},
+"casa:espaco de eventos cornerstone":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:espaco fm show":{
 "e":[
 "Rua Três Corações, 135 - Jardim Noronha",
@@ -627,6 +735,14 @@
 ],
 "em":"2026-12-03"
 },
+"casa:espaco show piraporinha":{
+"e":[],
+"em":"2026-12-15"
+},
+"casa:espaco villa do som":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:espaco wm":{
 "e":[
 "Estrada do Retiro, 50 - Jardim Santa Terezinha (Pedreira)",
@@ -642,6 +758,10 @@
 "SP"
 ],
 "em":"2026-12-03"
+},
+"casa:espetaria e choperia davila":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:estacao mix":{
 "e":[
@@ -674,6 +794,10 @@
 "SP"
 ],
 "em":"2026-12-10"
+},
+"casa:fabrique club":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:feijao de corda inajar de souza":{
 "e":[
@@ -727,6 +851,14 @@
 ],
 "em":"2026-12-03"
 },
+"casa:garage beer":{
+"e":[],
+"em":"2026-12-15"
+},
+"casa:garage pub":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:garajao":{
 "e":[
 "Avenida Zita Soares de Oliveira, 346 - Centro",
@@ -767,6 +899,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:halloween school of rock":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:hangar 110":{
 "e":[
 "Rua Rodolfo Miranda, 110 - Bom Retiro",
@@ -803,6 +939,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:igreja farol":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:igreja impactados":{
 "e":[],
 "em":"2026-12-03"
@@ -815,6 +955,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:igreja rio prado":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:ilha love":{
 "e":[
 "Av. Ver. Jorge de Souza, 858 - Jardim Arabutam",
@@ -822,6 +966,10 @@
 "SP"
 ],
 "em":"2026-12-03"
+},
+"casa:imperio de casa verde":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:infinity bar":{
 "e":[
@@ -846,6 +994,14 @@
 "SP"
 ],
 "em":"2026-12-03"
+},
+"casa:joc s bar":{
+"e":[],
+"em":"2026-12-15"
+},
+"casa:jokers pub":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:kingdom bar":{
 "e":[
@@ -899,6 +1055,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:limas rooftop bar":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:limelight":{
 "e":[
 "Avenida Doutor Cardoso de Melo, 1433 - Vila Olímpia",
@@ -922,6 +1082,10 @@
 "SP"
 ],
 "em":"2026-12-03"
+},
+"casa:lofty eventos":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:lotus club":{
 "e":[
@@ -1059,6 +1223,10 @@
 ],
 "em":"2026-12-07"
 },
+"casa:moss":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:mp eventos":{
 "e":[
 "Rua Maranhão, 2211 - Capotuna",
@@ -1083,6 +1251,10 @@
 ],
 "em":"2026-12-08"
 },
+"casa:new zero onze lounge e pub":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:novo caravela shows e eventos":{
 "e":[
 "Rua Major Ângelo Zanchi, 825 - Penha de França",
@@ -1099,6 +1271,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:o garimpo pub":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:orla do clube de engenharia":{
 "e":[
 "SCES Trecho 2, Conj 36 - Asa Sul",
@@ -1114,6 +1290,10 @@
 "SP"
 ],
 "em":"2026-12-11"
+},
+"casa:peteco show":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:pib campo grande":{
 "e":[
@@ -1155,6 +1335,14 @@
 ],
 "em":"2026-12-03"
 },
+"casa:ponto lounge bar":{
+"e":[],
+"em":"2026-12-15"
+},
+"casa:praca bar tiquatira":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:pre venda leia a descricao":{
 "e":[],
 "em":"2026-12-03"
@@ -1175,6 +1363,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:quadra da escola de samba flor de vila dalila":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:quadra da mancha verde":{
 "e":[
 "Rua Norma de Luca, 550 - Barra Funda",
@@ -1190,6 +1382,10 @@
 "SP"
 ],
 "em":"2026-12-03"
+},
+"casa:quadra da sao miguel":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:quadra da vila verde":{
 "e":[],
@@ -1283,6 +1479,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:roca chacara e restaurante":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:rock bar rota 270":{
 "e":[
 "Rua Tupinambás, 135 - Jardim Rosalina",
@@ -1315,6 +1515,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:s a c i":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:sacadura 154":{
 "e":[
 "Rua Sacadura Cabral, 154 - Centro",
@@ -1346,6 +1550,10 @@
 "SP"
 ],
 "em":"2026-12-03"
+},
+"casa:salao nobre do corinthians":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:sambodromo do anhembi":{
 "e":[
@@ -1391,6 +1599,14 @@
 "e":[],
 "em":"2026-12-03"
 },
+"casa:sindicato dos metalurgicos":{
+"e":[],
+"em":"2026-12-15"
+},
+"casa:sitio do marcio":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:sitio vale verde":{
 "e":[
 "Avenida Benjamin Harris Hunnicutt, 2680 - Portal dos Gramados",
@@ -1398,6 +1614,14 @@
 "SP"
 ],
 "em":"2026-12-03"
+},
+"casa:strong wash":{
+"e":[],
+"em":"2026-12-15"
+},
+"casa:sunset gigoia":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:tardezinha do broonks":{
 "e":[
@@ -1438,6 +1662,10 @@
 "RS"
 ],
 "em":"2026-12-03"
+},
+"casa:teatro citta":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:teatro clara nunes":{
 "e":[
@@ -1575,6 +1803,14 @@
 ],
 "em":"2026-12-03"
 },
+"casa:teatro municipal de santo andre":{
+"e":[],
+"em":"2026-12-15"
+},
+"casa:teatro municipal flavio razuk":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:teatro municipal gloria giglio":{
 "e":[
 "Av. dos Autonomistas, 1533 - Vila Campesina",
@@ -1711,6 +1947,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:the metal bar":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:theatro guarany":{
 "e":[
 "Rua Lobo da Costa, 849 - Centro",
@@ -1735,6 +1975,18 @@
 ],
 "em":"2026-12-03"
 },
+"casa:uniao imperial":{
+"e":[],
+"em":"2026-12-15"
+},
+"casa:vai da certo bar":{
+"e":[],
+"em":"2026-12-15"
+},
+"casa:vai dar certo rua":{
+"e":[],
+"em":"2026-12-15"
+},
 "casa:vandeck pub":{
 "e":[
 "Rua João Mendes Júnior, 569 - Jardim Professor Francisco Morato",
@@ -1742,6 +1994,10 @@
 "SP"
 ],
 "em":"2026-12-14"
+},
+"casa:varanda grill":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:varandas bar e gastronomia":{
 "e":[
@@ -1766,6 +2022,10 @@
 "SP"
 ],
 "em":"2026-12-03"
+},
+"casa:vila das patroas shows":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:vila kairu":{
 "e":[
@@ -1802,6 +2062,10 @@
 "ES"
 ],
 "em":"2026-12-03"
+},
+"casa:worlld brasilia":{
+"e":[],
+"em":"2026-12-15"
 },
 "casa:yacht club mairipora":{
 "e":[
@@ -34022,6 +34286,17 @@
 ],
 "em":"2026-12-11"
 },
+"https://www.ticket360.com.br/evento/34030/ingressos-para-festival-novabrasil":{
+"e":[
+{
+"fim":"2027-03-07",
+"inicio":"2027-03-07",
+"nome":"Festival Novabrasil",
+"url":"https://www.ticket360.com.br/evento/34030/ingressos-para-festival-novabrasil"
+}
+],
+"em":"2026-12-15"
+},
 "https://www.ticket360.com.br/evento/34033/ingressos-para-livinho-fazer-falta-tour":{
 "e":[
 {
@@ -35686,6 +35961,51 @@
 }
 ],
 "em":"2026-12-11"
+},
+"https://www.ticket360.com.br/evento/34766/ingressos-para-carnaval-eletronico-com-chemical-surf-pontifexx-leo-minas-e-franzz":{
+"e":[
+{
+"cidade":"Ilhabela",
+"endereco":"Av. Pedro de Paula Moraes, 616",
+"fim":"2027-02-07",
+"inicio":"2027-02-07",
+"local":"Sea Club Ilhabela",
+"nome":"Carnaval Eletrônico com Chemical Surf, Pontifexx, Leo Minas e Franzz",
+"uf":"SP",
+"url":"https://www.ticket360.com.br/evento/34766/ingressos-para-carnaval-eletronico-com-chemical-surf-pontifexx-leo-minas-e-franzz"
+}
+],
+"em":"2026-12-15"
+},
+"https://www.ticket360.com.br/evento/34769/ingressos-para-carnaval-lets-funk-com-mc-ig-petroski-e-cidy":{
+"e":[
+{
+"cidade":"Ilhabela",
+"endereco":"Av. Pedro de Paula Moraes, 616",
+"fim":"2027-02-08",
+"inicio":"2027-02-08",
+"local":"Sea Club Ilhabela",
+"nome":"Carnaval Lets Funk com Mc Ig, Petroski e Cidy",
+"uf":"SP",
+"url":"https://www.ticket360.com.br/evento/34769/ingressos-para-carnaval-lets-funk-com-mc-ig-petroski-e-cidy"
+}
+],
+"em":"2026-12-15"
+},
+"https://www.ticket360.com.br/evento/34771/ingressos-para-pacote-carnaval-2-dias-carnaval-eletronico-e-lets-funk":{
+"e":[
+{
+"cidade":"Ilhabela",
+"endereco":"Av. Pedro de Paula Moraes, 616",
+"fim":"2027-02-07",
+"inicio":"2027-02-07",
+"local":"Sea Club Ilhabela",
+"nome":"Pacote Carnaval 2 dias Carnaval Eletrônico e Lets Funk",
+"uf":"SP",
+"url":"https://www.ticket360.com.br/evento/34771/ingressos-para-pacote-carnaval-2-dias-carnaval-eletronico-e-lets-funk"
+}
+],
+"em":"2026-12-15"
 },
 "https://www.ticket360.com.br/evento/34776/ingressos-para-luana-zucoloto-esse-show-poderia-ser-um-e-mail":{
 "e":[

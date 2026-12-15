@@ -2430,6 +2430,10 @@
 "lat":-23.55787,
 "lng":-46.7249
 },
+"eco troca|sao paulo":{
+"v":2,
+"x":"2026-12-15"
+},
 "ecossistema anima|sao paulo":{
 "b":"Vila Olímpia",
 "lat":-23.5999,
@@ -6477,6 +6481,11 @@
 "b":"Taquaral",
 "lat":-22.87704,
 "lng":-47.04836
+},
+"santo rock bar|santo andre":{
+"b":"Casa Branca",
+"lat":-23.66493,
+"lng":-46.5179
 },
 "santonofre|sao jose dos campos":{
 "b":"Jardim Alvorada",
