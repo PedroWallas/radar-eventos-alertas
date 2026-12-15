@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/34501/ingressos-para-fabio-jr",
-  "titulo": "Ticket360: Sábado · 27 Fevereiro · 22h Fabio Jr Espaço Unimed São Paulo / SP",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34501/ingressos-para-fabio-jr",
-  "publicado": "2026-12-01T19:41:22.968253+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-12-01T19:41:22.968253+00:00",
-  "enviado": false
- },
- {
   "id": "fonte:ticket360.com.br/evento/34584/ingressos-para-ballet-de-kiev-world-ballet-tour-apresenta-o-lago-dos-cisnes",
   "titulo": "Ticket360: Domingo · 7 Março · 20h Ballet de Kiev World Ballet Tour apresenta O Lago dos Cisnes…",
   "fonte": "Ticket360",
@@ -27017,6 +27005,24 @@
    "trem",
    "falha",
    "l-sul"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "todas as regioes da cidade de sao paulo entraram em estado de atencao para alaga",
+  "titulo": "Todas as regiões da cidade de São Paulo entraram em estado de atenção para alagamentos na noite desta segunda-feira (14), conforme o CGE (Centro de Gerenciamento de Emergências), da prefeitura. Um alerta disparado pela Defesa Civil cita vento e ris",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zSUFtZnJNM29mN3o0QUdTcHBCMW5oazhOOGhUNUl1bnMwc2V6V083bFVsUTdqZVlsbTVodi1ydEpEeHVyVTBhSU90aHZDdGNTdkE?oc=5",
+  "publicado": "2026-12-15T04:30:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-15T07:10:56.983562+00:00",
+  "tags": [
+   "chuva",
+   "prefeitura",
+   "l-capital"
   ],
   "enviado": false
  }
