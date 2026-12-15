@@ -1,20 +1,5 @@
 [
  {
-  "id": "falha de sinalizacao afeta linha 5 lilas do metro de sp horas apos descarrilamen",
-  "titulo": "Falha de sinalização afeta Linha 5-Lilás do Metrô de SP horas após descarrilamento na Linha 9-Esmeralda",
-  "fonte": "G1",
-  "fonteUrl": "https://g1.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQY210VlZ2bjduWXZFTkw4WVhCeC1FYXBUZVhVM0pTTHJLUWtTNFIyMmViWmNseDhWV2xsSlhHRDZYQ0Jwcm8xbVBGblpPYldCdWJOMTBwb3haZWl5OHhneXpRQVBrNUh0OGJEQ19HZ2NMSng0SUk4WXl6Sy14Ri1mRy1ueEpTUFVnLWFjYWRNMzhvci1zY1N3U3I3blNEdm95WkljQkk0MlZDb3hWdE9uanBSYnY4a0ktcHJwcTJ4Y1BqYkVGeFo3Q1V4U0FLV0didkNIaUtxVzFNMmhaZjllUENrRF91OTI4MDQ3SlVwSGlXelBLcUVWc2htc0NQUXQxUzFWWlBjTdIBlgJBVV95cUxObXpkSTloM0tsa3A4TEhaNDlvM0lpNzhtQlFtUUJwbEdpaEtxeGFwRWNYc0lJcjliQXl1VExWdEZkQWhWRW1aUUlaWEdDMXZWRnhKLXNCOVZ5RlI4V3duX0tCLXdTeVBlSmk3U2hyaGhSQnA3bWR3c3hWcWozZmFXNXpjMHltbHNTRTc0d3oyME1OUVR1Skp3MVNYSkJlSHV2NFNVWXV2MEdJODFwdnpoeDJiSGNTcERfUHlQb2pXdXk0eW5XbWI3OVNxSlg2OThYc2NtSnlibTlCaklDRDV5M25PT0owMUVwSXBERkZKb1h1NDBfRHZrZDc0bXNuWUdZNm5iYkhySUdWMHhOU1VLS1pYazFwZw?oc=5",
-  "publicado": "2026-12-02T11:41:09+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "greve metrô São Paulo",
-  "detectadoEm": "2026-12-02T13:40:47.968308+00:00",
-  "tipoAlerta": "ruptura",
-  "linkReal": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/02/falha-de-sinalizacao-afeta-circulacao-da-linha-5-lilas-do-metro-de-sp-horas-apos-descarrilamento-na-linha-9-esmeralda.ghtml",
-  "enviado": true
- },
- {
   "id": "empresas de sumare podem reservar estandes para a feira do empreendedor 2027 do ",
   "titulo": "Empresas de Sumaré podem reservar estandes para a Feira do Empreendedor 2027 do Sebrae - Portal da Cidade",
   "fonte": "Portal da Cidade - Sumaré / SP",
@@ -27129,6 +27114,25 @@
   "tags": [
    "trem",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "jornada reviver 2027 com frei gilson abre venda de ingressos em rio preto",
+  "titulo": "Jornada Reviver 2027, com Frei Gilson, abre venda de ingressos em Rio Preto",
+  "fonte": "Diário da Região",
+  "fonteUrl": "https://www.diariodaregiao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0haNFdsRWIxampzSl9VdVI3Q0pmRWp3elVYQ0FCclhKTWFrekR4YkVNZk5wVFBwYWpoZHU0aFAyNHNfS05qMlRPYkFlUkVPUi03aThCdExJS3hqckllNUI4dlExRlBWZEVGNUltdW5wby14ZkJsaDNmNGwxTV90OTRDcWg1YUdXZjVjdktfdTFSLUk5ampfZDlnek1xcUpGOXN6ZnljTzRLamhvMWI0a2NLT0JhM2pBeWRnOEM3X3M?oc=5",
+  "publicado": "2026-12-15T11:54:16+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José do Rio Preto 2027",
+  "detectadoEm": "2026-12-15T14:11:17.779357+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "l-interior",
+   "outros"
   ],
   "enviado": false
  }
