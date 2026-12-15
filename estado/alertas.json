@@ -1,47 +1,5 @@
 [
  {
-  "id": "capital inicial supera 20 mil ingressos vendidos para show de 45 anos e lanca fe",
-  "titulo": "Capital Inicial supera 20 mil ingressos vendidos para show de 45 anos e lança ferramenta para fãs montarem setlist",
-  "fonte": "Pretessências",
-  "fonteUrl": "https://www.pretessencias.com.br",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd1pTT0VUUm9kS2JyajVuNWd6REdnX05YWUJ1M000Ynh2RUUxdWo1eWJHdFd3T0J2N2VycmUtT2tBb1I2Q1UwZlJYU0o5WG9VaWQtRFpkaC1rMV9sTzM2akVXYU9HX3FlUDZ4YmpkMGZNT1VmN09ITlpsMnViMW9mOXlUcERPbmxsU0drelpsZXNvUXJMeEc5elBkTFpubnhxTEtCTWFqOXVta0hmUE5V?oc=5",
-  "publicado": "2026-12-02T16:33:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Capital Inicial\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T02:32:31.492146+00:00",
-  "artista": "Capital Inicial",
-  "enviado": true
- },
- {
-  "id": "o problema gerado em venda de ingressos dos shows de sandy e junior",
-  "titulo": "O problema gerado em venda de ingressos dos shows de Sandy e Junior",
-  "fonte": "VEJA",
-  "fonteUrl": "https://veja.abril.com.br",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQams5WUdGSWV4amJHMGwxMVB4OWxIeE85S0pKdUp5T242eDYxenNUOXhRV21jRFBVUk5vbFRzUGNrS21WamVxT3diVTV4cWxDcFhUeXltTkZEdV9pOTlLUzNvc0Y0YzkzSG9EWHIyMUhkcVppZkhoLUZKZU95RnhJaVZYQ0ZfdVh4NU9HWFFxVUowQnI1UmJ6MXg4NUhoRldvLUtOMg?oc=5",
-  "publicado": "2026-12-01T14:29:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T02:32:33.462693+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
-  "id": "entenda o que fez pre venda dos ingressos para show de sandy e junior ser adiada",
-  "titulo": "Entenda o que fez pré-venda dos ingressos para show de Sandy e Junior ser adiada",
-  "fonte": "Notícias da TV",
-  "fonteUrl": "https://noticiasdatv.uol.com.br",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ0FTQlFxanMwc05hOXlmUzlKNUtNRG5TeXBQR2dEYzZWYzZvSFk0c29YckRVOURjVTBhRFFrT2VXa0NaQlB5di1ueUo2VkwwXzl2bFE3eWdQU2NHWG9ZcDFtOHBxeGdEV2NfcThSWWpxcXRaaVB0Z0lBUG9HdTlTNHV3NnFEUFhDT09saVRBMFZCcHhqR1FxZGpPWWxlalNpUVh2NEtzV3lsVDV2TVFBRjZDQzBaUDhvSERPb0tXZ1d2Y0pmU1dHd0o4bDBrZ9IB3AFBVV95cUxOVFhNdnJ1VFRlVlRpRk1mRUluN0o4eHBwZEN4eWtHOGZkYndDS080R0s0bnU3TU42QVZ2SXFobzVaeE5pQlJLU2hzbmxRZGVrRm13aUtvMlNjMHZVbXVxQTlzaU5Gckk3NG1ETFlTdnVVMjJMVnozOVhvZG5uNjkzUjVmWDZIb3c3akc5UnNPNW5vTzlkeUNMNXo0cnR6TmUxQ3I3OFFVbjBQNDlMdWVQa2l5bGJReUE1MnJmLU1BLUtuSWFWZDd5QVRzUmJ6eFFFdUxiN3JseU9CUEFT?oc=5",
-  "publicado": "2026-12-01T13:40:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T02:32:33.463039+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "sandy e junior abrem venda geral de ingressos nesta quinta",
   "titulo": "Sandy e Junior abrem venda geral de ingressos nesta quinta",
   "fonte": "Vitória News",
@@ -27369,6 +27327,62 @@
   "tags": [
    "chuva",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "centimillimental cancela show em sp veja como pedir reembolso",
+  "titulo": "Centimillimental cancela show em SP; veja como pedir reembolso",
+  "fonte": "89 A Rádio Rock",
+  "fonteUrl": "https://www.radiorock.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbFotR1BuZndaQlBQSHRfVThzSlpJQk5KZW5mT0paQjhheTRsTDlwSkV1WURxNHNTSU8xMTI3QnhiZ1NNaG9yeEx1NWhDdmtCY2ZKNGt4Y1NuQUZKaWZOVmhDS0hWS2htS1dUQ3FzSzdWeG1LVFVKc1JqMHVVbWM4SW9MU0xyeEstUmw0Zk9wcHc?oc=5",
+  "publicado": "2026-12-15T15:34:46+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "show São José dos Campos 2027",
+  "detectadoEm": "2026-12-15T19:11:29.821198+00:00",
+  "tipoAlerta": "mudanca-data",
+  "tags": [
+   "f-cancel",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "santos abre inscricoes para projetos culturais nesta quarta feira",
+  "titulo": "Santos abre inscrições para projetos culturais nesta quarta-feira",
+  "fonte": "Prefeitura de Santos |",
+  "fonteUrl": "https://www.santos.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRzd0RlB1UEp6Y18zVGVVLWkwd3hDYlliQ0V0UEloRlZwX3JRUW1TRURoeURXV0ZzekFoc1gxd2UtWTB0Ym1RczlVbzVwc29STVlabXRFaExQbF9QQTRlLWk3OHptekRBMWhidVFqdkpzZWpPaHBXcEU2M21LVWQ3VmNXR0wxNFg0aFpWRnpLNS0tNFJuZlFOS0F1bThmdG1qMkd5Qkxxc3M?oc=5",
+  "publicado": "2026-12-15T18:42:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-15T19:11:32.635940+00:00",
+  "tags": [
+   "l-santos",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ep games 2027 esta com ingressos a venda em campinas veja atracoes",
+  "titulo": "EP Games 2027 está com ingressos à venda em Campinas; veja atrações",
+  "fonte": "ACidade ON",
+  "fonteUrl": "https://www.acidadeon.com",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdkVjQjVIa2Q3WlBCalhnSTVPMVFaMi13bGZGQ2Z5dUl4SmJXVjlISWpMaUo1ZW5ZWVVLUVY1RzlRTnI0TlNqREdELVFaSXllbVdDS2N5d3J3b01sVF9WdkNvdFVRTUpjSkpPbXdyXzJwS2xJQ2kweWVWeE5JbFUyNDJSX1dBeHpEZHg4eGhITV8zdzlpSDhPaWYzbFBocnVhRm9sbkpEY3BsZ1RrZlp4YllGX2NMbENjWEHSAb8BQVVfeXFMT0xSc25FZ3ZYT3lnTk5xVzIzaEJTbW9zbUhTTDdjWU5HSFJ5Zk9rRlFVektpa3c4ZFFOSnRlVU0yQldLRWpMSzlmdHIyNXVVbTVial9mNHAzUkw0aFBzc1U4R3FrV3JmRFNRaEhYeDdyYS1TNS1pUGNxWEFTNWprR2t1MmV5UGRJM2l5cmhUd0tUaDZadXVkWlZvaDRqZFRJX0JPelpMbnNxbjRKNUdGOHpLTEQxM1M2SGZ1MmxyTVU?oc=5",
+  "publicado": "2026-12-15T18:53:17+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival Campinas 2027",
+  "detectadoEm": "2026-12-15T19:11:44.728959+00:00",
+  "anuncio": true,
+  "tags": [
+   "games",
+   "f-venda",
+   "f-atracoes",
+   "l-interior"
   ],
   "enviado": false
  }
