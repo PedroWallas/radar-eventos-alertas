@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:expocenternorte.com.br/eventos/circuito-doutor-ie-2027",
-  "titulo": "Expo Center Norte: Circuito Doutor-IE 2027 O Circuito Doutor-IE é um evento técnico automotivo voltado a…",
-  "fonte": "Expo Center Norte",
-  "link": "https://www.expocenternorte.com.br/eventos/circuito-doutor-ie-2027",
-  "publicado": "2026-12-02T18:41:23.572135+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: expocenternorte",
-  "detectadoEm": "2026-12-02T18:41:23.572135+00:00",
-  "enviado": true
- },
- {
   "id": "fonte:expocenternorte.com.br/eventos/smart-city-business-congress-2027",
   "titulo": "Expo Center Norte: Smart City Business Congress 2027 O encontro que conecta lideranças, soluções e…",
   "fonte": "Expo Center Norte",
@@ -27239,5 +27227,25 @@
    "show-outros"
   ],
   "enviado": false
+ },
+ {
+  "id": "the town 2027 pista premium esgota em 15 minutos veja ingressos disponiveis",
+  "titulo": "The Town 2027: Pista Premium esgota em 15 minutos; veja ingressos disponíveis",
+  "fonte": "Mercado e Eventos",
+  "fonteUrl": "https://www.mercadoeeventos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU2lZVEdjb3VtNWVWcmpDSEZTM3RiTVNzOFpLOUNkRURwQ29CaXpES3JCQ29jbmJoSXQ5cnNiWk96R2pCMk1OM1FtSTRsdk5naGVvdnR2Sk9qNVNHczlfMUM5ZVhKTWxJamQzOEl1eHpOTFpfTng4U190eGRyV21vN2c4N25DUmpOYmpfU3p2RENxR0VtV2FyeC1nY2JxRm9zdUlhbUJtNFhsU2dQT0VoT2JVVUU4WEZkazNIUEx3ZFZkbGNERHNz?oc=5",
+  "publicado": "2026-12-15T16:32:58+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "festival gastronômico São Paulo 2027",
+  "detectadoEm": "2026-12-15T16:51:38.825647+00:00",
+  "anuncio": true,
+  "linkReal": "https://tmc.com.br/entretenimento/the-town-2027-ingressos-pista-setores/",
+  "tags": [
+   "the-town",
+   "f-venda",
+   "f-esgotado"
+  ],
+  "enviado": true
  }
 ]
