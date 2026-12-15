@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:expocenternorte.com.br/eventos/arnold-south-america",
-  "titulo": "Expo Center Norte: Arnold South America \"O maior evento multiesportivo, de nutrição, saúde, bem-estar,…",
-  "fonte": "Expo Center Norte",
-  "link": "https://www.expocenternorte.com.br/eventos/arnold-south-america",
-  "publicado": "2026-12-02T14:11:32.275373+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: expocenternorte",
-  "detectadoEm": "2026-12-02T14:11:32.275373+00:00",
-  "enviado": true
- },
- {
   "id": "video falha causa paralisacao nas linhas 11 e 12 de trem em sao paulo",
   "titulo": "Vídeo: Falha causa paralisação nas linhas 11 e 12 de trem em São Paulo",
   "fonte": "CNN Brasil",
@@ -27153,5 +27141,25 @@
    "f-venda"
   ],
   "enviado": true
+ },
+ {
+  "id": "the town 2027 abre venda de ingressos com bon jovi e calvin harris",
+  "titulo": "The Town 2027 abre venda de ingressos com Bon Jovi e Calvin Harris",
+  "fonte": "Diário do Centro do Mundo",
+  "fonteUrl": "https://www.diariodocentrodomundo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY3JjdzdaY2s0QkpLVjY3M0JXMl9UcERCbW1fb1JhZ2RWRUpDZDF0bTJhQ1R5TFRta2N6UHlFaG5zd1JIWE1USmtuT18tVi1sbGFGMi1xcmVjNTlzWWh4cTRJWFhTUFh2c3BZVkg2QWNuREJCTlFJQk91RUlMUThrVlc5OTVXLVBfam5MbGRqREJuUQ?oc=5",
+  "publicado": "2026-12-15T13:39:57+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Bon Jovi\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-15T14:32:26.152441+00:00",
+  "artista": "Bon Jovi",
+  "tags": [
+   "rock",
+   "eletronica",
+   "the-town",
+   "f-venda"
+  ],
+  "enviado": false
  }
 ]
