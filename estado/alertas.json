@@ -1,33 +1,5 @@
 [
  {
-  "id": "jao recebe erika hilton liniker pabllo vittar e anavitoria como convidados em sh",
-  "titulo": "Jão recebe Erika Hilton, Liniker, Pabllo Vittar e ANAVITÓRIA como convidados em shows da turnê",
-  "fonte": "Agora RN",
-  "fonteUrl": "https://agorarn.com.br",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV0ZIWVg5Z2o0WHpwQzNkR2tMZDJnbTY5eDB4TXZRUkRBRmpVWF92UHdGU3dCc2FrOHdzWUlRNF9kR3JFMjd0LVJiLUlqLXZIdzFMMTFfUlF3T3VlSUR0UFVGbmZKQVpKa2RGVkY2SlFxbG1FOU4weVRORTNzTlkzME9mTQ?oc=5",
-  "publicado": "2026-12-01T19:35:16+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Jão\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T02:32:18.020737+00:00",
-  "artista": "Jão",
-  "enviado": true
- },
- {
-  "id": "ingressos para show do capital inicial em rio branco ja estao a venda confira da",
-  "titulo": "Ingressos para show do Capital Inicial em Rio Branco já estão à venda; confira data, valores e local - A",
-  "fonte": "Acre Agora",
-  "fonteUrl": "https://acreagora.com",
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcnNqX1o4aGM2bkFfRlFpSmdIU1pPTXJud2Y0YWgtLVl2WUwza21DTzZsZGVjODNoYXhGV1g2MmJpRk5PQW9menFOWFpCckltYXRkMXdfNGRaVjVIc2pHNWdvclNMU1hocmc4LUhnZU1BeHg0enVMWVpOOGxiekVVU2FjeWVhQmY4ZkVfLWUtWUNweUwwcC1fRVdLTUtDYlg4VXFqTXBLQ2I4amNDbl91VGg1TEZPaDB2MFIxMVMtRDMyeV96ZGpXaTRvcVo4NHllV21JajZqX3phTkE0SWs3MkN2UdIB6wFBVV95cUxOd3pvX1pEY0tLMVFadDRvN1RUbW1hdjFBeHEydWNvYzd4QTdoT2t0dnpxMUQxU0x2QndfV0hqUFBoT2p0T0J4QjZETzdDV2VDa0ppOVpsUjBhek9WSUdJMnAxMC1CcENaYnpoNHV0c1piSTN1SDZ1R3oxMEJvM2JidE1Da2FiSnVpeENkSXFWczhXNEl2MHE1aDBGcHJOSk9UNHJCTU9GbVRWT20zM2JKbTBCcFQzb19YT0ludkNUT1lHTk8zdnRjRmliRTZJc0xmTkVlMDI0cklKYjg0TDJ3cXh5RUxaeXFRaEZJ?oc=5",
-  "publicado": "2026-12-02T21:29:29+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Capital Inicial\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T02:32:31.491767+00:00",
-  "artista": "Capital Inicial",
-  "enviado": true
- },
- {
   "id": "capital inicial supera 20 mil ingressos vendidos para show de 45 anos e lanca fe",
   "titulo": "Capital Inicial supera 20 mil ingressos vendidos para show de 45 anos e lança ferramenta para fãs montarem setlist",
   "fonte": "Pretessências",
@@ -27359,6 +27331,44 @@
   "artista": "Jão",
   "tags": [
    "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "fest da firma 2026 veja horarios e line up do evento em sp",
+  "titulo": "Fest da Firma 2026: veja horários e line-up do evento em SP",
+  "fonte": "Billboard Brasil",
+  "fonteUrl": "https://billboard.com.br",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Lak1tZHIycklkTUo1a0VlUzFJWW8wb3llTnR3a3E3UEplZDZ5c1phbEtjUmRKWElWQVlYb1I1RzFTTGl6dUR5S09RTkFrenZRYzE5REZzTzVXY3lWMDB6VHRKcUc2czZkZmd1TlpqTzVYdw?oc=5",
+  "publicado": "2026-12-15T18:45:51+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-15T19:00:51.160891+00:00",
+  "anuncio": true,
+  "linkReal": "https://billboard.com.br/fest-da-firma-2026-horarios-line-up-sp/",
+  "tags": [
+   "festival-musica",
+   "f-atracoes",
+   "f-guia",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "devido as fortes chuvas registradas entre a noite de segunda 14 e a madrugada de",
+  "titulo": "Devido às fortes chuvas registradas entre a noite de segunda (14) e a madrugada desta terça-feira (15), a cidade de Mogi das Cruzes amanheceu com diversos pontos de alagamento. Alguns moradores afirmam que estão ilhados em suas casas ou seus bair",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13ZkpoYTJWemNjMERTLW80TnRnanh5WFJJQl9DMExsY0Y0MWt5NDBYNC1IeVh3X2RGR2I4VmlxT043cVBEUHI5d1pwZFFVd3JDRHM4NzFB?oc=5",
+  "publicado": "2026-12-15T18:48:46+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-15T19:00:57.006090+00:00",
+  "tags": [
+   "chuva",
+   "l-grandesp"
   ],
   "enviado": false
  }
