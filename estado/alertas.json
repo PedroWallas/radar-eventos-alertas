@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/34587/ingressos-para-belo-in-concert",
-  "titulo": "Ticket360: Sexta · 26 Fevereiro · 22h Belo In Concert Espaço Unimed São Paulo / SP",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34587/ingressos-para-belo-in-concert",
-  "publicado": "2026-12-01T19:41:22.968253+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-12-01T19:41:22.968253+00:00",
-  "enviado": false
- },
- {
   "id": "fonte:ticket360.com.br/evento/34501/ingressos-para-fabio-jr",
   "titulo": "Ticket360: Sábado · 27 Fevereiro · 22h Fabio Jr Espaço Unimed São Paulo / SP",
   "fonte": "Ticket360",
@@ -27011,5 +26999,25 @@
    "f-venda"
   ],
   "enviado": true
+ },
+ {
+  "id": "falha na linha 9 esmeralda leva passageiros a bloquear avenida em frente a estac",
+  "titulo": "Falha na Linha 9-Esmeralda leva passageiros a bloquear avenida em frente à Estação Berrini",
+  "fonte": "BNews SP",
+  "fonteUrl": "https://www.bnewssaopaulo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTEpjTTNhdTlNckhjV21qRW5DUWJOM1VXX2NLR0FoNzAxWDhocmdXNnJVVjBxZ1BtcEhRQ1YzLWhtX0xrVUFjRDlLZUFBdXdWT0hrQ0VFRjNhV2s1MWFSVVh2YUNUSllPOENhekxxcXhCUjBEbmdLS05mbEJoS2QxOFM4dUFTN1hQdUthWTJzM3AwR0Jwc2t2dTNaUEFPY3hRckZWN0J5cDZ4bHNxSWhMb0syMlQwTmdsRkY0ZElJb3N3M1BUVnowODN2UFF0OVlLT2xTcklQUHpNZUh0MFZF0gHkAUFVX3lxTE50b0hmczI4dGVlbzdCWEpBSDJBaXNmVGlZMDFrY0hDQTF2ZV9VNTlqX3diR0I5N3hZMGtFRF9yMFFhSUNESHI4dF9QbDdyaXdRQXl4WEU3X0NQVHBVY1I4eGNnOEZwLWlsdW9vNEV6R3dpWlozcy1IazBobTMxbFZWRTVFZnFHSm5ERDJpZGdVbC1HR2pVQ2xjdmw2Nk4tSzVfSVZZTUZkUGF4T1Bvb1hMbXUtY255RkFLZmw1bFpFcGtQVDl4RlZaX1g2V2JKN3V6YjM5VjVtaDN0UGV0b0pRUUJ0ag?oc=5",
+  "publicado": "2026-12-15T02:54:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "Copa do Mundo Feminina 2027 São Paulo",
+  "detectadoEm": "2026-12-15T06:51:15.101984+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.bnewssaopaulo.com.br/noticias/politica/falha-na-linha-9-esmeralda-leva-passageiros-a-bloquear-avenida-em-frente-a-estacao-berrini.html",
+  "tags": [
+   "trem",
+   "falha",
+   "l-sul"
+  ],
+  "enviado": false
  }
 ]
