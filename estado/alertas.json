@@ -1,18 +1,5 @@
 [
  {
-  "id": "sao paulo apresenta atrativos e empresas paulistanas em road show na iltm cannes",
-  "titulo": "São Paulo apresenta atrativos e empresas paulistanas em Road Show na ILTM Cannes 2026",
-  "fonte": "Prefeitura de São Paulo",
-  "fonteUrl": "https://prefeitura.sp.gov.br",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdjJLSmxRaWJ0WUY1SjNxWXU3UWhER0FsYkxMSFl5MWJWX2dXdklscEhOQ0szUzNMeWg0aGNWd3M0R05pbTB2VEhGYlhBbGR0SnRDVEdVNWM2djFLWTBhczFKYkRRTTNKV3FCdkY3T2xiT05HMXZfb2RfV19xSEJ0blNMNFhqb2paNUZ2SFBtZWJKWEMxUUM2MXY4b29aRGhHNDlpcF9HeHVTdFNNSWxMeHB5U01aR2M3YXpoUmtnaHVRMGVZMEpkUmpNcWw1dw?oc=5",
-  "publicado": "2026-12-02T14:36:59+00:00",
-  "prioridade": "CRITICO",
-  "rotulo": "🚨 MEGASHOW / PAULISTA",
-  "busca": "feira de negócios São Paulo 2027",
-  "detectadoEm": "2026-12-02T14:41:05.539534+00:00",
-  "enviado": true
- },
- {
   "id": "fonte:ticketmaster.com.br/event/babymonster",
   "titulo": "Live Nation Brasil: BABYMONSTER 2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN SÃO PAULO Pré-Venda Weverse e…",
   "fonte": "Live Nation Brasil",
@@ -27166,5 +27153,24 @@
    "the-town"
   ],
   "enviado": true
+ },
+ {
+  "id": "xuxa confirma turne com o ultimo voo da nave e data de show em brasilia",
+  "titulo": "Xuxa confirma turnê com o Último Voo da Nave e data de show em Brasília",
+  "fonte": "Jornal Metropolitan",
+  "fonteUrl": "https://jornalmetropolitan.com.br",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KQkVvZnVTME4zQTlIVXBzNjNWcDlhNmJFT2JTNmx6NFdSXy15V1BtcmR4VS0xRFFIbFozdnhCTFNVR201WWhjNkxCNkZ0c1ZvVlEzUFhYdzVoQUM2ZUY5UEJYV3BXYjd3Q19jV2dHY1JiRkctWVE?oc=5",
+  "publicado": "2026-12-15T14:21:19+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-15T15:22:06.532321+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "aeroporto",
+   "f-anuncio"
+  ],
+  "enviado": false
  }
 ]
