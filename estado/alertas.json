@@ -1,19 +1,5 @@
 [
  {
-  "id": "foo fighters pode entrar em hiato apos fim de turne diz dave grohl",
-  "titulo": "Foo Fighters pode entrar em hiato após fim de turnê, diz Dave Grohl",
-  "fonte": "Estadão",
-  "fonteUrl": "https://www.estadao.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNEYwTXljRXJOLXpkLXpaYnZnV1ZrWTJQVXBsOXYyaHZsYTVOeVZRajhId1dTcjFqeHBtQncteVo2cDVjMF9kLS1MV1c5MnFrVDZUemZhbjhLQVhlT1F6SW45SW9DWVktX0hnQnhzUXAxYkNJSW9OMlJEcHAxR0hkMThhTlhkbGhKU0Mtdk9EWHE1ZFdURkVRV19Cc1lrS0ZuUUtnbjJuaVo5ZWtDYml2QnFhd216dGYxQnFQZGcyQXo?oc=5",
-  "publicado": "2026-12-02T14:14:12+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Foo Fighters\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T03:22:02.720201+00:00",
-  "artista": "Foo Fighters",
-  "enviado": true
- },
- {
   "id": "de martinho da vila a ivete sangalo samba e pagode dominam turnes",
   "titulo": "De Martinho da Vila a Ivete Sangalo: samba e pagode dominam turnês",
   "fonte": "Billboard Brasil",
@@ -27460,5 +27446,22 @@
    "f-esgotado"
   ],
   "enviado": true
+ },
+ {
+  "id": "lola young geese e adela estao nos cinco sideshows do lollapalooza brasil 2027 e",
+  "titulo": "Lola Young, Geese e ADÉLA estão nos cinco sideshows do Lollapalooza Brasil 2027 em São Paulo",
+  "fonte": "escutai",
+  "fonteUrl": "https://escutai.com",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yMHcySWJLM3pkTV8wX1JubjB5Tlh6c2doRG1lWW13M0VkSnd1MlBXVkVGVmQ5WkJNY0ZXdmdfMG9QakVpanp2Mm1sallmcEpQZHRQQW8xTFI5MlhSWXZEeFYzd0JIUQ?oc=5",
+  "publicado": "2026-12-15T21:47:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Brasil Game Show 2027",
+  "detectadoEm": "2026-12-15T22:11:14.109304+00:00",
+  "tags": [
+   "lolla",
+   "l-capital"
+  ],
+  "enviado": false
  }
 ]
