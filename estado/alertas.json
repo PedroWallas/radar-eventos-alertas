@@ -1,31 +1,5 @@
 [
  {
-  "id": "a febre instala se na proxima bienal de sao paulo",
-  "titulo": "A Febre instala-se na próxima Bienal de São Paulo",
-  "fonte": "Público",
-  "fonteUrl": "https://www.publico.pt",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN1l6S3ZZZVVOSG10eUVNUVgwRE5OcC03NnNqTkVyU25IeFg5OEF3eldncUJZeF9YM3dudGMxcUFlNWJmaDN6OWsxTW5GdVhpS3pCMlBlWGozMjBOTEpnaHNTalA5YWhXZ3NrQmZ0NmVrdW1ySGhYT0VDbGhMNEtVZkpxWG1zNlhuRDY3V3JnY0xYYnJhanM1TVVra1YzZzRYa2xpcFRpNTU?oc=5",
-  "publicado": "2026-12-01T17:06:04+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Bienal do Livro São Paulo 2028",
-  "detectadoEm": "2026-12-01T17:41:06.054281+00:00",
-  "enviado": true
- },
- {
-  "id": "opiniao falta um mes para 2027 mas ja temos um compromisso inadiavel para marcar",
-  "titulo": "OPINIÃO | Falta um mês para 2027, mas já temos um compromisso inadiável para marcar na agenda. A notícia veio há poucos dias: em julho, Sandy e Junior vão fazer seis shows no Nubank Parque, em São Paulo. O coração da gente chega a fazer turu turu",
-  "fonte": "Instagram",
-  "fonteUrl": "https://www.instagram.com",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kalV1OUY1bE5aZDctYnhDZnpNY2ZoMnRrYWJySnAzbWZzRzVQNDdyRHVMVWxEYm5Qd3VCWlQyRXZFVDhyaGplVmFaX2pram9PZGZuSEJB?oc=5",
-  "publicado": "2026-12-01T17:54:17+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-12-01T18:01:02.975769+00:00",
-  "enviado": true
- },
- {
   "id": "ele ja esta entre nos ed sheeran foi visto por fas em sao paulo nesta segunda fe",
   "titulo": "Ele já está entre nós! Ed Sheeran foi visto por fãs em São Paulo, nesta segunda-feira (30). A influenciadora Fefe Schneider foi uma das brasileiras que registrou o encontro. O ruivinho se apresenta na capital paulistana neste fim de semana, nos dias 5 e 6, no",
   "fonte": "Instagram",
@@ -26934,6 +26908,43 @@
   "tags": [
    "restaurantes",
    "esporte-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "djavan abre show em sp com sucesso sina assista",
+  "titulo": "Djavan abre show em SP com sucesso ‘Sina’; assista",
+  "fonte": "Portal Lineup",
+  "fonteUrl": "https://portallineup.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFdsQTFJNER0dzlFZy1qWjNscDg2ZXZaTjJpcjE3a2stLV9YYUpGbDAwOHVlYTZwS3NLUEplU09BVHZQaF9nazdmRG01NXU4UmhlWm1DdjFIanhnczFFOEJQMGVKTF9vQjVScHhZTFg5NHFnVWdlQ0c0c2RzWGxaUURRNUVQRjJXV0Vv?oc=5",
+  "publicado": "2026-12-14T00:14:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-15T00:20:48.854065+00:00",
+  "tags": [
+   "pop-br",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sandy e junior ingressos para seis shows em sao paulo estao esgotados",
+  "titulo": "Sandy e Junior: ingressos para seis shows em São Paulo estão esgotados",
+  "fonte": "GZH",
+  "fonteUrl": "https://gauchazh.clicrbs.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObDhCWDFvcnE5SExiaG1HbW5iQ2U3a0NOYUtKUW15NzhXZmI2QXBVcnNnRy1PNkFBZUxWZGJHR0N2blNSd1U2dmRIalBGV1FSRlpxRWtVandFbHJWV1hscXpJb056bHFuRHViVGxGYU9UaG5KczFEZ09Ia0RTOTZ3cTloZVpJSkVpVGpHU0FYWnV6LVR3bzNIVnFZX3d2VGpxNjNpNHp0M2xEb3ZxUzVqODdRV3JwSWZyYVRocmN6NjRpU25Yc3hLVlZKTUlOMmRtWWV0VU9Dd1k3aW12THRLQnlPQzZxRGtiUjdFQmJmU2kwU0Y5UXZyWi1qLWJGS29QWlE?oc=5",
+  "publicado": "2026-12-14T23:17:19+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Nubank Parque",
+  "detectadoEm": "2026-12-15T00:21:03.241083+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-br",
+   "f-venda",
+   "f-esgotado",
    "l-capital"
   ],
   "enviado": false
