@@ -1,43 +1,5 @@
 [
  {
-  "id": "agenda:david-phelps-the-speak-of-love-tour-brazil-2027-01-25-3550308",
-  "titulo": "David Phelps - The Speak of Love Tour Brazil · 25/01/2027 · Vibra São Paulo, São Paulo",
-  "fonte": "Uhuu",
-  "link": "https://uhuu.com/evento/sp/sao-paulo/david-phelps-15901",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401102+00:00",
-  "evento": {
-   "nome": "David Phelps - The Speak of Love Tour Brazil",
-   "inicio": "2027-01-25",
-   "fim": "2027-01-25",
-   "local": "Vibra São Paulo",
-   "tipo": "Show"
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:sampagode-gravacao-de-dvd-alexandre-pires-2027-01-27-3550308",
-  "titulo": "Sampagode Gravação de DVD Alexandre Pires · 27/01/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34499/ingressos-para-sampagode-gravacao-de-dvd-alexandre-pires",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401123+00:00",
-  "evento": {
-   "nome": "Sampagode Gravação de DVD Alexandre Pires",
-   "inicio": "2027-01-27",
-   "fim": "2027-01-27",
-   "local": "Espaço Unimed",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:freya-skye-stars-align-tour-2027-01-27-3550308",
   "titulo": "Freya Skye: Stars Align Tour · 27/01/2027 a 28/01/2027 · Audio, São Paulo",
   "fonte": "Ticketmaster",
@@ -27619,5 +27581,45 @@
    "outros"
   ],
   "enviado": false
+ },
+ {
+  "id": "transporte em sao paulo enfrenta caos com falhas no metro e trens",
+  "titulo": "Transporte em São Paulo enfrenta caos com falhas no metrô e trens",
+  "fonte": "band.com.br",
+  "fonteUrl": "https://www.band.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOXE0c19HUUVMVzJPTXJkVHdXV2Q2enAyaU9tWXhuWnVWX2htZ1lVLXBIa0thMnlFOVJLLUNXMzVobWNzSHdoUy12Z2FzSzBhQTh1bHBvS0c0b1JXZlp3V3ZHR0xXNXBybE1qZ3RnekVQX2lZTkU0czdlQ3pNWWJEdzBhcWV3cEJwelp4bVh1MG1nbzZXX3diR1hnR0Rhd1YtSjdQSjhJLXU?oc=5",
+  "publicado": "2026-12-16T22:49:08+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "Fórmula E São Paulo 2027",
+  "detectadoEm": "2026-12-16T23:41:32.661268+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "metro",
+   "trem",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "lollapalooza brasil 2027 four tet e tomora farao show extra em sao paulo",
+  "titulo": "Lollapalooza Brasil 2027 | Four Tet e TOMORA farão show extra em São Paulo",
+  "fonte": "www.jwave.com.br",
+  "fonteUrl": "https://www.jwave.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGwzcm9jOHBadmtUbk1PSjNQZnRIeG9ONkczblM0bXYzN215Y05sc0J2Nk9qaDlpR0VTbndWc19QNzJVVmI4UHdVbG9KclJqcHBlVUZrQ1BSbEZ2V3BRQkgtYzVyUXV3TFNwQWNHMjlabGQ2di1qQnlKZFVRSkRLZVhpcmliR2lnU3F6Smc1YTdTTmFuZ2p2NWRrREFwamVPa01nUVhxZEZnZw?oc=5",
+  "publicado": "2026-12-16T23:27:28+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "festival gastronômico São Paulo 2027",
+  "detectadoEm": "2026-12-16T23:42:05.765971+00:00",
+  "anuncio": true,
+  "tags": [
+   "lolla",
+   "f-extra",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false,
+  "naFila": true
  }
 ]
