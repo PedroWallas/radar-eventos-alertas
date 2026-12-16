@@ -1,18 +1,5 @@
 [
  {
-  "id": "museu felicia leirner recebe exposicao com 100 aquarelas sobre aves de campos do",
-  "titulo": "Museu Felícia Leirner recebe exposição com 100 aquarelas sobre aves de Campos do Jordão a partir de sexta-feira (4)",
-  "fonte": "T7news",
-  "fonteUrl": "https://t7news.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZ1dnT1k1Q0ZYTU9fcklYRFBhNUUwNU9xRURzb0FHRjl3cVZ4d2JqaThmcmN1YWJtREhieDhqMHhWcjRKVjlnSUdBNHBsZ2xBc0lrSkN0UHJCUWdEXzVUVFNUTS0tQll2MDZjNGc1TTVEM25XbTZVZjYyWmo2b09UMVpuQTRBdXcxRzExdkw0TElVZWRvRXlkLU9rTndzclRabmEyWi1zbkhRZEI2R0ZTRlV4SkxROG1HT29NUlZHb0NKRkQ0NEl0UUZNWGR2cXNtdHZGMmVuak9qcG8?oc=5",
-  "publicado": "2026-12-02T18:07:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Campos do Jordão evento 2027",
-  "detectadoEm": "2026-12-03T03:51:35.233532+00:00",
-  "enviado": true
- },
- {
   "id": "sim sao paulo 2026 veja os showcases confirmados nesta edicao",
   "titulo": "SIM São Paulo 2026: veja os showcases confirmados nesta edição",
   "fonte": "Alpha FM 101.7",
@@ -27554,6 +27541,26 @@
   "detectadoEm": "2026-12-16T08:10:42.402199+00:00",
   "tags": [
    "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "bloco do silva anuncia edicoes no rio de janeiro e sao paulo ingressos a venda",
+  "titulo": "Bloco do Silva anuncia edições no Rio de Janeiro e São Paulo; ingressos à venda!",
+  "fonte": "Poltrona Vip",
+  "fonteUrl": "https://poltronavip.com",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbGRPWVFzYXdBaHRZaVVIakZSNEZyVXJ2QWV2aEdoczJ4azI5X3dQdjlncm1IU2Vyc3VUcGplSkVXX0RYMGVSOUhqdTZtdi10Zk1sQmRNd254U1o2U01kTkZSZktGXzZ0djlucUZHLS1sa0xOSFdGdC1wX0EtSWMtempyV1NLRG9hTHdBYkRIMkhUSDYxenZiYTNmMDRVQ01EUTYzRw?oc=5",
+  "publicado": "2026-12-16T11:08:38+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "Carnaval São Paulo 2027 blocos",
+  "detectadoEm": "2026-12-16T11:11:38.945455+00:00",
+  "anuncio": true,
+  "tags": [
+   "carnaval",
+   "f-anuncio",
+   "f-venda",
    "l-capital"
   ],
   "enviado": false
