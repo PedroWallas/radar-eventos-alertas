@@ -1,11 +1,5 @@
 {
  "chaves": [
-  "draymond green e duvida no warriors contra o cavaliers ao lado de melton e bassey",
-  "concurso prefeitura de monte mor sp 20 vagas de guarda",
-  "nota de corte sisu o que sao e como consultar as medias de anos anteriores",
-  "juju salimeni exibe coxas saradas e aposta em look repleto de cristais para ensaio da barroca zona sul",
-  "arcos da lapa recebem mutirao de saude e servicos sociais nesta terca",
-  "grupo bmw confirma 12 lancamentos no brasil em 2027 com aporte de r 1 6 bi",
   "nana silva de 16 anos vence venus williams por 2 sets a 0 no sao paulo super match",
   "formula 4 brasil em interlagos onde assistir a corrida 3",
   "percy jackson no teatro musical protagonizado por joao lucas estreia no rio em janeiro veja como comprar",
@@ -4999,10 +4993,16 @@
   "jornal panorama",
   "alteracoes a rede de transportes no natal e fim de ano",
   "rio minho prepara candidatura a reserva da biosfera transfronteirica",
-  "cypic anuncia exposicao de 10 anos com kagurabachi e outros animes"
+  "cypic anuncia exposicao de 10 anos com kagurabachi e outros animes",
+  "sao bernardo tera shows de demonios da garoa rodrigo teaser e paralamas do sucesso no fim de ano confira a programacao",
+  "nissan confirma 2 novos carros eletricos para o brasil em 2027 veja quais",
+  "defesa civil emite alerta extremo de chuva com aviso sonoro para sao paulo",
+  "chuva em sp provoca 30 alagamentos veja vias bloqueadas",
+  "alerta extremo a defesa civil do estado de sao paulo confirmou que aviso recebido por celulares na tarde desta quarta feira 16 na capital pa",
+  "taxa de turismo no rio nao impedira visitantes diz vereador que propos cobranca"
  ],
  "iniciado": true,
- "ultimaExecucao": "2026-12-16T17:32:51.916894+00:00",
+ "ultimaExecucao": "2026-12-16T17:39:54.238275+00:00",
  "agendaAte": "2026-12-16T07:02:23+00:00",
  "cidadeAte": "2026-12-16T17:08:46",
  "avisados": {
@@ -5321,5 +5321,6 @@
    "venda": "2026-12-12T15:41:25.005282+00:00"
   }
  },
- "avisadosSemeado": true
+ "avisadosSemeado": true,
+ "resumoEm": "2026-12-16T08:00:00-03:00"
 }

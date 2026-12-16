@@ -1,45 +1,5 @@
 [
  {
-  "id": "agenda:tarja-turunen-the-spirit-of-christmas-2026-12-05-3550308",
-  "titulo": "Tarja Turunen – The Spirit of Christmas · 05/12/2026 · Terra SP, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/tarja-turunen-the-spirit-of-christmas-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400056+00:00",
-  "evento": {
-   "nome": "Tarja Turunen – The Spirit of Christmas",
-   "inicio": "2026-12-05",
-   "fim": "2026-12-05",
-   "local": "Terra SP",
-   "tipo": "Show",
-   "participantes": 4000
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:fusa-festival-gastronomia-2026-12-05-3550308",
-  "titulo": "FUSA Festival Gastronomia · 05/12/2026 · Parque da Mooca, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/fusa-festival-gastronomia-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400084+00:00",
-  "evento": {
-   "nome": "FUSA Festival Gastronomia",
-   "inicio": "2026-12-05",
-   "fim": "2026-12-05",
-   "local": "Parque da Mooca",
-   "tipo": "Festival",
-   "participantes": 25000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:paula-fernandes-30-poucos-anos-2026-12-05-3550308",
   "titulo": "Paula Fernandes - 30 & Poucos Anos · 05/12/2026 · Vibra São Paulo, São Paulo",
   "fonte": "Uhuu",
@@ -27617,6 +27577,41 @@
   "detectadoEm": "2026-12-16T17:17:52.651098+00:00",
   "tags": [
    "festival-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao bernardo tera shows de demonios da garoa rodrigo teaser e paralamas do suces",
+  "titulo": "SÃO BERNARDO TERÁ SHOWS DE DEMÔNIOS DA GAROA, RODRIGO TEASER E PARALAMAS DO SUCESSO NO FIM DE ANO; CONFIRA A PROGRAMAÇÃO",
+  "fonte": "TV São Bernardo",
+  "fonteUrl": "https://tvsaobernardo.com",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNmMxVmtUUUFPOHdhQ0tsMHBxYlJqR2FWY3FYc0RkdmhsclcwVHFlYmNDMkpmTHd4Unlld1RMLVA5V2dSM1lPYzZNSU5obHJTYWd5MmNNZlppLXVtQ1pxSHVWYTZOdnBwdTV6N3A5ZWdlMzNVOFB0azFObjVSZ3lHT2tMUHZTZVJ5TURZWDNNZk1SQThDLVM1VWpCXzZoQVhWSWxZbW5nOWdQOGNzNDJWaG94UE9xWGFuNDhOMDAwdWtYWXRpM2x0QWg3TXZCTHp0RGE1eUJzRzdIN1hCcGc?oc=5",
+  "publicado": "2026-12-16T17:34:51+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-16T17:38:15.232981+00:00",
+  "tags": [
+   "rock",
+   "f-guia",
+   "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "alerta extremo a defesa civil do estado de sao paulo confirmou que aviso recebid",
+  "titulo": "'ALERTA EXTREMO' | A Defesa Civil do Estado de São Paulo confirmou que aviso recebido por celulares na tarde desta quarta-feira, 16, na capital paulista foi enviado de forma legítima. ⁣ ⁣ O aviso foi disparado em razão do volume de chuva registrado na c",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DNUoxYXVkSWFMS1d5Q3pMSmRzUkkxNUhaR00zZ19IS2F2anRkOXFDZU52M1p1MFlTNkd2WGVNLVhkOTdVclN6OWljRHhtaW1BamxwN2FR?oc=5",
+  "publicado": "2026-12-16T17:35:38+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de hotelaria São Paulo",
+  "detectadoEm": "2026-12-16T17:38:40.639489+00:00",
+  "tags": [
+   "chuva",
    "l-capital"
   ],
   "enviado": false
