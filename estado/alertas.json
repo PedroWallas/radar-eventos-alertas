@@ -1,18 +1,5 @@
 [
  {
-  "id": "maua realiza festival de artes marciais neste sabado 5 com vivencias gratuitas n",
-  "titulo": "Mauá realiza Festival de Artes Marciais neste sábado (5) com vivências gratuitas no Ginásio Celso Daniel",
-  "fonte": "ABC Agora",
-  "fonteUrl": "https://abcagora.com.br",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UUFJIRkc4U1V0MXA3dkZxYURUUndydDljd0tJRzVkUWJCYl9aSlB5S2EyOXBubXI0LTdyT05QTVhoR21Jdm53VXQtSkJqalZjVjkybUZyZW5rODJ0djFzSEJyZUlmQzE2ck9iTDBUNG1HUFkwcVRJ?oc=5",
-  "publicado": "2026-12-02T20:45:27+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show São Bernardo do Campo 2027",
-  "detectadoEm": "2026-12-03T04:41:27.023672+00:00",
-  "enviado": true
- },
- {
   "id": "birigui celebra 115 anos com show desfile civico feira e simulado",
   "titulo": "Birigui celebra 115 anos com show, desfile cívico, feira e simulado",
   "fonte": "Prefeitura de Birigui SP",
@@ -27580,6 +27567,25 @@
   "detectadoEm": "2026-12-16T13:00:47.171841+00:00",
   "tags": [
    "rock",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sp entra em atencao para alagamentos transito acumula 731 km de lentidao",
+  "titulo": "SP entra em atenção para alagamentos; trânsito acumula 731 km de lentidão",
+  "fonte": "Estadão",
+  "fonteUrl": "https://www.estadao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkFremwxQkFQSXFQS1JNSGZmR0pRc21xb2RhWnM2YXg4aWRkeElLa0JXRVpabVdDek5RSExVQnpDanJfa3EtQTNvWmtnMmdzWVB6aEo0MUFvWmUzREd1M1llUC1Tek9uVDYxLVpreUh5Y3p2b1FTbDNxNnNGY3ZLT0JSbjItSnB0eHVWRnhHRDU4NVpGaDdOY2F0SdIBoAFBVV95cUxNemhBUUNZLXQ2RnhwdjNoSElkYTVCdmR0SGY1VFpyT09EZUJnb3d0NW9QSDlNNHlmYkc1ZkZMc05ITkpubW1jX0d4b21ZSWRVVkUyblQtaDVYaUV3VGJIWWlibjBfZFdOSEdlZUJfNUNTYTl0ZjlLQlNyUXhicjNZLUUxNVhFSW1iN3lVUHFHcUtPV0pQZGZvZzkwUG9yQ1Ex?oc=5",
+  "publicado": "2026-12-16T12:07:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T13:21:01.438483+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "transito",
+   "chuva",
    "l-capital"
   ],
   "enviado": false
