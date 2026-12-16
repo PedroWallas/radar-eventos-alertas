@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:mundo-psicodelico-festival-2026-12-19-3550308",
-  "titulo": "Mundo Psicodélico Festival · 19/12/2026 · Estádio do Canindé - Portuguesa, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/mundo-psicodelico-festival-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400684+00:00",
-  "evento": {
-   "nome": "Mundo Psicodélico Festival",
-   "inicio": "2026-12-19",
-   "fim": "2026-12-19",
-   "local": "Estádio do Canindé - Portuguesa",
-   "tipo": "Festa",
-   "participantes": 15000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:jota-quest-2026-12-19-3550308",
   "titulo": "Jota Quest · 19/12/2026 · Suhai Music Hall, São Paulo",
   "fonte": "Ticketmaster",
@@ -27596,6 +27576,27 @@
   "tags": [
    "rock",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "feliz sbc tera shows e atracoes no natal e reveillon",
+  "titulo": "Feliz SBC terá shows e atrações no Natal e Réveillon",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://www.abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fdnZpVjFTdkgzS3laMDlkdU9DN0JSeHdqN1pqQ0htVVA0YU5pZUs4UDhhbTNTUkQwNXlkWTBMdVJQTElJYmcwVGE5dWpRSmlmaWEtdXVMNG83UmJUSFNCbEhVR1hxNzljNm1zZ0lYS2N6NXprcFl5VmpzZy1XTDg?oc=5",
+  "publicado": "2026-12-16T20:39:56+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "📍 Evento no interior e litoral",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2026-12-16T21:03:07.132502+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.msn.com/pt-br/noticias/noticias/feliz-sbc-ter%C3%A1-shows-e-atra%C3%A7%C3%B5es-no-natal-e-r%C3%A9veillon/ar-AA2jIqfh",
+  "tags": [
+   "reveillon",
+   "natal",
+   "f-atracoes",
+   "show-outros"
   ],
   "enviado": false
  }
