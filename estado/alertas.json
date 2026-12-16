@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:humberto-gessinger-2026-12-18-3550308",
-  "titulo": "Humberto Gessinger · 18/12/2026 a 19/12/2026 · The Cavern Club, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/humberto-gessinger-the-cavern-club",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400583+00:00",
-  "evento": {
-   "nome": "Humberto Gessinger",
-   "inicio": "2026-12-18",
-   "fim": "2026-12-19",
-   "local": "The Cavern Club",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:lionel-richie-2026-12-19-3550308",
   "titulo": "Lionel Richie · 19/12/2026 · Nubank Parque, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27597,6 +27578,25 @@
    "funk",
    "natal",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo bate volume de chuva esperado para 20 dias em 72 horas",
+  "titulo": "São Paulo bate volume de chuva esperado para 20 dias em 72 horas",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNck5zU0ZiSHNiQkpkeTJIdmR4aFBkenhjZGpzZmx5SzZKcmJ0U2F0cWVNbmpRVk9zaFFVTjRWTW9XSEF2R1ZFSjkwV0sxcDJSM2ZDVkdnUi1hZ3E3a2JVVU9Ldlk4WlpwNFI1MkZFRExOSmk1MmFDZk5yNXhvQXdKR19ndlBnQzlTN2FnQVVYVmNHRGxrRnJtMko3aWhUZUFKNW9F?oc=5",
+  "publicado": "2026-12-16T20:08:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T20:31:17.918703+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/sao-paulo-bate-volume-de-chuva-esperado-para-20-dias-em-72-horas",
+  "tags": [
+   "chuva",
+   "l-capital"
   ],
   "enviado": false
  }
