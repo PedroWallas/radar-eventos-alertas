@@ -46,3 +46,14 @@ assert "https://g1.globo.com/y" in montar_mensagens([sem], manha)[0]
 _m.CARDS_FARO.clear()
 print("mensagem com card: ok")
 
+
+# resumo agrupado por evento (Pedro, 16/12/2026): várias notícias do mesmo evento viram um item com um link só, o do card
+_m.CARDS_FARO.clear()
+_m.CARDS_FARO["the town"] = {"id": "thetown-2027", "nome": "The Town 2027", "inicio": "2027-09-04", "fim": "2027-09-12", "local": "Autódromo de Interlagos", "porte": "Mega"}
+itens = [{"titulo": t, "prioridade": "ALTO", "rotulo": "🎤 Grande evento anunciado", "fonte": "g1", "link": "https://news.google.com/x"}
+         for t in ["The Town 2027 abre venda de ingressos", "VIP do The Town esgota em 30 minutos", "Zeca Pagodinho anuncia show extra no Espaço Unimed"]]
+txt = _m.montar_mensagens(itens)[0]
+assert "• *The Town 2027* · 2 notícias" in txt and txt.count("evento?id=thetown-2027") == 1 and txt.count("news.google.com") == 1, txt
+assert "(+1)" in txt.splitlines()[0]  # a chamada conta itens do resumo, não manchetes
+_m.CARDS_FARO.clear()
+print("resumo agrupado ok")

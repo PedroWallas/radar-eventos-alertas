@@ -604,17 +604,49 @@ def dia_br(iso):
     return f"{iso[8:10]}/{iso[5:7]}/{iso[:4]}"
 
 
+def card_de(titulo):
+    ev = evento_e_fase(titulo)[0]
+    return ev, ev and (CARDS_FARO.get(ev) or next((c for k, c in CARDS_FARO.items() if k.startswith(ev + " ")), None))  # "lollapalooza" -> card "Lollapalooza Brasil 2027"
+
+
 def sobre_card(n):
     """Linhas do item: data, local e porte do card do Faro, e o link do card no lugar do link enorme do Google (Pedro, 16/12/2026).
     Sem card, vai o link real da matéria quando o monitor achou; senão o do Google."""
-    ev = evento_e_fase(n["titulo"])[0]
-    card = ev and (CARDS_FARO.get(ev) or next((c for k, c in CARDS_FARO.items() if k.startswith(ev + " ")), None))  # "lollapalooza" -> card "Lollapalooza Brasil 2027"
+    card = card_de(n["titulo"])[1]
     if not card:
         return "", n.get("linkReal") or n["link"]
     ini, fim = card.get("inicio"), card.get("fim")
     data = "data a definir" if not ini else dia_br(ini) if not fim or fim == ini else f"{dia_br(ini)[:5]} a {dia_br(fim)}"
     info = " · ".join(x for x in ["📅 " + data, card.get("local"), card.get("porte") and "porte " + card["porte"]] if x)
     return info, f"{FARO}/evento?id={urllib.parse.quote(str(card['id']))}"
+
+
+def agrupar(itens):
+    """Notícias do mesmo evento viram um item só no resumo (Pedro, 16/12/2026). A ordem é a do primeiro item, o mais quente."""
+    grupos, por_ev = [], {}
+    for n in itens:
+        ev = evento_e_fase(n["titulo"])[0]
+        if ev in por_ev:
+            por_ev[ev].append(n)
+            continue
+        grupos.append([n])
+        if ev:
+            por_ev[ev] = grupos[-1]
+    return grupos
+
+
+def item_do_resumo(g, max_manchetes=5):
+    info, link = sobre_card(g[0])
+    if len(g) == 1:
+        return f"• {g[0]['titulo']}\n  " + (f"{info}\n  " if info else "") + link
+    ev, card = card_de(g[0]["titulo"])
+    nome = re.split(r"\s[·:|–—]\s", card["nome"])[0] if card else ev.title()
+    linhas = [f"• *{nome}* · {len(g)} notícias"]
+    for n in g[:max_manchetes]:  # com card, um link só (o do card); sem card, cada manchete leva o seu
+        linhas.append(f"  – {n['titulo']}" + ("" if card else f"\n    {n.get('linkReal') or n['link']}"))
+    if len(g) > max_manchetes:
+        linhas.append(f"  – e mais {len(g) - max_manchetes} no Faro")
+    return "\n".join(linhas + ([f"  {info}"] if info else []) + ([f"  {link}"] if card else []))
 
 
 HORAS_RESUMO = (8, 17)  # o que não é crítico vai junto nestes horários (pedido de Pedro, 16/12/2026); o crítico continua na hora
@@ -668,19 +700,20 @@ def montar_mensagens(novos, agora_dt=None):
                     "Se houver data: criar regra de proteção no Climber agora.")
     resto = [x for x in novos if x["prioridade"] not in ("CRITICO", "REGISTRO")]
     resto.sort(key=lambda x: ORDEM.index(x["prioridade"]))
-    for i in range(0, len(resto), MAX_POR_MENSAGEM):
-        bloco = resto[i:i + MAX_POR_MENSAGEM]
-        parte_info = f" · parte {i // MAX_POR_MENSAGEM + 1}" if len(resto) > MAX_POR_MENSAGEM else ""
-        linhas = [f"🎫 {chamada(bloco)}", f"🦅 *Hárpia · Faro* · {agora}{parte_info}"]
+    grupos = agrupar(resto)
+    for i in range(0, len(grupos), MAX_POR_MENSAGEM):
+        bloco = grupos[i:i + MAX_POR_MENSAGEM]
+        parte_info = f" · parte {i // MAX_POR_MENSAGEM + 1}" if len(grupos) > MAX_POR_MENSAGEM else ""
+        linhas = [f"🎫 {chamada([g[0] for g in bloco])}", f"🦅 *Hárpia · Faro* · {agora}{parte_info}"]
         if i == 0:
             linhas.append(fala_da_harpia(resto, periodo))
-        grupo = None
-        for n in bloco:
-            if n["rotulo"] != grupo:
-                grupo = n["rotulo"]
+        rotulo = None
+        for g in bloco:
+            n = g[0]  # o grupo fica sob o rótulo da notícia mais quente dele
+            if n["rotulo"] != rotulo:
+                rotulo = n["rotulo"]
                 linhas.append(f"\n{ICONE_PRI.get(n['prioridade'], '•')} *{n['rotulo'].lstrip('🎫🎤🏨💼🆕🏷️ ')}*")
-            info, link = sobre_card(n)
-            linhas.append(f"• {n['titulo']}\n  " + (f"{info}\n  " if info else "") + link)
+            linhas.append(item_do_resumo(g))
         msgs.append("\n".join(linhas))
     return msgs
 
