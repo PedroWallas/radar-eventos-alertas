@@ -1,18 +1,5 @@
 [
  {
-  "id": "agencia de publicidade da puc campinas conquista terceiro lugar no midia festiva",
-  "titulo": "Agência de Publicidade da PUC-Campinas conquista terceiro lugar no Mídia Festival 2026 - Portal PUC-Campinas",
-  "fonte": "Portal PUC-Campinas",
-  "fonteUrl": "https://www.puc-campinas.edu.br",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONFdlS2FEdE1iYWxVUU9TZzBWdFpnRnVzenMwZlRBd1VqQnIxelZLY1RDTlc3TFBfck5Kb2U3Y0NoNXBDUHN1Mi1SZGRtdXYzTk9zYTltSm1KR1h6X1d5cWpqaVd0YnIzck0xQV9FaUVlRjRKMklrbGdIekllZTlHeGRFNlRCLXBYM1hmTW0wVmFQR1ZQZFdpT0REX0dEMFRsWThXZGJnamZkeWJ5ZHZ6MFJSbmpiOUZUZmFV?oc=5",
-  "publicado": "2026-12-02T13:47:17+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival Campinas 2027",
-  "detectadoEm": "2026-12-03T03:51:30.938714+00:00",
-  "enviado": true
- },
- {
   "id": "reveillon no festival della pasta tem ceia italiana e musica ao vivo em campos d",
   "titulo": "Réveillon no Festival Della Pasta tem ceia italiana e música ao vivo em Campos do Jordão",
   "fonte": "NetCampos",
@@ -27547,5 +27534,24 @@
    "f-venda"
   ],
   "enviado": true
+ },
+ {
+  "id": "agenda:cs4ca-latam-2027-2027-10-26-3550308",
+  "titulo": "CS4CA LATAM 2027 · 26/10/2027 a 27/10/2027 · São Paulo",
+  "fonte": "nFeiras",
+  "link": "https://www.nfeiras.com/cs4ca-latam/",
+  "publicado": "2026-12-16T07:02:23+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-16T07:13:42.407081+00:00",
+  "evento": {
+   "nome": "CS4CA LATAM 2027",
+   "inicio": "2027-10-26",
+   "fim": "2027-10-27",
+   "local": "",
+   "tipo": "Feira"
+  },
+  "enviado": false
  }
 ]
