@@ -24,7 +24,7 @@ def main():
     args = parser.parse_args()
 
     alertas = carregar(ALERTAS_PATH, [])
-    pendentes = [a for a in alertas if not a.get("enviado") and a.get("prioridade") in AVISA_CELULAR and not a.get("silenciada") and not a.get("repetida")]
+    pendentes = [a for a in alertas if not a.get("enviado") and a.get("prioridade") in AVISA_CELULAR and not a.get("silenciada") and not a.get("repetida") and not a.get("naFila")]  # a fila sai no resumo
 
     if not pendentes:
         print("Nenhum alerta pendente para reenviar.")

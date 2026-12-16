@@ -38,7 +38,7 @@ FONTES = [
     {"id": "promagno", "nome": "Pro Magno Centro de Eventos", "url": "https://www.promagno.com.br/centro-de-eventos/agenda/",
      "padrao": r"promagno\.com\.br/evento/[a-z0-9-]+", "alerta": True, "ignorar": r"evento-(?:corporativo|social)-privado"},
     {"id": "interlagos", "nome": "Autódromo de Interlagos (agenda oficial)", "url": "https://prefeitura.sp.gov.br/web/autodromodeinterlagos/agenda",
-     "tipo": "interlagos_agenda", "alerta": True,
+     "tipo": "interlagos_agenda", "alerta": True, "pc": "interlagos.json",  # 403 no GitHub: lida pelo leitor_local.py no PC de Pedro
      "ignorar": r"track day|escola de pilotagem|cl[ií]nica|curso|treino livre|alpie|2drive"},
     {"id": "saopauloexpo", "nome": "São Paulo Expo", "url": "https://saopauloexpo.com.br/pt/agenda-de-eventos/",
      "tipo": "jsonld_evento", "alerta": True},
@@ -293,6 +293,16 @@ def extrair_wp_evento(f):
     return list(itens.values())
 
 
+def do_pc(f, agora=None):
+    """Itens que o leitor_local.py leu no PC de Pedro. Parado há mais de 3 dias vira erro, para aparecer no relatório de fontes."""
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "estado", f["pc"]), encoding="utf-8") as fh:
+        d = json.load(fh)
+    agora = agora or datetime.now(timezone.utc)
+    if (agora - datetime.fromisoformat(d["geradoEm"])).days > 3:
+        raise RuntimeError(f"leitor do PC parado desde {d['geradoEm'][:10]}")
+    return d["itens"]
+
+
 def checar(estado_path, alertas, agora_iso, dry=False):
     """Lê as fontes. Devolve (novos_para_alerta, novos_registro, relatorio)."""
     estado = {}
@@ -303,7 +313,9 @@ def checar(estado_path, alertas, agora_iso, dry=False):
     vistos_grupo = {}
     for f in FONTES:
         try:
-            if f.get("tipo") == "wp_evento":
+            if f.get("pc"):
+                itens = do_pc(f)
+            elif f.get("tipo") == "wp_evento":
                 itens = extrair_wp_evento(f)
             else:
                 html = _ler(f["url"])

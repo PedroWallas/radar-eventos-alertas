@@ -418,7 +418,7 @@ def apurar(novos, vistos, alertas, agora=None):
     """Marca "repetida" o que já foi avisado: mesmo evento na mesma fase, mesma atração, ou o mesmo fato (sem evento conhecido) nos últimos dias."""
     agora = agora or datetime.now(timezone.utc)
     avisados = vistos.setdefault("avisados", {})
-    enviados = [a for a in alertas if a.get("enviado") and a.get("prioridade") in AVISA_CELULAR]
+    enviados = [a for a in alertas if (a.get("enviado") or a.get("naFila")) and a.get("prioridade") in AVISA_CELULAR]  # na fila do resumo conta como avisado
     if not vistos.get("avisadosSemeado"):  # a memória nasceu vazia em 16/12/2026: uma vez, aprende com o que já foi mandado (fica com a data real de cada aviso)
         for a in sorted(enviados, key=lambda a: a.get("detectadoEm", "")):
             repetida(a, avisados, [], quando_de(a))
@@ -601,6 +601,46 @@ def sobre_card(n):
     return info, f"{FARO}/evento?id={urllib.parse.quote(str(card['id']))}"
 
 
+HORAS_RESUMO = (8, 17)  # o que não é crítico vai junto nestes horários (pedido de Pedro, 16/12/2026); o crítico continua na hora
+
+
+def ultimo_resumo(agora_sp):
+    """O último horário de resumo que já passou (hoje ou ontem)."""
+    return max(m for m in (agora_sp.replace(hour=h, minute=0, second=0, microsecond=0) - timedelta(days=d) for h in HORAS_RESUMO for d in (0, 1))
+               if m <= agora_sp)
+
+
+def avisar(novos, vistos, alertas, agora_sp=None):
+    """Apura o que chegou, manda o crítico na hora e guarda o resto na fila (naFila) para o resumo das 8h e das 17h. Devolve False se algo não saiu."""
+    agora_sp = agora_sp or datetime.now(SP_TZ)
+    ok = True
+    if novos:
+        carregar_nomes()
+        apurar(novos, vistos, alertas)
+        vai = lambda n: n["prioridade"] in AVISA_CELULAR and not n.get("silenciada") and not n.get("repetida")  # noqa: E731
+        msgs = montar_mensagens([n for n in novos if n["prioridade"] == "CRITICO"], agora_sp)
+        ok = all(enviar(m) for m in msgs) if msgs else True
+        for n in novos:
+            n["enviado"] = ok and vai(n) and n["prioridade"] == "CRITICO"
+            if vai(n) and n["prioridade"] != "CRITICO":
+                n["naFila"] = True
+        alertas.extend(novos)
+    marco = ultimo_resumo(agora_sp).isoformat()
+    if vistos.get("resumoEm", "") < marco:
+        fila = [a for a in alertas if a.get("naFila")]
+        if fila and not novos:
+            carregar_nomes()  # para a mensagem trazer data, local e porte do card
+        msgs = montar_mensagens(fila, agora_sp)
+        saiu = all(enviar(m) for m in msgs) if msgs else True
+        if saiu:
+            for a in fila:
+                a["enviado"] = True
+                a.pop("naFila")
+            vistos["resumoEm"] = marco
+        ok = ok and saiu
+    return ok
+
+
 def montar_mensagens(novos, agora_dt=None):
     agora_dt = agora_dt or datetime.now(SP_TZ)
     agora, periodo = agora_dt.strftime("%d/%m %H:%M"), periodo_do_voo(agora_dt.hour)
@@ -759,16 +799,8 @@ def main():
         for n in novos:
             n["enviado"] = False
         alertas.extend(novos)
-    elif novos:
-        carregar_nomes()
-        apurar(novos, vistos, alertas)
-        msgs = montar_mensagens(novos)
-        ok = all(enviar(m) for m in msgs) if msgs else True
-        for n in novos:
-            n["enviado"] = ok and not n.get("silenciada") and not n.get("repetida") and n["prioridade"] in AVISA_CELULAR
-        alertas.extend(novos)
-        if not ok:
-            print("Atenção: alguma mensagem não foi enviada.")
+    elif not avisar(novos, vistos, alertas):
+        print("Atenção: alguma mensagem não foi enviada.")
 
     vistos["chaves"] = vistos["chaves"][-MAX_VISTOS:]
     vistos["ultimaExecucao"] = datetime.now(timezone.utc).isoformat()
