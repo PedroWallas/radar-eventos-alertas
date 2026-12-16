@@ -1,44 +1,5 @@
 [
  {
-  "id": "agenda:villa-de-natal-2026-11-27-3550308",
-  "titulo": "Villa de Natal · 27/11/2026 a 23/12/2026 · Jockey Club São Paulo - Portão 4, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/villa-de-natal-sao-paulo-2026",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.399813+00:00",
-  "evento": {
-   "nome": "Villa de Natal",
-   "inicio": "2026-11-27",
-   "fim": "2026-12-23",
-   "local": "Jockey Club São Paulo - Portão 4",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:congresso-brasileiro-do-sono-2026-12-02-3550308",
-  "titulo": "Congresso Brasileiro do Sono · 02/12/2026 a 05/12/2026 · Centro de Convenções Frei Caneca, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/congresso-brasileiro-do-sono-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.399836+00:00",
-  "evento": {
-   "nome": "Congresso Brasileiro do Sono",
-   "inicio": "2026-12-02",
-   "fim": "2026-12-05",
-   "local": "Centro de Convenções Frei Caneca",
-   "tipo": "Congresso",
-   "participantes": 3000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:ccxp26-2026-12-03-3550308",
   "titulo": "CCXP26 · 03/12/2026 a 06/12/2026 · São Paulo Expo Exhibition & Convention Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27643,5 +27604,43 @@
    "f-anuncio"
   ],
   "enviado": true
+ },
+ {
+  "id": "lollapalooza 2027 anuncia novos sideshows veja valores",
+  "titulo": "Lollapalooza 2027 anuncia novos sideshows; veja valores",
+  "fonte": "BPMoney",
+  "fonteUrl": "https://bpmoney.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVGVoOFdUMmRaaWxFWmlZTklEYlpic0RxZHl6c0JoNjBVQjlVMk0yX1lMUFJxOGhNbERnRUVfRmt2eG1pMXFsQmQyTmcxZEM5UExzV21lemRITkVDUV95RmhKTHItRGplenpRNDI5V3VLcnRuWDFHU081VlRFUXhkTVM1WVlCTHN6bVpyTzRabHk?oc=5",
+  "publicado": "2026-12-16T15:54:50+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anuncia show no Brasil 2027",
+  "detectadoEm": "2026-12-16T16:10:45.564338+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.msn.com/pt-br/noticias/noticias/lollapalooza-2027-anuncia-novos-sideshows-veja-valores/ar-AA2jHsEP",
+  "tags": [
+   "lolla",
+   "f-anuncio"
+  ],
+  "enviado": true
+ },
+ {
+  "id": "alesso confirma turne de carnaval pelo brasil em 2027",
+  "titulo": "Alesso confirma turnê de Carnaval pelo Brasil em 2027",
+  "fonte": "Billboard Brasil",
+  "fonteUrl": "https://billboard.com.br",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TdWJsU2FIeHlXY1lWZnJCaGNvMGd2TEhfUkpERzdlVjAyS0t0bFRjc0ZCRkF6aUtFdkZTV1llRnktRmx2LWREcVpzNjdBMW93ellKcXZDRlJ4UUxSX0d4ZHpWV2dOOWMwSzlj?oc=5",
+  "publicado": "2026-12-16T15:17:24+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-16T16:10:51.527873+00:00",
+  "anuncio": true,
+  "tags": [
+   "carnaval",
+   "f-anuncio",
+   "show-outros"
+  ],
+  "enviado": false
  }
 ]
