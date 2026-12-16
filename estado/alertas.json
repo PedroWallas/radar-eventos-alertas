@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:ed-sheeran-loop-tour-2026-12-05-3550308",
-  "titulo": "Ed Sheeran Loop Tour · 05/12/2026 a 06/12/2026 · Nubank Parque, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/ed-sheeran-loop-tour-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400034+00:00",
-  "evento": {
-   "nome": "Ed Sheeran Loop Tour",
-   "inicio": "2026-12-05",
-   "fim": "2026-12-06",
-   "local": "Nubank Parque",
-   "tipo": "Show",
-   "participantes": 100000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:tarja-turunen-the-spirit-of-christmas-2026-12-05-3550308",
   "titulo": "Tarja Turunen – The Spirit of Christmas · 05/12/2026 · Terra SP, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27620,6 +27600,23 @@
   "detectadoEm": "2026-12-16T17:01:17.733141+00:00",
   "tags": [
    "rock",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "fallen idol se presenta en el festival sp doom days este domingo",
+  "titulo": "Fallen Idol se presenta en el festival SP Doom Days este domingo",
+  "fonte": "Cultura em Peso",
+  "fonteUrl": "https://culturaempeso.com",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcTM5cnpYMEQ2MVVKOTYzcUFvWGlZcFNNMDBTUUpJbzlXVVlkLVFGUndhX0pCbWp1cVFGc195cHNfanZQWXAteGNGWldnN2pLb0tqZzVQcC14UVlDOWZ2RGhla1lGN1VVZWlSai1JTlZfaXFiQ2ZjZ3Z0V2xjY1ZIZlo4ZTdwSEpkQ0R3LVJmOVBwNHk2b0YzRg?oc=5",
+  "publicado": "2026-12-15T18:45:38+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival São Paulo 2027",
+  "detectadoEm": "2026-12-16T17:17:52.651098+00:00",
+  "tags": [
+   "festival-outros",
    "l-capital"
   ],
   "enviado": false
