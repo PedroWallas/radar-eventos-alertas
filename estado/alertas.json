@@ -1,36 +1,5 @@
 [
  {
-  "id": "agenda:jota-quest-2026-12-19-3550308",
-  "titulo": "Jota Quest · 19/12/2026 · Suhai Music Hall, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/jota-quest-sao-paulo",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400710+00:00",
-  "evento": {
-   "nome": "Jota Quest",
-   "inicio": "2026-12-19",
-   "fim": "2026-12-19",
-   "local": "Suhai Music Hall",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:ney-matogrosso-ribeirao-preto-2026-12-19-3543402",
-  "titulo": "Ney Matogrosso | Ribeirão Preto · 19/12/2026 · Multiplan Hall Ribeirão Shopping, Ribeirão Preto",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/ney-matogrosso-bloco-de-rua",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400728+00:00",
-  "enviado": false
- },
- {
   "id": "agenda:carol-biazin-odeio-muito-a-despedida-2026-12-20-3550308",
   "titulo": "Carol Biazin Odeio Muito a Despedida · 20/12/2026 · Espaço Unimed, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27597,6 +27566,48 @@
    "natal",
    "f-atracoes",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "alanis morissette anuncia show extra em sao paulo veja como comprar",
+  "titulo": "Alanis Morissette anuncia show extra em São Paulo; veja como comprar",
+  "fonte": "Guia Folha",
+  "fonteUrl": "https://guia.folha.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaGF6Mllhc0VsYVVaWkczZHVlZDZRTXAwSy1kZDM3cEhuSE5iNS1XczgyN2lDRjRUbmQza000bWFvSWdiOFF1aUZvZWlBVmpFVU9yWEY0c1JnMXU5NlB2U0RoeFl5Wi1KMHAyd2F1ZWFETFcyWi1KOFFyVFFfM19zbkZUbHNRN3U1WU41VEhkM25XUExuRTRPT2lOZXVUZ2ZwcWZCdzZmX1BpYjdTMHVUNURZTzBiNWRY?oc=5",
+  "publicado": "2026-12-16T21:05:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-16T21:10:42.909306+00:00",
+  "tipoAlerta": "mudanca-data",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "f-venda",
+   "f-extra",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "imminence e soilwork confirmam side show oficial do bangers open air em sao paul",
+  "titulo": "Imminence e Soilwork confirmam side show oficial do Bangers Open Air em São Paulo",
+  "fonte": "Kiss FM",
+  "fonteUrl": "https://kissfm.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM2hRaGFJTlUyVWJGc3UwNGZfM05TLUlwaERvbnlyLVJfVVE5bzhJV1JjeXNFWk5PcGRreHhqakJvbjlQTEpmbF9aYUZtSEc3cHB5NEpQOTFjSVd4Y0Nkb0UxbmF3THo0YlhFUHZsY3IxMXpNQnM2a3JSRjh5cXE0NlJIMjZBeklzWHFHSkdSbmZyMzlndXdidTJyaWVwejJzd1drYlVDdw?oc=5",
+  "publicado": "2026-12-16T18:56:49+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "musical estreia São Paulo 2027",
+  "detectadoEm": "2026-12-16T21:11:56.042776+00:00",
+  "anuncio": true,
+  "linkReal": "https://kissfm.com.br/imminence-e-soilwork-confirmam-side-show-oficial-do-bangers-open-air-em-sao-paulo/",
+  "tags": [
+   "rock",
+   "f-anuncio",
+   "l-capital"
   ],
   "enviado": false
  }
