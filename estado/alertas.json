@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:djavan-50-anos-2026-12-12-3550308",
-  "titulo": "Djavan : 50 anos · 12/12/2026 a 13/12/2026 · Mercado Livre Arena Pacaembu, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/djavan-50-anos-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400451+00:00",
-  "evento": {
-   "nome": "Djavan : 50 anos",
-   "inicio": "2026-12-12",
-   "fim": "2026-12-13",
-   "local": "Mercado Livre Arena Pacaembu",
-   "tipo": "Show",
-   "participantes": 30971
-  },
-  "enviado": false
- },
- {
   "id": "agenda:azaleia-oriental-o-povo-yi-e-a-memoria-viva-da-china-2026-12-12-3550308",
   "titulo": "Azaleia Oriental – O Povo Yi e a Memória Viva da China · 12/12/2026 a 16/12/2026 · Memorial da América Latina, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27600,6 +27580,25 @@
    "trem",
    "chuva",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ed sheeran encerra turne no mexico e revela novo projeto musical",
+  "titulo": "Ed Sheeran encerra turnê no México e revela novo projeto musical",
+  "fonte": "Alpha FM 101.7",
+  "fonteUrl": "https://www.alphafm.com.br",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdk1MLXVuTUVTbjhZemMzMHZqVXJsSTdrQXdqYWY0VUQ0RUNLNVF1aHN1RnJYb2ZpNmdrb0J5U1A5RHhwaHJvQmhabVE1Vzd6c2lGY3BCQkJzUWlfZ1o4TmQtTUI3NVNrVDhUTXFxYjdvZGNlN3JwOWZZRDdBMGdtUHpUbXNXa2tjbC0yTk0tbWx1U3I3V2dQb19VMVRjc0pa?oc=5",
+  "publicado": "2026-12-16T18:04:06+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Ed Sheeran\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-16T19:42:59.860154+00:00",
+  "artista": "Ed Sheeran",
+  "tags": [
+   "pop-inter",
+   "musical",
+   "f-balanco"
   ],
   "enviado": false
  }
