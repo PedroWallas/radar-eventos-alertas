@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:leoni-2026-12-05-3550308",
-  "titulo": "Leoni · 05/12/2026 · The Cavern Club, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/leoni-the-cavern-club",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400183+00:00",
-  "evento": {
-   "nome": "Leoni",
-   "inicio": "2026-12-05",
-   "fim": "2026-12-05",
-   "local": "The Cavern Club",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:mauricio-manieri-classics-tour-inesquecivel-2026-12-06-3550308",
   "titulo": "Maurício Manieri Classics Tour Inesquecível · 06/12/2026 · Espaço Unimed, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27615,6 +27596,24 @@
   "detectadoEm": "2026-12-16T18:21:03.164327+00:00",
   "tags": [
    "chuva",
+   "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "paralisacao nacional medicos do abc aderem ao movimento desta sexta feira",
+  "titulo": "PARALISAÇÃO NACIONAL: MÉDICOS DO ABC ADEREM AO MOVIMENTO DESTA SEXTA-FEIRA",
+  "fonte": "TV São Bernardo",
+  "fonteUrl": "https://tvsaobernardo.com",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLXNVR1FkZTVfUDhiMkNSQmxaRVVwWXBVRHNiWmM5d2hSTGpHTUN1ZWsteDlwTkZ5NHd0N0Qxb2tEOW9qdGJtRG9qTzJxRjBZeHd2Z29IbjRvemJVaVJLNnZ5QWxXOGhpMzNmS25HTV8wc3FJNllCT0VkdkctUjRGdTl4a3U2SEp0WlBSZmRTMjlWOWNmRlJ4RnVQOHRGN3FYdkE?oc=5",
+  "publicado": "2026-12-16T04:55:42+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2026-12-16T18:32:34.604595+00:00",
+  "tags": [
+   "saude",
+   "greve",
    "l-grandesp"
   ],
   "enviado": false
