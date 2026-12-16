@@ -1,64 +1,5 @@
 [
  {
-  "id": "agenda:mauricio-manieri-classics-tour-inesquecivel-2026-12-06-3550308",
-  "titulo": "Maurício Manieri Classics Tour Inesquecível · 06/12/2026 · Espaço Unimed, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/mauricio-manieri-classics-tour-inesquecivel-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400201+00:00",
-  "evento": {
-   "nome": "Maurício Manieri Classics Tour Inesquecível",
-   "inicio": "2026-12-06",
-   "fim": "2026-12-06",
-   "local": "Espaço Unimed",
-   "tipo": "Show",
-   "participantes": 2215
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:kidzhouse-2026-12-06-3550308",
-  "titulo": "Kidzhouse · 06/12/2026 · Suhai Music Hall, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/kidz-house-suhai-music-hall",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400230+00:00",
-  "evento": {
-   "nome": "Kidzhouse",
-   "inicio": "2026-12-06",
-   "fim": "2026-12-06",
-   "local": "Suhai Music Hall",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:premio-caio-2026-12-08-3550308",
-  "titulo": "Prêmio Caio · 08/12/2026 · Expo Center Norte, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/premio-caio-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400248+00:00",
-  "evento": {
-   "nome": "Prêmio Caio",
-   "inicio": "2026-12-08",
-   "fim": "2026-12-08",
-   "local": "Expo Center Norte",
-   "tipo": "Prêmio",
-   "participantes": 800
-  },
-  "enviado": false
- },
- {
   "id": "agenda:campeonato-mundial-de-clubes-feminino-de-volei-2026-2026-12-08-3550308",
   "titulo": "Campeonato Mundial de Clubes Feminino de Vôlei 2026 · 08/12/2026 a 13/12/2026 · Ginásio Poliesportivo Wlamir Marques, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27615,6 +27556,63 @@
    "saude",
    "greve",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "show do rush em brasilia e cancelado belo horizonte passa por mudanca de local",
+  "titulo": "Show do Rush em Brasília é cancelado; Belo Horizonte passa por mudança de local",
+  "fonte": "Igor Miranda",
+  "fonteUrl": "https://igormiranda.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQmZCR3RETUttd3VWRXVhNUNnSkJMYzRIWkdLQzYycVpydkFYaWIwSHU2TkZZVlAzeU9tVjRXRHJtM2MzS0ZZV0NnWEJCQjVoZ0V5Z1poR1VIVmp4eHZNTk4yY0VaWkdlSzF1ZktMdUVaX1pjcXJfbnJldVc2SjF3RDEwT2gyd185UjVaZ0dqZTYtUllaMHBYRS1meUZzOEdvQlgwcXVJTjNrQzB5bGVRcTEtUi0?oc=5",
+  "publicado": "2026-12-16T18:17:48+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Rush\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-16T18:53:15.327428+00:00",
+  "artista": "Rush",
+  "tags": [
+   "rock",
+   "samba",
+   "f-cancel"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa anuncia show em brasilia e nova data em sao paulo para 2027 veja precos",
+  "titulo": "Xuxa anuncia show em Brasília e nova data em São Paulo para 2027; veja preços",
+  "fonte": "Conexão POP",
+  "fonteUrl": "https://conexaopop.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGVGa2ZCTzkyVHJrRXozZFdOaXhnMjNhM29tRUx4ZlliU0hncUY1d0hET2M5SExPMnZ6Y3hWRURQcHA2aEJqNm02S2pNTkItcG1VS2VpX0xZWWZ2dWtsZGFWeWo3aVY2SHVvd1hTU0tBekh0MWtXS2kxMU43bzJfTEEzUGZiTmNiYXJ3TDhjYUVhNk5zZHV1YzhXem1qV3cxTFFTMF9n?oc=5",
+  "publicado": "2026-12-16T17:52:36+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-16T18:53:44.078493+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-extra",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "com tove lo jao e anitta coolritiba abre venda de ingressos",
+  "titulo": "Com Tove Lo, Jão e Anitta, Coolritiba abre venda de ingressos",
+  "fonte": "Mural do Paraná",
+  "fonteUrl": "https://muraldoparana.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc0tOWWN2OXdoX0k3dDZkOHZkbEZBTHNxLU9IVUNpNFlydlZneDl1Tmw2czFwLUFjUXc5cWc4aTNOMG1nZ2dGbC1Hd2gxSTZOb2JQUlIwWmNGakViSGtCWXdNUUdOUU1IU01fY2tvUmszZE5MVXhJNmQ4azNfM2JSRnF5Wi1WTXVrT3FZWjlsZ3NYeFk?oc=5",
+  "publicado": "2026-12-16T18:23:51+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Jão\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-16T18:53:59.759516+00:00",
+  "artista": "Jão",
+  "tags": [
+   "pop-br",
+   "f-venda"
   ],
   "enviado": false
  }
