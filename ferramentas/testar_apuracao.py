@@ -59,4 +59,18 @@ for i, titulo in enumerate(["Lollapalooza confirma sideshows de ADÉLA e SANTOS 
     saiu += [] if x.get("repetida") else [i]
 assert saiu == [0, 1, 2, 4], saiu
 assert "a:tomora" in v["avisados"]["lollapalooza"]  # fica guardado em vistos.json
+# nomes dos cards do Faro viram chave curta; manchete usada como nome e palavra solta de tipo de evento ficam de fora
+assert m.chave_evento("Slayer · Reign in Blood 40 anos") == "slayer"
+assert m.chave_evento("SIMASP 2027 · Simpósio de Oftalmologia") == "simasp"
+assert m.chave_evento("Roberto Carlos fará show no Ginásio do Corinthians; confira") is None
+assert m.chave_evento("Carnaval") is None and m.chave_evento("Xuxa") is None
+m.EVENTOS_FARO[:] = ["pixies"]
+assert m.evento_e_fase("Pixies anuncia show extra em São Paulo") == ("pixies", "extra")
+m.EVENTOS_FARO[:] = []
+# a memória aprende uma vez com o que já foi mandado: o BUDAH de 11/12 barra o de 16/12 mesmo com a memória vazia
+v = {}
+antigo = [{"titulo": "BUDAH é confirmada no Nômade Festival 2027 e fará sua estreia", "prioridade": "ALTO", "enviado": True, "detectadoEm": "2026-12-11T17:51:00+00:00"}]
+x = {"titulo": "BUDAH é confirmada no Nômade Festival 2027 ao lado de BaianaSystem e Gilberto Gil", "prioridade": "ALTO"}
+m.apurar([x], v, antigo, datetime(2026, 12, 16, 14, 40, tzinfo=timezone.utc))
+assert x.get("repetida") and v["avisadosSemeado"], v
 print("apuração: ok")

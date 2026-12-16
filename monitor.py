@@ -331,42 +331,81 @@ def atracoes(titulo):
     return nomes
 
 
+NOMES_URL = tags_mod.URL.replace("/publico/tags", "/publico/nomes-eventos")
+SO_EVENTO = {"carnaval", "reveillon", "natal", "festival", "feira", "congresso", "show", "shows", "expo", "virada", "parada", "marcha", "turne", "tour", "festa"}
+EVENTOS_FARO = []  # chaves dos cards do Faro; main() preenche a cada rodada
+
+
+def chave_evento(nome):
+    """Card do Faro vira chave curta que aparece em manchete: "Slayer · Reign in Blood 40 anos" -> "slayer". Nome que é manchete inteira não serve."""
+    parte = re.split(r"\s[·:;|–—-]\s|[(:;|·*]", nome)[0]
+    ws = [w for w in norm(parte).split() if not re.fullmatch(r"\d+[ao]?", w)]
+    c = " ".join(ws)
+    if not ws or len(ws) > 4 or (len(ws) == 1 and (len(c) < 6 or c in SO_EVENTO or c in GENERICAS)):
+        return None
+    return c
+
+
+def carregar_nomes():
+    """Nomes dos cards futuros do Faro. Sem resposta, a apuração segue só com as listas do buscas.py."""
+    try:
+        req = urllib.request.Request(NOMES_URL, headers={"User-Agent": "RadarEventos/1.0"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            nomes = json.loads(r.read().decode("utf-8"))["nomes"]
+        EVENTOS_FARO[:] = sorted({c for c in map(chave_evento, nomes) if c and c not in EVENTOS_CHAVE}, key=len, reverse=True)
+        print(f"Apuração: {len(EVENTOS_FARO)} eventos do Faro.")
+    except Exception as e:  # noqa: BLE001
+        print(f"Apuração: o Faro não respondeu ({e}); seguindo só com as listas fixas.")
+
+
 def evento_e_fase(titulo):
     t = " " + norm(titulo) + " "
-    ev = next((e for e in EVENTOS_CHAVE if f" {e} " in t), None)
+    ev = next((e for e in EVENTOS_CHAVE + EVENTOS_FARO if f" {e} " in t), None)
     return ev, next((f for f, ps in FASES if tem(t, ps)), "anuncio")
 
 
+def repetida(x, avisados, ja, agora):
+    """True se já foi avisado; senão anota evento, fase e atrações como avisados e devolve False."""
+    ev, fase = evento_e_fase(x["titulo"])
+    nomes = atracoes(x["titulo"]) if ev and fase == "anuncio" else []
+    if nomes:  # atração nova de evento já avisado também avisa; a atração principal repetida, não (Pedro, 16/12/2026)
+        ja_ev = avisados.setdefault(ev, {})
+        if "a:" + nomes[0] in ja_ev:
+            return True
+        for n in nomes:
+            ja_ev["a:" + n] = agora.isoformat()
+        ja_ev.setdefault("anuncio", agora.isoformat())
+    elif ev:
+        quando = avisados.get(ev, {}).get(fase)
+        if quando and (agora - datetime.fromisoformat(quando)).days < DIAS_FASE[fase]:
+            return True
+        avisados.setdefault(ev, {})[fase] = agora.isoformat()
+    a = assunto(x["titulo"])
+    if any(mesma_noticia(a, j) for j in ja):
+        return True
+    ja.append(a)
+    return False
+
+
+def quando_de(a):
+    t = datetime.fromisoformat(a.get("detectadoEm") or "2000-01-01")
+    return t if t.tzinfo else t.replace(tzinfo=timezone.utc)
+
+
 def apurar(novos, vistos, alertas, agora=None):
-    """Marca "repetida" o que já foi avisado: mesmo evento na mesma fase, ou o mesmo fato (sem evento conhecido) nos últimos dias."""
+    """Marca "repetida" o que já foi avisado: mesmo evento na mesma fase, mesma atração, ou o mesmo fato (sem evento conhecido) nos últimos dias."""
     agora = agora or datetime.now(timezone.utc)
     avisados = vistos.setdefault("avisados", {})
+    enviados = [a for a in alertas if a.get("enviado") and a.get("prioridade") in AVISA_CELULAR]
+    if not vistos.get("avisadosSemeado"):  # a memória nasceu vazia em 16/12/2026: uma vez, aprende com o que já foi mandado (fica com a data real de cada aviso)
+        for a in sorted(enviados, key=lambda a: a.get("detectadoEm", "")):
+            repetida(a, avisados, [], quando_de(a))
+        vistos["avisadosSemeado"] = True
     corte = (agora - timedelta(days=DIAS_SEM_REPETIR)).isoformat()
-    ja = [assunto(a["titulo"]) for a in alertas if a.get("enviado") and a.get("prioridade") in AVISA_CELULAR and a.get("detectadoEm", "") >= corte]
+    ja = [assunto(a["titulo"]) for a in enviados if a.get("detectadoEm", "") >= corte]
     for x in sorted(novos, key=lambda x: ORDEM.index(x["prioridade"])):  # o mais quente reclama o evento primeiro
-        if x["prioridade"] not in AVISA_CELULAR or x.get("silenciada"):
-            continue
-        ev, fase = evento_e_fase(x["titulo"])
-        nomes = atracoes(x["titulo"]) if ev and fase == "anuncio" else []
-        if nomes:  # atração nova de evento já avisado também avisa; a atração principal repetida, não (Pedro, 16/12/2026)
-            ja_ev = avisados.setdefault(ev, {})
-            if "a:" + nomes[0] in ja_ev:
-                x["repetida"] = True
-                continue
-            for n in nomes:
-                ja_ev["a:" + n] = agora.isoformat()
-            ja_ev.setdefault("anuncio", agora.isoformat())
-        elif ev:
-            quando = avisados.get(ev, {}).get(fase)
-            if quando and (agora - datetime.fromisoformat(quando)).days < DIAS_FASE[fase]:
-                x["repetida"] = True
-                continue
-            avisados.setdefault(ev, {})[fase] = agora.isoformat()
-        a = assunto(x["titulo"])
-        if any(mesma_noticia(a, j) for j in ja):
+        if x["prioridade"] in AVISA_CELULAR and not x.get("silenciada") and repetida(x, avisados, ja, agora):
             x["repetida"] = True
-            continue
-        ja.append(a)
     velho = (agora - timedelta(days=200)).isoformat()
     vistos["avisados"] = {e: f for e, f in ((e, {k: v for k, v in fs.items() if v >= velho}) for e, fs in avisados.items()) if f}
     return novos
@@ -680,6 +719,7 @@ def main():
             n["enviado"] = False
         alertas.extend(novos)
     elif novos:
+        carregar_nomes()
         apurar(novos, vistos, alertas)
         msgs = montar_mensagens(novos)
         ok = all(enviar(m) for m in msgs) if msgs else True
