@@ -158,6 +158,10 @@
 "lat":-23.5832,
 "lng":-46.66842
 },
+"alameda do lago do major|atibaia":{
+"v":2,
+"x":"2026-12-16"
+},
 "alameda rio negro|sao paulo":{
 "x":"2026-12-03"
 },
@@ -644,6 +648,11 @@
 "b":"Centro",
 "lat":-23.6632,
 "lng":-46.46434
+},
+"av atlantica 4200|sao paulo":{
+"b":"Cidade Dutra",
+"lat":-23.7178,
+"lng":-46.70129
 },
 "av ayrton senna 273|osasco":{
 "b":"Jardim Santa Maria",
@@ -2671,6 +2680,10 @@
 "b":"Campos Elísios",
 "lat":-23.53237,
 "lng":-46.65199
+},
+"espaco de eventos bonvenon|campinas":{
+"v":2,
+"x":"2026-12-16"
 },
 "espaco de eventos hakka|sao paulo":{
 "b":"Liberdade",
@@ -6534,6 +6547,11 @@
 },
 "sao judas|santos":{
 "x":"2026-12-03"
+},
+"sao judas|sao paulo":{
+"b":"São Judas",
+"lat":-23.62558,
+"lng":-46.64082
 },
 "sao paulo expo exhibition convention center|sao paulo":{
 "b":"Cidade Vargas",
