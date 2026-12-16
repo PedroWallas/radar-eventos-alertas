@@ -75,6 +75,10 @@
 "lat":-23.46709,
 "lng":-46.66932
 },
+"a igreja de jesus cristo dos santos dos ultimos dias|taboao da serra":{
+"v":2,
+"x":"2026-12-16"
+},
 "a igreja de jesus cristo dos santos dos ultimos dias|taubate":{
 "b":"1º Subdistrito",
 "lat":-23.02363,
@@ -6387,6 +6391,11 @@
 "b":"Higienópolis",
 "lat":-23.54907,
 "lng":-46.64948
+},
+"rua oscar pinto da costa|votorantim":{
+"b":"Vila Galli",
+"lat":-23.56371,
+"lng":-47.4513
 },
 "rua padre meliton vigueira penillos|sao paulo":{
 "b":"Vila Leopoldina",
