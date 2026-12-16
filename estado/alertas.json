@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:samba-90-com-netinho-de-paula-chrigor-e-marcio-art-2026-12-05-3550308",
-  "titulo": "Samba 90 com Netinho de Paula, Chrigor e Marcio Art · 05/12/2026 · Varanda Estaiada, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34447/ingressos-para-samba-90-com-netinho-de-paula-chrigor-e-marcio-art",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400128+00:00",
-  "evento": {
-   "nome": "Samba 90 com Netinho de Paula, Chrigor e Marcio Art",
-   "inicio": "2026-12-05",
-   "fim": "2026-12-05",
-   "local": "Varanda Estaiada",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:lagum-ribeirao-preto-2026-12-05-3543402",
   "titulo": "Lagum | Ribeirão Preto · 05/12/2026 · Multiplan Hall Ribeirão Shopping, Ribeirão Preto",
   "fonte": "Ticketmaster",
@@ -27611,6 +27592,25 @@
   "tags": [
    "marketing",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "show do andrea bocelli em curitiba data horarios e precos dos ingressos",
+  "titulo": "Show do Andrea Bocelli em Curitiba: data, horários e preços dos ingressos",
+  "fonte": "www.plural.jor.br",
+  "fonteUrl": "https://www.plural.jor.br",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdkhHMzNQYUduZEpraUJTSkhpSTg0V2hJb0RZaTRpV1oyajBPU1doSVpkdmg5WnhoUzVkc0E0UnFOeG9WQ3VGYnFIQW9fVTBVSzRGczlSZ2JwOUk3OTdtbzItSHEtNURrYWJlOWpJaHVTYWs2RGRDdnc4Vy16MnQtaldfeUNKMjhNZVkzWE9wbFhfNlBP?oc=5",
+  "publicado": "2026-12-16T14:17:17+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Andrea Bocelli\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-16T18:05:49.779185+00:00",
+  "artista": "Andrea Bocelli",
+  "tags": [
+   "classica",
+   "f-venda",
+   "f-guia"
   ],
   "enviado": false
  }
