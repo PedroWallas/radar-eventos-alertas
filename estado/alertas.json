@@ -1,62 +1,5 @@
 [
  {
-  "id": "agenda:ms-lauryn-hill-wyclef-jean-2027-01-16-3550308",
-  "titulo": "Ms. Lauryn Hill & Wyclef Jean · 16/01/2027 · Nubank Parque, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400983+00:00",
-  "evento": {
-   "nome": "Ms. Lauryn Hill & Wyclef Jean",
-   "inicio": "2027-01-16",
-   "fim": "2027-01-16",
-   "local": "Nubank Parque",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:bloco-do-silva-2027-01-17-3550308",
-  "titulo": "Bloco do Silva · 17/01/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34564/ingressos-para-bloco-do-silva",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401011+00:00",
-  "evento": {
-   "nome": "Bloco do Silva",
-   "inicio": "2027-01-17",
-   "fim": "2027-01-17",
-   "local": "Espaço Unimed",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:baco-exu-do-blues-2027-01-22-3550308",
-  "titulo": "Baco Exu do Blues · 22/01/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34394/ingressos-para-baco-exu-do-blues",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401033+00:00",
-  "evento": {
-   "nome": "Baco Exu do Blues",
-   "inicio": "2027-01-22",
-   "fim": "2027-01-22",
-   "local": "Espaço Unimed",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:di-ferrero-ribeirao-preto-23-01-2027-2027-01-23-3543402",
   "titulo": "Di Ferrero - Ribeirão Preto - 23/01/2027 · 23/01/2027 · Multiplan Hall Ribeirão Shopping, Ribeirão Preto",
   "fonte": "Ticketmaster",
@@ -27612,6 +27555,64 @@
   "detectadoEm": "2026-12-16T22:41:48.779701+00:00",
   "tags": [
    "reveillon"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "agenda:a-melhor-segunda-do-mundo-com-xanddy-harmonia-2027-01-25-3550308",
+  "titulo": "A Melhor Segunda do Mundo com Xanddy Harmonia · 25/01/2027 · Varanda Estaiada, São Paulo",
+  "fonte": "Ticket360",
+  "link": "https://www.ticket360.com.br/evento/34791/ingressos-para-a-melhor-segunda-do-mundo-com-xanddy-harmonia",
+  "publicado": "2026-12-16T22:43:22+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-16T22:52:20.722714+00:00",
+  "evento": {
+   "nome": "A Melhor Segunda do Mundo com Xanddy Harmonia",
+   "inicio": "2027-01-25",
+   "fim": "2027-01-25",
+   "local": "Varanda Estaiada",
+   "tipo": ""
+  },
+  "enviado": false
+ },
+ {
+  "id": "temporal em sao paulo causa alagamentos e caos no transito paipee",
+  "titulo": "Temporal em São Paulo causa alagamentos e caos no trânsito - PAIPEE -",
+  "fonte": "PAIPEE -",
+  "fonteUrl": "https://br.paipee.com",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYTFpdkVzUUNKV3ZnZmE3YllVMkhIWU52SEFId2RRQ1JwNHl3MWUzWjhnbkVhRXZVQV9Zclpwa3NtZElSVktaSGVOcGUzbFlpQTZKa19ISTB3Q21sQU8yZm1nM1FhYW96cDVXZVFFaGJtR0xGYTRzVjE5V2lfbEZoYkZxV2tpZV9BbzFsQU5XMlFtV0QtQ21v?oc=5",
+  "publicado": "2026-12-16T22:39:16+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T22:50:55.962225+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "transito",
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "corrida 100 voce esgota ingressos para estreia em sao paulo",
+  "titulo": "Corrida 100% Você esgota ingressos para estreia em São Paulo",
+  "fonte": "Alô Alô Bahia",
+  "fonteUrl": "https://aloalobahia.com",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMjFJV01xMzNuUzJoNElmOGZidGpHY3dLVVBwTVFyTHJuTTVOVV94WXVxN1FCcWpyZjlRd3RaQlZCNnJ4MFNzV3M1cW8zVFNmWlJ4NkFzN3huVW54QWRYck8xeVRsbE4xTTFvdVEzNWZQS0VkTFZBUllVUjh6c3dJeDVGYmRsNGwxdXZTd1hwa21NblFGb3g0U3dLY0xrbkZkWGdtV25fWQ?oc=5",
+  "publicado": "2026-12-16T22:46:30+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "final campeonato São Paulo 2027 ingressos",
+  "detectadoEm": "2026-12-16T22:51:16.518971+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "f-esgotado",
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
