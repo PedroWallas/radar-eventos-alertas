@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:freya-skye-stars-align-tour-2027-01-27-3550308",
-  "titulo": "Freya Skye: Stars Align Tour · 27/01/2027 a 28/01/2027 · Audio, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/freya-skye",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401152+00:00",
-  "evento": {
-   "nome": "Freya Skye: Stars Align Tour",
-   "inicio": "2027-01-27",
-   "fim": "2027-01-28",
-   "local": "Audio",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:simone-mendes-intimidade-2027-01-29-3550308",
   "titulo": "Simone Mendes Intimidade · 29/01/2027 · Espaço Unimed, São Paulo",
   "fonte": "Ticket360",
@@ -27621,5 +27602,25 @@
   ],
   "enviado": false,
   "naFila": true
+ },
+ {
+  "id": "onibus eletrico desgovernado bate em ao menos 10 carros apos alagamento travar t",
+  "titulo": "Ônibus elétrico desgovernado bate em ao menos 10 carros após alagamento travar trânsito no Centro de SP",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMS1xSnFYMms4UGJONzdvU05VU1Jsb0xUaWFsVzlKcFJiMVRHbjN2QzBpdmVCMHd6WTROVzZ6UlpOU0N4UC1RampoZmg0djFFNGZzaVJaVmVBTFQtLXBXUXpDY0F5VWk1dHg4VDQtN0Rrdk1PVG1haGM0RWZSalVlYVR3d21neWhaT3lzMnNlaEE5ODZSTjhlRk95Z01OVjV4bWlSaEU5RlVzV3ZLcko5QnhxTnFhbi00ZVZQeTRPQWp5TEVoTkt2SlZydjlnYlF3T3BBMnkxSzRueDh6SjRnSlpoNzl3X01vbVVrVmNwMFFSM2hD?oc=5",
+  "publicado": "2026-12-16T23:15:58+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T23:50:55.168651+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "onibus",
+   "transito",
+   "chuva",
+   "l-centro"
+  ],
+  "enviado": false
  }
 ]
