@@ -1,18 +1,5 @@
 [
  {
-  "id": "festival viva bairros traz negritude junior e sertanejos com shows gratuitos no ",
-  "titulo": "“Festival Viva Bairros” traz Negritude Júnior e sertanejos com shows gratuitos no Parque Industrial",
-  "fonte": "Campinas.com.br",
-  "fonteUrl": "https://campinas.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeVJ3WUpMTXdFbWJrbU1rV08xUG5VbUFfUXUyZmpVQXJQUTl1d3NtWDJYX2VVc2x6UHFmcDVlM0lsaWpVMEV6TU5NMXdsdmpWb3hiZHBFTFJuVVhDYjRkbzJsZHJwNGVUcGJHQ1ExdFNNenNvYXFPWE1JUy0yWXNhRE43eW4wbUJsVWpoZDhnQldEaFIxd2NZSjV1YzdsN3J5aUxpVl9uajlCTG9vRC1GQWFjWEtQR2x4M0QtdkVtYl83MjV0NG1xcw?oc=5",
-  "publicado": "2026-12-01T18:14:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Campinas 2027",
-  "detectadoEm": "2026-12-03T03:51:11.455570+00:00",
-  "enviado": true
- },
- {
   "id": "ilcei mirian ido luiz e convidados fazem show em homenagem ao dia do samba na sa",
   "titulo": "Ilcéi Mirian, Ido Luiz e convidados fazem show em homenagem ao Dia do Samba na Sala dos Toninhos",
   "fonte": "Campinas.com.br",
@@ -27493,6 +27480,22 @@
    "restaurantes",
    "casa-show",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "alcaraz abre jogo sobre lesao e lembra importancia do brasil em sua carreira",
+  "titulo": "Alcaraz abre jogo sobre lesão e lembra importância do Brasil em sua carreira",
+  "fonte": "Olimpíada Todo Dia",
+  "fonteUrl": "https://www.olimpiadatododia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXZJaTlzc0JfM0RPcWR6em1CRlg5Ul9yUktfaTlJYW16SS1jZTNZa3FhRVM0c1BUUTNQRFlETWlPQmxrUG41RGpEV1o2dTRTMXNhblVjNG5VTloyNUx5NGx3T0NpUmpPc213X0ROQnJlMnAxT3hoeURpQUhMTGNUYkpjMXFMalp1YUNkNnFRRQ?oc=5",
+  "publicado": "2026-12-15T17:54:38+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "tênis torneio São Paulo 2027",
+  "detectadoEm": "2026-12-16T00:21:23.726120+00:00",
+  "tags": [
+   "rh"
   ],
   "enviado": false
  }
