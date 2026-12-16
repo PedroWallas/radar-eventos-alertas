@@ -1,33 +1,5 @@
 [
  {
-  "id": "sim sao paulo 2026 veja os showcases confirmados nesta edicao",
-  "titulo": "SIM São Paulo 2026: veja os showcases confirmados nesta edição",
-  "fonte": "Alpha FM 101.7",
-  "fonteUrl": "https://alphafm.com.br",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnI1dnBNUldlLUlvUVhscFhhNmIzdEZIczhyaUhSZS1Ubzd2SHpLNEhBTGRvTkFLM2dod2NJejhVRGFtVDh1Uk51Y0s5OFI1dDlyckNjbWFyV0VrX1lFR0RWQ2NYcWJhbGthTlB3WmlQYk5tdVlaX3lwMDBpSlNqaDh0dWtmemxYRFZSelE3M2dCc2l3WFRN?oc=5",
-  "publicado": "2026-12-01T13:39:20+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "festival música eletrônica São Paulo 2027",
-  "detectadoEm": "2026-12-03T04:01:36.489191+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
-  "id": "corrida por ingressos de sandy junior esgota pre venda em menos de duas horas e ",
-  "titulo": "Corrida por ingressos de Sandy & Junior esgota pré-venda em menos de duas horas e gera filas virtuais de 180 mil pessoas",
-  "fonte": "Vanity Brasil",
-  "fonteUrl": "https://vanitybrasil.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNTlKVk9iV2FFa0Y0Y0hvXzRhSGVoYWxkT0Vzc3hsNlMzME9nbWhheFFULXR6a1F4U2xxYW9GQ1hxZ09iQzAxeVR3UHh4R0hTQUViRjR2MktxT2VrbWVqQmlncV9WUEZ3OEFBU3V1QVBxeEZ5QnVheWhKVDJ3eTlySFdrOTZPYmd5dkwxa1MxZG1NdndQem5JSW90T1hScXFYRGlyeEJZZ21PcS01czNoM3BfczJyb2g3TkJ1Q1dGVUJLWkN5MkUwcU1VZ2V1eHd1aGd0VG9ndGtwSlhkemEyWg?oc=5",
-  "publicado": "2026-12-01T23:30:19+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T04:12:32.705860+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "sandy e junior causam instabilidade e provocam adiamento na pre venda",
   "titulo": "Sandy e Junior causam instabilidade e provocam adiamento na pré-venda",
   "fonte": "Sobral Online",
@@ -27562,6 +27534,47 @@
    "f-anuncio",
    "f-venda",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "falhas voltam a atingir linha 15 prata nesta manha e passageiros enfrentam segun",
+  "titulo": "Falhas voltam a atingir Linha 15-Prata nesta manhã e passageiros enfrentam segundo dia de transtornos em SP; movimentos organizam greve 18h hoje",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMmNhdE9XdlJ4OWlBUTBpM01FTU5PeVRwX2J6RFB5OWJacXJRQ3VvUlRpbG9DNDRyUURQYXVjRnBqZjBUOTl0V25yQnNwMk5qWWFTcWJZbzE0M2I5TVowekVoRWw1S2pjZWlkbFBCa2JUeEtRbDBheEVFeWs4XzZMeU9GbGRWWm53TlpWN3ZLTXlBOW5FUk1hWENSZ2Y3UjQwZnNNLWZJRGQ1SDlzTDdSM05Vc1VTY0NySTlaX1phRC0zRDB4cERBSFB0d1RrcTJCa0tmVXBEZ19Bb012WUFpdm1kQ2VRVXo4YzlsNnRLcE4zLS1xSi1rYVRTZExtRVFFNk1KaURxa2hHSlU?oc=5",
+  "publicado": "2026-12-16T11:13:25+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve metrô São Paulo",
+  "detectadoEm": "2026-12-16T11:20:54.468795+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "metro",
+   "greve",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "falha na linha 15 prata provoca filas onibus lotados e protesto na zona leste de",
+  "titulo": "Falha na Linha 15-Prata provoca filas, ônibus lotados e protesto na Zona Leste de SP",
+  "fonte": "Diário de São Paulo",
+  "fonteUrl": "https://spdiario.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUmJzNFNJeDFVYjJSVWlwSU1pNEU3OFFmN21uRTgxdkFuU2JidHN0WVdFVHYxU2p6T0xsMGFXTjlWS0JwSFNvam81Wkh5Ui1xTnlsbEFLQzEzLXo2NXVyMzAzQVpfYnRIa0FzdkViQ3pGYzJreG9MUEs1YWZoRmF5UHJmbFltbDlTTUgtRk1hTHFaVkJ3Q2hmVjFMWWtCeF83QTJReTZBUTd6WG04ZWJ0UzhiMnFUZEJ2NE5IMzkyVFhXNmJBSmdTa3VjdU5UVXFyWFHSAdcBQVVfeXFMT0VZVGlpOS1fblFvWU5NdmhZU09JcWYyLXU3LU1OOFNwNEVDeFRPTEVmd0xwLXgxeUxFbVBYSV82em52TVNoYmJVaWdJVDlpMm9xNVZEcVRSUnRFSUQwb2FoTDY0NVRBX3d6TXBfcVNzemdjeUhwOXhHRkd1TGZOXzdVcW01RHFROURKX19vVFpyQUlMR3JPeTMxZ19SZ05OZWNXY2JQNldrcnFVZzVnem4zWVVqODBSa2xJNWc1R2hfVXVqTzRDWmJOblVEODRNX0ZTRkNhcEk?oc=5",
+  "publicado": "2026-12-16T10:31:08+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "protesto bloqueio Avenida Paulista",
+  "detectadoEm": "2026-12-16T11:21:01.654975+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/falha-em-equipamento-de-via-fecha-estacoes-da-linha-15-prata-do-metro-de-sp-nesta-quarta-feira.ghtml",
+  "tags": [
+   "metro",
+   "onibus",
+   "protesto",
+   "falha",
+   "l-leste"
   ],
   "enviado": false
  }
