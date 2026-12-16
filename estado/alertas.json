@@ -1,17 +1,5 @@
 [
  {
-  "id": "agenda:lagum-ribeirao-preto-2026-12-05-3543402",
-  "titulo": "Lagum | Ribeirão Preto · 05/12/2026 · Multiplan Hall Ribeirão Shopping, Ribeirão Preto",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/venda-geral-lagum-ribeirao-preto",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400160+00:00",
-  "enviado": false
- },
- {
   "id": "agenda:leoni-2026-12-05-3550308",
   "titulo": "Leoni · 05/12/2026 · The Cavern Club, São Paulo",
   "fonte": "Ticketmaster",
@@ -27611,6 +27599,23 @@
    "classica",
    "f-venda",
    "f-guia"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "alagamento no mogilar video gravado pela leitora fernanda mostra a situacao na a",
+  "titulo": "🌧️ ALAGAMENTO NO MOGILAR Vídeo gravado pela leitora Fernanda mostra a situação na Avenida Teophilo Salustiano, no bairro Mogilar, em Mogi das Cruzes. As chuvas persistem desde a noite de segunda-feira. No vídeo, Fernanda cobra melhorias da",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MbmNCdnFSX0dncmh2WGZTdjNQTkdMTElyeThRMzhvUFBIM3hPMndOZ3c2cnNHX1hLYkdxTDhXV0hXRVJfLTZzbmNXT19yXzdQUlJjMzhn?oc=5",
+  "publicado": "2026-12-16T17:18:27+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T18:21:03.164327+00:00",
+  "tags": [
+   "chuva",
+   "l-grandesp"
   ],
   "enviado": false
  }
