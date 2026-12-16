@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:livinho-fazer-falta-tour-2026-12-23-3550308",
-  "titulo": "Livinho Fazer Falta Tour · 23/12/2026 · Espaço Unimed, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/livinho-fazer-falta-tour-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400805+00:00",
-  "evento": {
-   "nome": "Livinho Fazer Falta Tour",
-   "inicio": "2026-12-23",
-   "fim": "2026-12-23",
-   "local": "Espaço Unimed",
-   "tipo": "Show",
-   "participantes": 7500
-  },
-  "enviado": false
- },
- {
   "id": "agenda:anyma-presents-den-2026-12-23-3550308",
   "titulo": "Anyma presents ÆDEN · 23/12/2026 · Nubank Parque, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27604,6 +27584,24 @@
   "detectadoEm": "2026-12-16T21:30:45.126610+00:00",
   "tags": [
    "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "temporal em sao paulo veja imagens do caos causado pela chuva",
+  "titulo": "Temporal em São Paulo: veja imagens do caos causado pela chuva",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTHhaUzl2Sm1uOXhSdU1rZ29VX3FWQm1UZnl0VHdnQ0pZSzdndmJGcEhnSVl2LWVkMFRxRk9GT2lhWEMxMEVPR2Z0cHdpQUl3ZGRkU2MweTFYVmRoS3F2b0lITU1mMndCTm5TMDU5VVFld2lZV1NmWk02UHlhMmE5NXRGRVc3TWdCWTFFXzBhX09JenhDZ0lfOWRhOTlybUU?oc=5",
+  "publicado": "2026-12-16T21:43:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T21:50:55.055982+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "chuva",
    "l-capital"
   ],
   "enviado": false
