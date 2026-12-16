@@ -1,64 +1,5 @@
 [
  {
-  "id": "agenda:vegfest-brasil-2026-2026-12-10-3550308",
-  "titulo": "VegFest Brasil 2026 · 10/12/2026 a 13/12/2026 · Bienal do Ibirapuera, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/vegfest-brasil-2026-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400322+00:00",
-  "evento": {
-   "nome": "VegFest Brasil 2026",
-   "inicio": "2026-12-10",
-   "fim": "2026-12-13",
-   "local": "Bienal do Ibirapuera",
-   "tipo": "Feira",
-   "participantes": 10000
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:juan-duran-2026-12-10-3550308",
-  "titulo": "Juan Duran · 10/12/2026 · Vibra São Paulo, São Paulo",
-  "fonte": "Uhuu",
-  "link": "https://uhuu.com/evento/sp/sao-paulo/juan-duran-16679",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400343+00:00",
-  "evento": {
-   "nome": "Juan Duran",
-   "inicio": "2026-12-10",
-   "fim": "2026-12-10",
-   "local": "Vibra São Paulo",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:festa-do-branco-com-joelma-2026-12-11-3550308",
-  "titulo": "Festa do Branco com Joelma · 11/12/2026 · CTN - Centro de Tradições Nordestinas, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/festa-do-branco-com-joelma-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400362+00:00",
-  "evento": {
-   "nome": "Festa do Branco com Joelma",
-   "inicio": "2026-12-11",
-   "fim": "2026-12-11",
-   "local": "CTN - Centro de Tradições Nordestinas",
-   "tipo": "Show",
-   "participantes": 5000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:raca-negra-2026-12-11-3550308",
   "titulo": "Raça Negra · 11/12/2026 · Vibra São Paulo, São Paulo",
   "fonte": "Uhuu",
@@ -27610,6 +27551,58 @@
   "tipoAlerta": "ruptura",
   "linkReal": "https://www.metropoles.com/sao-paulo/em-2h-de-chuva-sp-registra-mais-de-10-pontos-de-alagamentos-intransitaveis",
   "tags": [
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "turne memorias postumas de jao ganha datas em 2027",
+  "titulo": "Turnê Memórias Póstumas de Jão ganha datas em 2027",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://www.abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDM1QUhnS3lacmN4MzFyeGFBZ1luZHRWbV9ld3UtZ0pRUFNvNFFuQkNrRzMwbGRyM1hyRXZnRVpNXzloS0tmYUphZGJYYUlMYnNVd1Vic2d1RUljMXE0ZTU1WUl2QW4tUGlySUloblBSWkJYVFRkNHp5RF95Unhxdzhn?oc=5",
+  "publicado": "2026-12-16T19:00:28+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-16T19:10:55.887841+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "temporal em sao paulo registra 24 pontos de alagamento nesta quarta feira 16",
+  "titulo": "Temporal em São Paulo registra 24 pontos de alagamento nesta quarta-feira (16)",
+  "fonte": "www.meteored.com.br",
+  "fonteUrl": "https://www.meteored.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeFFNNHBDVGdhMlZxV0VGYXdLSTFNNlhDN1Zxc1FlMjI0NmNXV3RVbE1pOEttbHRFNlRiQU9BYkVPeERURXkwWUgwQXVocnczYy03YlNhX2JUNFo1aUpIbUVEWEh0d2kxcld1TXlNQTFEUUprQURqM1BnMmJDR242YkR0SGViMHlWRHhFU0oyV2hTMWVRSTJJVndsa1UybXFmM3ZLcWFnS1daS09uaGcyQy1STGpialF1SzEzdFplOXd0LTFIdEE?oc=5",
+  "publicado": "2026-12-16T17:10:53+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T19:11:01.803894+00:00",
+  "tags": [
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo tem alagamentos bloqueios e transtornos no transporte nesta quarta fei",
+  "titulo": "São Paulo tem alagamentos, bloqueios e transtornos no transporte nesta quarta-feira",
+  "fonte": "Hora do Povo",
+  "fonteUrl": "https://horadopovo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0ZPbFJqakg1Ti1sMXlLT1prVEZHNDBrOV96cHFLRkMxdk5HWWpSdHZpNmVLQm0ycGYzSEJ1N0kycEtGVmFGSWd4Wm1lMzJFeDRWNXpvOFF0RV85bGtqcmdNX2M1NTNCdW1sZmZtZnpUOEFRMUJFR1JoYWNOU3hwNkMzcEZvT1A4dUJyTC14ZkJVRFh2dEJKMXlCcVFSWDdBQjJsaVY4Snd4OHRTT1E?oc=5",
+  "publicado": "2026-12-16T19:00:04+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T19:11:01.804615+00:00",
+  "tags": [
+   "interdicao",
    "chuva",
    "l-capital"
   ],
