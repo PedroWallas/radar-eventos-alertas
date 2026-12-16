@@ -1,43 +1,5 @@
 [
  {
-  "id": "agenda:reimaginario-com-claudia-leitte-2026-12-12-3550308",
-  "titulo": "Reimaginário com Claudia Leitte · 12/12/2026 · Varanda Estaiada, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34436/ingressos-para-reimaginario-com-claudia-leitte",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400509+00:00",
-  "evento": {
-   "nome": "Reimaginário com Claudia Leitte",
-   "inicio": "2026-12-12",
-   "fim": "2026-12-12",
-   "local": "Varanda Estaiada",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:sls-super-crown-2026-apresentado-pela-bb-seguros-2026-12-12-3550308",
-  "titulo": "SLS Super Crown 2026 Apresentado pela BB Seguros · 12/12/2026 a 13/12/2026 · Ginásio do Ibirapuera, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/sls-supercrown-2026",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400534+00:00",
-  "evento": {
-   "nome": "SLS Super Crown 2026 Apresentado pela BB Seguros",
-   "inicio": "2026-12-12",
-   "fim": "2026-12-13",
-   "local": "Ginásio do Ibirapuera",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:slayer-2026-12-17-3550308",
   "titulo": "Slayer · 17/12/2026 · Nubank Parque, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27602,5 +27564,42 @@
    "l-capital"
   ],
   "enviado": true
+ },
+ {
+  "id": "ruas viram rios e carros ficam submersos em sp linha 7 rubi e interrompida por a",
+  "titulo": "Ruas viram ‘rios’ e carros ficam submersos em SP; Linha 7-Rubi é interrompida por alagamento",
+  "fonte": "Estadão",
+  "fonteUrl": "https://www.estadao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUWlBcjVZRV9WUlR1ZkM3dUZPZVhoZGlMcEdFeUo5NjJkRWloWlIxUG0zUEhEeEItUUp1cENZbmZ5ZDM5SVRBTkdiTmd3VndZQ0NDa18yRWpyaWhZMnZNQWkwLWhiX09xQktMb1FWTmFnOTJOcEhBT0xnTlZvaWNzWlRlZkFNZVBRa0hWMnMyRE53RzdYTjhMcml4YlpfM21vUTA0VllkSnItVmNfSkZRSDJQbjRtMWlGeXpleFBR0gHDAUFVX3lxTE5LV1FHbDhWdXByYjVnSzNsZ3hQaUtFd0dmdnQybmNmYXN4Tl9mMWpPWlB0eXBSWjhZU1R0VVhPTGlmeDN1N1VqY1h4bzJjTGRmUGxacXR4ZWNoNUo5LXJ5OEQtSWQ2Yk9ESDZLRWVpejFhbDdXMTJmWFVpV1ZqS2M1dzZWeEFPZHU5U2pvTGtnLXhFUWx1RUVwNGRzUGxRWVdmWFVjZlMzSWdrT0VPcEhHSnJVaEhyeEJRaWs2SFByd01HMA?oc=5",
+  "publicado": "2026-12-16T19:43:55+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T20:10:56.561279+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "trem",
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "beto carrero world recebe o churrasco on fire com show de fernando e sorocaba",
+  "titulo": "Beto Carrero World recebe o Churrasco On Fire com show de Fernando e Sorocaba",
+  "fonte": "Jornal Trindade",
+  "fonteUrl": "https://jornaltrindade.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLV9ySlFYMkZyZGtPRmxBWWFvRmxuWDdIaUlod0JkVm5CbTNXS3c4enJNRHVJX0VTR2t0RlNSQVAzME4zb0xjbE95RjlfZGNUemVqelRYS3ZCUlYxRHFXZThrNTlxQXJndElYZWkyTGhLWjZCWkd6U0JKVFNDNkNiNE1LVkZsck9vMUg3Qm5yZzRZRGZ4YURiZE1IamVKTk5FV3NYbUJOWnNJOWh0?oc=5",
+  "publicado": "2026-12-16T19:48:06+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Sorocaba 2027",
+  "detectadoEm": "2026-12-16T20:11:41.886824+00:00",
+  "tags": [
+   "sertanejo",
+   "festival-comida",
+   "l-interior"
+  ],
+  "enviado": false
  }
 ]
