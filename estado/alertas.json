@@ -1,18 +1,5 @@
 [
  {
-  "id": "pre inscricao do curso de ferias do zoologico de bauru sera aberta nesta quinta ",
-  "titulo": "Pré-inscrição do Curso de Férias do Zoológico de Bauru será aberta nesta quinta-feira (03)",
-  "fonte": "96FM Bauru",
-  "fonteUrl": "https://96fmbauru.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdHZxVldzNUx1RTd4emRNX0haQUtxU1dxOG52elNUV0RWRWI1ZnFwTWlfWF9xMU9UNG9qWG00ZzBHNl9xX0NkaF9Wbm4ycGdSd1J1My0tM2F3MDVNOC1DOW9VMnptVkZXc3BhNVlNSndYTWg2QllFTzhvNFl2bFQxYVRqRHNDMHdGNnBDbHhYaWhNVl9pOXR0bjN2MjJQNWo2T3JodVJVbUg4djlBVmhZQlcwYw?oc=5",
-  "publicado": "2026-12-02T20:30:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Bauru 2027",
-  "detectadoEm": "2026-12-03T03:51:20.484397+00:00",
-  "enviado": true
- },
- {
   "id": "sao bernardo recebe megaevento de fisiculturismo veja datas ingressos e como fun",
   "titulo": "São Bernardo recebe megaevento de fisiculturismo; veja datas, ingressos e como funciona",
   "fonte": "SãoBernardo.INFO",
@@ -27527,6 +27514,25 @@
   "tags": [
    "futebol",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "feira de santana recebe mikael santos na proxima segunda feira durante maratona ",
+  "titulo": "Feira de Santana recebe Mikael Santos na próxima segunda-feira durante maratona de shows pelo Nordeste",
+  "fonte": "Portal Salvador FM",
+  "fonteUrl": "https://www.portalsalvadorfm.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOU3hiNFFtUDdtOUYxamJqY2xDREI0THM4bHVWOE1oM3AtdjNiQWR1aE9nUkhaR1dpbXh1UFlmOVlrU1U3Y0kwVmZUTFJmbWNoT0lIZ2tsa0hLVi1oQU9WMWN3RDJLVGlReXR3ZGtWNWNDVFdWYlpZbDM1ZmJTeS04bjV0c3ZfblE2aDFOdlZfMW84QW1vRGlUVzFHdnhNSDlvbnM3RTZkTUJUbEk0NURCYUhEWHd1ZF9YVEpCRUtxMTYtbHFOUllMOW1XYkV5YXJZemY5ZW50bHdkaXNLd1lEYUFwVEhzdmx2ekE?oc=5",
+  "publicado": "2026-12-15T15:00:55+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-16T02:41:18.141503+00:00",
+  "tags": [
+   "corrida",
+   "l-norte",
+   "l-santos",
+   "show-outros"
   ],
   "enviado": false
  }
