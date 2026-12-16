@@ -1,18 +1,5 @@
 [
  {
-  "id": "reveillon no festival della pasta tem ceia italiana e musica ao vivo em campos d",
-  "titulo": "Réveillon no Festival Della Pasta tem ceia italiana e música ao vivo em Campos do Jordão",
-  "fonte": "NetCampos",
-  "fonteUrl": "https://www.netcampos.com",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ25ZX1NYRHEtNWQ0NkpYSnVORWw4bHFFSnBXa1hzaUh4aVV1aWY0Z1Z0ZE90b0g0RnZ6ZnowYUg3dWdxd2huc0k0NWs5Q2ROQmw0VWFCdVhBb0QwekJZRzMyakRxcjBYYmU2SEVqWEZGYXN2WEs0S2lheW5oX3ZJaHBUV3dIdnVlOG9LZ0FrUk95V0tiVXRUaXlCRzFoVkZmRWdJd0FONUI?oc=5",
-  "publicado": "2026-12-02T14:21:16+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival Ilhabela São Sebastião 2027",
-  "detectadoEm": "2026-12-03T03:51:32.368556+00:00",
-  "enviado": true
- },
- {
   "id": "museu felicia leirner recebe exposicao com 100 aquarelas sobre aves de campos do",
   "titulo": "Museu Felícia Leirner recebe exposição com 100 aquarelas sobre aves de Campos do Jordão a partir de sexta-feira (4)",
   "fonte": "T7news",
@@ -27552,6 +27539,23 @@
    "local": "",
    "tipo": "Feira"
   },
+  "enviado": false
+ },
+ {
+  "id": "carol biazin prepara despedida de album com shows no rio e em sp",
+  "titulo": "Carol Biazin prepara despedida de álbum com shows no Rio e em SP",
+  "fonte": "Trambicast",
+  "fonteUrl": "https://www.trambicast.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGJMTnNxejExYUF2YUhsQXJOSC1ZUnJwUTlLbjFIWkZCdEtOZDd4NU9KMzdtUjhXd2lxV2x4N1ZoNGJOandfZHdma0NDS3dkZlMxM3N1eGlyTDd3RXpYbmJNdGVGeDlRcFRrckpqQUdMLS16dF9jQXlmZWt4eTRmM2xsRUJlZGF2ZG1UMmJn?oc=5",
+  "publicado": "2026-12-16T01:01:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-16T08:10:42.402199+00:00",
+  "tags": [
+   "show-outros",
+   "l-capital"
+  ],
   "enviado": false
  }
 ]
