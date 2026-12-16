@@ -1,20 +1,5 @@
 {
  "chaves": [
-  "taubate encerra anistia de dividas na sexta com 90 de desconto em juros e multas",
-  "premio literario de poesia anuncia vencedores em sao carlos",
-  "stf julga regras de transicao da escala 5x2 e pode confirmar mudanca a partir de quarta feira 16",
-  "jbfm avanca com projeto de expansao de rede e confirma estreia no sul fluminense",
-  "vereador tarcisio jardim recebe o 5o grau na faixa preta de jiu jitsu",
-  "sao paulo prepara reformulacao do elenco para 2027",
-  "ciclones e temporais colocam o sul do brasil em alerta chuva pode chegar a 300 mm",
-  "roqueiros que correm 15 nomes do rock 89 a radio rock",
-  "copa do mundo 2027 novo lote de ingressos comeca a ser vendido nesta segunda feira",
-  "venda de ingressos da copa feminina 2027 serao retomadas hoje saiba como comprar",
-  "brasil tecnico arthur elias ve caminho dificil para a selecao chegar a final da copa feminina de 2027",
-  "real madrid conta com reforco brasileiro para 2027",
-  "incendio atinge predios no centro de sao paulo proximo a 25 de marco",
-  "jogos de hoje quem joga no futebol e onde assistir ao vivo segunda 14 12",
-  "lego lanca calendario da f1 2027 com 24 pistas para montar",
   "horner e ate stella quem pode assumir lugar de vasseur a frente da ferrari na f1",
   "santos e cuca adiam decisao sobre 2027",
   "bk conheca cinco curiosidades sobre a trajetoria do rapper",
@@ -4999,10 +4984,25 @@
   "rumor sandfall pode ter escondido teaser de midnight",
   "entrevista tiago nacarato fala sobre o processo de criacao de manha seu novo album",
   "shakira em cariacica produtores rompem contrato a 18 dias do show",
-  "ed sheeran encerra turne no mexico e revela novo projeto musical"
+  "ed sheeran encerra turne no mexico e revela novo projeto musical",
+  "com oferta 24 maior e sem atracao de megashow confirmada ambev volta a patrocinar carnaval de rua de sp",
+  "todos os ingressos do the town card foram esgotados",
+  "chuva causa alagamentos e fecha pista da marginal tiete em sao paulo",
+  "chuva em sp arrasta carros provoca alagamentos e causa 104 chamados aos bombeiros",
+  "mudanca aprovada no congresso pode cortar 300 mil vagas do senai",
+  "lci e lca terao ir de 5 em 2027 quem paga e quem fica isento",
+  "ranking de fundos de investimento premia 14 produtos que somam r 28 5 bilhoes",
+  "wtc sao paulo reforma de r 100 mi amplia area de eventos",
+  "ingressos do festival de parintins 2027 veja precos de r 500 a r 4 800 e como comprar",
+  "cmdi da baraunas oferta 2 mil vagas para consultas e exames em janeiro de 2027 e amplia assistencia a populacao de feira de santana",
+  "band negocia contratacoes de geraldo luis e luciana gimenez",
+  "mclaren antecipa chegada de gianpiero lambiase apos acordo com red bull",
+  "aos 24 anos bucky irving publica despedida e indica aposentadoria da nfl",
+  "fmf inicia pre temporada 2027 com indice expressivo de mulheres na arbitragem",
+  "fast clube contrata thiago ribeiro para 2027"
  ],
  "iniciado": true,
- "ultimaExecucao": "2026-12-16T19:45:53.500821+00:00",
+ "ultimaExecucao": "2026-12-16T19:52:49.804845+00:00",
  "agendaAte": "2026-12-16T07:02:23+00:00",
  "cidadeAte": "2026-12-16T19:23:23",
  "avisados": {
@@ -5319,6 +5319,10 @@
   },
   "stock car": {
    "venda": "2026-12-12T15:41:25.005282+00:00"
+  },
+  "carnaval de rua": {
+   "a:ambev": "2026-12-16T19:52:49.800169+00:00",
+   "anuncio": "2026-12-16T19:52:49.800169+00:00"
   }
  },
  "avisadosSemeado": true,

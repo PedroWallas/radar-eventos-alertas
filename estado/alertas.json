@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:azaleia-oriental-o-povo-yi-e-a-memoria-viva-da-china-2026-12-12-3550308",
-  "titulo": "Azaleia Oriental – O Povo Yi e a Memória Viva da China · 12/12/2026 a 16/12/2026 · Memorial da América Latina, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/azaleia-oriental-o-povo-yi-e-a-memoria-viva-da-china/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400472+00:00",
-  "evento": {
-   "nome": "Azaleia Oriental – O Povo Yi e a Memória Viva da China",
-   "inicio": "2026-12-12",
-   "fim": "2026-12-16",
-   "local": "Memorial da América Latina",
-   "tipo": "Shows e Festivais"
-  },
-  "enviado": false
- },
- {
   "id": "agenda:reimaginario-com-claudia-leitte-2026-12-12-3550308",
   "titulo": "Reimaginário com Claudia Leitte · 12/12/2026 · Varanda Estaiada, São Paulo",
   "fonte": "Ticket360",
@@ -27601,5 +27582,26 @@
    "f-balanco"
   ],
   "enviado": false
+ },
+ {
+  "id": "com oferta 24 maior e sem atracao de megashow confirmada ambev volta a patrocina",
+  "titulo": "Com oferta 24% maior e sem atração de megashow confirmada, Ambev volta a patrocinar carnaval de rua de SP",
+  "fonte": "CBN",
+  "fonteUrl": "https://cbn.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNVhoTmVQWEhLcHA0dmRidTlDM1hQdm5wZmpSUGJCZzNxd195dzQ2UGtzaldPTXFYb0Y3Q19zVjVmOUp3T2VQTnF4RlFsbldxLWwyUm56WGtsclU5bzVLTHJsM3pndG1EUzQ5TTNCWS1qN2FSZ1FiRVQyX28wVEtkaktjOVZsTGxtLUlSRUJRVDV0WFdEcTlfTy1GUXREYzFZa3NmckJwMWpIVWtGeEVWTGVaUWdoOVBTQlRqNWg0NXVDYWVldjlCWnhpTGlzQ1VSR283N0dSb0ZidnlWZXRGYkxXOV9xLVc0azRkVldLOFZZUWVSZGZhVGtUd9IBigJBVV95cUxNaWhtOTdfNWFDQW8yc09IbklOeDE3V3IwSzQwNmw2TllfZWNlc3lVYUdsaTV0MjN2aEtnQVlWZGRPTmRpUGxkRE5RTUxuRG1ZRWpBdTlWdFUxVjdkUFBzMHlDc21fUmd2M1RuWjMxNFFjakZybDR3YXAwYnJoSUZNcG5ndWVSVW9yS3NHMmZ0REMxODR3aW0zQTJUdEl3WkRDY0lkWnV2eG9sSTJHcktNZFdaOTBYNlJCekp5bmJ6UHZmUGlVRHd5Z1ZZaC1SeWxUSm80NDJyZTJjOVpaVzBVU3BxZVduRDJEUTRacEZNZzNKb0JEdURfYV9yTlZlVEdrRVBIVUJMXzdMUQ?oc=5",
+  "publicado": "2026-12-16T19:27:01+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "megashow Avenida Paulista",
+  "detectadoEm": "2026-12-16T19:51:28.792547+00:00",
+  "anuncio": true,
+  "tags": [
+   "show-gratis",
+   "carnaval",
+   "f-anuncio",
+   "l-capital"
+  ],
+  "enviado": false,
+  "naFila": true
  }
 ]
