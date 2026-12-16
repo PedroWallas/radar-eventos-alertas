@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:paula-fernandes-30-poucos-anos-2026-12-05-3550308",
-  "titulo": "Paula Fernandes - 30 & Poucos Anos · 05/12/2026 · Vibra São Paulo, São Paulo",
-  "fonte": "Uhuu",
-  "link": "https://uhuu.com/evento/sp/sao-paulo/paula-fernandes-30-e-poucos-anos-16904",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400106+00:00",
-  "evento": {
-   "nome": "Paula Fernandes - 30 & Poucos Anos",
-   "inicio": "2026-12-05",
-   "fim": "2026-12-05",
-   "local": "Vibra São Paulo",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:samba-90-com-netinho-de-paula-chrigor-e-marcio-art-2026-12-05-3550308",
   "titulo": "Samba 90 com Netinho de Paula, Chrigor e Marcio Art · 05/12/2026 · Varanda Estaiada, São Paulo",
   "fonte": "Ticket360",
@@ -27613,6 +27594,23 @@
   "tags": [
    "chuva",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "influenciadora e atriz de santo andre brilha em nova serie da netflix",
+  "titulo": "INFLUENCIADORA E ATRIZ DE SANTO ANDRÉ BRILHA EM NOVA SÉRIE DA NETFLIX",
+  "fonte": "TV São Bernardo",
+  "fonteUrl": "https://tvsaobernardo.com",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWdDV25mYTd1UHVERjkwb0RmU0pYQ3BSTUpMUHhvNXZLcFVsOVp1QkI1aU1WTW5QdVRZbnNBWVU2ZmI5NW5FYnVrYmVJVWlyWHBMdVo4Y0NxNjBVbW5hcy1qQWZKSWtzRjB0SFdRU3Q0RUdhQTg1TVVEek9Td0NEZV9RT2VlNm1iUjdCcGJQRzY3WVlvbzlfQnRLYWI?oc=5",
+  "publicado": "2026-12-16T17:40:53+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2026-12-16T17:42:02.489811+00:00",
+  "tags": [
+   "marketing",
+   "l-grandesp"
   ],
   "enviado": false
  }
