@@ -84,6 +84,11 @@
 "lat":-23.02363,
 "lng":-45.56315
 },
+"a porta maldita|sao paulo":{
+"b":"Vila Madalena",
+"lat":-23.55805,
+"lng":-46.68684
+},
 "aabb associacao atletica banco do brasil sao paulo|guaira":{
 "v":2,
 "x":"2026-12-07"
@@ -1542,6 +1547,11 @@
 "b":"Campos Elísios",
 "lat":-23.53432,
 "lng":-46.65229
+},
+"catedral da se|sao paulo":{
+"b":"Glicério",
+"lat":-23.55127,
+"lng":-46.63437
 },
 "catedral metropolitana de sao paulo|sao paulo":{
 "b":"Glicério",
@@ -6297,6 +6307,11 @@
 "b":"Cerqueira César",
 "lat":-23.56129,
 "lng":-46.66343
+},
+"rua bartolomeu zunega 151|sao paulo":{
+"b":"Vila Madalena",
+"lat":-23.56346,
+"lng":-46.69404
 },
 "rua boa vista 51 centro sao paulo sp brasil 9o andar evento hibrido com opcao presencial e virtual|sao paulo":{
 "b":"Glicério",
