@@ -205,6 +205,16 @@ def tem(texto, lista):
     return any(p in texto for p in lista)
 
 
+# Crítico só quando a manchete ANUNCIA o show grande gratuito na Paulista (ou em Interlagos). Antes bastava a palavra "megashow":
+# em 11 a 15/12/2026 saíram como crítico uma pesquisa Datafolha, um gasto da prefeitura, o Natal de Campinas e um show do Thiaguinho.
+ANUNCIO_CRITICO = ANUNCIO_FORTE + ["tera ", "vai ter", "fara ", "recebe ", "confirmad", "anunciad"]
+NAO_CRITICO = ["pesquisa", "datafolha", "aprova", "gastar", "gasto", "custo", "estudo", "levantamento", "balanco", "prepara", "natal", "relembr", "aniversario de"]
+
+
+def critico_de_verdade(t):
+    return tem(t, ["paulista", "interlagos"]) and tem(t, ANUNCIO_CRITICO) and not tem(t, NAO_CRITICO)
+
+
 def classificar(item):
     """Decide se a notícia vai para o celular e com qual prioridade.
 
@@ -226,7 +236,8 @@ def classificar(item):
         return None
     if fora:
         return None
-    if tem(t, CRITICO) or ("paulista" in t and ("show" in t or "mega" in t) and ("gratuit" in t or "prefeitura" in t or "nunes" in t)):
+    if ((tem(t, CRITICO) or ("paulista" in t and ("show" in t or "mega" in t) and ("gratuit" in t or "prefeitura" in t or "nunes" in t)))
+            and critico_de_verdade(t)):
         return ("CRITICO", "🚨 MEGASHOW / PAULISTA")
     conhecido = tem(t, EVENTOS_SP)
     if tem(t, HOTELARIA) and tem(t, DEMANDA) and em_sp:
@@ -287,6 +298,50 @@ def aplicar_tags(novos, t):
         elif quem and not importante and por_tag < MAX_POR_TAG:
             por_tag += 1
             x.update(prioridade="TAG", rotulo=f"🏷️ {t.por_id[quem]['nome']}")
+    return novos
+
+
+# Apuração antes do WhatsApp (pedido de Pedro em 16/12/2026: "antes de enviar no zap tem que ter a apuração, não devemos enviar notícias
+# repetidas"). O monitor comparava manchetes; agora compara o EVENTO e a fase dele. "The Town abre venda", "VIP esgota", "Card esgota"
+# eram 14 avisos num dia; agora é um aviso por fase. Quem não passa continua no arquivo e no Faro, marcado "repetida".
+FASES = [("cancelou", ["cancel", "adiad", "adia ", "suspens"]),
+         ("extra", ["data extra", "datas extras", "show extra", "shows extras", "nova data", "novas datas", "mais datas", "segunda data"]),
+         ("esgotou", ["esgot"]),
+         ("venda", ["venda", "ingresso", "pre-venda", "comprar"])]
+DIAS_FASE = {"anuncio": 180, "venda": 30, "esgotou": 30, "extra": 3, "cancelou": 7}  # depois disso a mesma fase pode avisar de novo
+DIAS_SEM_REPETIR = 14  # manchete sem evento conhecido: não repete o mesmo fato avisado nestes dias
+EVENTOS_CHAVE = [e for e in EVENTOS_SP if e != "megashow"] + [norm(a) for a in ARTISTAS]
+
+
+def evento_e_fase(titulo):
+    t = " " + norm(titulo) + " "
+    ev = next((e for e in EVENTOS_CHAVE if f" {e} " in t), None)
+    return ev, next((f for f, ps in FASES if tem(t, ps)), "anuncio")
+
+
+def apurar(novos, vistos, alertas, agora=None):
+    """Marca "repetida" o que já foi avisado: mesmo evento na mesma fase, ou o mesmo fato (sem evento conhecido) nos últimos dias."""
+    agora = agora or datetime.now(timezone.utc)
+    avisados = vistos.setdefault("avisados", {})
+    corte = (agora - timedelta(days=DIAS_SEM_REPETIR)).isoformat()
+    ja = [assunto(a["titulo"]) for a in alertas if a.get("enviado") and a.get("prioridade") in AVISA_CELULAR and a.get("detectadoEm", "") >= corte]
+    for x in sorted(novos, key=lambda x: ORDEM.index(x["prioridade"])):  # o mais quente reclama o evento primeiro
+        if x["prioridade"] not in AVISA_CELULAR or x.get("silenciada"):
+            continue
+        ev, fase = evento_e_fase(x["titulo"])
+        if ev:
+            quando = avisados.get(ev, {}).get(fase)
+            if quando and (agora - datetime.fromisoformat(quando)).days < DIAS_FASE[fase]:
+                x["repetida"] = True
+                continue
+            avisados.setdefault(ev, {})[fase] = agora.isoformat()
+        a = assunto(x["titulo"])
+        if any(mesma_noticia(a, j) for j in ja):
+            x["repetida"] = True
+            continue
+        ja.append(a)
+    velho = (agora - timedelta(days=200)).isoformat()
+    vistos["avisados"] = {e: f for e, f in ((e, {k: v for k, v in fs.items() if v >= velho}) for e, fs in avisados.items()) if f}
     return novos
 
 
@@ -444,7 +499,7 @@ def chamada(itens):
 def montar_mensagens(novos, agora_dt=None):
     agora_dt = agora_dt or datetime.now(SP_TZ)
     agora, periodo = agora_dt.strftime("%d/%m %H:%M"), periodo_do_voo(agora_dt.hour)
-    novos = [x for x in novos if not x.get("silenciada") and x["prioridade"] in AVISA_CELULAR]  # tag desligada no Faro; o que não é grande fica só no Faro
+    novos = [x for x in novos if not x.get("silenciada") and not x.get("repetida") and x["prioridade"] in AVISA_CELULAR]  # tag desligada; repetida na apuração; pequeno fica só no Faro
     msgs = []
     for n in [x for x in novos if x["prioridade"] == "CRITICO"]:
         msgs.append(f"🚨 {chamada([n])}\n*Faro · ALERTA CRÍTICO* · {agora}\n\nNo meu voo da {periodo} vi algo urgente.\n{n['fonte']}\n{n['link']}\n\n"
@@ -598,10 +653,11 @@ def main():
             n["enviado"] = False
         alertas.extend(novos)
     elif novos:
+        apurar(novos, vistos, alertas)
         msgs = montar_mensagens(novos)
         ok = all(enviar(m) for m in msgs) if msgs else True
         for n in novos:
-            n["enviado"] = ok and not n.get("silenciada") and n["prioridade"] in AVISA_CELULAR
+            n["enviado"] = ok and not n.get("silenciada") and not n.get("repetida") and n["prioridade"] in AVISA_CELULAR
         alertas.extend(novos)
         if not ok:
             print("Atenção: alguma mensagem não foi enviada.")

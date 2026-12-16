@@ -23,6 +23,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # o estado mais novo: rodada que esperou na fila começava com o estado velho e repetia aviso (BUDAH, 16/12/2026)
       - uses: actions/setup-python@v5
         if: runner.environment == 'github-hosted'   # no PC, usa o Python instalado (o monitor só usa a biblioteca padrão)
         with:
