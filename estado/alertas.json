@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:deixa-arder-let-it-burn-chico-chico-show-de-encerramento-2026-12-19-3550308",
-  "titulo": "Deixa Arder Let It Burn Chico Chico Show de Encerramento · 19/12/2026 · Audio, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/deixa-arder-let-it-burn-chico-chico-show-de-encerramento-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400649+00:00",
-  "evento": {
-   "nome": "Deixa Arder Let It Burn Chico Chico Show de Encerramento",
-   "inicio": "2026-12-19",
-   "fim": "2026-12-19",
-   "local": "Audio",
-   "tipo": "Show",
-   "participantes": 3100
-  },
-  "enviado": false
- },
- {
   "id": "agenda:mundo-psicodelico-festival-2026-12-19-3550308",
   "titulo": "Mundo Psicodélico Festival · 19/12/2026 · Estádio do Canindé - Portuguesa, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27598,6 +27578,23 @@
    "aeroporto",
    "chuva",
    "f-cancel",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "slayer celebra 40 anos de reign in blood na integra em sao paulo nesta quinta fe",
+  "titulo": "Slayer celebra 40 anos de Reign in Blood na íntegra em São Paulo nesta quinta-feira (17)",
+  "fonte": "Cultura em Peso",
+  "fonteUrl": "https://culturaempeso.com",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbkFkSVpILVZNUGl3UFFJcnFVTnN4ZGlqOTN0OTI2S19LZVlqSDVPMkk4NmJ6U2dpV1o0VmlraUZYVl9fcDNtTjFLS2xoZEZHSlhUZ2pOLWttSWQtbi1Td1NoS1VoS1VRb1RQdzhWWWxyS2k4WmdpMENNNms2aFNaQUtsa1dZajFIcXR1eFNhZnZ1T3BidmQ3ekJ0WEZzbTVtSVl1NEpVOVlSWVRkcmtEY2VBVQ?oc=5",
+  "publicado": "2026-12-16T18:59:55+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-16T20:46:34.539258+00:00",
+  "tags": [
+   "rock",
    "l-capital"
   ],
   "enviado": false
