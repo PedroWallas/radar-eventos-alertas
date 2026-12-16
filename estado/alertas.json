@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:mystic-fair-2026-12-12-3550308",
-  "titulo": "Mystic Fair · 12/12/2026 a 13/12/2026 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/mystic-fair-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400433+00:00",
-  "evento": {
-   "nome": "Mystic Fair",
-   "inicio": "2026-12-12",
-   "fim": "2026-12-13",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 25000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:djavan-50-anos-2026-12-12-3550308",
   "titulo": "Djavan : 50 anos · 12/12/2026 a 13/12/2026 · Mercado Livre Arena Pacaembu, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27600,6 +27580,26 @@
   "anuncio": true,
   "tags": [
    "sertanejo"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chuva forma cachoeira na estacao guaianases da linha 11 coral em sp",
+  "titulo": "Chuva forma “cachoeira” na Estação Guaianases, da Linha 11-Coral, em SP",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWmwxV1dWWUJSNFo1c0JfRGNxQjdka2NnN0IwdWY2SEl3a25VU3BEVmFrc3dBWU0wMFR5NWYxVzliNl80X3BMZ2NFQThrc1V1RWhTOXFDOFZBdnRfamI1RlotQWMydVFxa19oaFVSYVlDRU8zMUVHQ1o1eF9hVng3ZVRmVVhVY3FGU0hiUzBkMDBwejhjckpuVXZWczVoOGk2bllrSmhPZw?oc=5",
+  "publicado": "2026-12-16T14:51:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T19:30:55.557976+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "classica",
+   "trem",
+   "chuva",
+   "l-capital"
   ],
   "enviado": false
  }
