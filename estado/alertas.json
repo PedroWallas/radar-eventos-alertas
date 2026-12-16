@@ -1,45 +1,5 @@
 [
  {
-  "id": "agenda:ccxp26-2026-12-03-3550308",
-  "titulo": "CCXP26 · 03/12/2026 a 06/12/2026 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/ccxp26-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.399861+00:00",
-  "evento": {
-   "nome": "CCXP26",
-   "inicio": "2026-12-03",
-   "fim": "2026-12-06",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 300000
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:nxt-media-days-brasil-2026-12-03-3550308",
-  "titulo": "NXT Media Days Brasil · 03/12/2026 · Novotel São Paulo Morumbi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/nxt-media-days-brasil-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.399879+00:00",
-  "evento": {
-   "nome": "NXT Media Days Brasil",
-   "inicio": "2026-12-03",
-   "fim": "2026-12-03",
-   "local": "Novotel São Paulo Morumbi",
-   "tipo": "Conferência",
-   "participantes": 150
-  },
-  "enviado": false
- },
- {
   "id": "agenda:classicos-do-forro-limao-com-mel-magnificos-e-mastruz-com-leite-2026-12-04-3550308",
   "titulo": "Clássicos do Forró, Limão com Mel, Magníficos e Mastruz com Leite · 04/12/2026 · CTN - Centro de Tradições Nordestinas, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27640,6 +27600,42 @@
    "carnaval",
    "f-anuncio",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "alex holzwarth se aposentara das turnes apos shows finais com rhapsody segundo f",
+  "titulo": "Alex Holzwarth se aposentará das turnês após shows finais com Rhapsody, segundo Fabio Lione",
+  "fonte": "Igor Miranda",
+  "fonteUrl": "https://igormiranda.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSUlLaDJaWnQzS0hOY1Z0aTg1NV92WWg1YlJ2dEY3Vkc1eWRHV2gtS1Z3UkZUQnVteFBDVzZIRXVVSTFFZmNVdVNmTW5lc1U3a2luODJZN0dvN2RqOW5NQVJ1ZjlVRWFBUnpTYWVaWWRfUnFibTdST0daYTBmZl9ETm80Rm12SHFrVlNyek1aemFWWkladGJkNkR6bkQ5TVd2UmUyMl9oNFI4N1hMOG9nMlFabkRQaFV3aHBFZU1PQ1lZUkFQ?oc=5",
+  "publicado": "2026-12-16T15:44:52+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Rhapsody\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-16T16:22:03.100096+00:00",
+  "artista": "Rhapsody",
+  "tags": [
+   "rock"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa confirma show da turne de despedida em brasilia e abre venda de ingressos n",
+  "titulo": "Xuxa confirma show da turnê de despedida em Brasília e abre venda de ingressos nesta sexta-feira (18)",
+  "fonte": "O Norte de Goiás",
+  "fonteUrl": "https://onortedegoias.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMzBEU0FpbUVPY0xBajRFUUV5TDQ4dlRKMzc1MXRQSVRoMnZsUkI4b1FqYXJLUDJHeEtpano1dXNudDIzbzNNaVNaRF9QTHl4ZXk5NmJMdS1uNEVTTFEteGRTLUMxZkJrT2czb0Y1d2hydDR0cmJ0Y2p2RUR3dXJrMzBEaFhuczh2NTVuTFpNVlNpSWxIU0s1dVZ2WTI4QUxpTDNkNHRhaFRsZVhpSms3eWpPdXlna0I1WHY0RHpWSTFwQmNXamtLQQ?oc=5",
+  "publicado": "2026-12-16T15:26:46+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-16T16:22:04.635513+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-venda"
   ],
   "enviado": false
  }
