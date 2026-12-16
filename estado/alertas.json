@@ -1,32 +1,5 @@
 [
  {
-  "id": "birigui celebra 115 anos com show desfile civico feira e simulado",
-  "titulo": "Birigui celebra 115 anos com show, desfile cívico, feira e simulado",
-  "fonte": "Prefeitura de Birigui SP",
-  "fonteUrl": "https://www.birigui.sp.gov.br",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW1kc2x6amxzSU0zd3c3N1UwdkRnS2UwSDhBaVV4VXphcWpySW0xUUNWUURNQU5qWHFqNE1EZDdCbC11cTZGM21zYTJ0bHZKcTdCZkw2R2Uyckp5QkdqV2xrQ3EwcUdSclpYWFlRNGlVZk1KMEF4U1owaTJib2JZRVdndEQzaFU2Tklwc0UwV2tHaG9iQTJGRDdhNFVZa01abWNxdDVXN1ppTGtYMDlEaGF0ZWw?oc=5",
-  "publicado": "2026-12-02T18:46:01+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "aniversário da cidade shows 2027 prefeitura SP",
-  "detectadoEm": "2026-12-03T04:41:47.549571+00:00",
-  "enviado": true
- },
- {
-  "id": "ja com 5 marcas the town vendera ingresso vip em 2027",
-  "titulo": "Já com 5 marcas, The Town venderá ingresso vip em 2027",
-  "fonte": "Meio e Mensagem",
-  "fonteUrl": "https://www.meioemensagem.com.br",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeERsUTEweFRXN0pGN0tKMlk5R3VfRlpoTUdETnJwMzdObWVXUjlla091ZkpDMU9VSkU3aEpYN3Z3c1o4UXlRb25RbGx6Zm96XzBZV0trZGJpcm1IYWs5OGhPOVhyVFlKOXd3dkJIZzhuN1VHdnE3MFVraFExeWdYVEp3QUhLM0NxUmtGZ2dsRHpWazBqSWV2UTA4NVE?oc=5",
-  "publicado": "2026-12-02T16:47:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "festival Interlagos 2027",
-  "detectadoEm": "2026-12-03T05:01:09.347589+00:00",
-  "linkReal": "https://www.meioemensagem.com.br/marketing/ja-com-5-marcas-the-town-vendera-ingresso-vip-em-2027",
-  "enviado": true
- },
- {
   "id": "turne ivete clareou chega a campinas no dia 12 de dezembro na fazenda santa marg",
   "titulo": "Turnê “Ivete Clareou” chega a Campinas no dia 12 de dezembro, na Fazenda Santa Margarida",
   "fonte": "Campinas.com.br",
@@ -27587,6 +27560,40 @@
    "transito",
    "chuva",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "festival interlagos muda calendario de 2027 veja como ficou",
+  "titulo": "Festival Interlagos muda calendário de 2027; veja como ficou",
+  "fonte": "CNN Brasil",
+  "fonteUrl": "https://www.cnnbrasil.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaEUyZTBKT2xDX3lTcWNzMURlUmhvRDFVb2VwY25ub3d3WlplTWxvU2lic1R0bW1kY1FaTmQySS1GRU9iWm54N2Zxblc0azFTU1hqTkVnVEcxOUdPTFoxcjItbmJLbzJrTnZBM0RRR01YQnVianczaHMtalowdlVEMlhwQVlEYW5JMzd6enloVlZEU0g1M3RvTG5iYVpSaHFfS0w2YU5jc0ZTVmg0NlJqUjFzTQ?oc=5",
+  "publicado": "2026-12-16T13:29:44+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival Interlagos 2027",
+  "detectadoEm": "2026-12-16T13:51:10.240095+00:00",
+  "tags": [
+   "festival-musica",
+   "l-interlagos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "jao traz nova turne a fortaleza em marco de 2027",
+  "titulo": "Jão traz nova turnê a Fortaleza em março de 2027",
+  "fonte": "O POVO",
+  "fonteUrl": "https://www.opovo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV1U5RWRFRUg5QXpHaVdnd3VLUExyMDgzbjMwaTRYc1FzQk53YnlPNEhJVjVRNFRUYm55YncwbGRmQlFZcVgxdWVqcXl3dXZvUWl5M2JkMVlOYVV5REdJOGQ3V05uMWlCbUI2bTE3WWZfR3RCb195Y3l3WnFQZ2pXOEhKVzIxWmZiZW9WejdIenFZTjFYbWFSQnBoWGNodzJVMmlYSU1ocWh5Zw?oc=5",
+  "publicado": "2026-12-16T13:43:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Jão\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-16T13:52:16.573463+00:00",
+  "artista": "Jão",
+  "tags": [
+   "pop-br"
   ],
   "enviado": false
  }
