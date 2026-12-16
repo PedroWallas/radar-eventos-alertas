@@ -1,45 +1,5 @@
 [
  {
-  "id": "agenda:primavera-sound-2026-12-05-3550308",
-  "titulo": "Primavera Sound · 05/12/2026 a 06/12/2026 · Autódromo de Interlagos, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/primavera-sound-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.399993+00:00",
-  "evento": {
-   "nome": "Primavera Sound",
-   "inicio": "2026-12-05",
-   "fim": "2026-12-06",
-   "local": "Autódromo de Interlagos",
-   "tipo": "Show",
-   "participantes": 110000
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:deep-purple-2026-12-05-3550308",
-  "titulo": "Deep Purple · 05/12/2026 · Suhai Music Hall, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/deep-purple-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400014+00:00",
-  "evento": {
-   "nome": "Deep Purple",
-   "inicio": "2026-12-05",
-   "fim": "2026-12-05",
-   "local": "Suhai Music Hall",
-   "tipo": "Show",
-   "participantes": 9000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:ed-sheeran-loop-tour-2026-12-05-3550308",
   "titulo": "Ed Sheeran Loop Tour · 05/12/2026 a 06/12/2026 · Nubank Parque, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27627,6 +27587,40 @@
   "tags": [
    "natal",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "martinho da vila entra para o maior encontro do samba no show de despedida em sa",
+  "titulo": "Martinho da Vila entra para “O Maior Encontro do Samba” no show de despedida em São Paulo",
+  "fonte": "ABC Agora",
+  "fonteUrl": "https://abcagora.com.br",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ocm5uYXA1ZWg0Q1Y3M2FFY2JDb1ZwR2lTOVpGemRkRVN5OG5FOXphR2RGVDVBdEE1TEUtcDFvcDlmNlZhZmp2S2ZKd190V1BjZHROSDItdWNVNXVQbS1uTG10Wno1d08tUExMNzczWkZVYUVQZ1E?oc=5",
+  "publicado": "2026-12-16T16:56:43+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "musical estreia São Paulo 2027",
+  "detectadoEm": "2026-12-16T17:01:17.732012+00:00",
+  "tags": [
+   "samba",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "kreator se apresenta em curitiba nesta sexta um dia depois de abrir para o slaye",
+  "titulo": "Kreator se apresenta em Curitiba nesta sexta, um dia depois de abrir para o Slayer em São Paulo",
+  "fonte": "Rato de Show",
+  "fonteUrl": "https://www.ratodeshow.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYzI1cWFnb1p5VUZxdUdFTzZUbG9wTzF2QWN3clZBbUNBVklyWmdkUFB5VG1aV1MyWWQyUGZJdlQ2UlU5bExCVF92aEtoUDl5Z1d5cGE0WnZ1M0hwRVBYZHMwY21DM1NTR0VUTXA1V3lxS2hRQXJ3cGlzbTRVMGtCX0djSG51eDd4YW4zeGFMTGJZR1JOOWxUM2xoR0lHVGd4bU5NdmllYVhWLW1sUE8wVEtYZExrd2lKX3AzNXBWVlhnUQ?oc=5",
+  "publicado": "2026-12-15T23:36:58+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "musical estreia São Paulo 2027",
+  "detectadoEm": "2026-12-16T17:01:17.733141+00:00",
+  "tags": [
+   "rock",
+   "l-capital"
   ],
   "enviado": false
  }
