@@ -1,36 +1,5 @@
 [
  {
-  "id": "agenda:di-ferrero-ribeirao-preto-23-01-2027-2027-01-23-3543402",
-  "titulo": "Di Ferrero - Ribeirão Preto - 23/01/2027 · 23/01/2027 · Multiplan Hall Ribeirão Shopping, Ribeirão Preto",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/di-ferrero-ribeirao-preto",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401055+00:00",
-  "enviado": false
- },
- {
-  "id": "agenda:saint-levant-2027-01-24-3550308",
-  "titulo": "Saint Levant · 24/01/2027 · Cine Joia, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/saint-levant",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401082+00:00",
-  "evento": {
-   "nome": "Saint Levant",
-   "inicio": "2027-01-24",
-   "fim": "2027-01-24",
-   "local": "Cine Joia",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:david-phelps-the-speak-of-love-tour-brazil-2027-01-25-3550308",
   "titulo": "David Phelps - The Speak of Love Tour Brazil · 25/01/2027 · Vibra São Paulo, São Paulo",
   "fonte": "Uhuu",
@@ -27612,6 +27581,41 @@
    "f-venda",
    "f-esgotado",
    "l-capital",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "alem do mogilar e ponte grande principais focos de alagamentos em mogi das cruze",
+  "titulo": "Além do Mogilar e Ponte Grande, principais focos de alagamentos em Mogi das Cruzes nesta quarta-feira (16), a região do Jardim Rodeio também vem registrando transtornos por conta das chuvas, que persistem desde a noite de segunda (14) #mogidascru",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Qd2xCbkdOOXZlUVRrZDhfZDVEN2YzNzNDWkRmTmJQWXJ3cmJDeGNDa2RvYlE4dDNnODNoUTZiTEJOUjFvbk1mb2VHRzcyamhGb3pPaGN3?oc=5",
+  "publicado": "2026-12-16T17:41:25+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "rodeio 2027 interior de São Paulo",
+  "detectadoEm": "2026-12-16T23:32:09.213546+00:00",
+  "tags": [
+   "agro",
+   "chuva",
+   "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "marco gama deixa o sao bernardo e criciuma deve anunciar executivo nesta quinta ",
+  "titulo": "Marco Gama deixa o São Bernardo e Criciúma deve anunciar executivo nesta quinta-feira",
+  "fonte": "4oito",
+  "fonteUrl": "https://www.4oito.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVEJQRXc0V2dXVVJtWGN3b1FuVDFPaFRjRTdDblVUTkNuMHV2eksyeTJST09ZZDl3TnFRSE5ZSDdmNnZKMzh4Y0FSMUQ3NHYzNzlMZV9BWkxQakc2MHo2dEEwVks0d25RY05xdmhad1dSUzZOWFVyQkltSW5ZLXViNHc4TnpXdVJhY2Q5YUdRR3c2bEZ3UVp1akF3MlZta29xSDRPaEhQa0U3bHNXb0d6U3pZa1N1OFJKNC05WHVJUlBjSVk5dWlKdTlpa2ZBdDBq?oc=5",
+  "publicado": "2026-12-16T23:18:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "📍 Evento no interior e litoral",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2026-12-16T23:33:04.420482+00:00",
+  "tags": [
+   "l-grandesp",
    "outros"
   ],
   "enviado": false
