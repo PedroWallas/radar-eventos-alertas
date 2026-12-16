@@ -1,19 +1,5 @@
 [
  {
-  "id": "turne ivete clareou chega a campinas no dia 12 de dezembro na fazenda santa marg",
-  "titulo": "Turnê “Ivete Clareou” chega a Campinas no dia 12 de dezembro, na Fazenda Santa Margarida",
-  "fonte": "Campinas.com.br",
-  "fonteUrl": "https://campinas.com.br",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZzV5MjlBdWpaSndyTFFqYWJJalpuajFqZG44UHMzMmYzeVRTMnVwczVHcUNGX1p0MFBJcDBqRmtzNk5JY2VWTTlxRUN2d0ZyY1RzUkxZUFQzQU9hTWE5Z2IzZWRwRHhUa194M3Z0eERSSnlYUFRYNWJ4TkpFaXZETVV2c09lazdqR0dJQ3VPOTBCdm55anc4aUs5QQ?oc=5",
-  "publicado": "2026-12-02T20:33:57+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Campinas 2027",
-  "detectadoEm": "2026-12-03T05:31:09.349554+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "o universo magico do circo sera o cenario da apresentacao de encerramento do nuc",
   "titulo": "🎪 O universo mágico do circo será o cenário da apresentação de encerramento do Núcleo de Atividade Circense da Escola Municipal de Artes de Ribeirão Pires (EMARP), neste sábado (5), às 15h, no Liporoni’s Circus, localizado na Vila Suíssa. O espetácul",
   "fonte": "Instagram",
@@ -27594,6 +27580,26 @@
   "artista": "Jão",
   "tags": [
    "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "mais uma falha no metro de sp fecha estacoes da linha 15 prata e passageiros pro",
+  "titulo": "Mais uma: falha no Metrô de SP fecha estações da Linha 15-Prata e passageiros protestam",
+  "fonte": "Jornal DCI",
+  "fonteUrl": "https://www.dci.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS09GTWdRTHhkMDhtVkUtWjR4dnR4cl9IWG9WUTFBWmxmczJrN1hhUjFnTm56Z2dLU1ZidkRqcWNkazhaOHNCakpCOFZiRjBfMktna21UbzQ3VjZsY081M3F0X0l3OWc3TVliZHN2WmtmOHNhb3BSc0RRaHlCbVRLbXZfM0R6VGVwMXpFYXdsVzlTbWpwcG81NkVpY2Q4dW9vTWF1eGJxUGpUcFVaYlVWWkt6TlhoZ3pK?oc=5",
+  "publicado": "2026-12-16T13:55:58+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "Réveillon Avenida Paulista 2027",
+  "detectadoEm": "2026-12-16T14:11:31.002925+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.dci.com.br/dci-sp/mais-uma-falha-no-metro-de-sp-fecha-estacoes-da-linha-15-prata-e-passageiros-protestam/",
+  "tags": [
+   "metro",
+   "falha",
+   "l-capital"
   ],
   "enviado": false
  }
