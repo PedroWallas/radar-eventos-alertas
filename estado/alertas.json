@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:victor-leo-turne-essencia-2026-12-20-3550308",
-  "titulo": "Victor & Leo Turnê Essência · 20/12/2026 · Suhai Music Hall, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34258/ingressos-para-victor-e-leo-turne-essencia",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400779+00:00",
-  "evento": {
-   "nome": "Victor & Leo Turnê Essência",
-   "inicio": "2026-12-20",
-   "fim": "2026-12-20",
-   "local": "Suhai Music Hall",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:livinho-fazer-falta-tour-2026-12-23-3550308",
   "titulo": "Livinho Fazer Falta Tour · 23/12/2026 · Espaço Unimed, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27607,6 +27588,23 @@
    "rock",
    "samba",
    "f-cancel"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chelsea wolfe estreia no brasil com show em sao paulo",
+  "titulo": "Chelsea Wolfe estreia no Brasil com show em São Paulo",
+  "fonte": "Cultura em Peso",
+  "fonteUrl": "https://culturaempeso.com",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcElJNnk0LWx6WlVjS3gzZV9fd1dMdHk5WWNWeGpVZE5MUVVyR3lGSGN0b1Z3S2VRVWRiOWFhakh4NXR6R0FaSTBGMmJTem5zUW1fV2Y2OGdQaUZKa1pZRUZVcFBFdG4yYW9BTG8tWm9HZG0tYjV4ZmVuemdObVVGdjN0MGNGZVk?oc=5",
+  "publicado": "2026-12-16T21:15:34+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anuncia show no Brasil 2027",
+  "detectadoEm": "2026-12-16T21:30:45.126610+00:00",
+  "tags": [
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
