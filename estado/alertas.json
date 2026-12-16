@@ -1,19 +1,5 @@
 [
  {
-  "id": "sao bernardo recebe megaevento de fisiculturismo veja datas ingressos e como fun",
-  "titulo": "São Bernardo recebe megaevento de fisiculturismo; veja datas, ingressos e como funciona",
-  "fonte": "SãoBernardo.INFO",
-  "fonteUrl": "https://saobernardodocampo.info",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpcHBBeXk4elZoVTZiM3VXam9Xell6bVZLS3gtTEJhYUpQSDVXLVJwQTRTNmxsYjdjVVNVclVCSDVrLVRreUI3X09qTVoxZW9GTDV0TVQ3TEpFUGhpeE0zWW9jcG9fbkZnUGI40gFwQVVfeXFMTzJHRG12VnhmQjZUTWhlNWNaY05CU2pmcDV6bC1zemhfQ1RfM2o4Z05nUzBhb2tCRW10eGRuMmk5aVVEQjA5WV9jNDZCY3NTRE4tbjVNcGhNMjI5WmJYb0dwZmJCNmRkNVE4RnhIc0VqeQ?oc=5",
-  "publicado": "2026-12-02T18:57:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show São Bernardo do Campo 2027",
-  "detectadoEm": "2026-12-03T03:51:26.439257+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "santo andre conhece tabela da serie a 2 com maratona de jogos diario do grande a",
   "titulo": "Santo André conhece tabela da Série A-2 com maratona de jogos | Diário do Grande ABC - Notícias e informações",
   "fonte": "Diário do Grande ABC",
@@ -27532,6 +27518,25 @@
    "corrida",
    "l-norte",
    "l-santos",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "biohazard volta ao brasil para shows em fevereiro de 2027",
+  "titulo": "Biohazard volta ao Brasil para shows em fevereiro de 2027",
+  "fonte": "89 A Rádio Rock",
+  "fonteUrl": "https://www.radiorock.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaXdSdlZLbHVqdGc1cWt2NVBqX044SDdKQnFmSDRlVjZBWnB4VV91eGlhWTdXMFB5cENtZFZCUk56SXhuRXRFYzlmSmlfY2pIbVlOc19XbkpQOHlwQ1VadUx0VHpwajZCQjFVMEJyc1djT0ZlT2FiWXpia0locVdDekIySWlfcXdRQ2VJ?oc=5",
+  "publicado": "2026-12-15T12:20:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "show gospel São Paulo 2027",
+  "detectadoEm": "2026-12-16T02:51:38.341637+00:00",
+  "anuncio": true,
+  "linkReal": "https://acessomusic.com.br/2026/12/02/biohazard-volta-ao-brasil-com-formacao-original-para-dois-shows-em-fevereiro-de-2027/",
+  "tags": [
+   "f-anuncio",
    "show-outros"
   ],
   "enviado": false
