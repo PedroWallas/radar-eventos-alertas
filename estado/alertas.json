@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:classicos-do-forro-limao-com-mel-magnificos-e-mastruz-com-leite-2026-12-04-3550308",
-  "titulo": "Clássicos do Forró, Limão com Mel, Magníficos e Mastruz com Leite · 04/12/2026 · CTN - Centro de Tradições Nordestinas, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/classicos-do-forro-limao-com-mel-magnificos-e-mastruz-com-leite-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.399904+00:00",
-  "evento": {
-   "nome": "Clássicos do Forró, Limão com Mel, Magníficos e Mastruz com Leite",
-   "inicio": "2026-12-04",
-   "fim": "2026-12-04",
-   "local": "CTN - Centro de Tradições Nordestinas",
-   "tipo": "Show",
-   "participantes": 4600
-  },
-  "enviado": false
- },
- {
   "id": "agenda:fresno-sinfonia-26-2026-12-04-3550308",
   "titulo": "Fresno – Sinfonia'26 · 04/12/2026 · Vibra São Paulo, São Paulo",
   "fonte": "Uhuu",
@@ -27636,6 +27616,22 @@
    "pop-br",
    "f-anuncio",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "congresso abre inscricoes de trabalhos sobre producoes artisticas nas amazonias",
+  "titulo": "Congresso abre inscrições de trabalhos sobre produções artísticas nas Amazônias",
+  "fonte": "Portal do Marcos Santos",
+  "fonteUrl": "https://www.portalmarcossantos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYWdvdks2TDhYWGhZMkF2aHZfenRsSDBQdTJJbVROZllxMjhoc3Z6dDVqZlBnTVUwN043QUdiUGR6UmZINy1zU2Fmekh0YmZmbkVOUjd5M3JoQ2FKMXNNX3A2SWhOSjdzd2tLbktfZ3dJWE8xdGNHU0RtMjZJZHAwVlNPN01KV016TVZpTnl2QktvZ0tpcTVmTktHVDl4UndPZjdCZ0pOSE83SGF5d19nMlNFYkdsZ1JrNW1oM0pzRUVvcGl2NzBSRA?oc=5",
+  "publicado": "2026-12-16T15:23:02+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "congresso internacional São Paulo 2027",
+  "detectadoEm": "2026-12-16T16:31:07.741165+00:00",
+  "tags": [
+   "congresso"
   ],
   "enviado": false
  }
