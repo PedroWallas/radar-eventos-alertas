@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:reveillon-sampa-festival-2027-2026-12-31-3550308",
-  "titulo": "Réveillon Sampa Festival 2027 · 31/12/2026 · Sonora Garden (Canindé), São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/32943/ingressos-para-reveillon-sampa-festival-2027",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400901+00:00",
-  "evento": {
-   "nome": "Réveillon Sampa Festival 2027",
-   "inicio": "2026-12-31",
-   "fim": "2026-12-31",
-   "local": "Sonora Garden (Canindé)",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:corrida-das-blogueiras-8-final-ao-vivo-2027-01-13-3550308",
   "titulo": "Corrida das Blogueiras 8 - Final ao Vivo · 13/01/2027 · Vibra São Paulo, São Paulo",
   "fonte": "Uhuu",
@@ -27606,6 +27587,26 @@
    "transito",
    "chuva",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "katy perry vem ao brasil e aumenta expectativa de show gratuito",
+  "titulo": "Katy Perry vem ao Brasil e aumenta expectativa de show gratuito",
+  "fonte": "tmc.com.br",
+  "fonteUrl": "https://tmc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObHg3WWJlNm9zbXdwTm5EeFlESEh3VkhnemloZUtReUNJU01nYmdRYU5KV0NreTZzQVJMWmRvSExTQnl1N3pjcEFORWNWVEtKSWRJWEJXbFkybkFVOTFlSFE2THhGMlJHNkdRaVZJVVZ6YXY5R2FrX2hoSEFRSWwxZjJXV0IzYUVKeXFrTG9UeV91UQ?oc=5",
+  "publicado": "2026-12-16T21:34:53+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "Brasil Game Show 2027",
+  "detectadoEm": "2026-12-16T22:21:18.981067+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-inter",
+   "show-gratis",
+   "gratuito",
+   "f-anuncio"
   ],
   "enviado": false
  }
