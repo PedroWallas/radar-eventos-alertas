@@ -1,32 +1,5 @@
 [
  {
-  "id": "opiniao com show de cebolinha santos atropela vai para a libertadores e rebaixa ",
-  "titulo": "OPINIÃO: Com show de Cebolinha, Santos atropela, vai para a Libertadores e rebaixa o Botafogo",
-  "fonte": "Terra",
-  "fonteUrl": "https://www.terra.com.br",
-  "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaDRfSTJKaUs1X2c4c2JTZk1TVlpOYkZubWk2dnFWUUJRNEpLUDJKMVhSdC1LdzdZcU5iU0UzR3FGNjhXNnZqQXVUSWw2SnBkQjlTdHNnVEs3Wmw1c1VSc0pCWVBpYzFrdjdoa2dBaUdZTEtEdWRiZUw5Y0F3cFl0cEhKSzJtcW8wQlZTeC03QTl6Y3dzbmtWZlFKYVZueTFMTkZndmE5TER1dU5OWThhWEttOHFnTHFybjNHQzBGVGdoRnE2dXRGb3JXWHoyR1FfSm4tTDh4bnl4X3FicWh1VzFpVlhQU3VBbVBtVnJRM2JrU3VRU1U4V0U1bnZJdmFPdXJDLXFHb3l0U3hBVmJXSk93?oc=5",
-  "publicado": "2026-12-03T05:37:08+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Santos 2027",
-  "detectadoEm": "2026-12-03T07:11:18.365566+00:00",
-  "enviado": true
- },
- {
-  "id": "capital inicial leva a turne musica urbana a brava arena jockey na lagoa no saba",
-  "titulo": "Capital Inicial leva a turnê “Música Urbana” à Brava Arena Jockey, na Lagoa, no sábado (5/12) - ABIH-RJ",
-  "fonte": "ABIH-RJ",
-  "fonteUrl": "https://abihrj.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTBrenlwNU1mSnRaeHF6bFA2MThLdUFzdnZCWnE3U0R3cGNZQ0xzXzd4RnhNcDV3VS1pdjFqVWdnYUdUZjM5YlNzU2JsaUtKb25OYldhZTMxQ0hHUmpCYkFfRGpaNF8ydEFoUzZIRDduSExERGY3R3JiN3VCTERmdVZpNDV5OEZMMlV0NzZSWVNLbFhHRDl0VlY5aFVzTjA4SF93?oc=5",
-  "publicado": "2026-12-03T07:20:33+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Capital Inicial\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T07:32:28.654261+00:00",
-  "artista": "Capital Inicial",
-  "enviado": true
- },
- {
   "id": "cis guanabara recebe a feira de discos de vinil de campinas",
   "titulo": "CIS Guanabara recebe a “Feira de Discos de Vinil de Campinas”",
   "fonte": "Campinas.com.br",
@@ -27617,6 +27590,41 @@
    "f-guia",
    "esporte-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "thrice no brasil veja datas locais e como comprar ingressos para os shows",
+  "titulo": "Thrice no Brasil: veja datas, locais e como comprar ingressos para os shows",
+  "fonte": "tracklist.com.br",
+  "fonteUrl": "https://tracklist.com.br",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTnV2R2dCUzU2ZlA2ajdMY2tRWUZhQjFUanQyemJFQWp1VExaQmZhQUlwcFAyQnE4Q0NDSTFnMmE4Ui01aHh0X1ZkeDZYWnVZM3dOV24tdE1VajhHM3dPWHl5SnNNODdxaTEwTnpPQjh0QURJRUNvODAtV0VnUHoxUG1fRzFYRUQ5a3hjOTQ1VHllQU5GV2xONnVWbm10M2Fr?oc=5",
+  "publicado": "2026-12-16T14:21:01+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia turnê Brasil",
+  "detectadoEm": "2026-12-16T14:30:48.919930+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ao vivo jogo aberto analisa mudancas no elenco do inter e do sao paulo",
+  "titulo": "AO VIVO: Jogo Aberto analisa mudanças no elenco do Inter e do São Paulo",
+  "fonte": "Band",
+  "fonteUrl": "https://www.band.com.br",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3drVnVRajh0QllPakFFckVGaUJsUWtGUjlFNkZycUlrYXdCeVE3RzRxU0hQVm5RSFR3ZExiekV1TGdIUTAtNEVydzBEdTUyWjhUaXJzM3VYcnZBMFVVaFZfRU9yel95YVpXZURtRDZvdDB2VTBjZzJMNDBkV0tsOU4tWHZzZjVsOEsxb25zTEVCU0xGb01iWWtrbUM2Zw?oc=5",
+  "publicado": "2026-12-16T03:04:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Fórmula E São Paulo 2027",
+  "detectadoEm": "2026-12-16T14:31:17.432748+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
