@@ -1,65 +1,5 @@
 [
  {
-  "id": "agenda:anyma-presents-den-2026-12-23-3550308",
-  "titulo": "Anyma presents ÆDEN · 23/12/2026 · Nubank Parque, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/anyma-presents-aeden-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400827+00:00",
-  "evento": {
-   "nome": "Anyma presents ÆDEN",
-   "inicio": "2026-12-23",
-   "fim": "2026-12-23",
-   "local": "Nubank Parque",
-   "tipo": "Show",
-   "participantes": 35000
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:corrida-internacional-de-sao-silvestre-2026-12-31-3550308",
-  "titulo": "Corrida Internacional de São Silvestre · 31/12/2026 · Avenida Paulista, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/corrida-internacional-de-sao-silvestre-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400851+00:00",
-  "evento": {
-   "nome": "Corrida Internacional de São Silvestre",
-   "inicio": "2026-12-31",
-   "fim": "2026-12-31",
-   "local": "Avenida Paulista",
-   "tipo": "Corrida (Maratona)",
-   "participantes": 34000
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:reveillon-na-avenida-paulista-2026-12-31-3550308",
-  "titulo": "REVEILLÓN NA AVENIDA PAULISTA · 31/12/2026 · Avenida Paulista, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/reveillon-na-avenida-paulista-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400877+00:00",
-  "evento": {
-   "nome": "REVEILLÓN NA AVENIDA PAULISTA",
-   "inicio": "2026-12-31",
-   "fim": "2026-12-31",
-   "local": "Avenida Paulista",
-   "tipo": "Comemorações, Eventos e Festas Populares",
-   "participantes": 2000000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:reveillon-sampa-festival-2027-2026-12-31-3550308",
   "titulo": "Réveillon Sampa Festival 2027 · 31/12/2026 · Sonora Garden (Canindé), São Paulo",
   "fonte": "Ticket360",
@@ -27601,6 +27541,69 @@
   "detectadoEm": "2026-12-16T21:50:55.055982+00:00",
   "tipoAlerta": "ruptura",
   "tags": [
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "apos esgotar ingressos alanis morissette anuncia segundo show em sao paulo para ",
+  "titulo": "Após esgotar ingressos, Alanis Morissette anuncia segundo show em São Paulo para 2027",
+  "fonte": "Mix FM",
+  "fonteUrl": "https://radiomixfm.com.br",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sTUMyTEs1T2FwV1VlRnlsTmZaV2pGZXlVbnljcVotVmN5eXJFamliakNZb2NGaTZkS2NRdFl5S1RNbVpYZWdzcVNmUXJRaDRGZGtGem9kX05xaklNcTExSU9CT09mdzFOVFUwVUF2SlNieURKN0RMY1FWZDA?oc=5",
+  "publicado": "2026-12-16T21:56:24+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-16T22:00:43.837496+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "f-venda",
+   "f-esgotado",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chuva em sp tiete transborda trens param e voos sao cancelados",
+  "titulo": "Chuva em SP: Tietê transborda, trens param e voos são cancelados",
+  "fonte": "SBT News",
+  "fonteUrl": "https://sbtnews.sbt.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSWhOQXNweHQzVEFrTk1zRFZHdWt6aTVFNGFZd01wa2w4ckhhTXR2QlZYaFZ0MlJuT09vc3R5U0dIeDN1aDUxSUFPNUR6SjBxZG9oaFFmRmI3ZEdJN3JKMEpWMmZrTmdsY0VUcTFmekNpOUJPNFZrenNKWG85MjVrUW1xQ3FKWEh1ck45Q0Z5RkVmV3RmY0E2OVlMbmdFczh2TEpxNEdDaw?oc=5",
+  "publicado": "2026-12-16T21:05:27+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T22:01:27.313276+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://sbtnews.sbt.com.br/noticia/brasil/chuva-em-sp-tiete-transborda-trens-param-e-voos-sao-cancelados",
+  "tags": [
+   "trem",
+   "aeroporto",
+   "chuva",
+   "f-cancel",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "apos caos provocado pela chuva nunes suspende rodizio em sp",
+  "titulo": "Após caos provocado pela chuva, Nunes suspende rodízio em SP",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWVRN0cwZThEemFiaGRVS0lrblpoUVc1b1A0QjkxRTN6RGswU2t4QXhZUE9qNm4tcjJxMEUyN0FfYTRaS0Rpa0FXMVFWcDRTLUpJUU16SHkzbVVrbjNvc0lhMU9HZ21RbkhGZUE5eWF4cnVuQnZFb0l1UWpzSWVlQXVwdUk4RmZEUm1YbEpDZkhEcFMxUXV2bldlczQ?oc=5",
+  "publicado": "2026-12-16T21:33:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T22:01:28.711495+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/apos-caos-provocado-pela-chuva-nunes-suspende-rodizio-em-sp",
+  "tags": [
+   "transito",
    "chuva",
    "l-capital"
   ],
