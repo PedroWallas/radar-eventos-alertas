@@ -1,18 +1,5 @@
 [
  {
-  "id": "santo andre conhece tabela da serie a 2 com maratona de jogos diario do grande a",
-  "titulo": "Santo André conhece tabela da Série A-2 com maratona de jogos | Diário do Grande ABC - Notícias e informações",
-  "fonte": "Diário do Grande ABC",
-  "fonteUrl": "https://www.dgabc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWdSWENxTGdHQ1BONTE4OHhlV2tRb0RxZll5NlFMM2xXWU5qWHNjX1lvTGNCTU8tQmlnN1ViTk1QRVZ0aTlVTC1fRXdwN0FfTkQ3Z3RibHNNLVVhYmxKSEdXZWJOcmM5dXRLMlJnVjR2Tnd6cFJqMFZ3WDl4czZPZzg2NHlzcjI0cGkxdHJJWU16elpsWjFDRlNiSjIwbS02bFZ3YQ?oc=5",
-  "publicado": "2026-12-02T12:20:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Santo André 2027",
-  "detectadoEm": "2026-12-03T03:51:28.042279+00:00",
-  "enviado": true
- },
- {
   "id": "agencia de publicidade da puc campinas conquista terceiro lugar no midia festiva",
   "titulo": "Agência de Publicidade da PUC-Campinas conquista terceiro lugar no Mídia Festival 2026 - Portal PUC-Campinas",
   "fonte": "Portal PUC-Campinas",
@@ -27540,5 +27527,25 @@
    "show-outros"
   ],
   "enviado": false
+ },
+ {
+  "id": "bon jovi no brasil em 2027 show unico no the town e ingressos",
+  "titulo": "Bon Jovi no Brasil em 2027: show único no The Town e ingressos",
+  "fonte": "São Paulo para Crianças",
+  "fonteUrl": "https://saopauloparacriancas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4U1dwMzF0cmQ4OWp5dUUyRkNhZGs3OUh5WEtfUzhxelJOWWlON2cxQ3ZYdERWdlRONVZVSkIxTWh0aFc3M1lrYm9hZFF5TkxBVUFBTlNuZEFnYUpVR19QNVZjMlU2MTJDc3RV?oc=5",
+  "publicado": "2026-12-16T02:37:02+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "Ticketmaster Brasil anuncia show",
+  "detectadoEm": "2026-12-16T03:01:17.812230+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.uol.com.br/splash/noticias/2026/12/01/bon-jovi-toca-no-the-town-2027-veja-quando-ingressos-comecam-a-ser-vendidos.ghtm",
+  "tags": [
+   "rock",
+   "the-town",
+   "f-venda"
+  ],
+  "enviado": true
  }
 ]
