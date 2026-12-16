@@ -1,46 +1,5 @@
 [
  {
-  "id": "ingressos para a 76a festa do figo e 31a expogoiaba de valinhos ja estao a venda",
-  "titulo": "Ingressos para a 76ª Festa do Figo e 31ª Expogoiaba de Valinhos já estão à venda",
-  "fonte": "Jornal de Vinhedo",
-  "fonteUrl": "https://jornaldevinhedo.com.br",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTndVeVdrOWFGb2lhblQyR3V4MUtUX0FOTndrRVJta1BYT0tkcTFoaFNGQnF3VlJSNjY2NFkyVmVDM0ZPSUZGNFNVbmEtMnE5SWZvUVlsZ1FlTEQ4bFN6cVlJbTJyTnJxZUF2TXhBZ2p6NVNXRXFDRHRfYjdmZjZ5eGtGUlV0eUFfRllkVVRVOEFzb2tqX1MtODhYWFpaNXI2N2lybXJBLTNWczFrSFd5bzZR?oc=5",
-  "publicado": "2026-12-01T17:06:34+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Santos 2027",
-  "detectadoEm": "2026-12-03T08:51:21.186900+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
-  "id": "sandy e junior venda geral comeca quinta veja precos e regras",
-  "titulo": "Sandy e Junior: venda geral começa quinta; veja preços e regras",
-  "fonte": "tmc.com.br",
-  "fonteUrl": "https://tmc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMUTlNcDV0YXAzV050VE9CNnhxaWRBM3J5dzRsdTNXaDRUSmpjaDNIQ19YUS03a1BTOVJrdTd3NEpLRkxydmRmSmZ2cWdEdmlzMXZHVE1TN0RpZXJ6VldZclZ3TWZkM2tyM215SlBneUZjcUNKM0xTeTVDblJyc3c?oc=5",
-  "publicado": "2026-12-03T09:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T09:12:26.222637+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
-  "id": "santos goleia botafogo com show de cebolinha e garante retorno a libertadores ap",
-  "titulo": "Santos goleia Botafogo com show de Cebolinha e garante retorno à Libertadores após cinco anos",
-  "fonte": "Alô Alô Bahia",
-  "fonteUrl": "https://aloalobahia.com",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZlRHX1ozRkVWNkpIak0teldvdU1mTjJiejhLcWxkNWI1SkF5bUNsMGV4RFZfaUhCODBFSjh3aWxNWGhwNDZWVTFvQS1GRnB5ck9rQTNOQ21JRTVNR0c3SDk0bVFmZ3ZRTEJ5TWc5V0ZDRExOOFdBb3IwVGFIeVQ0dEhiVkdiY1I0REpxb3Y0R1JQM2JmNExHTWZZZ2tKTEtEbnc5LTl4QTJ3ZWg1ZmxrVjlFNUtaRVRLZDNXM3ltYWlsYW5IbTVsQmkyZXQ4SmFmOHBiSg?oc=5",
-  "publicado": "2026-12-03T09:11:39+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Santos 2027",
-  "detectadoEm": "2026-12-03T09:41:20.216687+00:00",
-  "enviado": true
- },
- {
   "id": "agenda:cruise-minha-ultima-noite-na-terra-2026-11-07-3550308",
   "titulo": "Cruise Minha Última Noite na Terra · 07/11, 20/12/2026 · Teatro Ruth Escobar, São Paulo",
   "fonte": "Ticketmaster",
@@ -27643,6 +27602,56 @@
   "tags": [
    "chuva",
    "calor-frio",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "fonte:clubedoingresso.com/evento/camarotenota10-acesso-2",
+  "titulo": "Clube do Ingresso: Camarote Nota 10 - Acesso II - Sábado Sábado, 30/01/2027 Sambódromo do Anhembi",
+  "fonte": "Clube do Ingresso",
+  "link": "https://www.clubedoingresso.com/evento/camarotenota10-acesso-2",
+  "publicado": "2026-12-16T14:51:32.787350+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: clubedoingresso",
+  "detectadoEm": "2026-12-16T14:51:32.787350+00:00",
+  "enviado": false
+ },
+ {
+  "id": "alagamentos atingem marginal tiete e outras vias de sao paulo veja pontos afetad",
+  "titulo": "Alagamentos atingem Marginal Tietê e outras vias de São Paulo; veja pontos afetados",
+  "fonte": "Estadão",
+  "fonteUrl": "https://www.estadao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWjZTZURUaTNmY1NfUnh3aXRSaGhxT0djQ3gxdWpDSUpTcVVxdVl2bk9rMUJXSnFDR05WNXlRbENnSnloOEx3NTFTNzE1ZHFsb2ZmM0k0SHd1amM2ZWJYbkMyd2hzMl9ZRWFRaFlCZE5KOFBWcHRjMEpCR2tRbWJxRUFFYXBQbl83TUI0bzNiUXPSAZYBQVVfeXFMTjBPaVJtOUdIbTN2NWhhRXhGUlNKR3RVRFlBQTBaWVl0alRvOTN3NjNJS2k5MlEzOXctbVVTSnJ0TmpJekNfVHpfWGVBM2pIbGlZN1Znd3hxYTVDQkViMzlaN0NxM2pNdFZzV212ODJSbkxHTTNlMVZ2TTlSNmw0LVV0c3ZodTVnZkR6c2dkdUZQckgweWFR?oc=5",
+  "publicado": "2026-12-16T14:34:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T14:50:56.057443+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "transito",
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chuva provoca alagamentos em terminais e estacoes de metro e coloca sao paulo em",
+  "titulo": "Chuva provoca alagamentos em terminais e estações de metrô e coloca São Paulo em estado de atenção",
+  "fonte": "Terra",
+  "fonteUrl": "https://www.terra.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNUVhNTmVyQjVMNmpLdTR0RlRkb1BiRDdORHItVDZHdWxSSWxkV1BiUVA1dUdMRThFbTJhZm9YNWlXN2hrMkNiNGhMV0tuYWdOYzhpbThsQzJsSUE1ZzZ1b0NGcEI3UHpXT1hMVEF6bHdVN3lPOG9ielZQRTQtZHpVaDI2aGdrY0NnQXAyMlVxX3dSR2NTdUFqUnFVMjViTC1EU0ZPX1pzQXhNQ0VOSXBja25WTGZ3RjhIaFVEMTQ0VTlidF9sbFBIOXg5cndMSHlQUzVCUzF6RTlxWGxwa2FVZi1KREdPeVN2Y2Z3U2JockJBZGo0bTViSXE0VVNUZDBjNDg3d0g0Rm5laXBnZVNGeGlEbHg1c2doT3IxTGJ1SnVUSk84VjVR?oc=5",
+  "publicado": "2026-12-16T14:43:42+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T14:50:57.273945+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "metro",
+   "chuva",
    "l-capital"
   ],
   "enviado": false
