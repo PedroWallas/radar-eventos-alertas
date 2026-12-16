@@ -1,44 +1,5 @@
 [
  {
-  "id": "agenda:raca-negra-2026-12-11-3550308",
-  "titulo": "Raça Negra · 11/12/2026 · Vibra São Paulo, São Paulo",
-  "fonte": "Uhuu",
-  "link": "https://uhuu.com/evento/sp/sao-paulo/raca-negra-16908",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400386+00:00",
-  "evento": {
-   "nome": "Raça Negra",
-   "inicio": "2026-12-11",
-   "fim": "2026-12-11",
-   "local": "Vibra São Paulo",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:liberation-festival-2026-blind-ticket-2026-12-12-3550308",
-  "titulo": "Liberation Festival 2026 – Blind Ticket · 12/12/2026 a 13/12/2026 · Vibra São Paulo, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/liberation-festival-2026-blind-ticket-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400406+00:00",
-  "evento": {
-   "nome": "Liberation Festival 2026 – Blind Ticket",
-   "inicio": "2026-12-12",
-   "fim": "2026-12-13",
-   "local": "Vibra São Paulo",
-   "tipo": "Festival",
-   "participantes": 7000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:mystic-fair-2026-12-12-3550308",
   "titulo": "Mystic Fair · 12/12/2026 a 13/12/2026 · São Paulo Expo Exhibition & Convention Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27605,6 +27566,40 @@
    "interdicao",
    "chuva",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "festa da uva 2027 abre credenciamento para expositores em jundiai saiba como par",
+  "titulo": "Festa da Uva 2027 abre credenciamento para expositores em Jundiaí; saiba como participar",
+  "fonte": "Tribuna de Jundiaí",
+  "fonteUrl": "https://tribunadejundiai.com.br",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZG1VZDVBQmJLU3lQTzNLZWZYUUd6b3pkRHBwRmZyalJoTHkwTHhMQUVjSU45Q01TYUFVXy1RN2h4WVZTYThFOVdaSUtlV0RkQlJ0eFFPd202Q1F5Q21DcmJqcEMxclhTLWszbkVBZURPZGUzMElrdzIwOXNIdVJtblhqVQ?oc=5",
+  "publicado": "2026-12-16T14:11:15+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Jundiaí 2027",
+  "detectadoEm": "2026-12-16T19:22:04.578572+00:00",
+  "tags": [
+   "feira",
+   "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "cuiaba abre a turne nacional raiz de lauana prado em marco de 2027",
+  "titulo": "Cuiabá Abre A Turnê Nacional \"Raiz\" De Lauana Prado Em Março De 2027",
+  "fonte": "ABC Agora",
+  "fonteUrl": "https://abcagora.com.br",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93MnZwY2d3NHFudE1ENGpOc21lMGF2dW5CeWhZVVE0SkpveHR2dzh2ZFdmNUR1ZVRhWjVCZ2J1bjlvV2Z1Q1RGU0RRSmd4RWVMNnV6RFVFN2RKRnBPcGxPem1zQ05iUk41VWJlV2RwRTBoT2pCcWRvaFUtYw?oc=5",
+  "publicado": "2026-12-16T19:09:39+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2026-12-16T19:22:10.364529+00:00",
+  "anuncio": true,
+  "tags": [
+   "sertanejo"
   ],
   "enviado": false
  }
