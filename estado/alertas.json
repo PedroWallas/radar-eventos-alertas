@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:carol-biazin-odeio-muito-a-despedida-2026-12-20-3550308",
-  "titulo": "Carol Biazin Odeio Muito a Despedida · 20/12/2026 · Espaço Unimed, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/carol-biazin-odeio-muito-a-despedida-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400753+00:00",
-  "evento": {
-   "nome": "Carol Biazin Odeio Muito a Despedida",
-   "inicio": "2026-12-20",
-   "fim": "2026-12-20",
-   "local": "Espaço Unimed",
-   "tipo": "Show",
-   "participantes": 7500
-  },
-  "enviado": false
- },
- {
   "id": "agenda:victor-leo-turne-essencia-2026-12-20-3550308",
   "titulo": "Victor & Leo Turnê Essência · 20/12/2026 · Suhai Music Hall, São Paulo",
   "fonte": "Ticket360",
@@ -27608,6 +27588,25 @@
    "rock",
    "f-anuncio",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "rush cancela show em brasilia e muda local de apresentacao em belo horizonte",
+  "titulo": "Rush cancela show em Brasília e muda local de apresentação em Belo Horizonte",
+  "fonte": "A Redação",
+  "fonteUrl": "https://aredacao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUDR6ZzQtLVVtekEtcG9hNjNtZ3pPbEdqQTdQbnppNXlzTzhTSWluakFhOXcySnYtbHdHYUliNzNVMDl0ejdvSlZLUVdBd2NFdkUwbnJFZnA3cWlWeTJpT3ZBZEFvSVZWazNwNVVRcWlkVnZ0YjRIRmJhUjR5Y1hiMXpSekR5WUc1LTdpckUxZktlMzE0cmN6RGYzME1XbjJ2R1dB?oc=5",
+  "publicado": "2026-12-16T20:37:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Rush\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-16T21:22:59.660346+00:00",
+  "artista": "Rush",
+  "tags": [
+   "rock",
+   "samba",
+   "f-cancel"
   ],
   "enviado": false
  }
