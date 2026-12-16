@@ -1,43 +1,5 @@
 [
  {
-  "id": "agenda:fresno-sinfonia-26-2026-12-04-3550308",
-  "titulo": "Fresno – Sinfonia'26 · 04/12/2026 · Vibra São Paulo, São Paulo",
-  "fonte": "Uhuu",
-  "link": "https://uhuu.com/evento/sp/sao-paulo/fresno-sinfonia-17028",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.399946+00:00",
-  "evento": {
-   "nome": "Fresno – Sinfonia'26",
-   "inicio": "2026-12-04",
-   "fim": "2026-12-04",
-   "local": "Vibra São Paulo",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:tributo-a-dorival-caymmi-2026-12-04-3550308",
-  "titulo": "Tributo a Dorival Caymmi · 04/12/2026 · Teatro Itália, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/tributo-a-dorival-caymmi--teatro-italia-sao-paulo",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.399969+00:00",
-  "evento": {
-   "nome": "Tributo a Dorival Caymmi",
-   "inicio": "2026-12-04",
-   "fim": "2026-12-04",
-   "local": "Teatro Itália",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:primavera-sound-2026-12-05-3550308",
   "titulo": "Primavera Sound · 05/12/2026 a 06/12/2026 · Autódromo de Interlagos, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27632,6 +27594,39 @@
   "detectadoEm": "2026-12-16T16:31:07.741165+00:00",
   "tags": [
    "congresso"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao carlos do ivai completa 70 anos nesta quarta feira 16 celebrando uma trajeto",
+  "titulo": "São Carlos do Ivaí completa 70 anos nesta quarta-feira (16), celebrando uma trajetória marcada pelo trabalho de diferentes gerações, pela superação de desafios e pela construção de uma identidade coletiva. Para comemorar as sete décadas de história, a",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wT3VRbEQwbWNRZFRDb0FJbkdVWldYZmg3aldTY2diT2JWQXpPQ2xHOUQzN3lmRzFLNFBnVFI2ODNOMkRIb01uSkFoTU4wWFRLbkE?oc=5",
+  "publicado": "2026-12-16T16:03:48+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Festa do Peão de Barretos 2027",
+  "detectadoEm": "2026-12-16T16:51:03.783824+00:00",
+  "tags": [
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "natal criativo de santos inicia no sabado com espetaculos natalinos e feira cria",
+  "titulo": "Natal Criativo de Santos inicia no sábado com espetáculos natalinos e feira criativa",
+  "fonte": "Prefeitura de Santos |",
+  "fonteUrl": "https://www.santos.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQWpiUzUtWFZ3bzRjcEU0TUdGbjJDbzlZVXd5YjVYVzd5dk5RMWNuMjFPMWwyQTdVSktObUdOTUd1ZzJxLUJybFdRTVcxUXBlYkRCTFN6SnBSYW5yN1N1aHN5SjFrQTFDY0tSWHNlMnBibllZX3BSdjhDdHB6U2lTOGdBWWZUUkw3TnhTSXhiVW5aUmVsN1RrdkNXZFRrbkk4M0VkWlVTQnAxVzBNSndVLV9rY2tHQ0ZQaFNvM1AwNmNNdw?oc=5",
+  "publicado": "2026-12-16T15:24:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-16T16:51:26.826218+00:00",
+  "tags": [
+   "natal",
+   "l-santos"
   ],
   "enviado": false
  }
