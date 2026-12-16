@@ -1,36 +1,5 @@
 [
  {
-  "id": "agenda:corrida-das-blogueiras-8-final-ao-vivo-2027-01-13-3550308",
-  "titulo": "Corrida das Blogueiras 8 - Final ao Vivo · 13/01/2027 · Vibra São Paulo, São Paulo",
-  "fonte": "Uhuu",
-  "link": "https://uhuu.com/evento/sp/sao-paulo/corrida-das-blogueiras-17129",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400925+00:00",
-  "evento": {
-   "nome": "Corrida das Blogueiras 8 - Final ao Vivo",
-   "inicio": "2027-01-13",
-   "fim": "2027-01-13",
-   "local": "Vibra São Paulo",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:31a-festa-do-peao-de-santa-cruz-do-rio-pardo-2027-01-14-3546405",
-  "titulo": "31ª Festa do Peão de Santa Cruz do Rio Pardo · 14/01/2027 a 17/01/2027 · Santa Cruz do Rio Pardo",
-  "fonte": "Calendário de Rodeios",
-  "link": "https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400950+00:00",
-  "enviado": false
- },
- {
   "id": "agenda:ms-lauryn-hill-wyclef-jean-2027-01-16-3550308",
   "titulo": "Ms. Lauryn Hill & Wyclef Jean · 16/01/2027 · Nubank Parque, São Paulo",
   "fonte": "Ticketmaster",
@@ -27607,6 +27576,42 @@
    "show-gratis",
    "gratuito",
    "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "em dia de alagamentos nunes diz que obras evitaram caos em sp",
+  "titulo": "Em dia de alagamentos, Nunes diz que obras \"evitaram caos\" em SP",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLVZPTEVKNVFfM2txSWRHOTlYQWl4QUtNMXBrNllvcGZ6LVZqUzNQUENReDJXUUJLY1lBX0RpOENaYlFIbVNDUEUyMVFacDMyck5IcjFRSFRZZkNuYVF5UHZMUkIySVpucVhFcW9MeHgyaUNYZWUwVkVnMUVFVjhVaEJVVkFOUTdvc0J0UUhndmFfdXVSeTR0ZHZVNmRGaDg?oc=5",
+  "publicado": "2026-12-16T22:17:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T22:40:57.062823+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/em-dia-de-alagamentos-nunes-diz-que-obras-evitaram-caos-em-sp",
+  "tags": [
+   "chuva",
+   "obras",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon strong 2027 e opcao de rola para a virada do ano na quinta feira 31 12",
+  "titulo": "Réveillon Strong 2027 é opção de rola para a virada do ano na quinta-feira (31/12)",
+  "fonte": "Agenda Sorocaba",
+  "fonteUrl": "https://agendasorocaba.com.br",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iNjlIQUp6eHUtVHNPZHpDMi1yc0hKTUFvd001MF81VEdOUkxtSU9aSXZQSGVVaXlHa096czJOVVZCWUtVZHlSUEpVOS05MnNBdTVERFh6eVJ6M2J0Q3dTWWtCeUlIa0QtaTVTeEVFUGN6QQ?oc=5",
+  "publicado": "2026-12-16T20:16:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Sorocaba 2027",
+  "detectadoEm": "2026-12-16T22:41:48.779701+00:00",
+  "tags": [
+   "reveillon"
   ],
   "enviado": false
  }
