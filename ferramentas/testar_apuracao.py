@@ -44,4 +44,19 @@ m.apurar(y, vistos, alertas, t0 + timedelta(days=1))
 assert y[0].get("repetida")
 # o que é repetido não sai na mensagem
 assert m.montar_mensagens([dict(y[0], fonte="g1", link="https://x", rotulo="🎤 Grande evento anunciado")]) == []
+# atração nova de festival já avisado avisa; a mesma atração de novo, não (Pedro, 16/12/2026: "por que não armazenamos?")
+assert m.atracoes("BUDAH é confirmada no Nômade Festival 2027 ao lado de BaianaSystem e Gilberto Gil")[0] == "budah"
+assert m.atracoes("Faltam 100 dias para o Lollapalooza Brasil 2027: 9 atrações do festival somam 30 indicações ao próximo Grammy") == []
+v, t1, saiu = {}, datetime(2026, 12, 7, tzinfo=timezone.utc), []
+for i, titulo in enumerate(["Lollapalooza confirma sideshows de ADÉLA e SANTOS BRAVOS em São Paulo",
+                            "Lollapalooza 2027 confirma Four Tet e TOMORA em sideshow",
+                            "Lollapalooza 2027: Four Tet faz sideshow em São Paulo; veja como comprar",  # venda: fase nova, avisa
+                            "Four Tet e TOMORA são confirmados em sideshow do Lollapalooza",  # mesma atração: não
+                            "BUDAH é confirmada no Nômade Festival 2027 e fará sua estreia",
+                            "BUDAH é confirmada no Nômade Festival 2027 ao lado de BaianaSystem e Gilberto Gil"]):  # o print duplicado
+    x = {"titulo": titulo, "prioridade": "ALTO"}
+    m.apurar([x], v, [], t1 + timedelta(days=i))
+    saiu += [] if x.get("repetida") else [i]
+assert saiu == [0, 1, 2, 4], saiu
+assert "a:tomora" in v["avisados"]["lollapalooza"]  # fica guardado em vistos.json
 print("apuração: ok")

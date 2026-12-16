@@ -313,6 +313,24 @@ DIAS_SEM_REPETIR = 14  # manchete sem evento conhecido: não repete o mesmo fato
 EVENTOS_CHAVE = [e for e in EVENTOS_SP if e != "megashow"] + [norm(a) for a in ARTISTAS]
 
 
+NAO_ATRACAO = {"brasil", "sao", "paulo", "sideshow", "sideshows", "palco", "veja", "grammy"}
+
+
+def atracoes(titulo):
+    """Nomes de atração na manchete, em ordem: palavra com maiúscula que o assunto() já considera própria (fora nome de evento).
+    A primeira palavra só conta se for toda maiúscula ou seguida de outro nome ("BUDAH é", "Bon Jovi"), senão é início de frase ("Faltam 100")."""
+    proprias, ws = assunto(titulo)[0], re.findall(r"[^\W\d_][\w-]*", titulo)
+    nomes = []
+    for i, w in enumerate(ws):
+        n = norm(w).strip()
+        if not w[0].isupper() or n not in proprias or n in NAO_ATRACAO or n in nomes:
+            continue
+        if i == 0 and not (w.isupper() or (len(ws) > 1 and ws[1][0].isupper())):
+            continue
+        nomes.append(n)
+    return nomes
+
+
 def evento_e_fase(titulo):
     t = " " + norm(titulo) + " "
     ev = next((e for e in EVENTOS_CHAVE if f" {e} " in t), None)
@@ -329,7 +347,16 @@ def apurar(novos, vistos, alertas, agora=None):
         if x["prioridade"] not in AVISA_CELULAR or x.get("silenciada"):
             continue
         ev, fase = evento_e_fase(x["titulo"])
-        if ev:
+        nomes = atracoes(x["titulo"]) if ev and fase == "anuncio" else []
+        if nomes:  # atração nova de evento já avisado também avisa; a atração principal repetida, não (Pedro, 16/12/2026)
+            ja_ev = avisados.setdefault(ev, {})
+            if "a:" + nomes[0] in ja_ev:
+                x["repetida"] = True
+                continue
+            for n in nomes:
+                ja_ev["a:" + n] = agora.isoformat()
+            ja_ev.setdefault("anuncio", agora.isoformat())
+        elif ev:
             quando = avisados.get(ev, {}).get(fase)
             if quando and (agora - datetime.fromisoformat(quando)).days < DIAS_FASE[fase]:
                 x["repetida"] = True
