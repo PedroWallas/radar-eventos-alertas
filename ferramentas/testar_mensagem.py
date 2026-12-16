@@ -34,3 +34,15 @@ assert m[0].startswith("🚨 *Banda X em SP*\n*Faro · ALERTA CRÍTICO*") and "v
 
 assert [periodo_do_voo(h) for h in (3, 5, 12, 18)] == ["madrugada", "manhã", "tarde", "noite"]
 print("OK: mensagem da Hárpia")
+
+# com card no Faro: data, local, porte e o link do card no lugar do link enorme do Google (Pedro, 16/12/2026)
+import monitor as _m  # noqa: E402
+_m.CARDS_FARO["the town"] = {"id": "the-town-2027", "nome": "The Town 2027", "inicio": "2027-09-06", "fim": "2027-09-14", "local": "Autódromo de Interlagos", "porte": "Mega"}
+tt = dict(alto, titulo="The Town 2027 abre venda de ingressos", link="https://news.google.com/rss/articles/CBMiENORME")
+msg = montar_mensagens([tt], manha)[0]
+assert "📅 06/09 a 14/09/2027 · Autódromo de Interlagos · porte Mega" in msg and "https://farodemanda.com.br/evento?id=the-town-2027" in msg and "CBMiENORME" not in msg, msg
+sem = dict(alto, titulo="Banda Y anuncia show no Allianz Parque", link="https://news.google.com/rss/articles/X", linkReal="https://g1.globo.com/y")
+assert "https://g1.globo.com/y" in montar_mensagens([sem], manha)[0]
+_m.CARDS_FARO.clear()
+print("mensagem com card: ok")
+

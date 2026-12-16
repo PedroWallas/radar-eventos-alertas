@@ -27,6 +27,7 @@ import re
 import sys
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -88,12 +89,26 @@ def salvar(caminho, dados):
         json.dump(dados, f, ensure_ascii=False, indent=1)
 
 
-def buscar(consulta):
+# O Google Notícias devolve 429 (muitas buscas) em até 1 de cada 5 buscas por rodada (medido em 16/12/2026): espera e tenta
+# de novo, e a rodada passa a ir mais devagar até o fim, em vez de perder a busca.
+PAUSA = {"s": 1.2, "inicio": time.time()}
+TETO_REPETIR = 240  # segundos: depois disso não espera mais (o workflow corta em 8 min; a rodada leva até ~3 min)
+
+
+def buscar(consulta, tentativas=3, espera=10):
     q = urllib.parse.quote(f"{consulta} when:2d")
     url = f"https://news.google.com/rss/search?q={q}&hl=pt-BR&gl=BR&ceid=BR:pt-419"
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        raiz = ET.fromstring(r.read())
+    for t in range(tentativas):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                raiz = ET.fromstring(r.read())
+            break
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or t == tentativas - 1 or time.time() - PAUSA["inicio"] > TETO_REPETIR:
+                raise
+            PAUSA["s"] = min(PAUSA["s"] * 2, 2.5)
+            time.sleep(espera * (t + 1))
     itens = []
     for it in raiz.iter("item"):
         titulo = (it.findtext("title") or "").strip()
@@ -334,6 +349,8 @@ def atracoes(titulo):
 NOMES_URL = tags_mod.URL.replace("/publico/tags", "/publico/nomes-eventos")
 SO_EVENTO = {"carnaval", "reveillon", "natal", "festival", "feira", "congresso", "show", "shows", "expo", "virada", "parada", "marcha", "turne", "tour", "festa"}
 EVENTOS_FARO = []  # chaves dos cards do Faro; main() preenche a cada rodada
+CARDS_FARO = {}  # chave -> card (id, início, fim, local, porte), para a mensagem dizer o que fazer; nunca gravado no repo
+FARO = "https://farodemanda.com.br"
 
 
 def chave_evento(nome):
@@ -351,7 +368,12 @@ def carregar_nomes():
     try:
         req = urllib.request.Request(NOMES_URL, headers={"User-Agent": "RadarEventos/1.0"})
         with urllib.request.urlopen(req, timeout=20) as r:
-            nomes = json.loads(r.read().decode("utf-8"))["nomes"]
+            dados = json.loads(r.read().decode("utf-8"))
+        nomes = dados["nomes"]
+        CARDS_FARO.clear()
+        for card in sorted(dados.get("eventos", []), key=lambda e: e.get("inicio") or "9999"):  # o mais próximo fica com a chave
+            CARDS_FARO.setdefault(chave_evento(card.get("nome") or ""), card)
+        CARDS_FARO.pop(None, None)
         EVENTOS_FARO[:] = sorted({c for c in map(chave_evento, nomes) if c and c not in EVENTOS_CHAVE}, key=len, reverse=True)
         print(f"Apuração: {len(EVENTOS_FARO)} eventos do Faro.")
     except Exception as e:  # noqa: BLE001
@@ -562,13 +584,31 @@ def chamada(itens):
     return f"*{t}*" + (f" (+{len(itens) - 1})" if len(itens) > 1 else "")
 
 
+def dia_br(iso):
+    return f"{iso[8:10]}/{iso[5:7]}/{iso[:4]}"
+
+
+def sobre_card(n):
+    """Linhas do item: data, local e porte do card do Faro, e o link do card no lugar do link enorme do Google (Pedro, 16/12/2026).
+    Sem card, vai o link real da matéria quando o monitor achou; senão o do Google."""
+    ev = evento_e_fase(n["titulo"])[0]
+    card = ev and (CARDS_FARO.get(ev) or next((c for k, c in CARDS_FARO.items() if k.startswith(ev + " ")), None))  # "lollapalooza" -> card "Lollapalooza Brasil 2027"
+    if not card:
+        return "", n.get("linkReal") or n["link"]
+    ini, fim = card.get("inicio"), card.get("fim")
+    data = "data a definir" if not ini else dia_br(ini) if not fim or fim == ini else f"{dia_br(ini)[:5]} a {dia_br(fim)}"
+    info = " · ".join(x for x in ["📅 " + data, card.get("local"), card.get("porte") and "porte " + card["porte"]] if x)
+    return info, f"{FARO}/evento?id={urllib.parse.quote(str(card['id']))}"
+
+
 def montar_mensagens(novos, agora_dt=None):
     agora_dt = agora_dt or datetime.now(SP_TZ)
     agora, periodo = agora_dt.strftime("%d/%m %H:%M"), periodo_do_voo(agora_dt.hour)
     novos = [x for x in novos if not x.get("silenciada") and not x.get("repetida") and x["prioridade"] in AVISA_CELULAR]  # tag desligada; repetida na apuração; pequeno fica só no Faro
     msgs = []
     for n in [x for x in novos if x["prioridade"] == "CRITICO"]:
-        msgs.append(f"🚨 {chamada([n])}\n*Faro · ALERTA CRÍTICO* · {agora}\n\nNo meu voo da {periodo} vi algo urgente.\n{n['fonte']}\n{n['link']}\n\n"
+        info, link = sobre_card(n)
+        msgs.append(f"🚨 {chamada([n])}\n*Faro · ALERTA CRÍTICO* · {agora}\n\nNo meu voo da {periodo} vi algo urgente.\n{n['fonte']}\n{info + chr(10) if info else ''}{link}\n\n"
                     "Se houver data: criar regra de proteção no Climber agora.")
     resto = [x for x in novos if x["prioridade"] not in ("CRITICO", "REGISTRO")]
     resto.sort(key=lambda x: ORDEM.index(x["prioridade"]))
@@ -583,7 +623,8 @@ def montar_mensagens(novos, agora_dt=None):
             if n["rotulo"] != grupo:
                 grupo = n["rotulo"]
                 linhas.append(f"\n{ICONE_PRI.get(n['prioridade'], '•')} *{n['rotulo'].lstrip('🎫🎤🏨💼🆕🏷️ ')}*")
-            linhas.append(f"• {n['titulo']}\n  {n['link']}")
+            info, link = sobre_card(n)
+            linhas.append(f"• {n['titulo']}\n  " + (f"{info}\n  " if info else "") + link)
         msgs.append("\n".join(linhas))
     return msgs
 
@@ -688,7 +729,7 @@ def main():
                 reg.update(resolver_link(reg["titulo"]))
                 time.sleep(1)
             novos.append(reg)
-        time.sleep(1.2)
+        time.sleep(PAUSA["s"])
 
     print(f"Grupo {grupo}: {len(consultas)} buscas, {erros} falhas, {len(novos)} novidades relevantes.")
     # Fontes oficiais (agendas de produtoras, casas, pavilhões e Interlagos): a cada ~30 min
