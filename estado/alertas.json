@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:slayer-2026-12-17-3550308",
-  "titulo": "Slayer · 17/12/2026 · Nubank Parque, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/slayer-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400565+00:00",
-  "evento": {
-   "nome": "Slayer",
-   "inicio": "2026-12-17",
-   "fim": "2026-12-17",
-   "local": "Nubank Parque",
-   "tipo": "Show",
-   "participantes": 55000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:humberto-gessinger-2026-12-18-3550308",
   "titulo": "Humberto Gessinger · 18/12/2026 a 19/12/2026 · The Cavern Club, São Paulo",
   "fonte": "Ticketmaster",
@@ -27599,6 +27579,24 @@
    "sertanejo",
    "festival-comida",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "natal encantado de barueri tem shows de funk nesta quinta",
+  "titulo": "Natal Encantado de Barueri tem shows de funk nesta quinta",
+  "fonte": "Folha de Alphaville",
+  "fonteUrl": "https://folhadealphaville.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQXhsSXFDNlJGM1dNN3kzODNuakNIVXM0WWo2MUVMdzJKRXp2dlozTzZneFRsYWU0ODd2cG5UQ1lkSURLdkliV2oyMjlLekFBUWFMUWVVQVB0VHYyeHZGUmZqRW5rQjA1VHozRjlMMFNPTHhPNHZtS1lKYXpCM1NFYUQweHMzMDNqNHlETG5GNWFlSGp0dGFPREszNnI3cmhLR1JqdEJTQzRzZw?oc=5",
+  "publicado": "2026-12-16T20:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival sertanejo São Paulo 2027",
+  "detectadoEm": "2026-12-16T20:22:46.192090+00:00",
+  "tags": [
+   "funk",
+   "natal",
+   "l-grandesp"
   ],
   "enviado": false
  }
