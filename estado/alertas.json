@@ -1,28 +1,5 @@
 [
  {
-  "id": "agenda:cruise-minha-ultima-noite-na-terra-2026-11-07-3550308",
-  "titulo": "Cruise Minha Última Noite na Terra · 07/11, 20/12/2026 · Teatro Ruth Escobar, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/cruise-minha-ltima-noite-na-terra-teatro-ruth-escobar",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.399705+00:00",
-  "evento": {
-   "nome": "Cruise Minha Última Noite na Terra",
-   "inicio": "2026-11-07",
-   "fim": "2026-12-20",
-   "dias": [
-    "2026-11-07",
-    "2026-12-20"
-   ],
-   "local": "Teatro Ruth Escobar",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:naked-boys-2026-11-07-3550308",
   "titulo": "Naked Boys · 07/11/2026 a 13/12/2026 · Teatro Ruth Escobar, São Paulo",
   "fonte": "Ticketmaster",
@@ -27654,6 +27631,18 @@
    "chuva",
    "l-capital"
   ],
+  "enviado": false
+ },
+ {
+  "id": "fonte:suhaimusichall.com.br/evento/renato-albani",
+  "titulo": "Suhai Music Hall: sáb 30 jan Renato Albani",
+  "fonte": "Suhai Music Hall",
+  "link": "https://suhaimusichall.com.br/evento/renato-albani/",
+  "publicado": "2026-12-16T15:01:32.305059+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: suhai",
+  "detectadoEm": "2026-12-16T15:01:32.305059+00:00",
   "enviado": false
  }
 ]
