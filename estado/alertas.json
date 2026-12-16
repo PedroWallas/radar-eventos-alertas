@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:naked-boys-2026-11-07-3550308",
-  "titulo": "Naked Boys · 07/11/2026 a 13/12/2026 · Teatro Ruth Escobar, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/naked-boys-teatro-ruth-escobar",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.399785+00:00",
-  "evento": {
-   "nome": "Naked Boys",
-   "inicio": "2026-11-07",
-   "fim": "2026-12-13",
-   "local": "Teatro Ruth Escobar",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:villa-de-natal-2026-11-27-3550308",
   "titulo": "Villa de Natal · 27/11/2026 a 23/12/2026 · Jockey Club São Paulo - Portão 4, São Paulo",
   "fonte": "Ticketmaster",
@@ -27644,5 +27625,23 @@
   "busca": "fonte oficial: suhai",
   "detectadoEm": "2026-12-16T15:01:32.305059+00:00",
   "enviado": false
+ },
+ {
+  "id": "lollapalooza 2027 confirma four tet e tomora em sideshow",
+  "titulo": "Lollapalooza 2027 confirma Four Tet e TOMORA em sideshow",
+  "fonte": "Trambicast",
+  "fonteUrl": "https://www.trambicast.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcHZJVExsNWpEQy0tZ2ktcWtyU0pqUDFLbEU1U3NzckItOWRvLURBRmthUXJUNExHeWxsZUxlNFY0dEtfcXBZa0x5aXp3Y2FtX0FlQ0lqQUdhLTUxQWk1LXlKWDVjUlZxd1pDbDQ3SnZCdmpkQnlnZ1VieTg0Q1B1aHJ6ZGU1ZDBmeTQ5dkRn?oc=5",
+  "publicado": "2026-12-16T15:10:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-16T15:20:56.285046+00:00",
+  "anuncio": true,
+  "tags": [
+   "lolla",
+   "f-anuncio"
+  ],
+  "enviado": true
  }
 ]
