@@ -1,45 +1,5 @@
 [
  {
-  "id": "agenda:lionel-richie-2026-12-19-3550308",
-  "titulo": "Lionel Richie · 19/12/2026 · Nubank Parque, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/lionel-richie-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400602+00:00",
-  "evento": {
-   "nome": "Lionel Richie",
-   "inicio": "2026-12-19",
-   "fim": "2026-12-19",
-   "local": "Nubank Parque",
-   "tipo": "Show",
-   "participantes": 46270
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:luan-registro-historico-em-sao-paulo-2026-12-19-3550308",
-  "titulo": "LUAN REGISTRO HISTÓRICO EM SÃO PAULO · 19/12/2026 a 20/12/2026 · Mercado Livre Arena Pacaembu - São Paulo, SP, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/luan-registro-historico-em-sao-paulo-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400621+00:00",
-  "evento": {
-   "nome": "LUAN REGISTRO HISTÓRICO EM SÃO PAULO",
-   "inicio": "2026-12-19",
-   "fim": "2026-12-20",
-   "local": "Mercado Livre Arena Pacaembu - São Paulo, SP",
-   "tipo": "Show",
-   "participantes": 40000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:deixa-arder-let-it-burn-chico-chico-show-de-encerramento-2026-12-19-3550308",
   "titulo": "Deixa Arder Let It Burn Chico Chico Show de Encerramento · 19/12/2026 · Audio, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27596,6 +27556,48 @@
   "linkReal": "https://www.metropoles.com/sao-paulo/sao-paulo-bate-volume-de-chuva-esperado-para-20-dias-em-72-horas",
   "tags": [
    "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chuva em sp deixa rio tiete prestes a transbordar paralisa linha 7 e bloqueia pi",
+  "titulo": "Chuva em SP deixa Rio Tietê prestes a transbordar, paralisa Linha -7 e bloqueia pistas da Marginal",
+  "fonte": "Estadão",
+  "fonteUrl": "https://www.estadao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUWlBcjVZRV9WUlR1ZkM3dUZPZVhoZGlMcEdFeUo5NjJkRWloWlIxUG0zUEhEeEItUUp1cENZbmZ5ZDM5SVRBTkdiTmd3VndZQ0NDa18yRWpyaWhZMnZNQWkwLWhiX09xQktMb1FWTmFnOTJOcEhBT0xnTlZvaWNzWlRlZkFNZVBRa0hWMnMyRE53RzdYTjhMcml4YlpfM21vUTA0VllkSnItVmNfSkZRSDJQbjRtMWlGeXpleFBR0gHDAUFVX3lxTE5LV1FHbDhWdXByYjVnSzNsZ3hQaUtFd0dmdnQybmNmYXN4Tl9mMWpPWlB0eXBSWjhZU1R0VVhPTGlmeDN1N1VqY1h4bzJjTGRmUGxacXR4ZWNoNUo5LXJ5OEQtSWQ2Yk9ESDZLRWVpejFhbDdXMTJmWFVpV1ZqS2M1dzZWeEFPZHU5U2pvTGtnLXhFUWx1RUVwNGRzUGxRWVdmWFVjZlMzSWdrT0VPcEhHSnJVaEhyeEJRaWs2SFByd01HMA?oc=5",
+  "publicado": "2026-12-16T20:15:15+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T20:41:03.922435+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.msn.com/pt-br/clima/eventos-clim%C3%A1ticos-extremos/chuva-em-sp-deixa-rio-tiet%C3%AA-prestes-a-transbordar-paralisa-linha-7-e-bloqueia-pistas-da-marginal/ar-AA2jHoOL",
+  "tags": [
+   "transito",
+   "interdicao",
+   "greve",
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chuva provoca caos no transporte cancelamento de voos e alagamentos em sp",
+  "titulo": "Chuva provoca caos no transporte, cancelamento de voos e alagamentos em SP",
+  "fonte": "Band",
+  "fonteUrl": "https://www.band.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2hhRk5scHRRVWtHUjhVTXc4S2ZRRXMxaEJyS2ZXNjBGYmxCbjQxM3lXUTd4WlE3NjF0X1VXc2NFRnlTQWZvOXV2OXBNUnpVZHRuZmVpcEFkUDhXQzQtVnNJSnRwbC1wLVVmeWY1T083ZG1jUGY4SDE1LThmaklhWHNMVi1xdmZQSnpvU3FmUm9sVmZOa2JsU05LMDBEcS0xN2J4RDRzejk4cUROemc?oc=5",
+  "publicado": "2026-12-16T20:07:12+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T20:41:05.186430+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "aeroporto",
+   "chuva",
+   "f-cancel",
    "l-capital"
   ],
   "enviado": false
