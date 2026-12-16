@@ -380,9 +380,25 @@ def carregar_nomes():
         print(f"Apuração: o Faro não respondeu ({e}); seguindo só com as listas fixas.")
 
 
+COLA_OK = {"mc", "dj", "banda", "show", "shows", "tour", "turne", "brasil", "sp"}  # vizinho com maiúscula que não muda de quem se fala ("Mc Livinho")
+
+
+def solta(titulo, e):
+    """Card de uma palavra só ("jungle", "simone", "europe") vale se a palavra não estiver colada a outro nome:
+    "Jungle Fight", "Simone Mendes" e "Europa League" são outra coisa. Na dúvida não casa e a manchete cai na comparação comum."""
+    ws = titulo.split()
+    for i, w in enumerate(ws):
+        if norm(w).strip().strip(".,:;!?\"'“”‘’()") != e:
+            continue
+        viz = ([ws[i - 1]] if i and not re.search(r"[.,:;!?·|–—-]$", ws[i - 1]) else []) + ([ws[i + 1]] if i + 1 < len(ws) and not re.search(r"[,:;!?·|]$", w) else [])
+        if not any(v[0].isupper() and len(norm(v).strip()) > 2 and norm(v).strip() not in COLA_OK for v in viz):
+            return True
+    return False
+
+
 def evento_e_fase(titulo):
     t = " " + norm(titulo) + " "
-    ev = next((e for e in EVENTOS_CHAVE + EVENTOS_FARO if f" {e} " in t), None)
+    ev = next((e for e in EVENTOS_CHAVE + EVENTOS_FARO if f" {e} " in t and (" " in e or e in EVENTOS_CHAVE or solta(titulo, e))), None)
     return ev, next((f for f, ps in FASES if tem(t, ps)), "anuncio")
 
 

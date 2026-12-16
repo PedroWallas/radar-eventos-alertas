@@ -66,6 +66,13 @@ assert m.chave_evento("Roberto Carlos fará show no Ginásio do Corinthians; con
 assert m.chave_evento("Carnaval") is None and m.chave_evento("Xuxa") is None
 m.EVENTOS_FARO[:] = ["pixies"]
 assert m.evento_e_fase("Pixies anuncia show extra em São Paulo") == ("pixies", "extra")
+# card de uma palavra só não pega outro nome colado a ela (manchetes reais de dez/2026)
+m.EVENTOS_FARO[:] = ["jungle", "simone", "livinho"]
+assert m.evento_e_fase("Rio: Jungle Fight 158 tem ingresso grátis no Riocentro")[0] is None
+assert m.evento_e_fase("Simone Mendes anuncia show no Allianz")[0] is None
+assert m.evento_e_fase("Simone anuncia show em SP")[0] == "simone"
+assert m.evento_e_fase("Mc Livinho traz turnê de despedida a BH")[0] == "livinho"
+assert m.evento_e_fase("Sideshows Lollapalooza 2027: Lola Young, Geese e mais em SP")[0] == "lollapalooza"  # lista fixa não passa pela regra
 m.EVENTOS_FARO[:] = []
 # a memória aprende uma vez com o que já foi mandado: o BUDAH de 11/12 barra o de 16/12 mesmo com a memória vazia
 v = {}
