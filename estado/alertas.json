@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:campeonato-mundial-de-clubes-feminino-de-volei-2026-2026-12-08-3550308",
-  "titulo": "Campeonato Mundial de Clubes Feminino de Vôlei 2026 · 08/12/2026 a 13/12/2026 · Ginásio Poliesportivo Wlamir Marques, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/campeonato-mundial-de-clubes-feminino-de-volei-2026-2026/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.400286+00:00",
-  "evento": {
-   "nome": "Campeonato Mundial de Clubes Feminino de Vôlei 2026",
-   "inicio": "2026-12-08",
-   "fim": "2026-12-13",
-   "local": "Ginásio Poliesportivo Wlamir Marques",
-   "tipo": "Campeonato",
-   "participantes": 47360
-  },
-  "enviado": false
- },
- {
   "id": "agenda:vegfest-brasil-2026-2026-12-10-3550308",
   "titulo": "VegFest Brasil 2026 · 10/12/2026 a 13/12/2026 · Bienal do Ibirapuera, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27613,6 +27593,25 @@
   "tags": [
    "pop-br",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "em 2h de chuva sao paulo registra 11 pontos de alagamentos intransitaveis",
+  "titulo": "Em 2h de chuva, São Paulo registra 11 pontos de alagamentos intransitáveis",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdXd5UXBTbTdnbWV5UnRlX2NoNi15OGF1NE9DUHVlS0VGT25Jd3VwM3I0eXV5bEZxY0RqTDRTbmtud3liamdGQ2tXdUpBUGJNTUg2bkw3LXpwaUFJbjIwei1HbThiWS02ZmNVUkNpV01CcDk4cldjQ3N5SHMwVVRCZzRFa3hESHU4a1FCX1N0U19HLTNYR1lESjNKUW9vNWlfRzQ0c0RVOWVsQXg1LU40cg?oc=5",
+  "publicado": "2026-12-16T14:47:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-16T19:00:55.170772+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/em-2h-de-chuva-sp-registra-mais-de-10-pontos-de-alagamentos-intransitaveis",
+  "tags": [
+   "chuva",
+   "l-capital"
   ],
   "enviado": false
  }
