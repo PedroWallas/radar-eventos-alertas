@@ -1,18 +1,5 @@
 [
  {
-  "id": "chuva persistente coloca sp em alerta nesta quinta feira 03",
-  "titulo": "Chuva persistente coloca SP em alerta nesta quinta-feira (03)",
-  "fonte": "MAUÁ AGORA!",
-  "fonteUrl": "https://mauaagora.com.br",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYnRmOENZcVBlNTRmZWFLVnhPT0hoMWRsYVlDRlFQQ1gya25tb0FuVmN1cVpMeXVQa3pDVDFGeGJvVlpmWE9BUEkwdUlieFdkWlJueEl6emtrbktVS3VpY1p2MHcweVBHTUUycDRieGd5QWo5QUxlN0hFc0J1QmlZY3pqbURWbEduSldwRzVJMmxoay1wT3kwdTFMUG7SAaQBQVVfeXFMUDE5elF0aFRReldYX0ZfQzJnTGt4U2pkQS04ZFZkTzk3dVlqeF9aWGwwUFJaUXVzWTl3TkViMFF6Rzdfbl9DdUhSdEpKaGFIb0EtX19tUkFiaHFCaFJEX1RfS2lQd3ZTVS1kVERER0VhUG5xWVUyT0ZqOUFYYThuMWxudW8xSEUtMlNyT3dBX0l5TVQxZ3NZUG5JTTNoZHliMzlZS0U?oc=5",
-  "publicado": "2026-12-03T11:06:24+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-12-03T13:40:54.404060+00:00",
-  "enviado": true
- },
- {
   "id": "xv de piracicaba ajusta elenco em jogos treino",
   "titulo": "XV de Piracicaba ajusta elenco em jogos-treino",
   "fonte": "Gazeta de Piracicaba",
@@ -27664,6 +27651,25 @@
    "pop-inter",
    "luta",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "shows humor e clima natalino veja os destaques da agenda em campinas e regiao",
+  "titulo": "Shows, humor e clima natalino: veja os destaques da agenda em Campinas e região",
+  "fonte": "Zatum",
+  "fonteUrl": "https://www.zatum.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb2tNaTRMNUVNYzloZml0OWVpdmNmWnVweGR0Tmd4WnFCSjUxbmNXeE1EQm9XZ0p0ZXNudUFNdlpxcjBXd093cDdpNFBTSVAwbTVfV0hKUUQtMlVFeC0zd2JoNEN3X3pCTFltX24xM1JzTnlXbDN1WlRCbGhGTXdQZ3U1QjJJY3c0NHVONkdmNzMtYlhBNDlWZjV6N0ZGUkQwTnhpUzJFOEdlRkNSSlduTkwyclJFZlU?oc=5",
+  "publicado": "2026-12-17T16:47:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival Campinas 2027",
+  "detectadoEm": "2026-12-17T17:52:08.890480+00:00",
+  "tags": [
+   "standup",
+   "natal",
+   "l-interior",
+   "show-outros"
   ],
   "enviado": false
  }
