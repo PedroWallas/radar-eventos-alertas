@@ -1,17 +1,5 @@
 [
  {
-  "id": "agenda:feira-super-pet-2027-2027-04-13-3509502",
-  "titulo": "Feira Super Pet 2027 · 13/04/2027 a 15/04/2027 · Campinas",
-  "fonte": "nFeiras",
-  "link": "https://www.nfeiras.com/feira-super-pet/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401837+00:00",
-  "enviado": false
- },
- {
   "id": "agenda:33a-festa-do-peao-e-31a-fapip-de-palmital-2027-04-15-3535309",
   "titulo": "33ª Festa do Peão e 31ª FAPIP de Palmital · 15/04/2027 a 18/04/2027 · Palmital",
   "fonte": "Calendário de Rodeios",
@@ -27596,6 +27584,25 @@
    "show-gratis",
    "prefeitura",
    "l-paulista"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "hilary duff cancela show em nashville por ordem medica e diz estar arrasada",
+  "titulo": "Hilary Duff cancela show em Nashville por ordem médica e diz estar 'arrasada'",
+  "fonte": "www.bra1.com.br",
+  "fonteUrl": "https://www.bra1.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdzdQOWpRNGg4WVo4SF9HTS1VR3lERjZwNnlDbHAtcTNGNGJUM21UNEFUNlFrY2dHWW5mMkZGTXZqd0ZiSWg0d1VGVEVFR1k0cHFnTmxhR3M4dFk1ZkRNQUhHODNJRUVyaE5iSHF6NnAxVDFpOHJSMGFQMWxSMlZFenhYVzhhb2F0RWZ0dmk0VHNiWmlfbHA0WndoVjAzeFEwYXU2NFRlZG5ENURXQ29IWHktdnZCeUIzMlFsREwyYnVHZU1VSTI4?oc=5",
+  "publicado": "2026-12-17T11:05:36+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Hilary Duff\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-17T11:34:59.365709+00:00",
+  "artista": "Hilary Duff",
+  "tags": [
+   "pop-inter",
+   "saude",
+   "f-cancel"
   ],
   "enviado": false
  }
