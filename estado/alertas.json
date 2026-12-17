@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:carnaval-2027-desfile-das-escolas-de-samba-2027-02-06-3550308",
-  "titulo": "Carnaval 2027: desfile das escolas de samba · 06/02/2027 · Sambódromo do Anhembi, São Paulo",
-  "fonte": "Clube do Ingresso",
-  "link": "https://www.clubedoingresso.com/evento/camarote-nota10-especial-sabado",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401254+00:00",
-  "evento": {
-   "nome": "Carnaval 2027: desfile das escolas de samba",
-   "inicio": "2027-02-06",
-   "fim": "2027-02-06",
-   "local": "Sambódromo do Anhembi",
-   "tipo": "Cultural"
-  },
-  "enviado": false
- },
- {
   "id": "agenda:carnaval-2027-desfile-das-escolas-de-samba-2027-02-07-3550308",
   "titulo": "Carnaval 2027: desfile das escolas de samba · 07/02/2027 · Sambódromo do Anhembi, São Paulo",
   "fonte": "Clube do Ingresso",
@@ -27618,6 +27599,24 @@
    "gratuito",
    "f-anuncio",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "racionais mcs transformam as ruas de sao paulo em jogo gratuito de luta para div",
+  "titulo": "Racionais MC’s transformam as ruas de São Paulo em jogo gratuito de luta para divulgar novo EP",
+  "fonte": "Portal G",
+  "fonteUrl": "https://www.portalg.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVHcwVlBZYmxJN3g1TXFnRDBpNTlaU2doTExIWEVuWVNabzhaT3AtZ2JGTjFzYnR6VUpyNmxnNm5NRTJHaUZkTlgzLUJLXzBYTE1rQndXSmpFZEZjel9vcmJIUzRjam15NjRaZ3BZYlg2aE9XZVJSZ2tPYWE5V1NXVnRCdUlKOWFHalI4dA?oc=5",
+  "publicado": "2026-12-16T11:34:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Fight Music Show São Paulo",
+  "detectadoEm": "2026-12-17T00:31:32.098635+00:00",
+  "tags": [
+   "rap",
+   "gratuito",
+   "l-capital"
   ],
   "enviado": false
  }
