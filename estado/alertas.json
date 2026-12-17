@@ -1,57 +1,5 @@
 [
  {
-  "id": "agenda:stewart-copeland-police-deranged-2027-10-14-3550308",
-  "titulo": "Stewart Copeland Police Deranged · 14/10/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34569/ingressos-para-stewart-copeland-police-deranged",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402470+00:00",
-  "evento": {
-   "nome": "Stewart Copeland Police Deranged",
-   "inicio": "2027-10-14",
-   "fim": "2027-10-14",
-   "local": "Espaço Unimed",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:bauma-brazil-2027-2027-11-16-3550308",
-  "titulo": "Bauma Brazil 2027 · 16/11/2027 a 19/11/2027 · São Paulo",
-  "fonte": "nFeiras",
-  "link": "https://www.nfeiras.com/bauma-brazil/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402494+00:00",
-  "evento": {
-   "nome": "Bauma Brazil 2027",
-   "inicio": "2027-11-16",
-   "fim": "2027-11-19",
-   "local": "",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
-  "id": "the town 2027 vai ter novas modalidades de ingresso com divisao de pistas saiba ",
-  "titulo": "The Town 2027 vai ter novas modalidades de ingresso, com divisão de pistas - saiba tudo aqui",
-  "fonte": "Omelete",
-  "fonteUrl": "https://www.omelete.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb2VaWEZOUXFhWXdpR2dyVGI1T0VMQW4xRFJSQm1lUDVzWGh4emg4RnVFZGlLMGNJTGxYenRYMWMtWHpVMTB1amdYY3VYZjBOQTJ5bHppN0ZrWWpRdVBlYmp2cF9QcUNZTUFPMmFtenluZ0JtdE4wOHRmR3I0bDNvX2FVdjRETEtaODV5dUt2dXJQaUVDLXcySjl6SmZmS3k2U0lsSjd3QklTZw?oc=5",
-  "publicado": "2026-12-02T23:57:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "The Town 2027 line-up",
-  "detectadoEm": "2026-12-03T11:41:28.431138+00:00",
-  "linkReal": "https://www.omelete.com.br/musica/the-town-2027-novas-modalidades-de-ingresso-divisao-de-pistas-saiba-tudo",
-  "enviado": true
- },
- {
   "id": "sandy e junior venda geral de ingressos para turne nada e por acaso comeca as 10",
   "titulo": "Sandy e Junior: venda geral de ingressos para turnê 'Nada é Por Acaso' começa às 10h",
   "fonte": "Terra",
@@ -27631,6 +27579,59 @@
   "artista": "Xuxa",
   "tags": [
    "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "moi dix mois anuncia turne mundial em 2027 e sao paulo aparece na rota",
+  "titulo": "Moi dix Mois anuncia turnê mundial em 2027 e São Paulo aparece na rota",
+  "fonte": "JBox",
+  "fonteUrl": "https://www.jbox.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdFp1NV9JM052REZ5YUMweGhyOWFxdVIyYU5BWFNOLW5RenFJU1RRY1RiWmRkOGtDbV83XzdDUVlNOWQzS2xIT3o3b3pqaGV0OGhmV0tTVHUweGIxbE9GNWU4QmQtVWRlVkk0R0k1dUZHM1JzZ2xVQzl2RzdBSmRINXpmXzRTcm1BQ1FLRng2aVpITk1tenE1WDVlNnRqTlhSS0FtdFFzNk5PZw?oc=5",
+  "publicado": "2026-12-17T16:00:20+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia turnê Brasil",
+  "detectadoEm": "2026-12-17T16:10:48.716928+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "copinha 2027 vocem estreia em 3 de janeiro contra o fluminense pi veja datas dos",
+  "titulo": "Copinha 2027: VOCEM estreia em 3 de janeiro contra o Fluminense-PI; veja datas dos jogos em Assis",
+  "fonte": "Assiscity",
+  "fonteUrl": "https://www.assiscity.com",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTTRzY0NET2hFaWtSbGc5WnVXTFI4bl84N1FlUWR6cEc2VDd6djkzSkphZnRVSkVSb0N4M2RiTWJacEROYTd5NVVYcEJYTlZKYUhEUVRWbzh4WkZTUHNISV90TlUyc0FBV1NBajlhY2FFWlBrNWZrOEUyM08xQ0hMeEQyR0I2Zw?oc=5",
+  "publicado": "2026-12-17T15:52:18+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José do Rio Preto 2027",
+  "detectadoEm": "2026-12-17T16:11:21.521816+00:00",
+  "tags": [
+   "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "lasombra opera rock amplia a saga de rafael dewein em jogo do santos",
+  "titulo": "Lasombra Ópera Rock amplia a saga de Rafael Dewein em Jogo do Santos",
+  "fonte": "MND Metal Never Die",
+  "fonteUrl": "https://metalneverdie.com.br",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZTXhFOVR4RGN1LXJGMzd2WmNQa3dONmlFSHhORHBadnpXZHhjMm5vMEhsLVdUdDBiV3RxQk50ODNOS3pWaVlyX2s1enM0NG1zb1pDLVplUC1ldFF5SGI0dWpHN2R2UWV3bjRFVGxPaDM2WHl4QkFxRWo2SjEtM0E?oc=5",
+  "publicado": "2026-12-17T15:56:32+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-17T16:11:36.542546+00:00",
+  "tags": [
+   "rock",
+   "classica",
+   "l-santos"
   ],
   "enviado": false
  }
