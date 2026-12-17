@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:expocatolica-2027-2027-07-01-3550308",
-  "titulo": "Expocatólica 2027 · 01/07/2027 a 04/07/2027 · São Paulo",
-  "fonte": "nFeiras",
-  "link": "https://www.nfeiras.com/expocatolica-1/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402216+00:00",
-  "evento": {
-   "nome": "Expocatólica 2027",
-   "inicio": "2027-07-01",
-   "fim": "2027-07-04",
-   "local": "",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "agenda:rio-preto-country-bulls-2027-07-08-3549805",
   "titulo": "Rio Preto Country Bulls · 08/07/2027 a 11/07/2027 · São José do Rio Preto",
   "fonte": "Calendário de Rodeios",
@@ -27611,6 +27592,22 @@
   "tags": [
    "pop-br",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "festival sabor mar movimenta peruibe de 26 de dezembro a 21 de fevereiro de 2027",
+  "titulo": "Festival Sabor & Mar movimenta Peruíbe de 26 de dezembro a 21 de fevereiro de 2027",
+  "fonte": "BS9",
+  "fonteUrl": "https://www.bs9.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZUVmeHIwSC1hTFlHVzJyZVdNMW5BOGxGaUhyNWQtbmhXdndhT252YXBiQWk3OW1WUzM5ZFVlblFoSUd2eWNIaE9IcEo4WU1id1lxSjJKZHVweFZsSUlBOTRkcXZXNnNaY1d4YjRNSFRRZkdUZnMtNUFqb0pmY1I2MXg4NDJWWllfY1lqeUlfQ3ZKRXF1SE9SN1B0T3J2YXZhdUdsNDNXQ0V0WDNtVExiOEJjalQtOTI2LUY2cGx3bDloNmxTM0E?oc=5",
+  "publicado": "2026-12-17T13:04:02+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Avenida Paulista evento 2027",
+  "detectadoEm": "2026-12-17T13:32:19.084297+00:00",
+  "tags": [
+   "festival-outros"
   ],
   "enviado": false
  }
