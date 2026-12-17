@@ -1,19 +1,5 @@
 [
  {
-  "id": "primavera sound 2026 conheca atracoes imperdiveis do festival",
-  "titulo": "Primavera Sound 2026: Conheça atrações imperdíveis do festival",
-  "fonte": "Conexão 424",
-  "fonteUrl": "https://conexao424.com.br",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS011aVF4MkNxTDlZd2FQWmlaU1ctNFd3SGtrc0lBNFZPNU5VM0N5a0ljblNadUFxYS1MZllIT3ZzUllxUnltcUd3VjIzcUdFR2NuU1NYck56NFdBUjBpbHVfLVdwRWRISTd2UlFDX1NXY1VYQ3N2VmtjUENENUVjX1hncFM1UzdFOXBGdFpfUjY3NG5uSWxPc2hDSTNKVHVsMFRZVUJZYUxWekFz?oc=5",
-  "publicado": "2026-12-03T07:24:51+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "Primavera Sound São Paulo 2027",
-  "detectadoEm": "2026-12-03T16:41:34.405536+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "cafe curacao em guaratuba vende ingressos do verao com matue panda e livinho",
   "titulo": "Café Curaçao, em Guaratuba, vende ingressos do verão com Matuê, Panda e Livinho",
   "fonte": "Paranashop",
@@ -27813,6 +27799,25 @@
    "show-gratis",
    "gratuito",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "iza anuncia turne radio zaza com show em sao paulo marcado para maio de 2027",
+  "titulo": "IZA Anuncia Turnê \"Rádio ZAZA\" Com Show Em São Paulo Marcado Para Maio De 2027",
+  "fonte": "ABC Agora",
+  "fonteUrl": "https://abcagora.com.br",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9RY1NndHZWVDF3STJqalVCRG5ZZmEzNTRrb2pTRElLNUhZckZSNUVVcUIxNl9WYXNmUklPRUF3Y2RxaHptcDJiaG5ubV9kLU9GYlZUdldSSVZOVk5VTUJPNDhabVNoekNjQVZRZXRxMVdubk5NY1gzbTZCdw?oc=5",
+  "publicado": "2026-12-17T19:43:37+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-17T19:50:46.897902+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "l-capital"
   ],
   "enviado": false
  }
