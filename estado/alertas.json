@@ -1,43 +1,5 @@
 [
  {
-  "id": "agenda:9a-de-beethoven-em-7-1-2027-04-03-3550308",
-  "titulo": "9ª de Beethoven em 7.1 · 03/04/2027 · Vibra São Paulo, São Paulo",
-  "fonte": "Uhuu",
-  "link": "https://uhuu.com/evento/sp/sao-paulo/9a-sinfonia-de-beethoven-em-71-16796",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401746+00:00",
-  "evento": {
-   "nome": "9ª de Beethoven em 7.1",
-   "inicio": "2027-04-03",
-   "fim": "2027-04-03",
-   "local": "Vibra São Paulo",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:louis-tomlinson-how-did-we-get-here-latin-american-tour-2027-04-06-3550308",
-  "titulo": "Louis Tomlinson: How Did We Get Here? Latin American Tour · 06/04/2027 a 07/04/2027 · Suhai Music Hall, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/louis-tomlinson",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401771+00:00",
-  "evento": {
-   "nome": "Louis Tomlinson: How Did We Get Here? Latin American Tour",
-   "inicio": "2027-04-06",
-   "fim": "2027-04-07",
-   "local": "Suhai Music Hall",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:luisa-sonza-brutal-paraiso-tour-2027-04-10-3550308",
   "titulo": "Luísa Sonza Brutal Paraíso Tour · 10/04/2027 · Espaço Unimed, São Paulo",
   "fonte": "Ticket360",
@@ -27594,6 +27556,47 @@
   "tipoAlerta": "ruptura",
   "tags": [
    "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "the town 2027 ingressos vao de r 470 a r 3 965 veja como comprar",
+  "titulo": "The Town 2027: ingressos vão de R$ 470 a R$ 3.965; veja como comprar",
+  "fonte": "Terra",
+  "fonteUrl": "https://www.terra.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNeGhjU0FKZms1ZkNldC11SjR5NmZ0cW9xdzJNT2VyQW1OQWw5REI1ZzB6QTNXV3pRemNFR2lXdExjLVFQMWppcjVVcUdRQjY1NURPcnRSU3VqWF8zd0lPazNIQzlrQXZpZENVQVJaSldUZkgxMlIxY3ZTRWtPcXhZYWE0OXI5R2VqNnk0U3R6YXpqT1FlYjU5V25sMVBlSEdCZkN3WjAxLUxBZF9IQkdQTS05ZVQ3RnZYUkZzYy1OZUxucjRqVm01dUVwbkd3dW0xWGcxT2ZXdHFOdDFwQnhnZDZiWTA1STJVbHhRUWJ0dzJCV1QteHpQRm9vUmF6OW02QnFEcGJlN2ZqaVE?oc=5",
+  "publicado": "2026-12-15T15:00:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-17T10:40:48.627601+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.terra.com.br/diversao/musica/meu-sonora/pop-internacional/the-town-2027-ingressos-vao-de-r-470-a-r-3965-veja-como-comprar,27d7266429cb53aab5ae0fff9da57646omluop57.html",
+  "tags": [
+   "the-town",
+   "f-venda"
+  ],
+  "repetida": true,
+  "enviado": false
+ },
+ {
+  "id": "sao paulo o prefeito ricardo nunes mdb afirmou nesta quarta feira 16 que as obra",
+  "titulo": "SÃO PAULO | O prefeito Ricardo Nunes (MDB) afirmou nesta quarta-feira (16) que as obras de drenagem da gestão municipal evitaram um “verdadeiro caos” na capital diante do volume de chuvas dos últimos meses.\n\nA declaração foi dada em meio a novos transtornos dos temporais, com pontos de alagamento, vias interditadas e transbordamento do rio Tietê.\n\nSegundo Nunes, a prefeitura já entregou nove piscinões, mantém dez em construção e outros cinco serão licitados. Ele afirmou que as intervenções reduziram em 70% os alagamentos na capital.\n\n“Se não tivéssemos feito todas essas obras, hoje estaríamos enfrentando um verdadeiro caos na cidade de São Paulo”, declarou.\n\nFonte: Metrópoles, 16/12/2026.\n\n#SãoPaulo #Chuva #Alagamento #RicardoNunes #G7News",
+  "fonte": "Facebook",
+  "fonteUrl": "https://www.facebook.com",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcHNKV2QxU0tHdGtuMzJnN1VLRmkydTEzbjd1Q0tzblhfcXFHdEZOYlZuM0NiWmEzbWhKbGVKT2Q3QmR6THFjT01vR3BaNFhaNG51d1lxS0dvRjFRQk1ZbHVOWXhCR0ZOVlRrMnozVUFlY01QaDViVjE1d2pNTVNPSVRvb1lyMjMtYUJ2aXJ4ZnExQzZfbWplakRMNU83TDVody03NS1SY25kek41bzVGbEIzTFFVbGl2d2tpTzdZblF4R2lKUzh4aHh5SUZtc3dnc2VWSWJPanFwbDFScUE?oc=5",
+  "publicado": "2026-12-17T00:00:15+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-17T10:40:55.873161+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "interdicao",
+   "chuva",
+   "obras",
+   "prefeitura",
    "l-capital"
   ],
   "enviado": false
