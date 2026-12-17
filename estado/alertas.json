@@ -1,43 +1,5 @@
 [
  {
-  "id": "agenda:carnaval-2027-desfile-das-escolas-de-samba-2027-01-30-3550308",
-  "titulo": "Carnaval 2027: desfile das escolas de samba · 30/01/2027 · Sambódromo do Anhembi, São Paulo",
-  "fonte": "Clube do Ingresso",
-  "link": "https://www.clubedoingresso.com/evento/carnavalsp-2027-30-01-esquenta",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401200+00:00",
-  "evento": {
-   "nome": "Carnaval 2027: desfile das escolas de samba",
-   "inicio": "2027-01-30",
-   "fim": "2027-01-30",
-   "local": "Sambódromo do Anhembi",
-   "tipo": "Cultural"
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:carnaval-2027-desfile-das-escolas-de-samba-2027-02-05-3550308",
-  "titulo": "Carnaval 2027: desfile das escolas de samba · 05/02/2027 · Sambódromo do Anhembi, São Paulo",
-  "fonte": "Clube do Ingresso",
-  "link": "https://www.clubedoingresso.com/evento/camarote-nota10-especial-sexta",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401228+00:00",
-  "evento": {
-   "nome": "Carnaval 2027: desfile das escolas de samba",
-   "inicio": "2027-02-05",
-   "fim": "2027-02-05",
-   "local": "Sambódromo do Anhembi",
-   "tipo": "Cultural"
-  },
-  "enviado": false
- },
- {
   "id": "agenda:carnaval-2027-desfile-das-escolas-de-samba-2027-02-06-3550308",
   "titulo": "Carnaval 2027: desfile das escolas de samba · 06/02/2027 · Sambódromo do Anhembi, São Paulo",
   "fonte": "Clube do Ingresso",
@@ -27618,6 +27580,44 @@
   "tags": [
    "beleza",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "santos estuda utilizar o estadio martins pereira em sjc para jogos do paulistao ",
+  "titulo": "Santos estuda utilizar o Estádio Martins Pereira, em SJC, para jogos do Paulistão 2027",
+  "fonte": "MEON",
+  "fonteUrl": "https://www.meon.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOW1Ka1Z1d1VyZ2U5eDdtdmRodk5JM1o0WFVPZTJEbVhuVVdSRV9QUFJxVVJHYW0xeEVWUUpkcjJ4OEZWOXpGUWxtbWZoeFlJNFBNR2J3WUxCdmpwSjFIWjlqRTR0c3lSYllfYkQ0Y2traGozT0dQbHAycjREeUY1SjlmVmUtUzFzLU1aNmRoZ2lwemNEZ1B6WEZPejFHYUt5UTZpWGh5VzBnNFliSkdtYmY3eWNLTnQ1WUgwbHM5cDB2TlpRMzV3WEx3?oc=5",
+  "publicado": "2026-12-17T00:10:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José dos Campos 2027",
+  "detectadoEm": "2026-12-17T00:21:50.840807+00:00",
+  "tags": [
+   "futebol",
+   "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "belo fara show gratuito na praia durante comemoracao do aniversario de santos",
+  "titulo": "Belo fará show gratuito na praia durante comemoração do aniversário de Santos",
+  "fonte": "Santa Portal",
+  "fonteUrl": "https://santaportal.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZF9HeGU0RUZXbDNETVVzWXpBdU45U3pPUW9nYUozckkzcV9sMmVWbmQxU1A5bzRBNDRkUlZHRmFZbHl4elFIY1JCeXhmQjZRQTF0RmpGa09GQS1INUVTVlJVWUNyRjhEc1dNOURKeFJZVTViSkN6WjRDelY2VU40aXBYb0d5djZUbE5hb1FPZDhMVFZZeHVvX1N1cGszZ210WFIzaWRrVGpLSzJfV1E?oc=5",
+  "publicado": "2026-12-16T23:32:16+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-17T00:21:53.581738+00:00",
+  "linkReal": "https://santaportal.com.br/1077-fm/belo-fara-show-gratuito-na-praia-do-gonzaga-durante-aniversario-de-santos/",
+  "tags": [
+   "samba",
+   "show-gratis",
+   "gratuito",
+   "f-anuncio",
+   "l-santos"
   ],
   "enviado": false
  }
