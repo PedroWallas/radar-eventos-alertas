@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:calema-2027-03-13-3550308",
-  "titulo": "Calema · 13/03/2027 · Tokio Marine Hall, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/calema-tokio-marine-hall",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401620+00:00",
-  "evento": {
-   "nome": "Calema",
-   "inicio": "2027-03-13",
-   "fim": "2027-03-13",
-   "local": "Tokio Marine Hall",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:gitex-ai-latam-2027-03-16-3550308",
   "titulo": "GITEX AI LATAM · 16/03/2027 · Anhembi Convention Center, São Paulo",
   "fonte": "Eventbrite",
@@ -27601,6 +27582,23 @@
   "tags": [
    "l-interior",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "djavan vive ano consagrador na rota de turne mundial que celebra os 50 anos de s",
+  "titulo": "Djavan vive ano consagrador na rota de turnê mundial que celebra os 50 anos de sucesso do artista",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbWpvZTYwYkdQOU9Tb09uaXVXSDBnZ1JCdHpteXpzUUNCNmw4ZWw1LUVLX0c1clNsVGw0Y2hCUUdKOGx1VFhzbXpWMDhwZnVSN25QZjVZWTJUMUNSdVg1RmwwZ1lxLVBvdXo0RWEydHlBa1p1QUtseEVXdnpYWlREQkxVTl9QMndsaTNicktOYXo2UTl3S2kxN1VGWm12SFFWbUFkOE9vcUl2T29VY0xRcmhRaUhaUl90V1pLZXR3aF8yZTVNa3R6NGwwcVhDNmJNWUJaaGJhUWE4dzJ3bXlUbTVKRHNLcjQ3Z0lFVHZsQ0VjSWVpTTVvNnFBSHZIbUVKVXUxTlVSc9IBlgJBVV95cUxQeFdkT1dpTjhRYm81VGRoVDdhNFpsVzFYNXpEUjFtbFRaUHdjTXdVaEp1SXZKUUgxbmNJTkFjQ3FjMnhXekVFN2tGZWlSWnc3azFNdVRJc3kyUEJtd2ZSOW4wU3hzVVhtaGotRFlLbTB0UzNDUjQ5ejBCWHdaLXdKUHlMX0w5TXczRnJtZXdKTnBoUURzcjBFMlFubDlOLTd5ejJ2Wlp4V29IZmZpSW43Njg3bHJDS0hRb1N6VlZwcDRBeklLdkwyUmtIMkJkWUJSczNWZjNCN19RX1Z5bkMweHllc0Z2emNOOHF2RVYwUFFONEx1RUcwMVpQelZKQjRBd25mTUdnelloOTQtSE5kYTVsdlhMZw?oc=5",
+  "publicado": "2026-12-17T07:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Djavan\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-17T08:14:39.996795+00:00",
+  "artista": "Djavan",
+  "tags": [
+   "pop-br"
   ],
   "enviado": false
  }
