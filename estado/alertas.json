@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:luisa-sonza-brutal-paraiso-tour-2027-04-10-3550308",
-  "titulo": "Luísa Sonza Brutal Paraíso Tour · 10/04/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34590/ingressos-para-luisa-sonza-brutal-paraiso-tour",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401809+00:00",
-  "evento": {
-   "nome": "Luísa Sonza Brutal Paraíso Tour",
-   "inicio": "2027-04-10",
-   "fim": "2027-04-10",
-   "local": "Espaço Unimed",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-super-pet-2027-2027-04-13-3509502",
   "titulo": "Feira Super Pet 2027 · 13/04/2027 a 15/04/2027 · Campinas",
   "fonte": "nFeiras",
@@ -27598,6 +27579,24 @@
    "obras",
    "prefeitura",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "prefeitura de sao paulo preve segundo megashow na paulista em 2027",
+  "titulo": "Prefeitura de São Paulo prevê segundo megashow na Paulista em 2027",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYTJqczgyaWoxN2xnSnR6THl4cHdqZncteHFGV1dpTFUyeGd1RzliWUttVUNyMWVuNTlmMWF1b1hsTDlOX3lya05rV0ZFR0NHYzVxbURsRnRnVVkzUXBiS3I1ZzNtMDJjby1oVWZERHBkaUY1ajJSMUlEWUNlajEyWVVnQTNLTndBVWVjQjk4eUUwSFB3MkFNdVpwZ2JxM3d4anI0SFhB?oc=5",
+  "publicado": "2026-12-17T10:45:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "megashow Avenida Paulista",
+  "detectadoEm": "2026-12-17T10:50:33.977743+00:00",
+  "tags": [
+   "show-gratis",
+   "prefeitura",
+   "l-paulista"
   ],
   "enviado": false
  }
