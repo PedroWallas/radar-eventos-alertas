@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:lollapalooza-brasil-2027-2027-03-19-3550308",
-  "titulo": "Lollapalooza Brasil 2027 · 19/03/2027 a 21/03/2027 · Autódromo de Interlagos, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/lollapaloozabr",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401691+00:00",
-  "evento": {
-   "nome": "Lollapalooza Brasil 2027",
-   "inicio": "2027-03-19",
-   "fim": "2027-03-21",
-   "local": "Autódromo de Interlagos",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:gravacao-de-dvd-rick-renner-pra-sempre-o-legado-2027-03-24-3550308",
   "titulo": "Gravação de DVD Rick & Renner Pra Sempre O Legado · 24/03/2027 · Espaço Unimed, São Paulo",
   "fonte": "Ticket360",
@@ -27597,6 +27578,24 @@
   "tags": [
    "parques",
    "l-allianz"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "festival em cena leva oito espetaculos gratuitos a teatros de sp",
+  "titulo": "Festival Em Cena leva oito espetáculos gratuitos a teatros de SP",
+  "fonte": "Trambicast",
+  "fonteUrl": "https://www.trambicast.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaTkJaaHRNa0dUSVdhUTNRWVluMl93ajV6TXRVYi1nUVF5NXBXdF9qZ2NKV1hTcTdPaHlMN1Fva2Y0c2J6dm52ajdWMHdxN055R3ZRNnNwT2ViNEF1ZVdPOFJMVTRtQQ?oc=5",
+  "publicado": "2026-12-17T03:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-17T09:10:40.863310+00:00",
+  "tags": [
+   "gratuito",
+   "festival-outros",
+   "l-capital"
   ],
   "enviado": false
  }
