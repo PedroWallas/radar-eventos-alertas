@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:carnaval-2027-desfile-das-escolas-de-samba-2027-02-07-3550308",
-  "titulo": "Carnaval 2027: desfile das escolas de samba · 07/02/2027 · Sambódromo do Anhembi, São Paulo",
-  "fonte": "Clube do Ingresso",
-  "link": "https://www.clubedoingresso.com/evento/camarotenota10-acesso-1",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401292+00:00",
-  "evento": {
-   "nome": "Carnaval 2027: desfile das escolas de samba",
-   "inicio": "2027-02-07",
-   "fim": "2027-02-07",
-   "local": "Sambódromo do Anhembi",
-   "tipo": "Cultural"
-  },
-  "enviado": false
- },
- {
   "id": "agenda:carnaval-2027-desfile-das-escolas-de-samba-2027-02-13-3550308",
   "titulo": "Carnaval 2027: desfile das escolas de samba · 13/02/2027 · Sambódromo do Anhembi, São Paulo",
   "fonte": "Clube do Ingresso",
@@ -27617,6 +27598,23 @@
    "rap",
    "gratuito",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "brasilia recebe osasco pelo nbb e abre quatro jogos em casa",
+  "titulo": "Brasília recebe Osasco pelo NBB e abre quatro jogos em casa",
+  "fonte": "SpaceMoney",
+  "fonteUrl": "https://www.spacemoney.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96dG1xRDRqQVB3M0swTWpzbVVxRV92T2tkOFMwekI3WVVKV0NKRkRlYnZaTmJpVVJfOVhXVzBBX1NNVTl5d3pHQS1yN29FYmJscFE3UDVVbG82TkJYSU5wakZuQms1b0d4OVRTaVR0NmFuamVDVWZCQWxn?oc=5",
+  "publicado": "2026-12-17T00:08:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "NBA jogo Brasil São Paulo",
+  "detectadoEm": "2026-12-17T00:52:13.710599+00:00",
+  "tags": [
+   "basquete",
+   "l-grandesp"
   ],
   "enviado": false
  }
