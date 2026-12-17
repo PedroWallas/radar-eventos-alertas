@@ -1,17 +1,5 @@
 [
  {
-  "id": "agenda:33a-festa-do-peao-e-31a-fapip-de-palmital-2027-04-15-3535309",
-  "titulo": "33ª Festa do Peão e 31ª FAPIP de Palmital · 15/04/2027 a 18/04/2027 · Palmital",
-  "fonte": "Calendário de Rodeios",
-  "link": "https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401859+00:00",
-  "enviado": false
- },
- {
   "id": "agenda:leonardo-uma-historia-sem-fim-2027-04-17-3550308",
   "titulo": "Leonardo uma História sem Fim · 17/04/2027 · Espaço Unimed, São Paulo",
   "fonte": "Ticket360",
@@ -27603,6 +27591,23 @@
    "pop-inter",
    "saude",
    "f-cancel"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "operario fara maratona de jogos em sp e pr para se preparar para 2027",
+  "titulo": "Operário fará maratona de jogos em SP e PR para se preparar para 2027",
+  "fonte": "Campo Grande News",
+  "fonteUrl": "https://www.campograndenews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeHF4SzlKcTVRdlN3WDY2YmhnSHFmb1VPZTc4Qk1qN0lZSzVKejNnbXNNV0JSSnVfa19NeGVXcmpIMFJmTVEzMDFJS0dhNWpoUGdWWWZhTWFfenJzMkdtUmROT0ZDM2VXUlJIc1lHTDBLSGhicFNWLS1pbFd2T2RLTWt6Mzlvc3lmYzExbTRQZk1YMHlnMEtPRzdsb0g0ZGJxclBPT1UxM3VMemUyRGJXZ3BGREs5MU9LS2pNag?oc=5",
+  "publicado": "2026-12-17T11:33:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-17T11:40:49.175574+00:00",
+  "tags": [
+   "corrida",
+   "l-capital"
   ],
   "enviado": false
  }
