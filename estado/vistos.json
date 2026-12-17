@@ -1,13 +1,5 @@
 {
  "chaves": [
-  "titas anuncia nova turne para celebrar trinta anos do disco acustico mtv",
-  "jaragua renova com marcenio campeao mundial pela selecao ate o fim de 2027",
-  "sao paulo e mais 18 cidades em alerta amarelo do inmet para chuva de 50 mm dia risco de alagamento e baixo",
-  "previsao indica chuva intensa em regioes sul e sudeste",
-  "apos sucessivas enchentes americana recebe 13 cestas basicas e 200 litros de agua do estado",
-  "der alerta motoristas sobre trechos em obras e bloqueios nas rodovias estaduais",
-  "bosque dos jequitibas abre inscricoes presenciais para as ecoferias 2027",
-  "mural inspirado em historia de onca contada pela comunidade do bairro san martin ganha show de luzes",
   "petisco musical reune gastronomia e musica ao vivo na praca sao sebastiao em sousas",
   "regiao de sorocaba tera programacao especial de natal e reveillon",
   "sorocaba lanca carne digital do iptu para pagamento online a partir de 2027",
@@ -4999,12 +4991,20 @@
   "wardens of avalon revela sistema de reconstrucao de seu reino em novo gameplay",
   "o sentido da vida novo filme do diretor de drive my car avanca em duas categorias do oscar 2027",
   "oscar 2027 godzilla minus zero coloca o rei dos monstros novamente na corrida pela estatueta",
-  "eu vos saudo maria filme de godard que dividiu caetano veloso e roberto carlos chega a filmicca"
+  "eu vos saudo maria filme de godard que dividiu caetano veloso e roberto carlos chega a filmicca",
+  "noticia daniel boaventura anuncia nova turne nightlife tour no dia 05 de marco no palacio das artes",
+  "katy perry grava especial acustico no rio para a tv globo",
+  "riccardo sciortino",
+  "lollapalooza brasil 2027 anuncia novo sideshow by flying fish com four tet tomora",
+  "ela tem a forca",
+  "fifa anuncia vaga extra e america do sul pode ter oito paises na copa do mundo de 2030",
+  "drogaria sao paulo e elseve criam espaco de beleza para experimentacao de cosmeticos em salvador",
+  "wme awards 2026 veja as vencedoras e acompanhe a premiacao"
  ],
  "iniciado": true,
- "ultimaExecucao": "2026-12-17T00:34:00.233316+00:00",
+ "ultimaExecucao": "2026-12-17T00:45:16.038495+00:00",
  "agendaAte": "2026-12-16T22:43:22+00:00",
- "cidadeAte": "2026-12-17T00:23:17",
+ "cidadeAte": "2026-12-17T00:35:10",
  "avisados": {
   "primavera sound": {
    "a:conheca": "2026-12-03T16:41:34.405536+00:00",
