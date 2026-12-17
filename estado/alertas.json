@@ -1,18 +1,5 @@
 [
  {
-  "id": "rabeca cultural recebe tributo a luiz melodia nesta sexta feira",
-  "titulo": "Rabeca Cultural recebe tributo a Luiz Melodia nesta sexta-feira",
-  "fonte": "Campinas.com.br",
-  "fonteUrl": "https://campinas.com.br",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZExUWEZMdldpZW95RU9PcXROY0ExVFI1UnBkRzZNN1FYMDc5TXBqcjZrWmduZ2oyMnpIYUNKVm0wYzNhVU5seW1pM2VEQzNoTEZJUDNuQ0hELXFVWEYzUHNUWjlLWlBjZmlwOUx6OXBBUTY2UjJxa1k4V0VMN0xuSWdPNjREUWtuTnZOSTIyQ05nMzdQejRtX215RQ?oc=5",
-  "publicado": "2026-12-03T00:58:09+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival Campinas 2027",
-  "detectadoEm": "2026-12-03T17:11:34.491816+00:00",
-  "enviado": true
- },
- {
   "id": "sandy junior fila da ticketmaster passa de 200 mil na venda para shows em sao pa",
   "titulo": "Sandy & Junior: fila da Ticketmaster passa de 200 mil na venda para shows em São Paulo",
   "fonte": "BHAZ",
@@ -27835,6 +27822,26 @@
   "tags": [
    "pop-br",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "prefeitura do parana contabiliza show de fernando e sorocaba como investimento e",
+  "titulo": "Prefeitura do Paraná contabiliza show de Fernando e Sorocaba como investimento em educação",
+  "fonte": "Gazeta do Paraná",
+  "fonteUrl": "https://gazetadoparana.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVjI2U25XVnBxUzZHQzJiVmh0dnZmbDVlX2FIYmpUQXBTTHdjZHUtTlFtWEhpNGxEd29rcW1Ua1JiVk1vNTZSSFhnN042N0pYZThhcFo2QnZMNjdqc0Vyb3JtQnl0MllzSV9KRGktOEp2VWEyZHlXMndQT1B5Y25UdzBTcldNWFVaUTR5UzF5Y05xanQyMUtzbTFVZnZXV2dfbXJVd3d2OUlZSExnMFV1RHBuTm82d1ZzdzlDWlliaG91SGdEenJF?oc=5",
+  "publicado": "2026-12-17T19:08:20+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Sorocaba 2027",
+  "detectadoEm": "2026-12-17T21:11:59.985837+00:00",
+  "tags": [
+   "sertanejo",
+   "financas",
+   "educacao",
+   "prefeitura",
+   "l-interior"
   ],
   "enviado": false
  }
