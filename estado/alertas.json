@@ -1,36 +1,5 @@
 [
  {
-  "id": "agenda:rio-preto-country-bulls-2027-07-08-3549805",
-  "titulo": "Rio Preto Country Bulls · 08/07/2027 a 11/07/2027 · São José do Rio Preto",
-  "fonte": "Calendário de Rodeios",
-  "link": "https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402240+00:00",
-  "enviado": false
- },
- {
-  "id": "agenda:rolex-6-horas-de-sao-paulo-2027-2027-07-09-3550308",
-  "titulo": "Rolex 6 Horas de São Paulo 2027 · 09/07/2027 a 11/07/2027 · Autódromo de Interlagos, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/fiawecsaopaulo",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402262+00:00",
-  "evento": {
-   "nome": "Rolex 6 Horas de São Paulo 2027",
-   "inicio": "2027-07-09",
-   "fim": "2027-07-11",
-   "local": "Autódromo de Interlagos",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:53a-festa-do-peao-de-tabapua-2027-07-15-3552601",
   "titulo": "53ª Festa do Peão de Tabapuã · 15/07/2027 a 18/07/2027 · Tabapuã",
   "fonte": "Calendário de Rodeios",
@@ -27608,6 +27577,44 @@
   "detectadoEm": "2026-12-17T13:32:19.084297+00:00",
   "tags": [
    "festival-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "encontro das tribos anuncia ultima edicao em ribeirao preto veja a line ingresso",
+  "titulo": "Encontro das Tribos anuncia última edição em Ribeirão Preto; veja a line, ingressos e data",
+  "fonte": "Portal Rap Dab",
+  "fonteUrl": "https://www.rapdab.com.br",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRVpRY0FsblRDZGNJbXlZeDlUWEdhSm9VN25nLTE2U25vVy1OcHZKMm1TVFY3TEVja0tkc1BnT3NZczA1MlRZajBmaC1kSm9pV2RZNXpHS0ZpZ1lkbUxTbnBNMjZ6c2xoZ1FWZkxtSUxFMnBieHg2eFlFZVFHdkI0dFRNNNIBgwFBVV95cUxNRVpRY0FsblRDZGNJbXlZeDlUWEdhSm9VN25nLTE2U25vVy1OcHZKMm1TVFY3TEVja0tkc1BnT3NZczA1MlRZajBmaC1kSm9pV2RZNXpHS0ZpZ1lkbUxTbnBNMjZ6c2xoZ1FWZkxtSUxFMnBieHg2eFlFZVFHdkI0dFRNNA?oc=5",
+  "publicado": "2026-12-17T12:18:55+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-17T13:40:50.536693+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "f-venda",
+   "l-interior",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "bauru em 2027 shows eventos e inauguracoes que ja estao no calendario da cidade",
+  "titulo": "Bauru em 2027: shows, eventos e inaugurações que já estão no calendário da cidade",
+  "fonte": "Social Bauru",
+  "fonteUrl": "https://socialbauru.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yTzdITnZHQTZYdS1JcjFmOW5JSFlqN1k5T2JRdjdPajE4WGN1SE8yOEtWU0Q1TW40aDlzWmZFdG9taU40SjdUWFVKdlRSN0IzdkJNRVg4d3hWLWZZQ1NVdE1QWW9LRU0?oc=5",
+  "publicado": "2026-12-17T13:14:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Bauru 2027",
+  "detectadoEm": "2026-12-17T13:41:43.246626+00:00",
+  "tags": [
+   "l-interior",
+   "show-outros",
+   "inauguracao"
   ],
   "enviado": false
  }
