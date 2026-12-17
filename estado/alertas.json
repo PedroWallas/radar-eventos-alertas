@@ -1,18 +1,5 @@
 [
  {
-  "id": "kawasaki sacramento inaugura loja em sorocaba neste sabado 5",
-  "titulo": "Kawasaki Sacramento inaugura loja em Sorocaba neste sábado (5)",
-  "fonte": "Show Radical Motocross",
-  "fonteUrl": "https://www.showradical.com",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa0Vla0xoMm8xMExEUDZzSUlPcl9yamVPXzlJQmhOZVFBTHdrWHFyYkdhR2s0WG9iMjE3WjFwZU5oM1ZOQnRuM2ZodmJ3OGtqenl0SUNETDJVdnM2SGx4ZEN1ZlJEMkg0aWZvVUZIc2wyWmJvSE90dlBQMTRfazBmbUFwR0JZdFVsbGpvUHZabURPdk0?oc=5",
-  "publicado": "2026-12-03T14:56:01+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Sorocaba 2027",
-  "detectadoEm": "2026-12-03T16:21:16.048123+00:00",
-  "enviado": true
- },
- {
   "id": "ed sheeran visita palmeiras antes de shows em sao paulo e recebe camisa do clube",
   "titulo": "Ed Sheeran visita Palmeiras antes de shows em São Paulo e recebe camisa do clube",
   "fonte": "Vanity Brasil",
@@ -27800,6 +27787,26 @@
    "f-anuncio",
    "f-venda",
    "festival-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chuvas cancelam 50 voos em congonhas e prolongam operacoes ate 23h30",
+  "titulo": "Chuvas cancelam 50 voos em Congonhas e prolongam operações até 23h30",
+  "fonte": "Brasilturis",
+  "fonteUrl": "https://brasilturis.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3FSUFhzcU94dVJNcGFYTzE2WmVKQzFYSDFzM1NVc0FlQXJfMmJabHM4Vm93S2xtNURKaTJzZ3ZmVTN5RmItc2hnWkdqbVdOOWpYUzJRci02MTdTZENPXzNhVzhFMFZ0cE10MWV3cDBiVUxXVklyQWtaem9ReHNuSG96amF1Qy1iUm4ybUZWay00WEp6MzVuV1FfS2h2ZEEtSHVEdWljWFAxRkU?oc=5",
+  "publicado": "2026-12-17T18:39:26+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "feira de hotelaria São Paulo",
+  "detectadoEm": "2026-12-17T19:21:42.968012+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://brasilturis.com.br/2026/12/17/chuvas-cancelam-50-voos-em-congonhas-e-prolongam-operacoes-ate-23h30/",
+  "tags": [
+   "aeroporto",
+   "chuva",
+   "f-cancel"
   ],
   "enviado": false
  }
