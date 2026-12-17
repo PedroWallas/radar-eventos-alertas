@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:broadway-night-s-o-musical-in-concert-2027-02-27-3550308",
-  "titulo": "Broadway Night´s. O Musical In Concert · 27/02/2027 · Vibra São Paulo, São Paulo",
-  "fonte": "Uhuu",
-  "link": "https://uhuu.com/evento/sp/sao-paulo/broadway-nigths-o-musical-in-concert-17147",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401478+00:00",
-  "evento": {
-   "nome": "Broadway Night´s. O Musical In Concert",
-   "inicio": "2027-02-27",
-   "fim": "2027-02-27",
-   "local": "Vibra São Paulo",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:fabio-jr-2027-02-27-3550308",
   "titulo": "Fabio Jr · 27/02/2027 · Espaço Unimed, São Paulo",
   "fonte": "Ticket360",
@@ -27611,6 +27592,27 @@
   "tags": [
    "chuva",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "belo comanda festa dos 481 anos de santos com baile da cidade e show gratuito na",
+  "titulo": "Belo comanda festa dos 481 anos de Santos com Baile da Cidade e show gratuito na orla do Gonzaga",
+  "fonte": "Diário do Litoral",
+  "fonteUrl": "https://www.diariodolitoral.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOE1vdHd0aUpFakxzRUlfS3JHbUNkbW5PdEMyZWFrSnM3Um82MjY0Q1JhSEtETG40TlJQeUNMWmRKdnFDU0ZhZXU1LXhvUFBMMnhSam5tckg5ajllSWl5TjFfZW9YN0FVTzBOTDlacmFYYXN5Y3VCYUtINWdNN0tDaWY0cHAzd05RWGJaZFM4dnlIYTFwSWx6N3JzSTNFNk5zVG9UdWRJeXlyLVVmb0RXVjFlRjFub0RwWW5KMFBfdXR2NXJ6WlZiVGZXajNOaklnVm9wX3Z3?oc=5",
+  "publicado": "2026-12-16T23:03:31+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Réveillon litoral paulista shows",
+  "detectadoEm": "2026-12-17T03:42:32.904154+00:00",
+  "tags": [
+   "samba",
+   "funk",
+   "show-gratis",
+   "noite",
+   "gratuito",
+   "l-santos"
   ],
   "enviado": false
  }
