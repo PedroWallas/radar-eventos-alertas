@@ -1,19 +1,5 @@
 [
  {
-  "id": "quantos ingressos o capital inicial ja vendeu para show em estadio de sp",
-  "titulo": "Quantos ingressos o Capital Inicial já vendeu para show em estádio de SP",
-  "fonte": "Igor Miranda",
-  "fonteUrl": "https://igormiranda.com.br",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWUFMUDV0NFAwaXdGSVFSY1RGdUwwWWU3dG9xdktVZFpJaVBRM1dVZHpWYUZsSzAtNXlIM3RIWmtMLU9aakFGRldmT1UwVXJxcHhjaHRXcTF6a1h3QjJxMnp2U2hvNUZRYWxtdjBKNGx2NENxclZEZzhmRV94QURrVFJXcl81ZE1GQ2dkYkd5QkxGa0p2bV9KUEVhdXhIQm5mTFBUa2M5ekViWEtP?oc=5",
-  "publicado": "2026-12-03T15:51:01+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Capital Inicial\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T16:42:30.607680+00:00",
-  "artista": "Capital Inicial",
-  "enviado": true
- },
- {
   "id": "shows de sandy junior tem todos os ingressos esgotados",
   "titulo": "Shows de Sandy & Junior têm todos os ingressos esgotados",
   "fonte": "Gshow",
@@ -27819,6 +27805,22 @@
   "tags": [
    "exposicao",
    "abertura-loja"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "em ritmo natalino quarta feira 23 tem selecao de discos de groove no sonora",
+  "titulo": "Em ritmo natalino, quarta-feira (23) tem seleção de discos de Groove no Sonora",
+  "fonte": "Social Bauru",
+  "fonteUrl": "https://socialbauru.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmcG91M3l3ejlSRkxueHNTTkt2a09VVzhRVjRoZFhYSWhHMVBNUl9Kdnp6cFlaT0VsZE1GX1F3NDJLa0ZoVWlSNTdoc1dxMUdC?oc=5",
+  "publicado": "2026-12-17T18:11:47+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Bauru 2027",
+  "detectadoEm": "2026-12-17T20:21:50.438428+00:00",
+  "tags": [
+   "natal"
   ],
   "enviado": false
  }
