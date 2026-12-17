@@ -1,34 +1,5 @@
 [
  {
-  "id": "xlov lota show em sao paulo apos cancelamento no inicio do ano",
-  "titulo": "XLOV lota show em São Paulo após cancelamento no início do ano",
-  "fonte": "UOL",
-  "fonteUrl": "https://www.uol.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcFp4UFhRcjRLX3hmWHliMmtyOFZqNE9GcHVPR1VpeFpLcmZUenlBTHBXQkh3aU9kQXlMWUViZ1BhQmFUM3lTWTZVOS04bmJuUzZJdUctenM4VEg5eEs0WmdrWXNVNW8tWldYZ203cHhLMU9wRmQzTmdPaVFINDRpVWJjZlRxOUhUWnNqRGFSWE44SS1GckVNVjFGNVZvZkdzX19ETFRsZDhRS1Z3MUhPRWYtTm93YTdFMVE?oc=5",
-  "publicado": "2026-12-03T16:31:14+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "k-pop show São Paulo 2027",
-  "detectadoEm": "2026-12-03T19:01:40.573397+00:00",
-  "tipoAlerta": "mudanca-data",
-  "linkReal": "https://www.uol.com.br/toca/noticias/2026/12/03/xlov-lota-show-em-sao-paulo-apos-cancelamento-no-inicio-do-ano.ghtm",
-  "enviado": true
- },
- {
-  "id": "deep purple reagenda shows da turne de splat para o inici",
-  "titulo": "Deep Purple reagenda shows da turnê de 'SPLAT!' para o iníci",
-  "fonte": "The Music Journal Brazil",
-  "fonteUrl": "https://tmjbrazil.com.br",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSzE1bVJMd21KSnJ5MXAyRFl3ZHhLcXo0b2NXdDBZMVJueTVLYTZXb2E1M1VXRHRVM3dvWjRaVzBCUTJsX0x4bmJOOERxeFBwM1JrbXc0VXhVazI5NHZGU1JoZWl2V0NBTEV1U3FUTFJrRktMUFYwRTYxWmxFbXlhOGI2eFZvZVVIS3k1czlyOTF5NnU4OHp2M2ZRQjhmRUlq?oc=5",
-  "publicado": "2026-12-03T17:30:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Deep Purple\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T19:11:38.024974+00:00",
-  "artista": "Deep Purple",
-  "enviado": true
- },
- {
   "id": "inflacao dos ingressos de sandy e junior veja qual setor ficou mais caro na nova",
   "titulo": "Inflação dos ingressos de Sandy e Junior: veja qual setor ficou mais caro na nova turnê",
   "fonte": "O Tempo",
@@ -27879,6 +27850,45 @@
    "show-gratis",
    "gratuito",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "agenda:revisiting-creedence-2027-04-22-3550308",
+  "titulo": "Revisiting Creedence · 22/04/2027 · Espaço Unimed, São Paulo",
+  "fonte": "Ticket360",
+  "link": "https://www.ticket360.com.br/evento/34773/ingressos-para-revisiting-creedence",
+  "publicado": "2026-12-17T22:14:06+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-17T22:23:27.000763+00:00",
+  "evento": {
+   "nome": "Revisiting Creedence",
+   "inicio": "2027-04-22",
+   "fim": "2027-04-22",
+   "local": "Espaço Unimed",
+   "tipo": ""
+  },
+  "enviado": false
+ },
+ {
+  "id": "copa do mundo feminina 2027 ingressos a partir de r 30 jogos em sao paulo e como",
+  "titulo": "Copa do Mundo Feminina 2027: ingressos a partir de R$ 30, jogos em São Paulo e como comprar",
+  "fonte": "São Paulo para Crianças",
+  "fonteUrl": "https://saopauloparacriancas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmN1FUQ0xhZVpYYXo2UHk4U2dkNEhTLTQ4WTA4UjdyTFhRY0U5MEhZc3o0YXJiekhNVjZNVDE4NE1SbUdBMkhvbEFWMU4tMUpvUXo2aXRBMjBrM1FOamlvcmo2OXdJRjZhU1ZXQlBKT0xHdw?oc=5",
+  "publicado": "2026-12-17T22:10:37+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show Neo Química Arena 2027",
+  "detectadoEm": "2026-12-17T22:21:08.957323+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.otempo.com.br/sports/futebol-feminino/2026/12/1/ingressos-copa-do-mundo-feminina-2027-brasil-como-comprar",
+  "tags": [
+   "copa-feminina",
+   "f-venda",
+   "l-capital"
   ],
   "enviado": false
  }
