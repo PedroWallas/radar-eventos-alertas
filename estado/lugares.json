@@ -677,6 +677,11 @@
 "v":2,
 "x":"2026-12-07"
 },
+"av casper libero 115|sao paulo":{
+"b":"Santa Ifigênia",
+"lat":-23.54049,
+"lng":-46.63674
+},
 "av da liberdade 532|sao paulo":{
 "b":"Liberdade",
 "lat":-23.55723,
@@ -1441,6 +1446,10 @@
 "v":2,
 "x":"2026-12-08"
 },
+"casa del papa unidade ii|sao paulo":{
+"v":2,
+"x":"2026-12-17"
+},
 "casa do sargento|sao paulo":{
 "b":"Aclimação",
 "lat":-23.56245,
@@ -1557,6 +1566,10 @@
 "b":"Glicério",
 "lat":-23.55039,
 "lng":-46.63308
+},
+"catedral metropolitana nossa senhora da assuncao|sao paulo":{
+"v":2,
+"x":"2026-12-17"
 },
 "ccbb sao paulo|sao paulo":{
 "b":"Glicério",
@@ -5958,6 +5971,11 @@
 "r curumins 11|sao paulo":{
 "x":"2026-12-03"
 },
+"r da agricultura 4450|santa barbara d oeste":{
+"b":"Vila Zanaga",
+"lat":-22.7452,
+"lng":-47.35874
+},
 "r do corrego 6|santana de parnaiba":{
 "b":"Açude Grande",
 "lat":-23.47817,
@@ -6032,6 +6050,11 @@
 "r prof jose barreto 405|cotia":{
 "v":2,
 "x":"2026-12-12"
+},
+"r prof picarolo 63|sao paulo":{
+"b":"Morro dos Ingleses",
+"lat":-23.56031,
+"lng":-46.65444
 },
 "r quatro 401|monte mor":{
 "b":"",
