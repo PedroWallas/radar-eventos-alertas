@@ -1,43 +1,5 @@
 [
  {
-  "id": "agenda:fabio-jr-2027-02-27-3550308",
-  "titulo": "Fabio Jr · 27/02/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34501/ingressos-para-fabio-jr",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401507+00:00",
-  "evento": {
-   "nome": "Fabio Jr",
-   "inicio": "2027-02-27",
-   "fim": "2027-02-27",
-   "local": "Espaço Unimed",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:motionless-in-white-the-come-to-latin-america-tour-2027-03-05-3550308",
-  "titulo": "Motionless In White The Come To Latin America Tour · 05/03/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34390/ingressos-para-motionless-in-white-the-come-to-latin-america-tour",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401526+00:00",
-  "evento": {
-   "nome": "Motionless In White The Come To Latin America Tour",
-   "inicio": "2027-03-05",
-   "fim": "2027-03-05",
-   "local": "Espaço Unimed",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:ballet-de-kiev-world-ballet-tour-apresenta-o-lago-dos-cisnes-2027-03-07-3550308",
   "titulo": "Ballet de Kiev World Ballet Tour apresenta O Lago dos Cisnes · 07/03/2027 · Espaço Unimed, São Paulo",
   "fonte": "Ticket360",
@@ -27613,6 +27575,42 @@
    "noite",
    "gratuito",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo registra chuva de 20 dias em 72 horas alaga marginal e gera mais de 1 ",
+  "titulo": "São Paulo registra chuva de 20 dias em 72 horas, alaga Marginal e gera mais de 1.200 km de trânsito",
+  "fonte": "Terra",
+  "fonteUrl": "https://www.terra.com.br",
+  "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPTWpNdmZhOVRGZUxSZ2Uxenc2V3dfZTMtVHJqMm82ZFBnV3Q2cmZ2eUIyOVlwZVY4M2ZjbGNfLTJVZW1QZDlJYklOUGVlVUJzWEc0UGc0MDltZmtfZUlYaUNtMnB6cnNYSDY1MmMyd0pRV2pyQ1N4b2lrUFp3RTk0TFdNS1l0ZHFIMElQUE55QXlvaEZpR3lhOEtFSDlwT3l6S092WUMwRGtiTzFnMlZLZlBlWGxDZk9zOC1KeGRSU3pvQ1VoSVFNVURqTFVETFpfZ245clFNN01fdm1GdVFaVXZmTGp1Uk1lNVJNaElrME9GMFpqdFdLbUJ0d2ZyNHNTVkxaeWhpZXFKMGdBbF8tMFpRUDFRMGhLYUJGUg?oc=5",
+  "publicado": "2026-12-17T03:13:40+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-17T04:40:54.694060+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "transito",
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "daniel duncan apresenta retrospectiva bem humorada de 2026 em sao paulo nesta se",
+  "titulo": "Daniel Duncan apresenta retrospectiva bem-humorada de 2026 em São Paulo nesta sexta-feira",
+  "fonte": "jwave.com.br",
+  "fonteUrl": "https://www.jwave.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTmxMZE9PWHYzemVwMnJuekhIWmQ0b2RzMDQ5cnpsSFNzeWR3ZEU2TWFDX2pKRmpaclVBdlJkMVY2ZmpheWV3Zm8tdXZ1ZEhwU0FJNFhHWS1GdXZuVHM4d1Z5WW03a05oaUN2X0tlaFRWR3lORE8teG95UFJyUkNIUnhUVjRhc1pTaGlWYlFFbWoxMjNnTVNfb3JsTU9PajhRWUZkazhUa1MyNFdxMVdMNnd3MFhMQVYtOVZEU1hITW8?oc=5",
+  "publicado": "2026-12-16T22:31:34+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "k-pop show São Paulo 2027",
+  "detectadoEm": "2026-12-17T04:42:51.406059+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
