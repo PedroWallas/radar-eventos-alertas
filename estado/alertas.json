@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:a-bela-e-a-fera-symphonic-2027-02-27-3550308",
-  "titulo": "A Bela e a Fera Symphonic · 27/02/2027 · Vibra São Paulo, São Paulo",
-  "fonte": "Uhuu",
-  "link": "https://uhuu.com/evento/sp/sao-paulo/a-bela-e-a-fera-symphonic-17115",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401453+00:00",
-  "evento": {
-   "nome": "A Bela e a Fera Symphonic",
-   "inicio": "2027-02-27",
-   "fim": "2027-02-27",
-   "local": "Vibra São Paulo",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:broadway-night-s-o-musical-in-concert-2027-02-27-3550308",
   "titulo": "Broadway Night´s. O Musical In Concert · 27/02/2027 · Vibra São Paulo, São Paulo",
   "fonte": "Uhuu",
@@ -27613,6 +27594,23 @@
    "onibus",
    "f-guia",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "alagamentos em sp toda a cidade de sao paulo permaneceu em estado de atencao par",
+  "titulo": "ALAGAMENTOS EM SP | Toda a cidade de São Paulo permaneceu em estado de atenção para alagamentos por cerca de cinco horas nesta quarta-feira (16), em razão das condições climáticas⁣ ⁣ Apesar do encerramento do alerta na maior parte da capital",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rZGJVWExCd3Z6Vjc5T2pFNWlDRjcwYjlfdzBfVVpjdmVoVDJ4SEdpQmlUNkZqTVpkNzdCZ1JzWmV5X0hPUVFtYktoWS1vVG5Vc0dGWlNn?oc=5",
+  "publicado": "2026-12-17T00:22:26+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-17T03:10:57.230162+00:00",
+  "tags": [
+   "chuva",
+   "l-capital"
   ],
   "enviado": false
  }
