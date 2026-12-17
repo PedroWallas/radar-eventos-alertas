@@ -1,30 +1,5 @@
 [
  {
-  "id": "agenda:u2-the-greatest-show-on-earth-2027-03-10-3550308",
-  "titulo": "U2: The Greatest Show on Earth · 10/03, 12/03, 14/03, 16/03/2027 · MorumBis, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/u2",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401592+00:00",
-  "evento": {
-   "nome": "U2: The Greatest Show on Earth",
-   "inicio": "2027-03-10",
-   "fim": "2027-03-16",
-   "dias": [
-    "2027-03-10",
-    "2027-03-12",
-    "2027-03-14",
-    "2027-03-16"
-   ],
-   "local": "MorumBis",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:calema-2027-03-13-3550308",
   "titulo": "Calema · 13/03/2027 · Tokio Marine Hall, São Paulo",
   "fonte": "Ticketmaster",
@@ -27609,6 +27584,23 @@
   "tags": [
    "nfl",
    "l-neoquimica"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "thaide volta aos palcos depois de a fazenda 18 com show em sorocaba",
+  "titulo": "Thaíde volta aos palcos depois de \"A Fazenda 18\" com show em Sorocaba",
+  "fonte": "Rap Mídia",
+  "fonteUrl": "https://rapmidia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MR1BLbDFlZ3V5S1hBYzVXYTVncXVQQ3RSeThkYmlpNzczUWY1SS1GRnZBeEhXVmxSU0w0djBxakxUYTBWc3FqY0NibHJwbnpNcGRtVHIyWUNwZUpyUHVmNTFhQ3gtRDhtaml5aDdfZmhURWM?oc=5",
+  "publicado": "2026-12-15T15:52:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Sorocaba 2027",
+  "detectadoEm": "2026-12-17T07:51:37.719592+00:00",
+  "tags": [
+   "l-interior",
+   "show-outros"
   ],
   "enviado": false
  }
