@@ -1,17 +1,5 @@
 [
  {
-  "id": "agenda:53a-festa-do-peao-de-tabapua-2027-07-15-3552601",
-  "titulo": "53ª Festa do Peão de Tabapuã · 15/07/2027 a 18/07/2027 · Tabapuã",
-  "fonte": "Calendário de Rodeios",
-  "link": "https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402301+00:00",
-  "enviado": false
- },
- {
   "id": "agenda:fenasucro-agrocana-2027-2027-08-10-3551702",
   "titulo": "Fenasucro & Agrocana 2027 · 10/08/2027 a 13/08/2027 · Sertãozinho",
   "fonte": "nFeiras",
@@ -27616,6 +27604,27 @@
    "show-outros",
    "inauguracao"
   ],
+  "enviado": false
+ },
+ {
+  "id": "nubank parque e 2o estadio do mundo em venda de ingressos para shows",
+  "titulo": "Nubank Parque é 2º estádio do mundo em venda de ingressos para shows",
+  "fonte": "Billboard Brasil",
+  "fonteUrl": "https://billboard.com.br",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHakUzOHpodG1lS0JmcUlCSm5fbmpxOUhXS3dpRUh3eGpBR1J4T2dtcE5GNElVMTAxbnRZdHNsOGNWS1BkdktuVWNQUkJJLTNnUEVFbk14RlhSZjFuR1RBY0hNRi1VU3p0UVpQazIzNkI2Zl9v?oc=5",
+  "publicado": "2026-12-17T13:24:36+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "show Allianz Parque 2027",
+  "detectadoEm": "2026-12-17T14:01:35.837611+00:00",
+  "anuncio": true,
+  "tags": [
+   "parques",
+   "f-venda",
+   "l-allianz",
+   "show-outros"
+  ],
+  "repetida": true,
   "enviado": false
  }
 ]
