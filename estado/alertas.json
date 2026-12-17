@@ -1,34 +1,5 @@
 [
  {
-  "id": "daniel caesar anuncia show em sao paulo em dezembro com a turne son of spergy",
-  "titulo": "Daniel Caesar anuncia show em São Paulo em dezembro com a turnê 'Son of Spergy'",
-  "fonte": "Terra",
-  "fonteUrl": "https://www.terra.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd3VYekxyVEtYcWFUYmdHSVR3N2hJR0NxTndjekVUOGRHMWRvcm1TMjdKcDJlUkhDMFVGQWlOdXN5bVZXWGQxOHlIOWtJS1JCajRHSFo4TVktTWZQc3JuZ3l6NG1kTUJ1WU1mR1VLc21XM3NUYzl2UXJ5emc1QjR6UGhLbFB0Vm81N0Ywc010ZDIwQUpWZlhtMnY3elI3T3l1X1ZQNVo0bG5ZU2pHM1p0R1lpZ3h4ckY0UFA5QUFDLW02MzFWbnRwVVp6aUotOEMxUXJiTDhJaFRBSHRzV3lPbllLclBKTk1EQXpqV0NzV3czYkJzQkFN?oc=5",
-  "publicado": "2026-12-02T08:00:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-03T18:50:46.169447+00:00",
-  "anuncio": true,
-  "linkReal": "https://www.msn.com/pt-br/musica/noticias/daniel-caesar-anuncia-show-em-s%C3%A3o-paulo-em-dezembro-com-a-turn%C3%AA-son-of-spergy/ar-AA29kNIf",
-  "enviado": true
- },
- {
-  "id": "the town 2027 bon jovi slipknot e marilyn manson sao as primeiras atracoes veja ",
-  "titulo": "The Town 2027: Bon Jovi, Slipknot e Marilyn Manson são as primeiras atrações; veja o line-up",
-  "fonte": "Mix FM",
-  "fonteUrl": "https://radiomixfm.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SbndNZ0dDZllGYmRRNHJUTld3VW1TZGdIV0hhX3VGYWllZ3RndXhNZ3dZQm45cnA4dlRnZDd2TXo0Y3U4NkJwdmU2SkNKaDlrUnZuWkVxWHNGTl9VQnVFZElyeFFMVUU2?oc=5",
-  "publicado": "2026-12-03T18:38:58+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-12-03T18:50:50.784058+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "xlov lota show em sao paulo apos cancelamento no inicio do ano",
   "titulo": "XLOV lota show em São Paulo após cancelamento no início do ano",
   "fonte": "UOL",
@@ -27878,6 +27849,36 @@
   "detectadoEm": "2026-12-17T21:51:21.879714+00:00",
   "tags": [
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "fonte:ticket360.com.br/evento/34773/ingressos-para-revisiting-creedence",
+  "titulo": "Ticket360: Quinta · 22 Abril · 21h Revisiting Creedence Espaço Unimed São Paulo / SP",
+  "fonte": "Ticket360",
+  "link": "https://www.ticket360.com.br/evento/34773/ingressos-para-revisiting-creedence",
+  "publicado": "2026-12-17T22:03:43.006501+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: ticket360",
+  "detectadoEm": "2026-12-17T22:03:43.006501+00:00",
+  "enviado": false
+ },
+ {
+  "id": "movimento cultural promove shows gratuitos em dois bairros de guarulhos e destac",
+  "titulo": "Movimento Cultural promove shows gratuitos em dois bairros de Guarulhos e destaca artistas locais",
+  "fonte": "Click Guarulhos",
+  "fonteUrl": "https://www.clickguarulhos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdjRBajcxT05SWEh2b1dvSnNfOFBJd0E1dDF6RGhMcEJKU1NXdHk0Z3dCUWJJRHZRcS1zSGliTEZ1aE1pYlh5QkR6aTdiTGtJRS1abzQ3S29LUXptYWRSVThiMlRxNjF6SnhaVDQ3anh1THZIV0ExZVVqeXFFRmhEcWhtMjkzdUxheW93TUZ5YkdLWVdDOVctaG50MkdxQVF2QVRvUWd4Y3k2T2FwMnFtdVk1SkNNdE1XdXhXeUVRRThieU54XzRJRUVZTUJsUlgzSFFFb2ZKdzl0VjQ?oc=5",
+  "publicado": "2026-12-17T15:43:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Guarulhos 2027",
+  "detectadoEm": "2026-12-17T22:02:57.463874+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "l-grandesp"
   ],
   "enviado": false
  }
