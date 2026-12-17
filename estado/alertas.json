@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:gitex-ai-latam-2027-03-16-3550308",
-  "titulo": "GITEX AI LATAM · 16/03/2027 · Anhembi Convention Center, São Paulo",
-  "fonte": "Eventbrite",
-  "link": "https://www.eventbrite.com/e/gitex-ai-latam-tickets-1981552715514",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401637+00:00",
-  "evento": {
-   "nome": "GITEX AI LATAM",
-   "inicio": "2027-03-16",
-   "fim": "2027-03-16",
-   "local": "Anhembi Convention Center",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:babymonster-202627-babymonster-world-tour-choom-2027-03-18-3550308",
   "titulo": "BABYMONSTER: 2026–27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] · 18/03/2027 · Suhai Music Hall, São Paulo",
   "fonte": "Ticketmaster",
@@ -27599,6 +27580,25 @@
   "artista": "Djavan",
   "tags": [
    "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "temporal provoca caos em sao paulo deixa carros submersos e causa mais de mil qu",
+  "titulo": "Temporal provoca caos em São Paulo, deixa carros submersos e causa mais de mil quilômetros de congestionamento",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSzdZN0cyTDUwdVc3UDZ1cWVVTXlDUVprYWdpNnpyZEhacW9SQkNvbEU3MkVFS18zOW1Bdm9teHBoclBSWGVzSUk0ejVkV0JIdWtWenh2VloxN2Q1eDJsdFBYMTFSNHd3UWZQOWlmbm9JWm1LNlR1MkJNanBzX1pIenROc0ZfWW5GMmpBX2V1TDFRMWtOdE95NGxLWVJJb1c1NkpZVFg2UFBDbG02cUtWQk5pZjBaNHl6cG1JMkhjNGFBeEpZWDNtNTBkUk5VWFJNODlfR2VSa2UzUlRwWmV0QmpBTkhkeWFpNlR5TWd5Vm1PRkVORmJ1Z09FeHE5RXNz0gGPAkFVX3lxTFBkR3RvZEN1VWltTlI4OU1TVjlHaXBObzRNR2ZsTUtOM3JzU3B4dURDRUJPR2FjeUxvdDJ6WEN5LVNNNHJQSGFUb25PNW9teXZ6N0pfVHhBM3pRVTRBTUJoMU9TNW5FRHhTVDEzQ3l0bnJ1RHZORk1jZ1lZdVVhc3hrdFN5ZHVra1VBcnFJRzlxMnVQR0ZOdUR4SFp4Sjd0MnAwc0NONEhHdjhFTDFTUkJTTjlZX1RoZHRvWWpRZUpLZVVpZzJvS0cxQ19ISFR5VFJiTEx2RFViV2luNjQzRDI3NWRrdmw5TFVSaUlidkh3WkZGRUh4Ym9MenRFYV90LS1sVXNwblktT1htcUhRbFE?oc=5",
+  "publicado": "2026-12-16T23:56:47+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-17T08:31:19.523261+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "transito",
+   "chuva",
+   "l-capital"
   ],
   "enviado": false
  }
