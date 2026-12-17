@@ -1,43 +1,5 @@
 [
  {
-  "id": "agenda:karol-g-viajando-por-el-mundo-tropitour-2027-02-12-3550308",
-  "titulo": "KAROL G: Viajando Por El Mundo Tropitour · 12/02/2027 · Mercado Livre Arena Pacaembu, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/karol-g",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401405+00:00",
-  "evento": {
-   "nome": "KAROL G: Viajando Por El Mundo Tropitour",
-   "inicio": "2027-02-12",
-   "fim": "2027-02-12",
-   "local": "Mercado Livre Arena Pacaembu",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:belo-in-concert-2027-02-26-3550308",
-  "titulo": "Belo In Concert · 26/02/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34587/ingressos-para-belo-in-concert",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401433+00:00",
-  "evento": {
-   "nome": "Belo In Concert",
-   "inicio": "2027-02-26",
-   "fim": "2027-02-26",
-   "local": "Espaço Unimed",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:a-bela-e-a-fera-symphonic-2027-02-27-3550308",
   "titulo": "A Bela e a Fera Symphonic · 27/02/2027 · Vibra São Paulo, São Paulo",
   "fonte": "Uhuu",
@@ -27610,6 +27572,47 @@
   "detectadoEm": "2026-12-17T02:12:05.314648+00:00",
   "tags": [
    "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "professor da usp alertou sobre chuva em sp sentados em uma bomba relogio",
+  "titulo": "Professor da USP alertou sobre chuva em SP: \"Sentados em uma bomba-relógio\"",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbkd1WXFjck9CR181aWpJdUJlMW5WQXlmaHRlc3QyNDMwNjVjLXNSRWdtTmUyWmZNNGlOeS1xSmFFbnVNNlpnOXh0S3NqMVF4NzRkUGM2QXRvdVJBaWV1QVJLd3NvazU1czJNZ2RfTW1BSUxiOTR2cExXX2t0elpkYUNBV2FJZGtKdHVUZm1CZWhHMFdqNC1lSVpqWVNPbUdCZFRRM1hqWnl2aUtTUEE?oc=5",
+  "publicado": "2026-12-16T21:54:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-17T02:50:55.708960+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/professor-da-usp-alertou-sobre-chuva-em-sp-sentados-em-uma-bomba-relogio",
+  "tags": [
+   "chuva",
+   "l-oeste"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao bernardo lanca programacao de natal e reveillon com shows gratuitos e tarifa",
+  "titulo": "São Bernardo lança programação de Natal e Réveillon com shows gratuitos e tarifa zero nos ônibus",
+  "fonte": "O Tempo",
+  "fonteUrl": "https://www.otempo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWFpWVBzQkZEQXJIR0F4SXJQcGU1cnRyUG9JeWdVbTZ2c0NKeEdpYkxsZHcycEdZNy0yOGtQak4wOThVd3dJS3RrWG1hVlBJYjJKbUk3YS1oRlJmVHYxeWIwbkVQaVd2cE1TWGwtdUtPTGhHbGkxc0NvVVhjUFI1QTJIZFJ6SWxqcXMxOFp1QWUxbFd2WUYyQkxmUjJHZnM?oc=5",
+  "publicado": "2026-12-16T16:23:41+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2026-12-17T02:51:32.803440+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "reveillon",
+   "natal",
+   "onibus",
+   "f-guia",
+   "l-grandesp"
   ],
   "enviado": false
  }
