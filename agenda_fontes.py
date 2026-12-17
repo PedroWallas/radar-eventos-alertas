@@ -312,6 +312,36 @@ def eventbrite(_, __):
     return out
 
 
+def pagina_nubank(u, h):
+    """Página de um show no site do Nubank Parque. O texto varia de show para show; o cabeçalho não: 'TITÃS', 'sábado,', '07/08'
+    (um par dia da semana + dd/mm por data, sem ano). Com 'Data:' e o ano por extenso no corpo, vale o corpo."""
+    t = pedacos(re.sub(r"<(script|style)[\s\S]*?</\1>", " ", h))
+    i = next((i for i, x in enumerate(t) if re.fullmatch(r"datas?:?", norm(x))), None)
+    dias = datas_texto(t[i + 1]) if i is not None and i + 1 < len(t) else []
+    if not dias:
+        dias = sorted({d for a, b in zip(t, t[1:]) if re.fullmatch(r"(seg|ter|qua|qui|sex|sab|dom)[a-z]*( feira)?", norm(a)) and a.strip().endswith(",")
+                       for d in [re.fullmatch(r"(\d\d)/(\d\d)", b.strip())] if d for d in [com_ano(int(d.group(2)), int(d.group(1)))] if d})
+    m = re.search(r"<title>([^<]+)</title>", h)
+    if not dias or not m:
+        return []
+    nome = re.sub(r"\s*[-–|]\s*Nubank Parque\s*$", "", txt(m.group(1)), flags=re.I)
+    # o site escreve tudo em maiúsculas ("TITÃS"); o nome vira o do card. shortcut: sigla como "AC/DC" sai "Ac/Dc", o time corrige no card
+    e = ev(nome.title() if nome.isupper() else nome, dias[0], dias[-1], local="Nubank Parque", endereco="Av. Francisco Matarazzo, 1705",
+           cidade="São Paulo", uf="SP", tipo="Show", url=u)
+    if e and (date.fromisoformat(dias[-1]) - date.fromisoformat(dias[0])).days + 1 != len(dias):
+        e["dias"] = dias
+    return [e]
+
+
+def nubankparque(cache, _):
+    """Agenda oficial do Nubank Parque (pedido de Pedro, 17/12/2026: Titãs no Nubank Parque chegou só por manchete, sem data).
+    A venda é na Eventim, que não responde a leitura automática; o site da arena publica cada show num post (robots.txt libera tudo).
+    O mapa do site lista os posts com a data da última mudança: só lê o que mudou no último ano."""
+    corte = (date.fromisoformat(HOJE) - timedelta(days=365)).isoformat()
+    urls = [u for u, m in re.findall(r"<loc>(https://nubankparque\.com/[^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", ler("https://nubankparque.com/post-sitemap.xml")) if m[:10] >= corte]
+    return paginas(urls, pagina_nubank, cache)
+
+
 def casas(_, __):
     """Casas de show e espaços que publicam a própria programação."""
     out = []
@@ -335,4 +365,4 @@ def casas(_, __):
 
 
 FONTES = [("visitesp", "Visite São Paulo", visitesp), ("ticketmaster", "Ticketmaster", ticketmaster), ("ticket360", "Ticket360", ticket360), ("uhuu", "Uhuu", uhuu), ("clubedoingresso", "Clube do Ingresso", clubedoingresso),
-          ("fastix", "Fastix", fastix), ("eventbrite", "Eventbrite", eventbrite), ("corridas", "CorridasBR", corridas), ("rodeios", "Calendário de Rodeios", rodeios), ("nfeiras", "nFeiras", nfeiras), ("casas", "Programação das casas", casas)]
+          ("fastix", "Fastix", fastix), ("eventbrite", "Eventbrite", eventbrite), ("corridas", "CorridasBR", corridas), ("rodeios", "Calendário de Rodeios", rodeios), ("nfeiras", "nFeiras", nfeiras), ("casas", "Programação das casas", casas), ("nubankparque", "Nubank Parque", nubankparque)]

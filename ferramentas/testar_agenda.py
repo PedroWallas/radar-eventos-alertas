@@ -39,4 +39,10 @@ assert len(t) == 2 and t[0]["nome"] == "Museu Dream Car" and len(t[0]["dias"]) =
 assert A.grande(dict(b("Show", local="Nubank Parque"), fontes=["uhuu"])) and not A.grande(dict(b("Pagode", local="Bar do Zé"), fontes=["clubedoingresso"]))
 s = A.juntar([A.arrumar(b(n, "2027-02-05", local="Sambódromo do Anhembi - Mesas e Cadeiras")) for n in ("Carnaval de São Paulo 2027 - Mesas e Cadeiras", "Camarote Nota 10 - Especial - Sexta", "Carnaval de São Paulo 2027 - Arquibancadas")])
 assert len(s) == 1 and s[0]["nome"] == "Carnaval 2027: desfile das escolas de samba"
+# Nubank Parque: data no corpo ("Data:" + ano por extenso) ou, sem ela, o cabeçalho "dia da semana," + "dd/mm"
+n = F.pagina_nubank("https://nubankparque.com/titas/", "<title>TITÃS - Nubank Parque</title><h1>TITÃS</h1><span>sábado,</span><span>07/08</span><p>Venda Geral</p><p>:</p><p>17/12</p><p>Data:</p><p>07 de agosto de 2027</p>")
+assert n[0]["nome"] == "Titãs" and n[0]["inicio"] == "2027-08-07" and n[0]["local"] == "Nubank Parque"
+r = F.pagina_nubank("u", "<title>RUSH – Nubank Parque</title><b>RUSH</b><i>domingo,</i><i>24/01</i><b>&amp;</b><i>terça,</i><i>26/01</i><p>Data:</p><p>24/01/2027</p>")
+assert r[0]["nome"] == "Rush" and r[0]["inicio"][5:] == "01-24" and r[0]["dias"][1][5:] == "01-26"
+assert F.pagina_nubank("u", "<title>Sobre a arena - Nubank Parque</title><p>Quem somos</p>") == []
 print("agenda: ok")
