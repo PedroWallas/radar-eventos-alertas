@@ -1,44 +1,5 @@
 [
  {
-  "id": "agenda:39a-festa-do-peao-de-americana-2027-06-04-3501608",
-  "titulo": "39ª Festa do Peão de Americana · 04/06/2027 a 13/06/2027 · Americana",
-  "fonte": "Calendário de Rodeios",
-  "link": "https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402157+00:00",
-  "enviado": false
- },
- {
-  "id": "agenda:sandy-e-junior-nada-e-por-acaso-2027-07-01-3550308",
-  "titulo": "Sandy e Junior: Nada É Por Acaso · 01/07, 03/07, 09/07, 11/07, 23/07, 25/07/2027 · Nubank Parque, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/sandy-e-junior",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402186+00:00",
-  "evento": {
-   "nome": "Sandy e Junior: Nada É Por Acaso",
-   "inicio": "2027-07-01",
-   "fim": "2027-07-25",
-   "dias": [
-    "2027-07-01",
-    "2027-07-03",
-    "2027-07-09",
-    "2027-07-11",
-    "2027-07-23",
-    "2027-07-25"
-   ],
-   "local": "Nubank Parque",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:expocatolica-2027-2027-07-01-3550308",
   "titulo": "Expocatólica 2027 · 01/07/2027 a 04/07/2027 · São Paulo",
   "fonte": "nFeiras",
@@ -27613,6 +27574,43 @@
   "tags": [
    "chuva",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa anuncia show de despedida em brasilia venda de ingressos comeca nesta sexta",
+  "titulo": "Xuxa anuncia show de despedida em Brasília; venda de ingressos começa nesta sexta(18); veja valores",
+  "fonte": "Portal Contexto",
+  "fonteUrl": "https://portalcontexto.com",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1hEWEZ4T0l2NW5xdG13UHBha2ROZXV6a1VodkdLa2Vid3gzbzVXWW5Sb0d6anVYNWxlQ3VLcWdkazlXNkN4dTRqbTRDRmE3eklWWjFMYjNfOFQwaG00MEJSdFJfQVM2WnBFNWtRNGtXVnoyaFNQd0EtQ0RJNEhlRWViNFIzVko0SnlkZXg5V1plcF8wTEJlODcwTXN4UHZqTG1kdTM2LVYwM0k4ZnNXZVFaVGNfM3lDQThhZ0lzb0s?oc=5",
+  "publicado": "2026-12-17T12:51:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-17T13:14:04.119674+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa em belem veja onde comprar ingressos precos e como sera o show no mangueira",
+  "titulo": "Xuxa em Belém: veja onde comprar ingressos, preços e como será o show no Mangueirão",
+  "fonte": "NCNews",
+  "fonteUrl": "https://ncnews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVzExTlFNMkp6NTg3V1d5RXo0N213TnNXblRJUW1IX2s2N3NlRkhYWndGeXdYTWtzb2VJV2s0MG93MVRseDByVk0taWFVNVNDTy1laGN3Qy1sUHNoM0RUMThOSDR5UEtmV1BQeUtabXpxSktrWDV0X1RkYlNBOTBnbjhuRWp3dFNrUEIwMjM2SGg?oc=5",
+  "publicado": "2026-12-17T12:59:33+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-17T13:14:04.119989+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda"
   ],
   "enviado": false
  }
