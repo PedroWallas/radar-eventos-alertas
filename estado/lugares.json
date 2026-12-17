@@ -4970,6 +4970,10 @@
 "v":2,
 "x":"2026-12-07"
 },
+"mega space|distrito industrial ii":{
+"v":2,
+"x":"2026-12-17"
+},
 "melia ibirapuera|sao paulo":{
 "b":"Indianópolis",
 "lat":-23.60563,
@@ -6160,6 +6164,11 @@
 "rancho|jose bonifacio":{
 "v":2,
 "x":"2026-12-07"
+},
+"raposa show|sao paulo":{
+"b":"Vila Carmosina",
+"lat":-23.55583,
+"lng":-46.44617
 },
 "recanto camandy alugamos para eventos em geral|cachoeira paulista":{
 "v":2,
