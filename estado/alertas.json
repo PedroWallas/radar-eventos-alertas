@@ -1,19 +1,5 @@
 [
  {
-  "id": "inflacao dos ingressos de sandy e junior veja qual setor ficou mais caro na nova",
-  "titulo": "Inflação dos ingressos de Sandy e Junior: veja qual setor ficou mais caro na nova turnê",
-  "fonte": "O Tempo",
-  "fonteUrl": "https://www.otempo.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZkRJWDQ5ZkZIYUNEVWIzQTZnNm9wbVhlOXRPQmdWbGR6VkdOdUNZNHRRT25rcnpyQThSLTAxcHlYWWtmd0d2bzVhUDlrWG5QNXhmV0huZ3pKdTlCeUdUczFhTnBfOHhSYzEzd0tXVHhDbUpvalFpYmE3a2RYV1JjXzAwVkJuWGFFeVNxU1AzVWEzWklvQzJObUJ3eXIyYy03TWJOUUR3dGVuMUUxZlJXR0pCbUlYd2RqVnNTeVNNN2dGd0VIeEJrYUhPWQ?oc=5",
-  "publicado": "2026-12-03T18:37:27+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T19:12:26.981729+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "um mago nunca se atrasa frodo bolseiro nem se adianta ele chega exatamente quand",
   "titulo": "Um mago nunca se atrasa, Frodo Bolseiro. Nem se adianta; ele chega exatamente quando pretende chegar! 🧙‍♂️ E Elijah Wood já está entre nós! O eterno Frodo de #OSenhorDosAnéis desembarcou em São Paulo na madrugada desta quinta-feira (3), para",
   "fonte": "Instagram",
@@ -27889,6 +27875,23 @@
    "copa-feminina",
    "f-venda",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "santos vai ter calendario apertado com a pre libertadores veja o conflito de dat",
+  "titulo": "Santos vai ter calendário apertado com a pré-Libertadores; veja o conflito de datas",
+  "fonte": "Bolavip Brasil",
+  "fonteUrl": "https://br.bolavip.com",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVkQycTRhQ0hiYzRaX1NhMDRPRUROaV9iNTdnWlY4TG9wT2VnejhBN0ZZWDBrTFhxMTk5anVYSVhvVzY4ZHNBRnE3emRwM0JtTnQwaFJTV3hRalF2ZzFEQ0dqV0tNbkYyclBPenJEdjVJbkQyeXNtV1ljajE4aXZWYW5wMnpXdw?oc=5",
+  "publicado": "2026-12-17T22:09:55+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-17T22:51:54.635022+00:00",
+  "tags": [
+   "futebol",
+   "l-santos"
   ],
   "enviado": false
  }
