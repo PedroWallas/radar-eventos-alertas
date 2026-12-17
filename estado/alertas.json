@@ -1,18 +1,5 @@
 [
  {
-  "id": "primavera sound sao paulo 2026 tera transmissao ao vivo pelo multishow e globopl",
-  "titulo": "Primavera Sound São Paulo 2026 terá transmissão ao vivo pelo Multishow e Globoplay",
-  "fonte": "O Popular",
-  "fonteUrl": "https://opopular.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeWI4MGhzcHhIUFFjSFJPMHJWUFdPcW03NXZIeVlsWml5UDVpSWNTNW92TUxVbTZlWDhPb2h2bGE5czFVWm9YNENnZUgyRVZrU2JHc0pVX0xqcmY2Qm1MeEI5WnZzZTF5X2ZEUlhKU0xIX01USUVZSWs5Y3NQUFloUkMxUk9LSzQzY3FDSFZjbWUtTDRFSXk5LTlZa3FlYnlYcVY5bVFJNk5HN25CVHVLa3cwSGVOY21jakFmSDIwdlNBSmc?oc=5",
-  "publicado": "2026-12-03T07:49:58+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival música eletrônica São Paulo 2027",
-  "detectadoEm": "2026-12-03T14:01:47.546263+00:00",
-  "enviado": true
- },
- {
   "id": "australian crawl volta ao brasil com turne apos 40 anos",
   "titulo": "Australian Crawl volta ao Brasil com turnê após 40 anos",
   "fonte": "topingressos.com.br",
@@ -27679,5 +27666,24 @@
    "f-anuncio"
   ],
   "enviado": false
+ },
+ {
+  "id": "stock car confirma calendario de 2027 veja datas e circuitos motorsport com",
+  "titulo": "Stock Car confirma calendário de 2027; veja datas e circuitos - Motorsport.com",
+  "fonte": "Motorsport.com - Fórmula 1, NASCAR, MotoGP, Fórmula Indy",
+  "fonteUrl": "https://motorsport.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORm5wYWpTSWVLckpWMVFmbXFaU0VSeXVYTW9oNHhCeGFQLVZLbFYzWmtUbzdTZzN6ZTNNcjNlTVZqX0pRUFdJRHhMQkM0Nl9lZUgyLUxtWG5EYTcyWGNORk9zc0VuVDlNemluYi1xcUw2RHlhVE5RcVZKMjhqSkcxcFNmalROZU1CaG1QdDBhbVg4VXI4U21VQXp5WVd6aFFfX2dSVFRuSXk5Z21UMHVTbjVvaGFXM3pNc3l4R2o2cEtlOEVVRkE?oc=5",
+  "publicado": "2026-12-17T18:10:59+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "Stock Car Interlagos 2027",
+  "detectadoEm": "2026-12-17T18:22:25.105431+00:00",
+  "linkReal": "https://www.msn.com/pt-pt/noticias/ultimas/stock-car-confirma-calend%C3%A1rio-da-temporada-2027-veja-datas-e-circuitos/ar-AA2jNjj9",
+  "tags": [
+   "motor",
+   "f-anuncio"
+  ],
+  "enviado": false,
+  "naFila": true
  }
 ]
