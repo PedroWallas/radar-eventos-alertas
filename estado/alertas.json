@@ -1,18 +1,5 @@
 [
  {
-  "id": "um mago nunca se atrasa frodo bolseiro nem se adianta ele chega exatamente quand",
-  "titulo": "Um mago nunca se atrasa, Frodo Bolseiro. Nem se adianta; ele chega exatamente quando pretende chegar! 🧙‍♂️ E Elijah Wood já está entre nós! O eterno Frodo de #OSenhorDosAnéis desembarcou em São Paulo na madrugada desta quinta-feira (3), para",
-  "fonte": "Instagram",
-  "fonteUrl": "https://www.instagram.com",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DMzNkbndhQTZjQi10Sl80RW4zYVZUX09PVzJzeFBUcXRfSmUzSWFfMFVPbE5WMVJ5OFJvXzRONlVtZ0RmdEtvazJwaTNQekVXc1E?oc=5",
-  "publicado": "2026-12-03T18:55:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-12-03T19:21:07.702388+00:00",
-  "enviado": true
- },
- {
   "id": "hoje geek ccxp26 comeca nesta quinta feira 03 veja convidados paineis e destaque",
   "titulo": "Hoje Geek: CCXP26 começa nesta quinta-feira (03); veja convidados, painéis e destaques da programação",
   "fonte": "Hoje Diário",
@@ -27892,6 +27879,27 @@
   "tags": [
    "futebol",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "linhas 7 e 10 normalizam operacao apos chuvas em sp metro tem lentidao",
+  "titulo": "Linhas 7 e 10 normalizam operação após chuvas em SP; Metrô tem lentidão",
+  "fonte": "UOL Notícias",
+  "fonteUrl": "https://noticias.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPREJVNzVuSUpNeHZjUGxNc1IwbDFCMjRnSEFneXIzN2dJS1M5YTRrZGxsSW4yWnZzUFM4a0ZreFBmOE03aENiX3hzMGdEQ3J6ZUt0dV82MTB3VHFOZ2lDbm5iLTg1MjRVd3RqWjBsdWpzSjl0ZTlPNWtzM0FfZ2M5WFNuNXZ0ZVdOazlxclZUYlFGUlpCbDVUcHZDNmZHTEti?oc=5",
+  "publicado": "2026-12-17T07:52:35+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve metrô São Paulo",
+  "detectadoEm": "2026-12-17T23:11:17.657618+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/situacao-linhas-7-e-10-trens.ghtm",
+  "tags": [
+   "metro",
+   "transito",
+   "chuva",
+   "l-capital"
   ],
   "enviado": false
  }
