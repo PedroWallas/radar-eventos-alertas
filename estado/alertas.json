@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:milsinho-toque-dez-e-netto-brito-2027-04-20-3550308",
-  "titulo": "Milsinho Toque Dez e Netto Brito · 20/04/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34600/ingressos-para-milsinho-toque-dez-e-netto-brito",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401922+00:00",
-  "evento": {
-   "nome": "Milsinho Toque Dez e Netto Brito",
-   "inicio": "2027-04-20",
-   "fim": "2027-04-20",
-   "local": "Espaço Unimed",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:ribeirao-rodeo-music-2027-04-30-3543402",
   "titulo": "Ribeirão Rodeo Music · 30/04/2027 a 08/05/2027 · Ribeirão Preto",
   "fonte": "Calendário de Rodeios",
@@ -27609,5 +27590,22 @@
    "show-outros"
   ],
   "enviado": true
+ },
+ {
+  "id": "festival chega a 20a edicao com nova identidade e 20 coletivos convidados",
+  "titulo": "Festival chega à 20ª edição com nova identidade e 20 coletivos convidados",
+  "fonte": "Gazeta de Rio Preto",
+  "fonteUrl": "https://www.gazetaderiopreto.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ2plOVdfamt2ZXFOMHdvek5fd3prd1M5Qk11MlJXY2hHNUttdWtsMDJqUzV6SjEtUXJ1cGtZY1B2OWJoajBEMFNIcnU5Rm1kTVFYMmQtZ2NvUUc3NG1tMkhXT19wUjVDVU1lemZuTVRRRDBMOWI5OE0tdmJ6dDV4TE5OeG0tNXE1eUlxLVhTbHFjaHRlNUJZelVmNDlDdzVNcHFYOC1WbW54WDgyX00w?oc=5",
+  "publicado": "2026-12-17T11:26:16+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José do Rio Preto 2027",
+  "detectadoEm": "2026-12-17T12:02:55.448211+00:00",
+  "tags": [
+   "f-atracoes",
+   "festival-outros"
+  ],
+  "enviado": false
  }
 ]
