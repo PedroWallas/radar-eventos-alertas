@@ -1,19 +1,5 @@
 [
  {
-  "id": "sandy junior veja agenda da turne e como comprar ingressos",
-  "titulo": "Sandy & Júnior: veja agenda da turnê e como comprar ingressos",
-  "fonte": "Administradores",
-  "fonteUrl": "https://www.administradores.com.br",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPczRkby1mY1BDWWxYVFJPRFNKVnB5Ry1ad1VPT05kd0lzQkhWdU1USm5qbHRFcnBEUnpCdWRRcUFIUVpNMzBDWVVSbTduNzZ5UmxScmJFWDJhN3hIY0puRE5OMmM2b0d0NzVpdFhxSWJDUkhKUHJwd29sX0lUQjZIZndEQ0ZKN0hiM2NyUGY3RVpWd29ZdXhMbVM2YnU1MTRrYVRsMA?oc=5",
-  "publicado": "2026-12-03T12:28:27+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T13:22:33.129846+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "ticketmaster link para comprar ingressos de sandy junior",
   "titulo": "Ticketmaster: link para comprar ingressos de Sandy & Júnior",
   "fonte": "Administradores",
@@ -27650,6 +27636,18 @@
    "natal",
    "aeroporto"
   ],
+  "enviado": false
+ },
+ {
+  "id": "fonte:ticketmaster.com.br/event/iza-tokio-marine-hall",
+  "titulo": "Tokio Marine Hall: Iza tokio marine hall",
+  "fonte": "Tokio Marine Hall",
+  "link": "https://www.ticketmaster.com.br/event/iza-tokio-marine-hall",
+  "publicado": "2026-12-17T17:03:29.075398+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: tokiomarine",
+  "detectadoEm": "2026-12-17T17:03:29.075398+00:00",
   "enviado": false
  }
 ]
