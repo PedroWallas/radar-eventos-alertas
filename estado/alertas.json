@@ -1,18 +1,5 @@
 [
  {
-  "id": "ed sheeran visita palmeiras antes de shows em sao paulo e recebe camisa do clube",
-  "titulo": "Ed Sheeran visita Palmeiras antes de shows em São Paulo e recebe camisa do clube",
-  "fonte": "Vanity Brasil",
-  "fonteUrl": "https://vanitybrasil.com.br",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY3MtVFFlWTl5RWNNTHg3dWVNY2NqdXNSWDRYN0drdDlCRlU1SUZ4ZzVoSG5FVXpNS1VRREV0VUhhQk5JT0syMDdNMGJVZC15VXI1MGtuRm1jOURweWoxd2NaZFdJSGZJQld1WDFpRmZLaWYxSllKTk9pUmI0MVlEQmhaUFZLbGk2NkNKaXVwcnE4ZjBncWR3bFpDNlgzVDZnVGNJM3dha1g0U3g5YUE?oc=5",
-  "publicado": "2026-12-03T15:56:12+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-12-03T16:41:02.180067+00:00",
-  "enviado": true
- },
- {
   "id": "primavera sound 2026 conheca atracoes imperdiveis do festival",
   "titulo": "Primavera Sound 2026: Conheça atrações imperdíveis do festival",
   "fonte": "Conexão 424",
@@ -27807,6 +27794,25 @@
    "aeroporto",
    "chuva",
    "f-cancel"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "maiara maraisa fazem show gratuito nesta sexta em barueri",
+  "titulo": "Maiara & Maraisa fazem show gratuito nesta sexta em Barueri",
+  "fonte": "Folha de Alphaville",
+  "fonteUrl": "https://folhadealphaville.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc1EzSEZEUHB5Q3d6b1FER2tsSDBnU0htbmRINkpRN25XZmZPNVExWm9MaS1FdFFqVUV1S3VHTF9ES2JuQ08xTEdkbTMxdHQ5VWprdlp0XzRTX0wwSG1WZ3BGYlN6SEFyMUxTbjlGVlliZmtRSW5HZ2wyUm45SFVUZldPOTdvRW9jZzRLODFPQmQ0dTFKMkJIX05OZ0s2MndCd0g1bGlyaWZCZw?oc=5",
+  "publicado": "2026-12-17T19:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival gastronômico São Paulo 2027",
+  "detectadoEm": "2026-12-17T19:42:07.793701+00:00",
+  "tags": [
+   "sertanejo",
+   "show-gratis",
+   "gratuito",
+   "l-grandesp"
   ],
   "enviado": false
  }
