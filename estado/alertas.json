@@ -1,18 +1,5 @@
 [
  {
-  "id": "xv de piracicaba ajusta elenco em jogos treino",
-  "titulo": "XV de Piracicaba ajusta elenco em jogos-treino",
-  "fonte": "Gazeta de Piracicaba",
-  "fonteUrl": "https://www.gazetadepiracicaba.com.br",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOTJTZVVGM09yakxXRWxycXhEU2tiR0FVekJCdnJLZE9sR3YxWk5YNVlLTXBXaGJadmh2aUpZclctRzItbFhkY29DaGs2Y2dZR0Jndkhjc29XN1FaM0ZxbktWY0h2SWJ1Zm43UUtWTWJzc2RFTGFqV3VYTkU5WDFpNWVjcnF0QzZ3OEFJSTBWT3p3NC01c2U3WlBldDhObmFBNzF5RFJB0gGuAUFVX3lxTE9LZkVLVVQ5bkF2a1drTHoxSi1tNUhjclFGM0RnN3QzWWM1VGQzTzZ0RHlsSXhYTkRJZXNCaV9BM3Budi0wQV9DMTBicV9YT1oxTHI3WUZlWmhTME1XakxLemllbThUVkJzSEw1YjNOcFR4Y0FtSjVFNWRyVkdHSkRDVzRZbkF3QS14RUZYYW50Q25OWkRFQ3pOVmdOajlybjBnU21yRWhQdUlNRnlEUQ?oc=5",
-  "publicado": "2026-12-02T10:05:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Ribeirão Preto 2027",
-  "detectadoEm": "2026-12-03T13:51:20.003145+00:00",
-  "enviado": true
- },
- {
   "id": "primavera sound sao paulo 2026 tera transmissao ao vivo pelo multishow e globopl",
   "titulo": "Primavera Sound São Paulo 2026 terá transmissão ao vivo pelo Multishow e Globoplay",
   "fonte": "O Popular",
@@ -27670,6 +27657,26 @@
    "natal",
    "l-interior",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "pedro leopoldo rodeio show 2027 confirma luan santana jbarretos eventos",
+  "titulo": "Pedro Leopoldo Rodeio Show 2027 confirma Luan Santana - Jbarretos-eventos",
+  "fonte": "Jbarretos-eventos",
+  "fonteUrl": "https://www.jbarretoseventos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc1ZvVUxOVWNBVTdLaWdXa2tfSU1nVzg3NDgxYWtvYkN0cnQtRDd3TlUyaUFYTmxFeVNUYWNHQk1YY1VTUllPMFhQbDdLRjVBZGR3NmQ3bVI5S3FjOUpTWVZ1akdtRG9JYzJZdXZVX3JycC13dmpPbElhWHdCbHBBQjZaa1ZySC1BUnB5ZkVLX2x1a3Vpbm5Z?oc=5",
+  "publicado": "2026-12-17T17:38:44+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "📍 Evento no interior e litoral",
+  "busca": "shows internacionais 2027 agenda Brasil",
+  "detectadoEm": "2026-12-17T18:12:38.388630+00:00",
+  "anuncio": true,
+  "linkReal": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/17/pedro-leopoldo-rodeio-show-confirma-luan-santana-em-2027.ghtml",
+  "tags": [
+   "sertanejo",
+   "agro",
+   "f-anuncio"
   ],
   "enviado": false
  }
