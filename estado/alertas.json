@@ -1,19 +1,5 @@
 [
  {
-  "id": "sandy e junior venda geral de ingressos para turne nada e por acaso comeca as 10",
-  "titulo": "Sandy e Junior: venda geral de ingressos para turnê 'Nada é Por Acaso' começa às 10h",
-  "fonte": "Terra",
-  "fonteUrl": "https://www.terra.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOTmNWNUpkRk1pOXQ3aUZvWFRmRi14STd3MTU0OHdCemtQbGFENUFjcUlMand1S3FMdHRTRldwNlk0V2MzSVdHeFZ5RzJGcmhXbkVxS2p5ZEpsV196MXd3NFh0ZWVQRG5xTmNxdTZOcDFRQ1FXblIxcDQzSXdjRUV2N1JQZld3LXhtZllwMldmUE8taVg0SWFHRUUxS1ZxU2tTVHFQeFF5ZmEzS013aS1pT0NXUnp0cnF3eWI1T05NSnZ5U0pHYXZGU0hoTWVzd0JXSU9ha0RVN1BxcWhOa00zX3RFUy1GMFE2S05fOGtfUGthc3hwSzhabC1HMmdtb2lYc0c1b1F3YnplcW8?oc=5",
-  "publicado": "2026-12-03T12:28:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T12:32:25.761163+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "ingressos para turne de sandy e junior comecam a ser vendidos nesta quinta feira",
   "titulo": "Ingressos para turnê de Sandy e Junior começam a ser vendidos nesta quinta-feira (3)",
   "fonte": "União Metropolitana Curitiba",
@@ -27634,5 +27620,26 @@
    "l-santos"
   ],
   "enviado": false
+ },
+ {
+  "id": "suhai festival interlagos anuncia datas de 2027",
+  "titulo": "Suhai Festival Interlagos anuncia datas de 2027",
+  "fonte": "Live MKT News",
+  "fonteUrl": "https://livemarketing.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXNPNUNRdFJkWEhUdklWZlBiemZRaUNzUDEyTlFKQ3YzSWtsa2hfSGpxX1JzdHcyZXF3WUFNLW9BcFNYbmFOWDlPOFA1X0VxN0dyMDBDVnhtQlplbE1BQk1HYVV6TWMybU5PZ3RUVnkxU2RQRlpUODBWS0FaMl9xZ29R?oc=5",
+  "publicado": "2026-12-17T16:14:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "musical estreia São Paulo 2027",
+  "detectadoEm": "2026-12-17T16:21:42.854103+00:00",
+  "anuncio": true,
+  "tags": [
+   "festival-musica",
+   "f-anuncio",
+   "l-interlagos",
+   "l-suhai"
+  ],
+  "enviado": false,
+  "naFila": true
  }
 ]
