@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:simone-mendes-intimidade-2027-01-29-3550308",
-  "titulo": "Simone Mendes Intimidade · 29/01/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/33921/ingressos-para-simone-mendes-intimidade",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401178+00:00",
-  "evento": {
-   "nome": "Simone Mendes Intimidade",
-   "inicio": "2027-01-29",
-   "fim": "2027-01-29",
-   "local": "Espaço Unimed",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:carnaval-2027-desfile-das-escolas-de-samba-2027-01-30-3550308",
   "titulo": "Carnaval 2027: desfile das escolas de samba · 30/01/2027 · Sambódromo do Anhembi, São Paulo",
   "fonte": "Clube do Ingresso",
@@ -27620,6 +27601,23 @@
    "transito",
    "chuva",
    "l-centro"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "camila queiroz prestigia evento de moda em sao paulo",
+  "titulo": "Camila Queiroz prestigia evento de moda em São Paulo",
+  "fonte": "Gshow",
+  "fonteUrl": "https://gshow.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRlBYeFlKcFhoekV5b3c2clE4eWttZ1RGU041ZkJhUFpoOGVXbGtBOTJqVVotdElrYk0wbENFbE9aZHBtLUFOTXJrR2FaYzlGS19aYWhRYk1lR3lwcW0yS0N2aE1HTmthZ3JDLWExcHVuN2VkOHZhYzZCNEcwd2sxa0VmLXplb1dscjJzYURVZzJ5NWZOUmJibmdzaHRZZEh6NHoxckpvbGotQlI2ZWfSAbwBQVVfeXFMUHRWOTVja3BXMTRBckpYWm9PdEdOYlJkTnNqNUF2RU5XeVJTX1o1aTAwd3dlMlZfR09fMXhwOENnVXdkSC1ubExqUENjcENmVUVLc1J5eUZweTRUU3FpbkpsSS1DQ2MzdTVtSUcxc2ZfT0p6ODJ4LUx1Q090WGhxYno3elAxNTdEU1JOOTNsNUEzbkxLTU9PdGdMa0dJTXdiWTRCc3JraDAwOExqaG9HT0FfQzViSFNibVc2T2E?oc=5",
+  "publicado": "2026-12-16T23:30:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agências de viagem evento São Paulo",
+  "detectadoEm": "2026-12-17T00:11:51.102789+00:00",
+  "tags": [
+   "beleza",
+   "l-capital"
   ],
   "enviado": false
  }
