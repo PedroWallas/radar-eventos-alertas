@@ -1,36 +1,5 @@
 [
  {
-  "id": "agenda:fenasucro-agrocana-2027-2027-08-10-3551702",
-  "titulo": "Fenasucro & Agrocana 2027 · 10/08/2027 a 13/08/2027 · Sertãozinho",
-  "fonte": "nFeiras",
-  "link": "https://www.nfeiras.com/fenasucro-agrocana/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402326+00:00",
-  "enviado": false
- },
- {
-  "id": "agenda:hilary-duff-the-lucky-me-tour-2027-08-13-3550308",
-  "titulo": "Hilary Duff: the lucky me tour · 13/08/2027 a 14/08/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/hilary-duff",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402348+00:00",
-  "evento": {
-   "nome": "Hilary Duff: the lucky me tour",
-   "inicio": "2027-08-13",
-   "fim": "2027-08-14",
-   "local": "Espaço Unimed",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:72a-festa-do-peao-de-boiadeiro-de-barretos-2027-08-19-3505500",
   "titulo": "72ª Festa do Peão de Boiadeiro de Barretos · 19/08/2027 a 29/08/2027 · Barretos",
   "fonte": "Calendário de Rodeios",
@@ -27625,6 +27594,46 @@
    "show-outros"
   ],
   "repetida": true,
+  "enviado": false
+ },
+ {
+  "id": "fim de semana tem show de pitty e atracoes de natal em sorocaba e regiao",
+  "titulo": "Fim de semana tem show de Pitty e atrações de Natal em Sorocaba e região",
+  "fonte": "Band",
+  "fonteUrl": "https://www.band.com.br",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtTmQyV2kyclhLa3M5VVl2YzU3ZWFQUHdCTXNMaE9tVDB6UHQxTmh1T0htbjRVaVB1YktVbmhqVXowQnVSc1ltTTQ3TnFOZGdOOGItYXFCYlVRVXhoelZvVy11Q1hrUzFacTJxMV9WZi1ZZjNrbFE?oc=5",
+  "publicado": "2026-12-17T13:24:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Sorocaba 2027",
+  "detectadoEm": "2026-12-17T14:33:22.140364+00:00",
+  "anuncio": true,
+  "tags": [
+   "natal",
+   "f-atracoes",
+   "l-interior",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "festival de rock arrecada brinquedos em bauru neste fim de semana",
+  "titulo": "Festival de Rock arrecada brinquedos em Bauru neste fim de semana",
+  "fonte": "Social Bauru",
+  "fonteUrl": "https://socialbauru.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX1BHSXFPNmpFQ0F3UVlISXRQc2dXVUFqT2VsZTdVajJsOFNZR0JjREt6ekZUWndlanYwajFyT19TNGZIT21lc05OYkFKS1pBeTFIMUJwYUNyRmZUc0hOaW1iVVo1enVZMWdmMFoyTERBV2ZlVmI0NHo5WHRGZGt2cmZKcUtybjdFVERleGlIMi1WcjlBUjh3cA?oc=5",
+  "publicado": "2026-12-17T14:23:29+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Bauru 2027",
+  "detectadoEm": "2026-12-17T14:33:30.723586+00:00",
+  "tags": [
+   "rock",
+   "infantil",
+   "f-balanco",
+   "l-interior",
+   "festival-outros"
+  ],
   "enviado": false
  }
 ]
