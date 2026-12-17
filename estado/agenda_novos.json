@@ -5395,6 +5395,7 @@
 "url":"https://www.ticket360.com.br/evento/34791/ingressos-para-a-melhor-segunda-do-mundo-com-xanddy-harmonia"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "dias":[
 "2026-10-18",
@@ -5415,6 +5416,7 @@
 "url":"https://nubankparque.com/gilberto-gil/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "em":"2026-12-17T18:25:55+00:00",
 "fim":"2026-12-21",
@@ -5431,6 +5433,7 @@
 "url":"https://nubankparque.com/ney-matogrosso/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "em":"2026-12-17T18:25:55+00:00",
 "fim":"2027-01-16",
@@ -5447,6 +5450,7 @@
 "url":"https://nubankparque.com/fugees/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "dias":[
 "2027-01-24",
@@ -5467,6 +5471,7 @@
 "url":"https://nubankparque.com/rush/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "em":"2026-12-17T18:25:55+00:00",
 "fim":"2027-02-20",
@@ -5483,6 +5488,7 @@
 "url":"https://nubankparque.com/jack-johnson/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "em":"2026-12-17T18:25:55+00:00",
 "fim":"2027-03-14",
@@ -5499,6 +5505,7 @@
 "url":"https://nubankparque.com/xuxa/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "em":"2026-12-17T18:25:55+00:00",
 "fim":"2027-09-04",
@@ -5515,6 +5522,7 @@
 "url":"https://nubankparque.com/xuxa-2/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "em":"2026-12-17T18:25:55+00:00",
 "fim":"2027-03-21",
@@ -5531,6 +5539,7 @@
 "url":"https://nubankparque.com/entretempos/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "em":"2026-12-17T18:25:55+00:00",
 "fim":"2027-03-27",
@@ -5547,6 +5556,7 @@
 "url":"https://nubankparque.com/jao/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "em":"2026-12-17T18:25:55+00:00",
 "fim":"2027-04-17",
@@ -5563,6 +5573,7 @@
 "url":"https://nubankparque.com/nu-rockcorps/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "em":"2026-12-17T18:25:55+00:00",
 "fim":"2027-04-24",
@@ -5579,6 +5590,7 @@
 "url":"https://nubankparque.com/zeneto-e-cristiano/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "em":"2026-12-17T18:25:55+00:00",
 "fim":"2027-05-16",
@@ -5595,6 +5607,7 @@
 "url":"https://nubankparque.com/simple-plan/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "em":"2026-12-17T18:25:55+00:00",
 "fim":"2027-05-22",
@@ -5611,6 +5624,7 @@
 "url":"https://nubankparque.com/lulu-santos/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "em":"2026-12-17T18:25:55+00:00",
 "fim":"2027-06-12",
@@ -5627,6 +5641,7 @@
 "url":"https://nubankparque.com/bruno-e-marrone/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "dias":[
 "2027-07-23",
@@ -5649,6 +5664,7 @@
 "url":"https://nubankparque.com/sandyjunior/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "em":"2026-12-17T18:25:55+00:00",
 "fim":"2027-08-07",
@@ -5665,6 +5681,7 @@
 "url":"https://nubankparque.com/titas/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "em":"2026-12-17T18:25:55+00:00",
 "fim":"2027-08-31",
@@ -5681,6 +5698,7 @@
 "url":"https://nubankparque.com/santana/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "em":"2026-12-17T18:25:55+00:00",
 "fim":"2027-10-15",
@@ -5697,6 +5715,7 @@
 "url":"https://nubankparque.com/palmeiras-x-red-bull-bragantino/"
 },
 {
+"carga":1,
 "cidade":"São Paulo",
 "em":"2026-12-17T18:25:55+00:00",
 "fim":"2027-10-29",
