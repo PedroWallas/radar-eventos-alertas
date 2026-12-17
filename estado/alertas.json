@@ -1,19 +1,5 @@
 [
  {
-  "id": "sandy e junior esgotam os ingressos dos 6 shows em sp",
-  "titulo": "Sandy e Junior esgotam os ingressos dos 6 shows em SP",
-  "fonte": "Portal iG",
-  "fonteUrl": "https://lorena.ig.com.br",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80Q1dOSnFvV3p5UmllUktTbkE2VW1wS3dZOWdobHNJSEFQZUJuMTNPUm9vaTZiSlo3YWZsRnZjR1J5WGpCRjZhVHFCZTNiXzhBTUVDZ0hWdVB4RlpsQWxleFpwX0R5Qk1iYzhjWjh2RXBoM3lYWkZLeVZDNmZCTU0?oc=5",
-  "publicado": "2026-12-03T18:00:39+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T18:22:28.467367+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "daniel caesar anuncia show em sao paulo em dezembro com a turne son of spergy",
   "titulo": "Daniel Caesar anuncia show em São Paulo em dezembro com a turnê 'Son of Spergy'",
   "fonte": "Terra",
@@ -27876,6 +27862,22 @@
   "tags": [
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "falecimentos em assis nesta quinta feira 17 de dezembro",
+  "titulo": "Falecimentos em Assis nesta quinta-feira, 17 de dezembro",
+  "fonte": "Assiscity",
+  "fonteUrl": "https://www.assiscity.com",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EanVhX1pnYjh5S0lUWDJIb09lMjh5a2xTT1hiak5INzhHdDRzM2xzenV1czJhTmpXb1N6OFlFLVRobUtRMGtlZ01XWERKYU5kMFJIVmZ0WWEwWHNQZFc5UGpsOXZDTkZYcFlPSA?oc=5",
+  "publicado": "2026-12-17T12:10:21+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Avenida Paulista evento 2027",
+  "detectadoEm": "2026-12-17T21:51:21.879714+00:00",
+  "tags": [
+   "outros"
   ],
   "enviado": false
  }
