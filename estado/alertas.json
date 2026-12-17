@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:babymonster-202627-babymonster-world-tour-choom-2027-03-18-3550308",
-  "titulo": "BABYMONSTER: 2026–27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] · 18/03/2027 · Suhai Music Hall, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/babymonster",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401657+00:00",
-  "evento": {
-   "nome": "BABYMONSTER: 2026–27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
-   "inicio": "2027-03-18",
-   "fim": "2027-03-18",
-   "local": "Suhai Music Hall",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:lollapalooza-brasil-2027-2027-03-19-3550308",
   "titulo": "Lollapalooza Brasil 2027 · 19/03/2027 a 21/03/2027 · Autódromo de Interlagos, São Paulo",
   "fonte": "Ticketmaster",
@@ -27599,6 +27580,23 @@
    "transito",
    "chuva",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "verdao confiante para o jogo de volta no allianz parque",
+  "titulo": "Verdão confiante para o jogo de volta no Allianz Parque",
+  "fonte": "Gazeta Esportiva",
+  "fonteUrl": "https://www.gazetaesportiva.com",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa216d3cyQW9zVDdGQWRHeDFOMHBNWFZEUk50QXNhTDlnWTVacFgtcWZhejBiRk1fQ3M5ZjNlWElIZEpNaXJkUl9ZLTVaVVlRYkFJT0JXTGhQQ2JQTVdrLVZSbjhrV1dkRE1lVmlZVGFfQ0M3dXNMVXM1QTZzVFJEUU9WUHFTVFViTy1YeHNSajFxQ0VTc3d4NEJFZVdqZ0R30gGgAUFVX3lxTFBrbXp3dzJBb3NUN0ZBZEd4MU4wcE1YVkRSTnRBc2FMOWdZNVpwWC1xZmF6MGJGTV9DczlmM2VYSUhkSk1pcmRSX1ktNVpVWVFiQUlPQldMaFBDYlBNV2stVlJuOGtXV2RETWVWaVlUYV9DQzd1c0xVczVBNnNUUkRRT1ZQcVNUVWJPLVh4c1JqMXFDRVNzd3g0QkVlV2pnRHc?oc=5",
+  "publicado": "2026-12-16T22:40:02+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Allianz Parque 2027",
+  "detectadoEm": "2026-12-17T09:02:30.387444+00:00",
+  "tags": [
+   "parques",
+   "l-allianz"
   ],
   "enviado": false
  }
