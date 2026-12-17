@@ -5737,5 +5737,20 @@
 "nome":"Alanis Morissette",
 "tipo":"Show",
 "url":"https://nubankparque.com/alanis-morissette/"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-17T22:14:06+00:00",
+"fim":"2027-04-22",
+"fonteNome":"Ticket360",
+"fontes":[
+"ticket360"
+],
+"id":"revisiting-creedence-2027-04-22-3550308",
+"inicio":"2027-04-22",
+"local":"Espaço Unimed",
+"m":"3550308",
+"nome":"Revisiting Creedence",
+"url":"https://www.ticket360.com.br/evento/34773/ingressos-para-revisiting-creedence"
 }
 ]
