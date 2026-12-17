@@ -1,34 +1,5 @@
 [
  {
-  "id": "ingressos para turne de sandy e junior comecam a ser vendidos nesta quinta feira",
-  "titulo": "Ingressos para turnê de Sandy e Junior começam a ser vendidos nesta quinta-feira (3)",
-  "fonte": "União Metropolitana Curitiba",
-  "fonteUrl": "https://uniaometropolitana.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ29IY3RNd3BtODI5YkxYUTBaSi1YZmVqVnJ5NnNPdkQyX2dBVUdBeVAwU0V2eThtTkJwcF95NFZKbzNIWnFrVEhGZUNRdkpyaFcyMnZtZURhSUpya0xKYWc0eGJhUnM5SEF2TS1hNXE2RGFYVkJKZVpjZUhlRlJXZHp0Sy1XOXpEOFNUbW5semVuNHVrNlZfa2VJYWluRWlTeGJMZ3pnT3V5UVpKVE1vSmJ4SThWS29j?oc=5",
-  "publicado": "2026-12-03T12:30:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T12:32:25.761490+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
-  "id": "johnny marr volta ao brasil apos 11 anos para show unico em sao paulo",
-  "titulo": "Johnny Marr volta ao Brasil após 11 anos para show único em São Paulo",
-  "fonte": "Estadão",
-  "fonteUrl": "https://www.estadao.com.br",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3ZFUE0xeVRRdDFPTWxHQkd1U0tvVEt0amZhTjM2WGVDZTl2Q25yUWFGU2djbHZSeHhXcnBpbWdEcDVBRFJudk1qY0ljVFRtbjhrQzVsSDFCek5Kb05fQ0dueWdrbWpjakc1eFhYb0V3Sm9yOEx4QmRSbDRFclJYb291MDZ4YVQ3bmNPVTJ6cXVJN0tQaTkxUmh1Y0RCd1htaHI4Um8yN1c2UEYzSTROSlNwdW0?oc=5",
-  "publicado": "2026-12-03T04:52:35+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-12-03T13:00:45.955257+00:00",
-  "anuncio": true,
-  "linkReal": "https://www.estadao.com.br/eldorado/johnny-marr-volta-ao-brasil-apos-11-anos-para-show-unico-em-sao-paulo/",
-  "enviado": true
- },
- {
   "id": "sandy junior veja agenda da turne e como comprar ingressos",
   "titulo": "Sandy & Júnior: veja agenda da turnê e como comprar ingressos",
   "fonte": "Administradores",
@@ -27641,5 +27612,44 @@
   ],
   "enviado": false,
   "naFila": true
+ },
+ {
+  "id": "xuxa em sp em 2027 pre venda de ingressos para 5o show comeca nesta terca veja d",
+  "titulo": "Xuxa em SP em 2027: Pré-venda de ingressos para 5º show começa nesta terça; veja data e detalhes",
+  "fonte": "Estadão",
+  "fonteUrl": "https://www.estadao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMlV2NUpEV3RPSXJyMExzVXNhSWRpbGJUbDI4RkllSnlxNl9yWTllSDdud19RbnlSQ1BHSS1rbnNQQ0l0SU85am5nWGJldVJyUWFLa2E5eWZ0UkVYZmhtQTlEMTNVOHpIeUhkMTBsdTU1NHNkRUxVZmExRy00MWlZSmdEbUZ1ZDNHaE9Tb0I3VEZTV3ZLMVQtdDRJWnlHQQ?oc=5",
+  "publicado": "2026-12-16T17:36:05+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-17T16:33:37.228438+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "musical de natal com xuxa e sasha gravida alem de leticia spiller e adriana bomb",
+  "titulo": "Musical de Natal com Xuxa e Sasha, grávida, além de Letícia Spiller e Adriana Bombom em participação: as novidades para show da turnê 'O Último Voo da Nave' no Maracanã",
+  "fonte": "Purepeople",
+  "fonteUrl": "https://www.purepeople.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPZWtaN1gwbER3d0U1V1RTbWpuT2RNYlFfLVh6ZXZzLUgxejZBNXIwTExTNFhIOXVCd1EzOXBhSzZocldTTGUtTEQ1STlZdFdSUl81THBBSjVEZFd6c0ttSUFKYW9QOVdfdEhCV3dUbTNWUVlCajBROTBsWkZ1U05vMUpSaUVvMlJtREVpb2ZSVFdCZml4U1NUaHh4SFJvbTFTZ1pleHowWm5fYjU1Q0IxZEhHRnpwdkhkUFRYR0V4ZUxfUU51R19qbzFncUNNSGpKV3V3WmkwdDNNaGVDQ0dzMnQ4VlZMWXJoM2dQLTRrRkRVRFZoRXpSNi0wVktpS1pCZkdUaERURE9TWnNTSkhzZ21RNmxmZlItczdXYXlFRnU4cEhvTnV2YtIBrgJBVV95cUxPRGdTRkZ5SmxUYWlKUE9Ya1k1T1Q4WE5MT0RfRUNRTWpLejR3cXNDLTkzOHhBNi1XSTlzczRSNURFbElza2NNaU5idFoyV0dETkJPSnE0YTI0RmRZLW1nZ05IYmpnZW03MEhZcXJibWFNRGt3bTV4UFpCV3dHeTQ3bWR3UmhuNWlreG1lQmE4dl9xUER2VVU5TUpibnNzSXNoX2IxUWZmdU5JY3hHa01XQTVORF9McFJodndpczRCQS0yVXlUdkEtR0tfU2ViUUFVNkE0TmdYaU5BNEhOQ09ub3lna1hsSTVMWkxOcTN2MENDZ3d6Xzl4V1FFYmJydF95NFpIUm5zeGtPeE5ZLURUMjlMeGJkMGdHT2licVdwWVNJYUJUdEpHeC05Tlh3QQ?oc=5",
+  "publicado": "2026-12-17T12:37:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-17T16:33:37.229260+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "musical",
+   "natal",
+   "aeroporto"
+  ],
+  "enviado": false
  }
 ]
