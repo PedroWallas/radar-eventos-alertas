@@ -1,43 +1,5 @@
 [
  {
-  "id": "agenda:pitbull-i-m-back-2027-01-31-3550308",
-  "titulo": "Pitbull: I'm Back · 31/01/2027 · Nubank Parque, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/pitbull",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401363+00:00",
-  "evento": {
-   "nome": "Pitbull: I'm Back",
-   "inicio": "2027-01-31",
-   "fim": "2027-01-31",
-   "local": "Nubank Parque",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:eazy-teen-festa-do-farol-2027-01-31-3550308",
-  "titulo": "Eazy Teen - Festa do Farol · 31/01/2027 · Komplexo Tempo, São Paulo",
-  "fonte": "Clube do Ingresso",
-  "link": "https://www.clubedoingresso.com/evento/eazyteen-festadofarol",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401385+00:00",
-  "evento": {
-   "nome": "Eazy Teen - Festa do Farol",
-   "inicio": "2027-01-31",
-   "fim": "2027-01-31",
-   "local": "Komplexo Tempo",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:karol-g-viajando-por-el-mundo-tropitour-2027-02-12-3550308",
   "titulo": "KAROL G: Viajando Por El Mundo Tropitour · 12/02/2027 · Mercado Livre Arena Pacaembu, São Paulo",
   "fonte": "Ticketmaster",
@@ -27614,6 +27576,40 @@
    "transito",
    "chuva",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "clubes goianos conhecem datas e horarios dos jogos da 1 fase da copa sao paulo",
+  "titulo": "Clubes goianos conhecem datas e horários dos jogos da 1° fase da Copa São Paulo",
+  "fonte": "Mais Goiás",
+  "fonteUrl": "https://www.maisgoias.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTkM4ZTlvLUlnekgwdUtaVXdHZXJEMzF1OVItZUpSd01acEI1ZHE3Q0ZOcG8xQ3hLbzhMRWxKOXRxT2RQanFKVVFUZkg4QUI3QWRvaFY4U1pJdjVWbDJuS3M0YkNtY0FmYjNscjFsUmRJeEpxRm9ObWFvOTJDMThfYkEzcHdzVFRJaGpCQ05lM3I0T2FxaDRLdl9iakdjYWpwZzh2NE0tMllvLUVqWlZVNGxUMTNKZE95U1FVXzBGRUlxQ0VERURKeDRCczV4UXkteWFSeEx3?oc=5",
+  "publicado": "2026-12-17T01:40:49+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "UFC São Paulo 2027",
+  "detectadoEm": "2026-12-17T02:11:43.017202+00:00",
+  "tags": [
+   "f-guia",
+   "esporte-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "atletas de fernandopolis conquistam tres medalhas de prata na final estadual dos",
+  "titulo": "Atletas de Fernandópolis conquistam três medalhas de prata na final estadual dos Jogos da Melhor Idade",
+  "fonte": "Região Noroeste",
+  "fonteUrl": "https://regiaonoroeste.com",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWE9ybjlQOVJEd2luS0JXbmVLVGYxam9OajhkemVhbld1bFFKSjNCTkdUa1p5REROLV9tWkdRc3NzWnRTNUE5OEF5UzJCbW5IZVAta0FfeENtbGtDcWc0aVc2YVpTSzAxQXowa3Vfb1hmdlFVSGR4bFdMNjZGckpaNWM5NDA3RDk4QjBHQmdRWDI4NzJ0OW5EbzAzSm1sUTl3TEN3cktSVGtZZVlUcnJOcXpuRmJDekZSMlZHMlhuWWNpOHZUcGk1azln?oc=5",
+  "publicado": "2026-12-15T18:20:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "final campeonato São Paulo 2027 ingressos",
+  "detectadoEm": "2026-12-17T02:12:05.314648+00:00",
+  "tags": [
+   "esporte-outros"
   ],
   "enviado": false
  }
