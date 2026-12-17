@@ -1,55 +1,5 @@
 [
  {
-  "id": "agenda:ribeirao-rodeo-music-2027-04-30-3543402",
-  "titulo": "Ribeirão Rodeo Music · 30/04/2027 a 08/05/2027 · Ribeirão Preto",
-  "fonte": "Calendário de Rodeios",
-  "link": "https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401947+00:00",
-  "enviado": false
- },
- {
-  "id": "agenda:travelweek-sao-paulo-2027-2027-05-03-3550308",
-  "titulo": "Travelweek São Paulo 2027 · 03/05/2027 a 06/05/2027 · São Paulo",
-  "fonte": "nFeiras",
-  "link": "https://www.nfeiras.com/travelweek-sa-paulo/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401968+00:00",
-  "evento": {
-   "nome": "Travelweek São Paulo 2027",
-   "inicio": "2027-05-03",
-   "fim": "2027-05-06",
-   "local": "",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:iltm-2027-2027-05-03-3550308",
-  "titulo": "ILTM 2027 · 03/05/2027 a 06/05/2027 · São Paulo",
-  "fonte": "nFeiras",
-  "link": "https://www.nfeiras.com/iltm/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401992+00:00",
-  "evento": {
-   "nome": "ILTM 2027",
-   "inicio": "2027-05-03",
-   "fim": "2027-05-06",
-   "local": "",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "agenda:samba-sampa-2027-com-ferrugem-e-sorriso-maroto-2027-05-08-3550308",
   "titulo": "Samba Sampa 2027 com Ferrugem e Sorriso Maroto · 08/05/2027 · Sambódromo do Anhembi, São Paulo",
   "fonte": "Ticket360",
@@ -27605,6 +27555,59 @@
   "tags": [
    "f-atracoes",
    "festival-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "shows em sao paulo veja programacao de 18 a 20 de dezembro",
+  "titulo": "Shows em São Paulo: veja programação de 18 a 20 de dezembro",
+  "fonte": "Viva a Cidade",
+  "fonteUrl": "https://vivaacidadenews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMk5SSk13RDZtMy1ON195d2ZFRUQ1Y2Izc2NkREY3ZmFJTXB2cFhaUnEwM05vTlhpQUJUeGNuZXZ4MDk4eHVPVEFnbFZCUTJsUjFrd1pma092Z3NZRFROUjdlNzB4RS1wV0VRd0tMUTNTWlRRNDJVNGctOFpDZ2EwSk51bnRyRHJnZlFmNVM5bDVzdjZUcmk3TUxIRE1qcVZDVVNBUkp5cXVrZ1k?oc=5",
+  "publicado": "2026-12-16T15:16:54+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-17T12:30:36.742550+00:00",
+  "tags": [
+   "f-guia",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ocupacao luiz gonzaga e aberta ao publico nesta quinta feira em sp",
+  "titulo": "Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP",
+  "fonte": "Portal News",
+  "fonteUrl": "https://portalnews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYmlSTVVrUk9GOElob2lFOFBBNmtrU0JzMUFqdUFWVU1GcTZWTmlUWWNDcFhEMXp3NVpyNmhBTGFvS3RfLXd2Q3VaTkt2WnBDdHRfVE14aTlyQWFXTWJaeVRWM25HWmRTTkE4LWVSMUwxdkE2NGl0S2FUSGJ3dzBQN0dkMjBUeUd2OGtOYUF2aHlfQWdXbUFKUWl6amtzdEtwV1FZZ0JSdE5ZSERtQUgxUVNMODlLZw?oc=5",
+  "publicado": "2026-12-17T08:28:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira São Paulo Expo 2027",
+  "detectadoEm": "2026-12-17T12:31:01.447042+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "nba tem 16 pontos de gui santos show de booker e virada dos knicks",
+  "titulo": "NBA tem 16 pontos de Gui Santos, show de Booker e virada dos Knicks",
+  "fonte": "UOL",
+  "fonteUrl": "https://www.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM09LanpRcHFaSUcwYkxPNVVFZDdVYUN6WDVpOUFtVkdPNW4wb1Nnb1ZGd0ZIWExKOVVjbUprTUlBN1ZWeFAzTWNhbVhaUnd1cmdmdWxKUEV2NnBaa084VlVEU2NLaGVGZ0tKbDJDQ09wMFloa2xreEU4dVY2S1h4OGNzY01keGdGUGFWRTVqMHpNcmdhUTNWcjl0c1lFSzZaLWFlUnp0OUU5SDNycElBSWd1T3VDb28xWXc?oc=5",
+  "publicado": "2026-12-17T12:09:19+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "NBA jogo Brasil São Paulo",
+  "detectadoEm": "2026-12-17T12:32:21.158463+00:00",
+  "tags": [
+   "basquete",
+   "l-santos",
+   "show-outros"
   ],
   "enviado": false
  }
