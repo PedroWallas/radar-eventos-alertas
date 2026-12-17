@@ -1,44 +1,5 @@
 [
  {
-  "id": "agenda:72a-festa-do-peao-de-boiadeiro-de-barretos-2027-08-19-3505500",
-  "titulo": "72ª Festa do Peão de Boiadeiro de Barretos · 19/08/2027 a 29/08/2027 · Barretos",
-  "fonte": "Calendário de Rodeios",
-  "link": "https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402374+00:00",
-  "enviado": false
- },
- {
-  "id": "agenda:the-town-2027-2027-09-04-3550308",
-  "titulo": "The Town 2027 · 04/09, 05/09, 06/09, 07/09, 11/09, 12/09/2027 · Autódromo de Interlagos, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/thetown",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402406+00:00",
-  "evento": {
-   "nome": "The Town 2027",
-   "inicio": "2027-09-04",
-   "fim": "2027-09-12",
-   "dias": [
-    "2027-09-04",
-    "2027-09-05",
-    "2027-09-06",
-    "2027-09-07",
-    "2027-09-11",
-    "2027-09-12"
-   ],
-   "local": "Autódromo de Interlagos",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:victam-latam-2027-2027-09-14-3550308",
   "titulo": "VICTAM LatAm 2027 · 14/09/2027 a 16/09/2027 · São Paulo",
   "fonte": "nFeiras",
@@ -27633,6 +27594,39 @@
    "f-balanco",
    "l-interior",
    "festival-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "grandes shows em sao paulo em 2027",
+  "titulo": "Grandes shows em São Paulo em 2027",
+  "fonte": "Viva a Cidade",
+  "fonteUrl": "https://vivaacidadenews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRkNXN1Z3d0pJM01SeWc0R0F4VDVPTkJnaG4yYjVHMl9LM3NRdUNyWUlCUFBNTXVoN3RZNDF1WjBWRTZhNFVZdk9oWGJMVUtJM3FZTDVXSjlzelFvYTFydl9zblZNMkR4ZWVsQ3QwMG5ucm82X1kyd1pGRVJuTjRCb3BaWUl3UC1ZUXlVZVlOXzVYcUVweG5pTDRXZ2E2WUFVaHRYMHJn?oc=5",
+  "publicado": "2026-12-17T14:55:03+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-17T15:00:46.563551+00:00",
+  "tags": [
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "shopping rio claro recebe feira de flores ate 24 de dezembro",
+  "titulo": "Shopping Rio Claro recebe Feira de Flores até 24 de dezembro",
+  "fonte": "Grupo Rio Claro, São Paulo",
+  "fonteUrl": "https://www.gruporioclarosp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMjRrMGpwYU1FZ25hUUJUVUVvVEhTU3RwbFZ2UkZGY0pPWkFsUTd5OV9ILXZfMjZzeERMYUhwVy1ycG5idURXTE9qSm5SM3d2cnNIVzAzVUNNTTBBdXZXRWJwNkpnc2FzcGtMRkNvSmdHWU1zU1N5ZndlUTFlZTZlcGtEak5Yc2xBdUEzRzkxc1p0RGJmQnRrSktJcFl0ZHNIamVMTUNKSm9LdnhEclRldUN3?oc=5",
+  "publicado": "2026-12-17T14:40:12+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira São Paulo Expo 2027",
+  "detectadoEm": "2026-12-17T15:01:02.199106+00:00",
+  "tags": [
+   "abertura-loja"
   ],
   "enviado": false
  }
