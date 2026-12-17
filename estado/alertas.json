@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:samba-sampa-2027-com-ferrugem-e-sorriso-maroto-2027-05-08-3550308",
-  "titulo": "Samba Sampa 2027 com Ferrugem e Sorriso Maroto · 08/05/2027 · Sambódromo do Anhembi, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/33896/ingressos-para-samba-sampa-2027-com-ferrugem-e-sorriso-maroto",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402012+00:00",
-  "evento": {
-   "nome": "Samba Sampa 2027 com Ferrugem e Sorriso Maroto",
-   "inicio": "2027-05-08",
-   "fim": "2027-05-08",
-   "local": "Sambódromo do Anhembi",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:centimillimental-latin-america-tour-2027-2027-05-12-3550308",
   "titulo": "Centimillimental Latin America Tour 2027 · 12/05/2027 · Terra SP, São Paulo",
   "fonte": "Clube do Ingresso",
@@ -27608,6 +27589,26 @@
    "basquete",
    "l-santos",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "voo inaugural da westjet de guarulhos para calgary e cancelado apos atraso",
+  "titulo": "Voo inaugural da WestJet de Guarulhos para Calgary é cancelado após atraso",
+  "fonte": "Panrotas",
+  "fonteUrl": "https://www.panrotas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQlRPYW5DMGJtRzEyblF5Mm9qanBneVJrUkFrMW9sX2l1THoteDV3U0VJUVdTeTV2TG1yakx6VjdSWVY4ZFNDQlZpU1BKN04wRkRHem11R1ZpZERZaEdYYTl6VDh2QmpfVmIzMjNFYjIyek1IRGtxajQ2MnFwQ2JFcGlFNmNmYkU4eU10OEFTTlhQeDJLc2J2SWZNU3p5WWlNb1ZSdWUwb0FCX3hRSjRhY3FROWNidkJYdUdtWW85MENYOHh1V0xiaHd6eFRKZnZXQWw1OTQyekVUQQ?oc=5",
+  "publicado": "2026-12-17T12:10:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "feira de hotelaria São Paulo",
+  "detectadoEm": "2026-12-17T12:41:03.730516+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "aeroporto",
+   "f-cancel",
+   "l-grandesp",
+   "inauguracao"
   ],
   "enviado": false
  }
