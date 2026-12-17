@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:leonardo-uma-historia-sem-fim-2027-04-17-3550308",
-  "titulo": "Leonardo uma História sem Fim · 17/04/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34437/ingressos-para-leonardo-uma-historia-sem-fim",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401889+00:00",
-  "evento": {
-   "nome": "Leonardo uma História sem Fim",
-   "inicio": "2027-04-17",
-   "fim": "2027-04-17",
-   "local": "Espaço Unimed",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:milsinho-toque-dez-e-netto-brito-2027-04-20-3550308",
   "titulo": "Milsinho Toque Dez e Netto Brito · 20/04/2027 · Espaço Unimed, São Paulo",
   "fonte": "Ticket360",
@@ -27610,5 +27591,23 @@
    "l-capital"
   ],
   "enviado": false
+ },
+ {
+  "id": "reveillon da paulista tera 14 horas de shows e 16 minutos de queima de fogos sil",
+  "titulo": "Réveillon da Paulista terá 14 horas de shows e 16 minutos de queima de fogos silenciosos",
+  "fonte": "Prefeitura de São Paulo",
+  "fonteUrl": "https://prefeitura.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVTlaSElFelBCZmYta21NdkJNeUpTVFBxSUhRX3UtbGd6UHljVm9LN25xT2diaWN5d0RqM2JIbzZHY1hWOUJtUHFQcnNrNlRDTVd4V0RVaVFkOXNRX3hNdGVMTklYNWlHNXpTYm5qYkZuRkQyZG1DMVA3NUxuZGJoR01wNDVUN3NkOThuMHVtT3k0cWVPNVRtNnQtaEJuSVJVR1Zxd3VCdUxDaDB1NnpEQWtIVnpYdWJfZEtrakVLX3g0WG93eWdaSQ?oc=5",
+  "publicado": "2026-12-17T11:04:09+00:00",
+  "prioridade": "CRITICO",
+  "rotulo": "🚨 MEGASHOW / PAULISTA",
+  "busca": "Réveillon Avenida Paulista 2027",
+  "detectadoEm": "2026-12-17T11:51:33.402745+00:00",
+  "linkReal": "https://prefeitura.sp.gov.br/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos",
+  "tags": [
+   "reveillon",
+   "show-outros"
+  ],
+  "enviado": true
  }
 ]
