@@ -312,6 +312,16 @@ def eventbrite(_, __):
     return out
 
 
+def ano_pelo_dia(sem, m, d):
+    """'sexta, 17/10' sem ano: o ano em que 17/10 cai numa sexta (deste ano a dois à frente, ou o passado). A página de um show antigo continua no ar."""
+    a = int(HOJE[:4])
+    for ano in (a, a + 1, a - 1, a + 2):
+        s = iso(ano, m, d)
+        if s and ["seg", "ter", "qua", "qui", "sex", "sab", "dom"][date.fromisoformat(s).weekday()] == sem:
+            return s
+    return None
+
+
 def pagina_nubank(u, h):
     """Página de um show no site do Nubank Parque. O texto varia de show para show; o cabeçalho não: 'TITÃS', 'sábado,', '07/08'
     (um par dia da semana + dd/mm por data, sem ano). Com 'Data:' e o ano por extenso no corpo, vale o corpo."""
@@ -320,9 +330,9 @@ def pagina_nubank(u, h):
     dias = datas_texto(t[i + 1]) if i is not None and i + 1 < len(t) else []
     if not dias:
         dias = sorted({d for a, b in zip(t, t[1:]) if re.fullmatch(r"(seg|ter|qua|qui|sex|sab|dom)[a-z]*( feira)?", norm(a)) and a.strip().endswith(",")
-                       for d in [re.fullmatch(r"(\d\d)/(\d\d)", b.strip())] if d for d in [com_ano(int(d.group(2)), int(d.group(1)))] if d})
+                       for d in [re.fullmatch(r"(\d\d)/(\d\d)", b.strip())] if d for d in [ano_pelo_dia(norm(a)[:3], int(d.group(2)), int(d.group(1)))] if d})
     m = re.search(r"<title>([^<]+)</title>", h)
-    if not dias or not m:
+    if not dias or not m or re.search(r"\s[xX]\s", m.group(1)):  # "PALMEIRAS X RB BRAGANTINO": jogo do time da casa não é evento
         return []
     nome = re.sub(r"\s*[-–|]\s*Nubank Parque\s*$", "", txt(m.group(1)), flags=re.I)
     # o site escreve tudo em maiúsculas ("TITÃS"); o nome vira o do card. shortcut: sigla como "AC/DC" sai "Ac/Dc", o time corrige no card

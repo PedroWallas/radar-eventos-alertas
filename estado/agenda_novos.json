@@ -5397,44 +5397,6 @@
 {
 "carga":1,
 "cidade":"São Paulo",
-"dias":[
-"2026-10-18",
-"2027-10-17"
-],
-"em":"2026-12-17T18:25:55+00:00",
-"fim":"2027-10-17",
-"fonteNome":"Nubank Parque",
-"fontes":[
-"nubankparque"
-],
-"id":"gilberto-gil-2026-10-18-3550308",
-"inicio":"2026-10-18",
-"local":"Nubank Parque",
-"m":"3550308",
-"nome":"Gilberto Gil",
-"tipo":"Show",
-"url":"https://nubankparque.com/gilberto-gil/"
-},
-{
-"carga":1,
-"cidade":"São Paulo",
-"em":"2026-12-17T18:25:55+00:00",
-"fim":"2026-12-21",
-"fonteNome":"Nubank Parque",
-"fontes":[
-"nubankparque"
-],
-"id":"ney-matogrosso-2026-12-21-3550308",
-"inicio":"2026-12-21",
-"local":"Nubank Parque",
-"m":"3550308",
-"nome":"Ney Matogrosso",
-"tipo":"Show",
-"url":"https://nubankparque.com/ney-matogrosso/"
-},
-{
-"carga":1,
-"cidade":"São Paulo",
 "em":"2026-12-17T18:25:55+00:00",
 "fim":"2027-01-16",
 "fonteNome":"Nubank Parque",
@@ -5696,23 +5658,6 @@
 "nome":"Santana",
 "tipo":"Show",
 "url":"https://nubankparque.com/santana/"
-},
-{
-"carga":1,
-"cidade":"São Paulo",
-"em":"2026-12-17T18:25:55+00:00",
-"fim":"2027-10-15",
-"fonteNome":"Nubank Parque",
-"fontes":[
-"nubankparque"
-],
-"id":"palmeiras-x-rb-bragantino-2027-10-15-3550308",
-"inicio":"2027-10-15",
-"local":"Nubank Parque",
-"m":"3550308",
-"nome":"Palmeiras X Rb Bragantino",
-"tipo":"Show",
-"url":"https://nubankparque.com/palmeiras-x-red-bull-bragantino/"
 },
 {
 "carga":1,

@@ -44,5 +44,7 @@ n = F.pagina_nubank("https://nubankparque.com/titas/", "<title>TITÃS - Nubank P
 assert n[0]["nome"] == "Titãs" and n[0]["inicio"] == "2027-08-07" and n[0]["local"] == "Nubank Parque"
 r = F.pagina_nubank("u", "<title>RUSH – Nubank Parque</title><b>RUSH</b><i>domingo,</i><i>24/01</i><b>&amp;</b><i>terça,</i><i>26/01</i><p>Data:</p><p>24/01/2027</p>")
 assert r[0]["nome"] == "Rush" and r[0]["inicio"][5:] == "01-24" and r[0]["dias"][1][5:] == "01-26"
+assert F.ano_pelo_dia("sex", 10, 17) == "2025-10-17" and F.ano_pelo_dia("sab", 8, 7) == "2027-08-07" and F.ano_pelo_dia("dom", 12, 21) == "2025-12-21"
+assert F.pagina_nubank("u", "<title>PALMEIRAS X RB BRAGANTINO - Nubank Parque</title><i>sexta,</i><i>15/10</i>") == []
 assert F.pagina_nubank("u", "<title>Sobre a arena - Nubank Parque</title><p>Quem somos</p>") == []
 print("agenda: ok")
