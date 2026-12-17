@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:ballet-de-kiev-world-ballet-tour-apresenta-o-lago-dos-cisnes-2027-03-07-3550308",
-  "titulo": "Ballet de Kiev World Ballet Tour apresenta O Lago dos Cisnes · 07/03/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34584/ingressos-para-ballet-de-kiev-world-ballet-tour-apresenta-o-lago-dos-cisnes",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401556+00:00",
-  "evento": {
-   "nome": "Ballet de Kiev World Ballet Tour apresenta O Lago dos Cisnes",
-   "inicio": "2027-03-07",
-   "fim": "2027-03-07",
-   "local": "Espaço Unimed",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:u2-the-greatest-show-on-earth-2027-03-10-3550308",
   "titulo": "U2: The Greatest Show on Earth · 10/03, 12/03, 14/03, 16/03/2027 · MorumBis, São Paulo",
   "fonte": "Ticketmaster",
@@ -27611,6 +27592,23 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "nfl veja como ficou a neo quimica arena para o jogo entre eagles x packers",
+  "titulo": "NFL! Veja como ficou a Neo Química Arena para o jogo entre Eagles x Packers",
+  "fonte": "Gazeta Esportiva",
+  "fonteUrl": "https://www.gazetaesportiva.com",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZmhDWHNhaUUzemg2cUNCX3hhbTFTQjhjS0JsWU4xSGNYQzUtQmpQZDl3TmVCWEZueXZwYkxyci1JUEFzREwyYUhGdjZKNGFYX3Mybl90X3l5VkRGZnJrekptRUQ1RDU1dXp2TzdId3RnbVJBTnRzUWpXdkxkLXRrRTJtZmVsMG5ENHA3ekluVGhCNVpkcU1kcmI4aVF6dHdJeDJuWkhLTUtxNEgtVkpqRzd3ZGg1MExjOEHSAboBQVVfeXFMUGZoQ1hzYWlFM3poNnFDQl94YW0xU0I4Y0tCbFlOMUhjWEM1LUJqUGQ5d05lQlhGbnl2cGJMcnItSVBBc0RMMmFIRnY2SjRhWF9zMm5fdF95eVZERmZya3pKbUVENUQ1NXV6dk83SHd0Z21SQU50c1FqV3ZMZC10a0UybWZlbDBuRDRwN3pJblRoQjVaZHFNZHJiOGlRenR3SXgyblpIS01LcTRILVZKakc3d2RoNTBMYzhB?oc=5",
+  "publicado": "2026-12-16T22:03:55+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Neo Química Arena 2027",
+  "detectadoEm": "2026-12-17T04:51:06.656438+00:00",
+  "tags": [
+   "nfl",
+   "l-neoquimica"
   ],
   "enviado": false
  }
