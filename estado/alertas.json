@@ -1,19 +1,5 @@
 [
  {
-  "id": "shows de sandy junior tem todos os ingressos esgotados",
-  "titulo": "Shows de Sandy & Junior têm todos os ingressos esgotados",
-  "fonte": "Gshow",
-  "fonteUrl": "https://gshow.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVXdkajJFMVdUdWNEbmlaam5zMjRBcXAwSTNjUVpOMWNkMEFVMjRELWU1MUZtSUxEU28zYXByY282M0JCTWlxdHhjX21pQ0xlUGlnNEZRM1ZkMExadUR3WV9ZeU5NczhFMVM0X096ZWp3RHNHY25qLXRrT0hORVFZUnpMSUFpUkFoRHJHV2dHRGxZTTdicmRkX3FFeDVEa3cxUTc1dG1PU3c4WkZLQTc3WHhZbjBDX2dCakHSAcgBQVVfeXFMTzB0dUVLQTJ6QzQ5V0tOWGxMYlV1cGhvYTR5RmdOeFJPMHR6SFE4Rm1NNnBrUnN3c0lFV3JsMk9qRGxzV2xVSFFIME4yZ3BmVEhSSnIwNmdudUNxUndlRzBEMG1PRzRPV0w2RVVnN2dpUWZDLXNpaEJpWmNzeFRRWGxCVXBzN19tSi1tcDE5SWN5a2JQME1zbUZIWnYtVjQ5b0hFOU9CQ21SRGJHNG9YdHROUTg0aEtzbzNCRUR1eHo4bUVBdE1aOUQ?oc=5",
-  "publicado": "2026-12-03T15:10:22+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T16:42:32.261322+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "sandy e junior esgotam ingressos em tempo recorde e provocam corrida historica",
   "titulo": "Sandy e Junior esgotam ingressos em tempo recorde e provocam corrida histórica",
   "fonte": "OFuxico",
@@ -27821,6 +27807,23 @@
   "detectadoEm": "2026-12-17T20:21:50.438428+00:00",
   "tags": [
    "natal"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon d edge sp tera indira paganotto e 14 horas de festa",
+  "titulo": "Réveillon D-EDGE SP terá Indira Paganotto e 14 horas de festa",
+  "fonte": "topingressos.com.br",
+  "fonteUrl": "https://topingressos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16OTFTVkI4SW5xcDVFenVTcGRxYnROYVR3VnNzRFppcThLZjJpRlhTcGd6ZF9SejRhMTMyLWt3MDg4NFJkVTJ3bG1sNE1fUkRvNm1WSHdjenpETDdvNjVjTHpaQm4yWlJU?oc=5",
+  "publicado": "2026-12-17T11:20:24+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "maratona São Paulo 2027",
+  "detectadoEm": "2026-12-17T20:31:41.629072+00:00",
+  "tags": [
+   "reveillon",
+   "l-capital"
   ],
   "enviado": false
  }
