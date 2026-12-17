@@ -1,36 +1,5 @@
 [
  {
-  "id": "agenda:victam-latam-2027-2027-09-14-3550308",
-  "titulo": "VICTAM LatAm 2027 · 14/09/2027 a 16/09/2027 · São Paulo",
-  "fonte": "nFeiras",
-  "link": "https://www.nfeiras.com/victam-latam/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402429+00:00",
-  "evento": {
-   "nome": "VICTAM LatAm 2027",
-   "inicio": "2027-09-14",
-   "fim": "2027-09-16",
-   "local": "",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:expoflora-2027-2027-09-21-3519055",
-  "titulo": "Expoflora 2027 · 21/09/2027 a 26/09/2027 · Holambra",
-  "fonte": "nFeiras",
-  "link": "https://www.nfeiras.com/expoflora/",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402451+00:00",
-  "enviado": false
- },
- {
   "id": "agenda:stewart-copeland-police-deranged-2027-10-14-3550308",
   "titulo": "Stewart Copeland Police Deranged · 14/10/2027 · Espaço Unimed, São Paulo",
   "fonte": "Ticket360",
@@ -27627,6 +27596,41 @@
   "detectadoEm": "2026-12-17T15:01:02.199106+00:00",
   "tags": [
    "abertura-loja"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "quiet riot adiciona show em sao paulo e amplia turne pela america do sul em 2027",
+  "titulo": "Quiet Riot adiciona show em São Paulo e amplia turnê pela América do Sul em 2027",
+  "fonte": "Mundo Metal",
+  "fonteUrl": "https://www.mundometalbr.com",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHd09hZklNMHNyRjVPZWlzUlpZRS1UbkZrQnZpejBGa1VQTUlMR2NhdVEyLURLejdUZXdmUWNZZlZRME1hYjBSd2tONXotZWxiY2doTjFTRnllcndSelhxY1BjQUxsQzRVODhGQkxvcE82RlMzeGdFQ21PZEHSAXxBVV95cUxQR3dPYWZJTTBzckY1T2Vpc1JaWUUtVG5Ga0J2aXowRmtVUE1JTEdjYXVRMi1ES3o3VGV3ZlFjWWZWUTBNYWIwUndrTjV6LWVsYmNnaE4xU0Z5ZXJ3UnpYcWNQY0FMbEM0VTg4RkJMb3BPNkZTM3hnRUNtT2RB?oc=5",
+  "publicado": "2026-12-17T15:35:56+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-17T15:40:50.386135+00:00",
+  "anuncio": true,
+  "tags": [
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "paquita excluida de turne tenta reaproximacao com xuxa antes de show",
+  "titulo": "Paquita excluída de turnê tenta reaproximação com Xuxa antes de show",
+  "fonte": "redeutv.com.br",
+  "fonteUrl": "https://redeutv.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM0oyZWd5cnBSOVU5djBMZUt1YzFwX0prOHNya1dwaV9pM3ppeXNCd3VwTTFQVEp4Ym1fNDhob2FEak8yM1NZVDRJeVFMYzFPU25wMDJIc3Y2RnJDcnQzdk5HS25SSG9PMHdBaXFwa3FUWWRtVWFQWU1BNHpGcUEtamItc0YzLTA4c21wemJHbVlmbFB5R1E?oc=5",
+  "publicado": "2026-12-17T15:30:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-17T15:43:40.524898+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br"
   ],
   "enviado": false
  }
