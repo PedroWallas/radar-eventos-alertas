@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:gravacao-de-dvd-rick-renner-pra-sempre-o-legado-2027-03-24-3550308",
-  "titulo": "Gravação de DVD Rick & Renner Pra Sempre O Legado · 24/03/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34303/ingressos-para-gravacao-de-dvd-rick-e-renner-pra-sempre-o-legado",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.401713+00:00",
-  "evento": {
-   "nome": "Gravação de DVD Rick & Renner Pra Sempre O Legado",
-   "inicio": "2027-03-24",
-   "fim": "2027-03-24",
-   "local": "Espaço Unimed",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:9a-de-beethoven-em-7-1-2027-04-03-3550308",
   "titulo": "9ª de Beethoven em 7.1 · 03/04/2027 · Vibra São Paulo, São Paulo",
   "fonte": "Uhuu",
@@ -27595,6 +27576,24 @@
   "tags": [
    "gratuito",
    "festival-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo tem novas chuvas e segue sob alerta para o risco de alagamentos",
+  "titulo": "São Paulo tem novas chuvas e segue sob alerta para o risco de alagamentos",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONnZOUmFwbGVKX2swMjg1TkF6WkhlcXJRaWFMSV8tUTk0VEFyVUk4cXpvMnpXWnA1WVRfUXBGSnh6SmgxMGZYcmFCb1l1ZTAwM0RoU01DckVaUnlHeV9reU9nc1hKU1MzbzhIRnRTa296U1pKQWZUM2hCcXdPWkg2Y043UXhteUZ2TDdZQ0IySFVOd1VBdkp6Z1R6RzdmaFFFeVVyNWJvWkVadU9jWlVj?oc=5",
+  "publicado": "2026-12-17T09:45:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-17T09:50:53.638395+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "chuva",
    "l-capital"
   ],
   "enviado": false
