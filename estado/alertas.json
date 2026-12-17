@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:farraial-2027-com-ana-castela-simone-mendes-matheus-kauan-dennis-dj-e-mais-2027-05-15-3550308",
-  "titulo": "Farraial 2027 com Ana Castela, Simone Mendes, Matheus & Kauan, Dennis DJ e mais · 15/05/2027 · Sambódromo do Anhembi, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/33174/ingressos-parafarraial-2027-com-ana-castela-simone-mendes-matheus-e-kauan-dennis-dj-e-mais",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402116+00:00",
-  "evento": {
-   "nome": "Farraial 2027 com Ana Castela, Simone Mendes, Matheus & Kauan, Dennis DJ e mais",
-   "inicio": "2027-05-15",
-   "fim": "2027-05-15",
-   "local": "Sambódromo do Anhembi",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:39a-festa-do-peao-de-americana-2027-06-04-3501608",
   "titulo": "39ª Festa do Peão de Americana · 04/06/2027 a 13/06/2027 · Americana",
   "fonte": "Calendário de Rodeios",
@@ -27615,6 +27596,23 @@
    "infantil",
    "l-municipal",
    "festival-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "apos sofrer com alagamentos sao paulo tera mais chuva nesta quinta feira veja a ",
+  "titulo": "Após sofrer com alagamentos, São Paulo terá mais chuva nesta quinta-feira; veja a previsão",
+  "fonte": "VEJA",
+  "fonteUrl": "https://veja.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTN3ZkwwOGhfeWJTcFFCUDU5bS14ZzV6TllGcnVaYlVqWXdpcWMzdXVMSS1wOVozeWprYjFQVEpzbWFJOFdZUGhEeVBGdm96bGh0eFNVdl8wQjlHNXpReUVkYk9IcVVxV21HQS1IdnpXYkQ3NXNKemNyakQxSEdWZ1BES0J0YWRrdmxLa3RPbUJ4UWhYY2gzZ0tWQkZvYnFYSUpSZmpoWnNzVi11ckszd0VfeHhkZ0pVZ0N1aHoyekY4bU5FSmpZ?oc=5",
+  "publicado": "2026-12-17T12:16:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-17T13:01:50.050529+00:00",
+  "tags": [
+   "chuva",
+   "l-capital"
   ],
   "enviado": false
  }
