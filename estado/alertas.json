@@ -1,55 +1,5 @@
 [
  {
-  "id": "agenda:centimillimental-latin-america-tour-2027-2027-05-12-3550308",
-  "titulo": "Centimillimental Latin America Tour 2027 · 12/05/2027 · Terra SP, São Paulo",
-  "fonte": "Clube do Ingresso",
-  "link": "https://www.clubedoingresso.com/evento/centimillimental-sp",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402042+00:00",
-  "evento": {
-   "nome": "Centimillimental Latin America Tour 2027",
-   "inicio": "2027-05-12",
-   "fim": "2027-05-12",
-   "local": "Terra SP",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:starship-featuring-mickey-thomas-2027-05-13-3550308",
-  "titulo": "STARSHIP featuring Mickey Thomas · 13/05/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/starship-featuring-mickey-thomas-sao-paulo",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402067+00:00",
-  "evento": {
-   "nome": "STARSHIP featuring Mickey Thomas",
-   "inicio": "2027-05-13",
-   "fim": "2027-05-13",
-   "local": "Espaço Unimed",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:festa-do-peao-de-hortolandia-2027-05-14-3519071",
-  "titulo": "Festa do Peão de Hortolândia · 14/05/2027 a 23/05/2027 · Hortolândia",
-  "fonte": "Calendário de Rodeios",
-  "link": "https://www.calendarioderodeios.com.br/2017/05/rodeio-interior-de-sao-paulo.html",
-  "publicado": "2026-12-03T04:11:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T10:17:15.402091+00:00",
-  "enviado": false
- },
- {
   "id": "agenda:farraial-2027-com-ana-castela-simone-mendes-matheus-kauan-dennis-dj-e-mais-2027-05-15-3550308",
   "titulo": "Farraial 2027 com Ana Castela, Simone Mendes, Matheus & Kauan, Dennis DJ e mais · 15/05/2027 · Sambódromo do Anhembi, São Paulo",
   "fonte": "Ticket360",
@@ -27609,6 +27559,62 @@
    "f-cancel",
    "l-grandesp",
    "inauguracao"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "apos caos no transito e alagamentos sao paulo amanhece com 341 km de lentidao",
+  "titulo": "Após caos no trânsito e alagamentos, São Paulo amanhece com 341 km de lentidão",
+  "fonte": "VEJA",
+  "fonteUrl": "https://veja.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUmZRejZ1N3pkR2R1U0xRa1NZLVZRaDRFdGVOdkxJTUVtYkdfZUFrcGxaZXBQb0pYb2t3S0NaM3ZEQW5wMWRDcWVJRHRXajZwam82S0lNYmRLOUFVcnctOE9ESEp4d3UtQ1pONDBSSnNHeklKQlhvOFRCWWJhQUM2RzZGd3dxV1ljZVIyTEJGT1NqOHFBX3NqWGdMUWdESDd4Z0Z4LWhEcXFHLXkwenZwMFRnTjU5bnI4am02VE4zdEU?oc=5",
+  "publicado": "2026-12-17T12:02:06+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-17T12:50:55.695465+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://veja.abril.com.br/brasil/apos-caos-no-transito-e-alagamentos-sao-paulo-amanhece-com-341-km-de-lentidao-no-transito/",
+  "tags": [
+   "transito",
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "show do natal caminhos dos sonhos leva encanto e diversao ao jardim sao fernando",
+  "titulo": "Show do Natal Caminhos dos Sonhos leva encanto e diversão ao Jardim São Fernando",
+  "fonte": "Prefeitura de Campinas",
+  "fonteUrl": "https://campinas.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY0x0emRMVlZfcWg1RlJrdXdEZVpycjFzc3dMeFhQMEZQN3N2cGpQZ0FEaHdZV2ZvSWVHYWh5dV9EUlY5RGhtaUdkX0VNaU9SemJ2SzIxaDFCRUJtcWduQXJKc0EwZU1Gb3JPX0VBVjRmel81VXg0clNwbV9FYjdSSzJab2R1Y3NWNG9aUXVZUG5GS3F1bEp6U0Zsckx0a1REbTNXY3RpTl9PdXZwTlVvMEpXVnFDLWhXQjhYaVNRUVY?oc=5",
+  "publicado": "2026-12-17T12:12:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2026-12-17T12:51:37.511923+00:00",
+  "tags": [
+   "natal",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "teatro municipal recebe 20a edicao do festival de teatro pra crianca",
+  "titulo": "Teatro Municipal recebe 20ª edição do \"Festival de Teatro pra Criança\"",
+  "fonte": "Prefeitura de São José do Rio Preto (SP)",
+  "fonteUrl": "https://www.riopreto.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQenJJdVZFRG1xS1IzdUJnbE5IdDh1X3FtNXdySkM5dWVuOHdod2w3Q19wTFh6NjFMazhRVTVSSzdEUnFlUEgzdFZMUWZ0WHM1anIwYmNzTUN1bGJMSTg4aDBMTUs4SDJKX25OZFBjMEtiTFV6U1Z0TUlxWElFeEpZMGFYX3laeEVwN0FSMEFFNUpndVNFSWRTMW4tSkhMUG43QlQ3S3Z3S2pJbVk?oc=5",
+  "publicado": "2026-12-17T07:20:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José do Rio Preto 2027",
+  "detectadoEm": "2026-12-17T12:51:43.320687+00:00",
+  "tags": [
+   "teatro",
+   "infantil",
+   "l-municipal",
+   "festival-outros"
   ],
   "enviado": false
  }
