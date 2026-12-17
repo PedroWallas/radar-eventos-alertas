@@ -1,19 +1,5 @@
 [
  {
-  "id": "cafe curacao em guaratuba vende ingressos do verao com matue panda e livinho",
-  "titulo": "Café Curaçao, em Guaratuba, vende ingressos do verão com Matuê, Panda e Livinho",
-  "fonte": "Paranashop",
-  "fonteUrl": "https://www.paranashop.com.br",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeFAxcUp2cDc2elAxRGpBcVEtUUdBeGtDWHR6bFF1QU9TR0VYejQ4YzlPS3MxQmJtaTVnclRJUnBGUTFHQVA3MHN0bjk4Y19uNkdrWnpwSHlWVlJfay12Q1E4bEZNV3ZQZVVmby03ZktJb0ZfM0FTOTMtV3dHR1pEOWdUQjNPcVFEYWNWWTgxUUJRY3pMdjgtZDliXzZzVDNt?oc=5",
-  "publicado": "2026-12-03T16:16:34+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Livinho\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T16:41:50.295441+00:00",
-  "artista": "Livinho",
-  "enviado": true
- },
- {
   "id": "quantos ingressos o capital inicial ja vendeu para show em estadio de sp",
   "titulo": "Quantos ingressos o Capital Inicial já vendeu para show em estádio de SP",
   "fonte": "Igor Miranda",
@@ -27188,8 +27174,7 @@
    "l-interlagos",
    "l-suhai"
   ],
-  "enviado": false,
-  "naFila": true
+  "enviado": true
  },
  {
   "id": "xuxa em sp em 2027 pre venda de ingressos para 5o show comeca nesta terca veja d",
@@ -27370,8 +27355,7 @@
    "motor",
    "f-anuncio"
   ],
-  "enviado": false,
-  "naFila": true
+  "enviado": true
  },
  {
   "id": "agenda:fugees-2027-01-16-3550308",
@@ -27818,6 +27802,23 @@
    "pop-br",
    "f-anuncio",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "exposicao aves botanica tem inicio no patio ciane shopping nesta sexta feira 18",
+  "titulo": "Exposição ‘Aves & Botânica’ tem início no Pátio Cianê Shopping nesta sexta-feira (18)",
+  "fonte": "Prefeitura de Sorocaba",
+  "fonteUrl": "https://noticias.sorocaba.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2V4ZmxDbWJOM3RvaVo2ZWtiZkNTOUphNEMtV2tHN0FrR3lOSUJjTTBrYlI4LUVtOGdXMl9HOFNlQzlDRFZEN2s2OGo0ZEV2WWZYLUhtNWxEQXNkd2JMajVjajlXRDdMdS1qdFZDLVdxVWp3Sjhyand6YWgzYjNTbW1CdzlRQUJ6aXFxdDNqMVlmcUxBckwyTEF2NHpuYUkycURrQ2N2UlR5MVZVVTA0bUdnV2FBcHM?oc=5",
+  "publicado": "2026-12-17T19:09:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira São Paulo Expo 2027",
+  "detectadoEm": "2026-12-17T20:04:48.782410+00:00",
+  "tags": [
+   "exposicao",
+   "abertura-loja"
   ],
   "enviado": false
  }
