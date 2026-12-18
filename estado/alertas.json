@@ -1,32 +1,5 @@
 [
  {
-  "id": "filme pernambucano inspirado em disco de martins e lancado em sao paulo com pock",
-  "titulo": "Filme pernambucano inspirado em disco de Martins é lançado em São Paulo com pocket show do artista",
-  "fonte": "THMais",
-  "fonteUrl": "https://thmais.com.br",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSV9aNWxBNk94ZERZbnJOZDVqWjhCZHY5NlV5eFZaZlN1RTJTelVGbWpZSGQxZzB5aWVGaDFlZEc5eWlrbDdpb3ZyUktCVWpaXzhQMklQMURuLVdLeG5NeXJlNjZqZGQzdzBLVkpsRGthdm04U0lMekptRUxYWWNibHVUQ2kwN01XWWphRnJfd3NGaFkxNUdmUXlwYWdPR3cyX2syMEh0T1ZDUERXSTllVklDdkVDZ3JodEtlUHRETzdMQTRqWGhwYUVkckU?oc=5",
-  "publicado": "2026-12-02T20:10:12+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-12-04T14:21:32.378725+00:00",
-  "enviado": true
- },
- {
-  "id": "jao e anunciado como atracao nacional do arvo festival 2027 veja data e valores ",
-  "titulo": "Jão é anunciado como atração nacional do Arvo Festival 2027; veja data e valores de ingressos",
-  "fonte": "ND Mais",
-  "fonteUrl": "https://ndmais.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNckY0Slp6RzZ5UW00LW1oSDIwYzI2dlk2Y2k4c0I0WHd4NVZ1TFVKb0R4Zm1sT0trdVFYOC00RDJheFhPU3VTZFFLTEdHQXRIOEcwWWIzN2RRNXZaQnJldmZtUG1FMmQwaVdHUW9mSVRRbUlvRVV0NlRDUndKZjZIREtFQjZma05TbHRxZkRCTFNleEFLbHdYdEFKMVJhM3NOcGNBeGZlSEhzUHJLR1NXR0wzMWRWekMxQjU3NmNnSFk?oc=5",
-  "publicado": "2026-12-04T14:13:20+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Jão\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-04T14:22:26.822051+00:00",
-  "artista": "Jão",
-  "enviado": true
- },
- {
   "id": "sandy e junior esgotam seis shows em sp e ganham declaracao de pedro andrade",
   "titulo": "Sandy e Junior esgotam seis shows em SP e ganham declaração de Pedro Andrade",
   "fonte": "Estrelando",
@@ -28089,6 +28062,46 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "fonte oficial: tokiomarine",
   "detectadoEm": "2026-12-18T15:06:19.783074+00:00",
+  "enviado": false
+ },
+ {
+  "id": "anime friends 2027 anuncia primeiro show no brasil de lisa cantora japonesa indi",
+  "titulo": "Anime Friends 2027 anuncia primeiro show no Brasil de LiSA, cantora japonesa indicada ao Grammy",
+  "fonte": "EP Grupo",
+  "fonteUrl": "https://epgrupo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNFAwdGR5bjJEUzZwVHpOM2p5eTljUVdSNGdkNnkxNUw2SzhLT1U4ZlhidXlIYk1hVUVwLXVWOEVwR1FUY0VUTXdjMHlEaGZzMlZvS2Itd29hOGhOYjlNUTBuV2Z4TllLd2RRamViZjNlWFFhU1M2SHYxa21KWE9oVl8yM2gxOFdTMndsbHZISFVNelAxWU5aUzhfaXhidVJqTEkzTWJkZGxsVW1vNExMcHFDNmlLdnZjX0E?oc=5",
+  "publicado": "2026-12-18T14:59:56+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anuncia show no Brasil 2027",
+  "detectadoEm": "2026-12-18T15:11:26.050372+00:00",
+  "anuncio": true,
+  "tags": [
+   "geek",
+   "f-anuncio",
+   "show-outros"
+  ],
+  "repetida": true,
+  "enviado": false
+ },
+ {
+  "id": "motionless in white confirma show unico em sao paulo em marco de 2027",
+  "titulo": "Motionless In White confirma show único em São Paulo em março de 2027",
+  "fonte": "Cultura em Peso",
+  "fonteUrl": "https://culturaempeso.com",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb1hDM3cyUS04NjlQRXJfNENxSkk3TzFpaS1EYjhjTzRHZzdSXzlZcG8ydVlSeDlFcmk0c2FPNXJtZ0psM1RBb2dnUzAxYkxla0dKZHU5MUs2UjR6amdSVXVrUE5xRkVYS1RZV0F1c2Fjbzh4T3F1dFE2ZUJvNmo5MzhYMW5vRktDNVN5bUVzcFd0VnVuZnFteW5lSFE?oc=5",
+  "publicado": "2026-12-18T15:00:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-18T15:11:40.461193+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.terra.com.br/diversao/musica/meu-sonora/rock/motionless-in-white-retorna-ao-brasil-em-marco-de-2027-com-show-unico,bdc5143589a4ce2a703226c012d6f499c4n2is00.html",
+  "tags": [
+   "rock",
+   "f-anuncio",
+   "l-capital"
+  ],
   "enviado": false
  }
 ]
