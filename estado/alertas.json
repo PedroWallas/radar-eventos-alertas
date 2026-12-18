@@ -1,37 +1,5 @@
 [
  {
-  "id": "agenda:menos-e-mais-2027-03-12-3550308",
-  "titulo": "Menos é Mais · 12/03/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34592/ingressos-para-menos-e-mais",
-  "publicado": "2026-12-03T22:52:19+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Evento novo na agenda",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-03T23:02:37.374302+00:00",
-  "evento": {
-   "nome": "Menos é Mais",
-   "inicio": "2027-03-12",
-   "fim": "2027-03-12",
-   "local": "Espaço Unimed",
-   "tipo": ""
-  },
-  "enviado": true
- },
- {
-  "id": "ana lua caiano cantora portuguesa faz sua estreia no brasil com shows em sao pau",
-  "titulo": "Ana Lua Caiano: cantora portuguesa faz sua estreia no Brasil com shows em São Paulo e no Rio de Janeiro",
-  "fonte": "Sou Mais Pop",
-  "fonteUrl": "https://soumaispop.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcjE3MW0yTURyR2ttLVkzQ3RkVjdzRUl1NlJYNGFmV1JEZ016eHotWG00QlptVnhnNmxGek1tclZBMUlzbGVMNHZnaktJd3RXcGpOZ3pYU2RpQ3JqY2dqLW1CTmlPcVZHRmVFcEZLdnpRekFpc1lHZ0k0M091VkRlRlBLMmV3cm4zd09jUENYdFR4MzhWMVhvTm9FOVRjZW5ZVjdZci1DZFFSeDdHckMtM2ZPb1Y2WVNGU2I4TFpmWmt2RnE0M3lDVFR6RlY4WERlTlhvNHdKTQ?oc=5",
-  "publicado": "2026-12-03T16:29:54+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival música eletrônica São Paulo 2027",
-  "detectadoEm": "2026-12-03T23:11:46.688573+00:00",
-  "enviado": true
- },
- {
   "id": "estacao verao show promete agitar praia grande no mes de janeiro",
   "titulo": "Estação Verão Show promete agitar Praia Grande no mês de janeiro",
   "fonte": "Globo",
@@ -27961,6 +27929,41 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sp registrou na quarta feira o 3o maior volume de chuva em um dia de dezembro na",
+  "titulo": "SP registrou na quarta-feira o 3º maior volume de chuva em um dia de dezembro na história",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTlc0OGZ0clZmaTJ4VXpWVDRVLTN2ZlhYalRxYUlaOGxZbHozbXdfbFNIeTBhMjM0LTVocWdBMXpQM3VLcXd6UHdBZEdnWDIzLThZT0VKbjVfdWhBRGlXUl9vUy1WYVF5eXM5N0VtaEVqckJhUmhSOWkxd0xGc21Nb3AxaEp4UmlnaHZOQkJlS2ZIQWdxMTdxRjY3SXlMVXY4MmRiTzM2WURGdW5Bd3I0UlVweEdHaHFmUHBGdGNtd3lPSjJRTVo5U0RORU9tdW1DVFBzbDR1VVVKRXN4QXpDb3Jn0gHwAUFVX3lxTE1qNTNHVDAyaVZOenFoU0lwVGFJSHZneGpvMDVmTVJ5OXZhRDBramRxazlCNlRZVEpXT21MM3A2THkzX0JHWFJhaXptbjA5VVRKTk0tZDB1MGhzaDhKOVlMV0hvVy1HZzVtSjF0cnhmcWI5eFR1SEJROVdHYWJNU09JMnhYZjdRVWdiY0ctb0xESFBZT0M4SWw1T2ItdFBXTG9vN05mVlY4WTZxWUxFR1hWQ1ZxME50dS12V1BpZjh0dDRmNF9RRmRYQXoydlFqMENXcVI0UEhiLWgtOWV3emR0dUxJV1ZpbU1sVXR5OVp1WA?oc=5",
+  "publicado": "2026-12-17T22:43:53+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-18T06:20:57.460443+00:00",
+  "tags": [
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "confira o transito nas avenidas e rodovias da regiao de campinas nesta quinta fe",
+  "titulo": "Confira o trânsito nas avenidas e rodovias da região de Campinas nesta quinta-feira",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQcEh2UEdmM3R3UmJ3MkJmOFNuY1pKWHhvbmV6NGlYWGtYb2ZZTmNLNm82NkppcWhKS09mR0xldDJaVWtDRFJRTmZjMDZMdHRiZS1qYk10SF95SDFPUWhBZGJVcG9VUkN2aVpPazdsd2NndDQ2NGZROHJwZElTNFFxTUVURjBUbUE5RWFxOWtya0t3NkZYNjBvTnVhSTFJSDcycnliUURxYWNsQ1pNYmhIcGNGcUd4TXljSURGSHp1MndnTkl3S1dockhpZ2JjWGhTRmx0c0p2ZWdrb1ZnT2xkQUlYWHkzbTc4bkY5UHZqYWd5WmQzSGFCMHVDcDFTOVY2TkVVbWU0OFdkcnlRZTJQWkQyWElYSVXSAaYCQVVfeXFMT0JKazNKQ2pFazNiakFJM3hySzEyVV9ZTTNQeG5ZVzBXbUFaZFRBT2lfT21Ea016NEt1STRuaDBCUWZNOG1EQ2JFSjNhTXVYS3BLZjlEcVA2S19vR3hkVXA0LXVZb3FiSll4bTJsT20wNmpySXhfRzR5SFJHZVprWUlYQ3Zudm4wb0tPSjQ5X3ZMR1NOcVV3RTNiOXNqQkY5Y3lqakxvbWJtakZVZUJvMVJsTFFVaDhGS21zcm5JRC1XengtcFNJTWlFMDZRS2gtRC1SS1g1SG9JWlp4Nk4wRnJKQ0tMaUk5MVBwampSdXQxTnN5Y3hhc3FQcWxGRHdaTTRUSHlhMEJTb0lVbXRiRlZfSXRUX29OOHh0SkhIc3dTdmk3RjRB?oc=5",
+  "publicado": "2026-12-17T11:53:42+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios Campinas 2027",
+  "detectadoEm": "2026-12-18T06:22:48.856037+00:00",
+  "tags": [
+   "transito",
+   "rodovia",
+   "l-interior"
   ],
   "enviado": false
  }
