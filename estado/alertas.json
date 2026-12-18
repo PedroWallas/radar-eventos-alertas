@@ -1,38 +1,5 @@
 [
  {
-  "id": "regiao de campinas tem programacao natalina shows festivais e espetaculos gratui",
-  "titulo": "Região de Campinas tem programação natalina, shows, festivais e espetáculos gratuitos",
-  "fonte": "Zatum",
-  "fonteUrl": "https://www.zatum.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ1ZwUmlCZS1TTlZWWHloWWdhZF9jdnpuUzRmM2dXaWw5VnJaa0NOcG0zY0xDTGJYbk54U0NhNUJtOUM2ekZiRTFYQ2xRaUxCbXJsdWdQOUdnZy1rSXo5Q2llVVhDdXF0MmxhWUotRDV1V0R5N0phaVB0LVJ1REtueXpoOFluazROM1NTaEZhUVJxd2lPU2gzNTJ4MGtCRXlwMDBZVDVyREc5OE9ySncwUEpVZkJ5cllqdC1KWUFMRQ?oc=5",
-  "publicado": "2026-12-04T15:08:44+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival Campinas 2027",
-  "detectadoEm": "2026-12-04T19:01:33.830322+00:00",
-  "tags": [
-   "show-gratis",
-   "gratuito",
-   "natal",
-   "f-guia",
-   "l-interior",
-   "festival-outros"
-  ],
-  "enviado": true
- },
- {
-  "id": "fonte:ticket360.com.br/evento/34626/ingressos-para-tattoo-week-sao-paulo-2027",
-  "titulo": "Ticket360: Domingo · 21 Novembro · 12h Tattoo Week São Paulo 2027 Expo Center Norte São Paulo / SP",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34626/ingressos-para-tattoo-week-sao-paulo-2027",
-  "publicado": "2026-12-04T19:11:55.506826+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-12-04T19:11:55.506826+00:00",
-  "enviado": false
- },
- {
   "id": "starship anuncia primeiro show no brasil com sucessos dos anos 1980 veja precos ",
   "titulo": "Starship anuncia primeiro show no Brasil com sucessos dos anos 1980; veja preços dos ingressos",
   "fonte": "96FM Bauru",
@@ -28239,6 +28206,40 @@
    "f-esgotado"
   ],
   "repetida": true,
+  "enviado": false
+ },
+ {
+  "id": "feira hippie de natal amplia horario de funcionamento ate as 22h em campinas",
+  "titulo": "Feira Hippie de Natal amplia horário de funcionamento até as 22h em Campinas",
+  "fonte": "Prefeitura de Campinas",
+  "fonteUrl": "https://campinas.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZF9Ga2lGMTBnQ29zclZhQUZrUndlX3VibG9vQ1ZFV194aEVvUlRwbFFhdWtNUWVQbzhEdExNS3BCaG5zQkdWakRXanpHUzRhYnVxbkl5WW9xNWVXYjRuR3VvT0hHU1NCT0xQVFBuTV9YczlXVUFpNkZERkZ1QURzNC1ZS2I2ZmNvdm5KSDlORmsyaGNsMHkwS0VfNUhrMUFTZjZ6VEhDa1BUajVDeHYxUXRfLW50MkFsaVpn?oc=5",
+  "publicado": "2026-12-18T19:26:58+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2026-12-18T19:41:46.929424+00:00",
+  "tags": [
+   "natal",
+   "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "felipe amorim agita rio preto neste sabado com show repleto de hits",
+  "titulo": "Felipe Amorim agita Rio Preto neste sábado com show repleto de hits",
+  "fonte": "Gazeta de Rio Preto",
+  "fonteUrl": "https://www.gazetaderiopreto.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOWpkampldThRbXZiclhkN3BxTU9YZHhzWFhFRnA2Z1h6UmtwYnFvbTJ6a2IzZXZDT0F6YmpQT25GZ0tVcUFFdjltYXlvb0xTS1ZIaFpBOTZOR0ZCZVdsMXVEb3R5Ulkxa0N1LVRhUXhucE05R0dING9rRDZEU3N6ZEhSdWJvRUJ0NFB4NGd3YXNIcktzVWJCM1RKTkdfMFU4YW5xUVBDNA?oc=5",
+  "publicado": "2026-12-18T18:28:12+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José do Rio Preto 2027",
+  "detectadoEm": "2026-12-18T19:41:52.582269+00:00",
+  "tags": [
+   "l-interior",
+   "show-outros"
+  ],
   "enviado": false
  }
 ]
