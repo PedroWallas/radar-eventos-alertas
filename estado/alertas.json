@@ -1,20 +1,5 @@
 [
  {
-  "id": "cara delevingne cancela shows na argentina e chile e desembarca em guarulhos",
-  "titulo": "Cara Delevingne cancela shows na Argentina e Chile e desembarca em Guarulhos",
-  "fonte": "Metropolitana",
-  "fonteUrl": "https://www.metropolitana.com.br",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU1V1akxGM2wwUjdZVTJJRUdhbENtUzRucnVJLUpaR3FHWnZGMGNMaGgwX0Y1dHU3N1RfUFJDTXBtUlFNLWppc2RCM0E1MTl2OThyWWh2OTFBUTY3V1pELUFfNlhCdUNwX05yRkFjS0dBRzZOUnl2TkV4cnFtWTk5OHFoMWVHVkZ3OExRcGhtSS0tc2s5OGhyN0VyWnNGd09mRGFHbGtLOFlqeklxTGFmckQtUTlyMm9iZ05XYWkzWWlUcVpDem5Z?oc=5",
-  "publicado": "2026-12-04T17:32:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "anunciado festival São Paulo line-up",
-  "detectadoEm": "2026-12-04T17:40:51.230550+00:00",
-  "tipoAlerta": "mudanca-data",
-  "linkReal": "https://www.metropolitana.com.br/noticias-da-musica/cara-delevingne-cancela-shows-na-argentina-e-chile-e-desembarca-em-guarulhos",
-  "enviado": true
- },
- {
   "id": "greve no metro decisao sobre paralisacao sai nesta terca feira",
   "titulo": "Greve no Metrô: decisão sobre paralisação sai nesta terça-feira",
   "fonte": "Gazeta de São Paulo",
@@ -28205,6 +28190,26 @@
   "tags": [
    "pop-br",
    "aeroporto",
+   "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "museu da lingua portuguesa tem nova exposicao estacao ferias e ingressos gratuit",
+  "titulo": "Museu da Língua Portuguesa tem nova exposição, Estação Férias e ingressos gratuitos em janeiro",
+  "fonte": "São Paulo para Crianças",
+  "fonteUrl": "https://saopauloparacriancas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNm9nYk1sN1VXR1dvLUJrdlV2UUZ3OWM4T3NLcFFxS0pOTFZkYkszMEVwTWhSM3EtbV9nMHhhME9KMGtDeWVVNC1vQl9WOTZtOVBxMS13cUliS0lJTHN4YlVzR3VuMTJOb05hMWZoV1V2RXRjYzZZTThDNFBPY29taw?oc=5",
+  "publicado": "2026-12-18T18:07:31+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira São Paulo Expo 2027",
+  "detectadoEm": "2026-12-18T18:31:44.373205+00:00",
+  "anuncio": true,
+  "tags": [
+   "exposicao",
+   "gratuito",
+   "feriado",
    "f-venda"
   ],
   "enviado": false
