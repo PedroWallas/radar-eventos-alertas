@@ -1,24 +1,5 @@
 [
  {
-  "id": "vomitory inicia venda de ingressos para show em sao paulo em marco de 2027",
-  "titulo": "Vomitory inicia venda de ingressos para show em São Paulo em março de 2027",
-  "fonte": "Agenda Metal",
-  "fonteUrl": "https://agendametal.com.br",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTc0cFpzSVZ6QktkelJOdEF1Z1lXaFZsTW00Um0xR0I5NXdlWTUwR21uWm1ZTGY3TG1HX3JEZExQRkVnN1REaFNQcFpORWE5bG1sYmgzbmFuODJFMjJTSjYyazRqUU1EQTdLM0U5MjhNTW13U1lfSXB6TmgybmhUQUNsUzlldHFlc2lFdmF3NFJRVkxxN21lVUdUdVZCNFEtc1l2Xw?oc=5",
-  "publicado": "2026-12-04T21:39:53+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-12-04T21:51:19.865260+00:00",
-  "anuncio": true,
-  "tags": [
-   "f-venda",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "veja tudo o que aconteceu com sandy e junior desde a ultima turne em 2019",
   "titulo": "Veja tudo o que aconteceu com Sandy e Junior desde a última turnê, em 2019",
   "fonte": "Estrelando",
@@ -28239,6 +28220,23 @@
   "tags": [
    "sertanejo",
    "rh"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ceasa e feiras em braganca paulista mudam datas no natal e ano novo",
+  "titulo": "Ceasa e feiras em Bragança Paulista mudam datas no Natal e Ano-Novo",
+  "fonte": "Atibaia.com.br",
+  "fonteUrl": "https://www.atibaia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNktSX3dPbjEzVE1XdHhCY1NIYi1TT044UnczVGI1cng1MzFxcFN3QTdOa200ckxHUnNfODBYNlh2S1NCNDBING1MVVotekNobFhxUkpkRU9fOVUwdkVsLVZma19uNHpLeC1qa2N5N0ZQZlV1VU56eXdUc2hXN0RjckZ6ekdvQXdYb094amtlTG1zUGFaQzJjZERJZXlLeldydHlRaw?oc=5",
+  "publicado": "2026-12-18T19:36:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Avenida Paulista evento 2027",
+  "detectadoEm": "2026-12-18T23:41:50.654845+00:00",
+  "tags": [
+   "reveillon",
+   "natal"
   ],
   "enviado": false
  }
