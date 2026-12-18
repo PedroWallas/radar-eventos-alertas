@@ -1,19 +1,5 @@
 [
  {
-  "id": "mpsp mira grupo suspeito de movimentar r 270 milhoes e elo com cv",
-  "titulo": "MPSP mira grupo suspeito de movimentar R$ 270 milhões e elo com CV",
-  "fonte": "BNews SP",
-  "fonteUrl": "https://www.bnewssaopaulo.com.br",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSTNQNG5UbmlYazdJNU9tNWhlQm5Idlo4SzNCa3B1NXVtakp2a3FjblpHbzlMdmYyUmJkaTZsbE5KWlJuYnV6RVZfUmxvdFh1ZlBZVllWS1hhblU5RjFCNVpsVkgxT0hqVG1FQkRrYVJzZDByR2Y5X3dGenhOaEF0WVNsTXdQem1VT2hfbi1faTFuQjZRVEhrNHNNXzlRbUpIVW80N0hmbERkTWFEMzlDQk1NT2ZxcVpvdjRtT0gxWlluaXY20gHKAUFVX3lxTFBkZW44VDU3WWpXMGx2X1VXdnVhZnBqblVNYm4xZDloZXdobkNXVm1kM2NKTG43QWd5VVFzaW9nUmhkSFF6WWNJLTJIcVY2TnpPbUtJWjVza3lNeHBNTzhyc0hDTGpZd3UwYlBZRGhGSGRUdFFGa2Y3Nl9hX1lTMEZUeWlpbUdSdF91YnJ3bkRTMzB3ek1KSmU1a0lOQ3hlZ2J5VnBfd2ZuUDUtNHBXLVdiUDJ6azlxV2JaSks4SEJfclZTRVI2RVJrYXc?oc=5",
-  "publicado": "2026-12-04T10:23:01+00:00",
-  "prioridade": "COMERCIAL+",
-  "rotulo": "🏨 Hotelaria em SP: ocupação e demanda",
-  "busca": "show São José do Rio Preto 2027",
-  "detectadoEm": "2026-12-04T17:21:18.544052+00:00",
-  "linkReal": "https://www.metropoles.com/sao-paulo/mpsp-mira-grupo-de-sp-suspeito-de-movimentar-r-270-milhoes-e-elo-com-cv",
-  "enviado": true
- },
- {
   "id": "cara delevingne cancela shows na argentina e chile e desembarca em guarulhos",
   "titulo": "Cara Delevingne cancela shows na Argentina e Chile e desembarca em Guarulhos",
   "fonte": "Metropolitana",
@@ -28201,6 +28187,25 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa abre venda de ingressos para o show de o ultimo voo da nave em brasilia",
+  "titulo": "Xuxa abre venda de ingressos para o show de “O Último Voo da Nave” em Brasília",
+  "fonte": "Blog Glau na Capital",
+  "fonteUrl": "https://glaunacapital.com",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2dKN2lRcDBmd3kxWTU3RENLOWp2WEVkV1ZlWFQwZFFLWm9kUE45bXp3ODlTVUdoOWVPWlNjTThYUE5yV0ZaV0pLWVQ3Y1kwLXp4Y3o0eDBrejUtLWc1RTVsNmM2WlZPZzYtb0duaUZsVWdPdkFNXzlNQU9ranFyUFp3d2lfQkZVclNKRFhvOUgtUVNUb2RKc2g3dFdCbGpycXZtRzVGMEFubG5IcmpYOGZsT0I?oc=5",
+  "publicado": "2026-12-18T17:44:40+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-18T18:23:50.829340+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "aeroporto",
+   "f-venda"
   ],
   "enviado": false
  }
