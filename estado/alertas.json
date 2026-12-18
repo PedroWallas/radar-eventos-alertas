@@ -1,19 +1,5 @@
 [
  {
-  "id": "sandy e junior esgotam ingressos para os unicos seis shows em sao paulo",
-  "titulo": "Sandy e Junior esgotam ingressos para os únicos seis shows em São Paulo",
-  "fonte": "No Cariri Tem",
-  "fonteUrl": "https://nocariritem.com.br",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUJQZVFEZy1KOEJEQWVaSE92d0ZZanR0TXNlUVBRTmR1WWlfNTBseXBEUHhyYTdFSlowZ3lUZC1DUURPV0Zrc0xTdERmemxZQmVfREduMnhGeW9IM09icjVlVktTMkp3MW9QWkhSOVRkTXJRRUtBYl90TUtnQTVOUE1fZktKaXJmRWVUWDZjal9ZRl9haTlWYmZYWFBTZXdL?oc=5",
-  "publicado": "2026-12-04T12:33:02+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival São Paulo 2027",
-  "detectadoEm": "2026-12-04T16:01:36.117057+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "sandy e junior esgotam ingressos de seis shows em poucas horas sao carlos no toq",
   "titulo": "Sandy e Junior esgotam ingressos de seis shows em poucas horas - São Carlos no Toque",
   "fonte": "São Carlos no Toque",
@@ -28170,6 +28156,25 @@
   "detectadoEm": "2026-12-18T16:22:19.506610+00:00",
   "tags": [
    "beleza"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "angel du t volta ao brasil para show em sao paulo brasil",
+  "titulo": "Angel Du$t volta ao Brasil para show em São Paulo — Brasil",
+  "fonte": "Cultura em Peso",
+  "fonteUrl": "https://culturaempeso.com",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOWZvWUctSFBVRmtMZ211UUUzeXNUbjlfWU5hSUp3TndSckl6QVoyRE9lWlpESGQwZDJtYWpGZWJtTTZpMmdCcTZCaWlxZlY3NEhpZjdQbGJpSkZZeXluNWhCdDdKdW9kZ3J5dVVHektoTllodG1DT2N3STZIZ1RZWUhJeERDR2wzdVE?oc=5",
+  "publicado": "2026-12-18T16:46:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-18T17:00:48.939797+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
