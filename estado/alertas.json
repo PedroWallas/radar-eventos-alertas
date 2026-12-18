@@ -1,19 +1,5 @@
 [
  {
-  "id": "luan santana alcanca marco internacional com show esgotado em portugal",
-  "titulo": "Luan Santana alcança marco internacional com show esgotado em Portugal",
-  "fonte": "CARAS Brasil",
-  "fonteUrl": "https://caras.com.br",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTEMxTUFEakgybFRFR0JkMEZTSER5NWQ3eGYyNVRqU1NBYUpHU29NNGhaOXNtNVdzOEo4TUxuX3ZMbFRDZGRMVXdTLW8xNENib2ZSdFpFdGU4YlZYZzZWRnJYY0paOXJRMERpSDU3S2lnUmdsc2prUTBDRXE4REtPN01DUmxKeVc1cFlMcXVtX3QtOHppcXlxdm9WZ2dyLXJvQkFLRkhSTQ?oc=5",
-  "publicado": "2026-12-04T15:15:15+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-04T16:02:42.087951+00:00",
-  "artista": "Luan Santana",
-  "enviado": true
- },
- {
   "id": "cara delevingne chega a sp para show no primavera sound",
   "titulo": "Cara Delevingne chega a SP para show no Primavera Sound",
   "fonte": "Billboard Brasil",
@@ -28181,6 +28167,26 @@
    "chuva",
    "calor-frio",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "latam cancela 11 voos em congonhas e passageiros enfrentam filas em sp",
+  "titulo": "Latam cancela 11 voos em Congonhas e passageiros enfrentam filas em SP",
+  "fonte": "Diário de São Paulo",
+  "fonteUrl": "https://spdiario.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFFfcjRHMGJHVGdvOTlEMjlweFUyNGVRNVAzMzhfNjhMb05lMWVsNWZuVEJTZV9zcUZzMzhQamJCNkRTUlRsaTNkdHRDcWNGVUFFSGZHYW5tanFsUVllZ2Q3cmtubElQRS1GWFRralZqYlU1QUxyNmxBWklwMzEzOFVPZ1lpNTVpWDcyN2R3Z2JHRF9fYnQ0QjdUeEJsVFMwVEF2NXVDQ0plMHBqaG1BaDg0cDM0ZUtvd00xWHhHR1DSAcYBQVVfeXFMTXMtUUd2QUtjc2hSUHhobzNoa1N3akxveFZVazRfWTh4Vk5qMUVORDJTSTJHX1VFZmtaVG1vbHpTa1hlWE5jYWFUZ1hpb2o2VFgwU1hXdUxsY2VydGNCWW85THRSVVhsVzhpVzZWR05nWTlMYmNVLUdoS1R3TWgzSmZIVk5uODNTUWhDTTRIX0FkQ1c3d003b2c3WVVhd2RyeUpTWE5vY0doV2NLZjVidmVpTEwzb1RUeVZhNHdWcWM1eG9IMnV3?oc=5",
+  "publicado": "2026-12-18T16:55:50+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "Copa do Mundo Feminina 2027 São Paulo",
+  "detectadoEm": "2026-12-18T17:21:48.782565+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/18/latam-cancela-11-voos-em-congonhas-e-passageiros-enfrentam-filas-para-embarcar-em-outros-avioes.ghtml",
+  "tags": [
+   "aeroporto",
+   "f-cancel",
+   "l-capital"
   ],
   "enviado": false
  }
