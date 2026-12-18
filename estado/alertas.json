@@ -1,40 +1,5 @@
 [
  {
-  "id": "noroeste inicia a venda de ingressos para o paulistao sil 2027",
-  "titulo": "Noroeste inicia a venda de ingressos para o Paulistão Sil 2027",
-  "fonte": "96FM Bauru",
-  "fonteUrl": "https://96fmbauru.com.br",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1B0YjFOQ1FnczNGaVhpbTc0bks3dDRRZ095SGIyYUdMZ2pyWkdVeTl2QzdpaG1WNTB0U2N0WFJWTWNQejhLQmJDNVJtdGI1dEZSVmtRekRMNjBaUWo5OVpsTXBVYzItendYZTVuWVFFeWNfQ1pTb0dXVVdqU1lkWW54X2RWUmRLX3RJTUhkclY?oc=5",
-  "publicado": "2026-12-04T14:30:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Bauru 2027",
-  "detectadoEm": "2026-12-04T20:41:23.131104+00:00",
-  "anuncio": true,
-  "tags": [
-   "futebol",
-   "f-venda"
-  ],
-  "enviado": true
- },
- {
-  "id": "diadema completa 67 anos com shows historia e planos",
-  "titulo": "Diadema completa 67 anos com shows, história e planos",
-  "fonte": "Portal ABC do ABC",
-  "fonteUrl": "https://www.abcdoabc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcm9QRDdJdkcydWRWdXMxZkk1M0YzUGRNR0dDZnJhMS1vMWVsTzRPWXk2MWR0TURDVTlqamVWdHpiNUtyaWVlYlZDNFY0dV9jaVFZUWNlQ1JlNnp4S1JuM0JlY25Mb2lHSlJPVmplZjVZNF8yay11RXE3REVWaGZKMQ?oc=5",
-  "publicado": "2026-12-04T20:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show São Bernardo do Campo 2027",
-  "detectadoEm": "2026-12-04T20:41:29.048790+00:00",
-  "tags": [
-   "l-grandesp",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "festival petiscaria segue ate 13 de dezembro na baixada santista",
   "titulo": "Festival Petiscaria segue até 13 de dezembro na Baixada Santista",
   "fonte": "Jornal da Orla",
@@ -28244,6 +28209,41 @@
    "aeroporto",
    "f-cancel",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "arch enemy traz turne back for more a audio em sao paulo",
+  "titulo": "Arch Enemy traz turnê “Back for More” à Audio , em São Paulo",
+  "fonte": "Cultura em Peso",
+  "fonteUrl": "https://culturaempeso.com",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaFJ4WXJSQzhvaVlnOG5TME5CbVFfOS02cW9JX28zWEdGcTN1WmdTUldVa2cyQTRKT0dQUko3ZVhsRVBEVXVDYVpiNThqcXBaUkFmTjI3dHB5NV9RUzFUOGI2SnZLZW81Zm52UFVndEdDUUVmOEpMYVRKRHdFOFlPbm11Wlh6Nk1HSFdB?oc=5",
+  "publicado": "2026-12-18T21:13:12+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-18T21:30:49.843067+00:00",
+  "anuncio": true,
+  "tags": [
+   "rock",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "marcelo portugal abre o jogo sao paulo acelera busca por reforcos para 2027",
+  "titulo": "Marcelo Portugal abre o jogo: São Paulo acelera busca por reforços para 2027",
+  "fonte": "Blog do São Paulo",
+  "fonteUrl": "https://saopaulo.blog",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM3NMZ0lodU1oN1VTWWlXbzM0Qm1VYkJUS1hkNlBNTllwLVppTlNEVEt3akNpSXNKZUM5RVpPQkdKajI2X1V5LWJIZ1AwNmZpeVFSOTNCRG9MMTVHTHlaRjBlb3dyS1k4QU9ZNkpqRTl2RmZQSmNpNW5SbzVlS1diZ3M3WGcyZXZUZUNKLS16WWZndjg?oc=5",
+  "publicado": "2026-12-18T19:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-18T21:30:53.219794+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
