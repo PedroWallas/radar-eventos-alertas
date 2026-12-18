@@ -1,33 +1,5 @@
 [
  {
-  "id": "olimpia vai receber festival mundial de criatividade em 2027",
-  "titulo": "Olímpia vai receber festival mundial de criatividade em 2027",
-  "fonte": "Diário de Olímpia",
-  "fonteUrl": "https://leonardoconcon.com.br",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUhHbFpvcU1MX0pQUDdfR3BvRnhvUWxNLU5DT1BFVElZYmdDVjdNUGpXYkJwUG83WUJpR3JLelZnWVdaRF8xNTJZWUcyaERnSzVlNDBfMXBsZ0xmVFhnTVVKblFaT1dkNTFlQ3doQWIxNmFtdXRnckZxWTR0N3A2TUJUWnlTUVUzSXRnR3dBZVJwelpOdkZkRw?oc=5",
-  "publicado": "2026-12-03T20:09:45+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "evento de turismo São Paulo 2027",
-  "detectadoEm": "2026-12-03T20:21:09.565109+00:00",
-  "enviado": true
- },
- {
-  "id": "sesi anuncia shows gratis com tassia reis mpb4 mariana aydar e paula lima",
-  "titulo": "Sesi anuncia shows grátis com Tássia Reis, MPB4, Mariana Aydar e Paula Lima",
-  "fonte": "VEJA SÃO PAULO",
-  "fonteUrl": "https://vejasp.abril.com.br",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMXphbzZ3Vk5fN29zYmJjMlN3RFRYUFhZRVRoZFB6bVlnZ05CaHJVRWFFUHUxRVhPYlVkejd5MFM5dFdxaDJfdmlpelZiVFpuVXZLYXhzX3pWSHplN0R2TndJOC1CWWptQjktR3loWG5BRGh3ejEyMzdrcXJIdzJ5NW1QYk1PZGtDaUtZMGRaN2tTcXUxWFQ2ckJ4eHFzd2EtSnVkT1VlU2RLMlJsOGVR?oc=5",
-  "publicado": "2026-12-03T20:18:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-03T20:30:41.687540+00:00",
-  "anuncio": true,
-  "linkReal": "https://vejasp.abril.com.br/cultura-lazer/sesi-shows-gratis-tony-tornado-cordel-do-fogo-encantado-tassia-reis/",
-  "enviado": true
- },
- {
   "id": "centro de convivencia recebe feira hippie de natal todos os dias ate 24 de dezem",
   "titulo": "Centro de Convivência recebe Feira Hippie de Natal todos os dias até 24 de dezembro",
   "fonte": "Campinas.com.br",
@@ -27915,6 +27887,43 @@
   "tags": [
    "f-anuncio",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "show de roberto carlos em sao paulo muda de data apos cantor ficar doente",
+  "titulo": "Show de Roberto Carlos em São Paulo muda de data após cantor ficar doente",
+  "fonte": "tmc.com.br",
+  "fonteUrl": "https://tmc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmdWQVY3TDJRbjhwNGVRMFV2OWJFX1pzRl85LUlGYlYwcFZWaTJGMFVZTE9qemRnQzRoRkdqdUNtUlUwbFAxM3ZzNW05YWt3VWplaVlRcG5EYUNPVGRQaVZPYnRiN3kxM2x3REFtU05LVlVkM21oVmxaUHBoN1NXb2RYZXl2a1lXZVVkVWpwOVU1M0J4Q0dLRQ?oc=5",
+  "publicado": "2026-12-18T01:18:30+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Eventim show São Paulo",
+  "detectadoEm": "2026-12-18T01:42:29.133959+00:00",
+  "tags": [
+   "pop-br",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "djavan e confirmado no planeta brasil 2027 veja atracoes e ingressos",
+  "titulo": "Djavan é confirmado no Planeta Brasil 2027; veja atrações e ingressos",
+  "fonte": "SouBH",
+  "fonteUrl": "https://soubh.uai.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ0IyS0NxM3BQdEJzYWhaSjlSZ2tHSFJOTVBDcHZhY0h3UWxrLUZTVVA5YW5EU0E5SVdfQS1vS2N2bU83X25OM2ZONFJpZFNRNUlGS0hhakdENFhOTzIzQ1ZRbzA4YlBEYl9hLUhCeWk0UXhoRnBSaC1XejY0VG1pWExVQ1BUOU1CdEhDYV93?oc=5",
+  "publicado": "2026-12-17T12:57:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Djavan\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-18T01:45:15.800217+00:00",
+  "artista": "Djavan",
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-venda",
+   "f-atracoes"
   ],
   "enviado": false
  }
