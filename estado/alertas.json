@@ -1,44 +1,5 @@
 [
  {
-  "id": "fbc lanca album skarnaval com 14 faixas e show em sp",
-  "titulo": "FBC lança álbum 'Skarnaval' com 14 faixas e show em SP",
-  "fonte": "Billboard Brasil",
-  "fonteUrl": "https://billboard.com.br",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BeC0xb09FT1hxQnRhbk1sRF9vV0MzbVhQTFhyTzFPNW56YlVwVjY1Q1ZKOEYweVl5S0JqbU84bGFCbkdSZTdGaGxVN2dxMkZuT3VnTlNpZWJWVFlKdnRjTG14OTM1VW5ENHVXOQ?oc=5",
-  "publicado": "2026-12-04T14:11:48+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show rap trap São Paulo 2027",
-  "detectadoEm": "2026-12-04T15:51:48.060218+00:00",
-  "enviado": true
- },
- {
-  "id": "sandy acena para fas em sao paulo apos esgotar nada e por acaso",
-  "titulo": "Sandy acena para fãs em São Paulo após esgotar ‘Nada É por Acaso’",
-  "fonte": "Billboard Brasil",
-  "fonteUrl": "https://billboard.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yMk9xb210T2JzZDNmMWNJckh4NnZ0alRQYVI2MEJYNnJ2R3g1T0dXM213X0xVR2dQTUUxYXBVZnZoMVg3ZWxINkNiQW5oOU04WWlOdy1JZC00bzRQWVJLSUYyVUJtSHp2aHc?oc=5",
-  "publicado": "2026-12-04T14:51:04+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show rap trap São Paulo 2027",
-  "detectadoEm": "2026-12-04T15:51:48.060563+00:00",
-  "enviado": true
- },
- {
-  "id": "grupo mxf assume representacao exclusiva da rerode no brasil e anuncia quatro mo",
-  "titulo": "Grupo MXF assume representação exclusiva da ReRode no Brasil e anuncia quatro motos elétricas para 2027",
-  "fonte": "Show Radical Motocross",
-  "fonteUrl": "https://www.showradical.com",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSzBnTHRVNXFoa1BNOFNEb3BIaThpWTltU3BfMkxWSUFzc3ZTTE82RjljUGJXaWJCcEg2bC1xRnZfUzIwWnhBQXhnMEtWV1dGX0o4V1pGdFpVeUkyQzZYU0ViN0s5S2tuWWd0XzREUXFnYzg0NjEzMk1TT1lZT0tiMFVvS21mRDRZNHBKY2dwN0tyS0owN0xOS2ZjaU1kZkpqa0tlVDdQbnlqOVRoUV9WVTdxTnNFTEI4N3ZEYldoUEZsTEVXVW1sYTJ0ZWk?oc=5",
-  "publicado": "2026-12-04T15:49:28+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🌎 Show no Brasil (confira a cidade)",
-  "busca": "anuncia show no Brasil 2027",
-  "detectadoEm": "2026-12-04T16:00:45.550194+00:00",
-  "enviado": true
- },
- {
   "id": "sandy e junior esgotam ingressos para os unicos seis shows em sao paulo",
   "titulo": "Sandy e Junior esgotam ingressos para os únicos seis shows em São Paulo",
   "fonte": "No Cariri Tem",
@@ -28158,5 +28119,58 @@
   ],
   "enviado": false,
   "naFila": true
+ },
+ {
+  "id": "sao paulo vive mais um dia de caos com metro com velocidade reduzida",
+  "titulo": "São Paulo vive mais um dia de caos com metrô com velocidade reduzida",
+  "fonte": "Brasil 247",
+  "fonteUrl": "https://www.brasil247.com",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZHJGbFQxelJIQy1peU80Zm5vSmU3SnlvcUZIbUpid25qSWs1dXE2WnphbWJPN0J1cTJWZUlOdEVlUmFESmZoNU8wZnRuVkdkLUpDWHl1QVhUWFV1Tm96SFZRdTlNVFJmVmZONTNXNDZtXzdhdXVLUTdMM3NEYlNzV1ZBNDdib1NseGFnSmFtNkdNOHA2R3g1RjJDQ0paeXpVVGo1WmZR?oc=5",
+  "publicado": "2026-12-17T12:06:28+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve metrô São Paulo",
+  "detectadoEm": "2026-12-18T16:20:56.065625+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.brasil247.com/sudeste/sao-paulo-vive-mais-um-dia-de-caos-com-metro-com-velocidade-reduzida/",
+  "tags": [
+   "metro",
+   "falha",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "esta chegando a hora sao bernardo abre oficialmente o sbc feliz nesta sexta feir",
+  "titulo": "Está chegando a hora: São Bernardo abre oficialmente o “SBC Feliz” nesta sexta-feira",
+  "fonte": "ABCD Jornal",
+  "fonteUrl": "https://abcdjornal.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbUhaWEQ0UWNaZ3RVM1BOZHZZU3VtR2pvUXZRVTZYVk9McTg4WUFuV0pfOWQySkNRd1JETEZvVHloSnZBbVRsNXFTTXYzYjZfcFYyby10NE5vcWxCSFdqWTduNmlEQ0xSbW43cXlITWRxbW9NaWZtTUVhQTZhUklXYnM5YmdfeGNmLVkxVnJheDlyNXZDUGNTdlhndHdVQjB1dVNfaXpRQVdkaWJyX0lsbzVRczJoNk1LMktMTmpkaWVPNzVmQVR2cndJWHhxYTZGMVBzQ2tja9IB3AFBVV95cUxNMXdjRG5NZnk0U0VlRWR4NFI0RUFtQnN6VkRlYjFaalk5TTVsMFhRZmRrLVhiU1JkZjJxVndRWDROLUJIcmVlcEpWQzlzVFoxOFBHZ3NWNGRMa3FSU1ZCdWRCejFZMlR3TU5UUUZOZWc2UHkzemlnV004bzFnVHZRWHJ5XzRxOTRpNXIwelBueWlaSnRQdFI4VUpqSm0zc1YwMXBuUm9XcGdGVk40Q3JGSDNSSXhRYS1ZS0JnWnZIUDNyY0lsUHJWN0R1aElTUE05ekxNX0I1TVNfS21i?oc=5",
+  "publicado": "2026-12-18T16:08:16+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2026-12-18T16:22:11.377354+00:00",
+  "tags": [
+   "l-grandesp",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "feira das pretas une moda artesanato e musica negra neste domingo na sala dos to",
+  "titulo": "Feira das Pretas une moda, artesanato e música negra neste domingo na Sala dos Toninhos",
+  "fonte": "Campinas.com.br",
+  "fonteUrl": "https://campinas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMjhaZ21lTlZxMG5xVDFwS0V3NlE0R0MtU3Q3eXdsQ085SVdiZ3BJZXhNUHo4S1NZck14bXgzMmxsZU1UZllOTGFJdnNFOEI3bUZUUU1uR2MyT3FyNTNiWmI2bldXQ0RObmozc1ZUNEI1VXcxMFFHeU16Q3d3LVp1YWxvZmJZa3VyTTI4UGJBbHNkbkpOczVEVVgweFBzNVR6YXZMTWlDSm1mVVA0YnJ5YVd2TFphSjQ0Qnc?oc=5",
+  "publicado": "2026-12-18T16:05:25+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival Campinas 2027",
+  "detectadoEm": "2026-12-18T16:22:19.506610+00:00",
+  "tags": [
+   "beleza"
+  ],
+  "enviado": false
  }
 ]
