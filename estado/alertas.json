@@ -1,19 +1,5 @@
 [
  {
-  "id": "sylvester stallone cancela sua participacao na ccxp em sao paulo neste sabado",
-  "titulo": "Sylvester Stallone cancela sua participação na CCXP em São Paulo neste sábado",
-  "fonte": "THMais",
-  "fonteUrl": "https://thmais.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0NIVGtPSDFDcE1pZHZ3TXRLal9wMkxPRXhiMzFJa0toYkZ3TUZ2ei0ydlVrLUhfVkpfeklKaWZJQnFIQ05NRUlTN21YRkRaSW5ia2MzWDFSSTJMdU1hei1RSTBSOW5faldaM3NrVGNpZ0plVS14WWs4eDBveFo0VHFmei1xVFd4YzlVYjRpeTdjYXA4NmJPQmJnd3kzS2pYRE01RWg5emRQU0tNZUhSbUVrREJjOUZy?oc=5",
-  "publicado": "2026-12-04T16:24:54+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-12-04T17:01:01.396339+00:00",
-  "linkReal": "https://www.agazeta.com.br/hz/cultura/sylvester-stallone-cancela-sua-participacao-na-ccxp-em-sao-paulo-neste-sabado-1226",
-  "enviado": true
- },
- {
   "id": "mpsp mira grupo suspeito de movimentar r 270 milhoes e elo com cv",
   "titulo": "MPSP mira grupo suspeito de movimentar R$ 270 milhões e elo com CV",
   "fonte": "BNews SP",
@@ -28198,6 +28184,23 @@
    "festival-musica",
    "gratuito",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "tre sp diploma eleitos em 2026 nesta sexta feira na capital paulista",
+  "titulo": "TRE-SP diploma eleitos em 2026 nesta sexta-feira na capital paulista",
+  "fonte": "Click Guarulhos",
+  "fonteUrl": "https://www.clickguarulhos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZmhEeWVuREJtVEt0dmUtVW8yb01Dd2pOWEl0RXd0SU5jQ3BUMXFTZ1ZraHBnOG5ydTNZMWQyRHpNdk9UWGk4bnB5RkctekZ0eXpMUmU1c1hqS2J2SjdvWVRLTDd4MGxwQlliOTJ6c093bk1BeC01QnUtenByc0swdkg1UEdJX01FOWllTUVCZkJjNVRhbThmcVlXZkRNSDVzazNUVzZFdVpQQnNGbkdNYmt0b3I?oc=5",
+  "publicado": "2026-12-18T12:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival gastronômico São Paulo 2027",
+  "detectadoEm": "2026-12-18T18:12:41.000093+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
