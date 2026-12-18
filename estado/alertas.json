@@ -1,18 +1,5 @@
 [
  {
-  "id": "the town 2027 define valores para venda antecipada e confirma novidades na estru",
-  "titulo": "The Town 2027 define valores para venda antecipada e confirma novidades na estrutura",
-  "fonte": "The Music Journal Brazil",
-  "fonteUrl": "https://tmjbrazil.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWW5RbkdwUW5zakpwN0JtcFF6c19wV2o3MkpBb3lPNkFtZlJleWJYcnFhZERLS1duRXNXa2lZdmpNemlUdEZyYzhJcXppSGV2RWhoYlR4cVFzNkY5amhsYXBGdG5SYlg5VV9CRXh1YTNPX0hsTi1LMGQzQjV4UlNKdjlUNTlnRkpnakpueU55dDNIRWZ4cWlZSF91YUZ6c2xIM2piSFVadzBWWFB0b25RUlBNZEJfckdJ?oc=5",
-  "publicado": "2026-12-03T22:30:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "Ticketmaster Brasil anuncia show",
-  "detectadoEm": "2026-12-03T23:21:24.092504+00:00",
-  "enviado": true
- },
- {
   "id": "golpe do cartao de credito indisponivel usa sites falsos de ingressos para shows",
   "titulo": "Golpe do 'cartão de crédito indisponível' usa sites falsos de ingressos para shows de Shakira e de Sandy & Junior",
   "fonte": "Extra online",
@@ -27971,6 +27958,29 @@
    "metro",
    "chuva",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ubatuba tera show gratuito de pagode e queima de fogos no reveillon veja a progr",
+  "titulo": "Ubatuba terá show gratuito de pagode e queima de fogos no réveillon; veja a programação",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdXdwdjJQd2RDWE5wVVFMNW5SbmVta3dNWlpzU2F5NjNpQW1udTZ0RjhSbE9TTUQ1QVNwdHlCT1FzZEhYajNqQ2wxWUlKODNZaEFQd2luZ0FIbzF3RzltbzF2NDVldDdDNDIwZWE3YXJhczdnY3ZaVDVGTmN4QjFpdXFFcmJxNjJSaG41ZHBhY3hfRTNjUEQ4SzVaaG12QXRwV1lqMjhkWF9XN2xrX0EwRlhpOWx4ZElSakIzMjJlSDdySm1jSWlSSE9OSmZaUzhKOXp0dlh4TkRCU3NvQUxSSUUyYlJpUENnRWoyVGFQONIB_gFBVV95cUxOVUJOX244OEljNl9qdTZONGdDZDdNZU9GMGJ5TERualFUUk5fSGMyNC1aVEFZVWJmZUotWDNITGFuUGV0N0pkclZxem1DcGR5VVhOdzRHOFg5RHE1amkzNG1FRmUzVHZGc3l0RWtfN1VUbEx1N0tCd2JDYXdFcnVhdUg2MXdxRF85ajVrbFlvOTFtNWlsdlhTRkZiX1pVUWNGaW12NnBURFVOWVJJd200TDR3eFBic2hpMGgydC10SVBlUGNhOUZDMWpab0lKdWJYclhFdTJ3UzZFcVNWY19vR3FXR3BHMExIQzRWWGZZd0ExQUJUVGNydlBLeGhxdw?oc=5",
+  "publicado": "2026-12-18T07:30:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "📍 Evento no interior e litoral",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-18T07:50:53.162105+00:00",
+  "linkReal": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/18/ubatuba-tera-show-gratuito-de-pagode-e-queima-de-fogos-no-reveillon-veja-a-programacao.ghtml",
+  "tags": [
+   "samba",
+   "show-gratis",
+   "gratuito",
+   "reveillon",
+   "f-anuncio",
+   "f-guia",
+   "l-santos"
   ],
   "enviado": false
  }
