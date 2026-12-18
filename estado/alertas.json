@@ -1,18 +1,5 @@
 [
  {
-  "id": "festival callas tera final em jacarei e concerto em sao paulo",
-  "titulo": "Festival Callas terá final em Jacareí e concerto em São Paulo",
-  "fonte": "www.correiodamanha.com.br",
-  "fonteUrl": "https://www.correiodamanha.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYk9DUDNjaTNXRWNkSlY1UnM1UjZ4NGZCYVp0a0R1WjM3a0FPbGRWZTN2NjhkWjR6Tk9MMG4xVHhrdGlvUW8wcTNTT29lRnFoelNCYWRoOXJ5T1B3Rm53bm8tV0t0S2RLeGJIX25IVGRteHBHbVlwYVJwLWt0c0J1Z3UtUktfUVN0TXBiS0NsTjNuMUVvNjBSS3g0SUJWT2Zzb2pOcG9vNi03dkY2MnE5MXFiTXEtTXdHaTUyOXJsVUI?oc=5",
-  "publicado": "2026-12-04T11:27:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival Campinas 2027",
-  "detectadoEm": "2026-12-04T14:01:34.006964+00:00",
-  "enviado": true
- },
- {
   "id": "filme pernambucano inspirado em disco de martins e lancado em sao paulo com pock",
   "titulo": "Filme pernambucano inspirado em disco de Martins é lançado em São Paulo com pocket show do artista",
   "fonte": "THMais",
@@ -28090,6 +28077,18 @@
   "tags": [
    "show-outros"
   ],
+  "enviado": false
+ },
+ {
+  "id": "fonte:ticketmaster.com.br/event/lance-de-escola-tokio-marine-hall",
+  "titulo": "Tokio Marine Hall: Lance de escola tokio marine hall",
+  "fonte": "Tokio Marine Hall",
+  "link": "https://www.ticketmaster.com.br/event/lance-de-escola-tokio-marine-hall",
+  "publicado": "2026-12-18T15:06:19.783074+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: tokiomarine",
+  "detectadoEm": "2026-12-18T15:06:19.783074+00:00",
   "enviado": false
  }
 ]
