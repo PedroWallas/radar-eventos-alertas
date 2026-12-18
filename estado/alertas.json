@@ -1,22 +1,5 @@
 [
  {
-  "id": "pacaembu vai virar palco de grandes shows em acordo bilionario",
-  "titulo": "Pacaembu vai virar palco de grandes shows em acordo bilionário",
-  "fonte": "Pipoca Moderna",
-  "fonteUrl": "https://pipocamoderna.com.br",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wNEllQUNuU0FjMWVzQlZSM05EZ0RYWGk2RWhzTk45cVdLVUozODhUbEhnVmpHN0ZpaHZVbk1ySUNRLTE0dFNoMlh6V2IzZFhwSTZQVUZiT1ZxQ1d4ZHF2UURsOEF5S3pmMkRlMnhsdzNHaFU?oc=5",
-  "publicado": "2026-12-04T20:36:18+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "30e anuncia show",
-  "detectadoEm": "2026-12-04T21:01:24.978814+00:00",
-  "tags": [
-   "l-pacaembu",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "vintage culture no dna em sp line up horarios e ingressos",
   "titulo": "Vintage Culture no DNA em SP: line-up, horários e ingressos",
   "fonte": "Billboard Brasil",
@@ -28243,6 +28226,23 @@
   "detectadoEm": "2026-12-18T22:11:38.999610+00:00",
   "tags": [
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "under division abre 2027 com thander all night long em sao paulo",
+  "titulo": "Under Division abre 2027 com THANDER all night long em São Paulo",
+  "fonte": "topingressos.com.br",
+  "fonteUrl": "https://topingressos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nT2JuSHpJRVJaRWtSMWFWS0g4S202dktublRzMFB6WFpTRWVwVElNSWFPbDE0XzkyTkpBdENMTE84YlZ5dWpXdW5GbGpHVmlnNll6UTk4V2Fvci16U2VKOEtTV3V0U0YtYnZTUjZGcGJSMm9P?oc=5",
+  "publicado": "2026-12-18T21:42:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival música eletrônica São Paulo 2027",
+  "detectadoEm": "2026-12-18T22:22:39.449632+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
