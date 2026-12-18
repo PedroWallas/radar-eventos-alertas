@@ -1,19 +1,5 @@
 [
  {
-  "id": "sandy e junior esgotam ingressos de seis shows em poucas horas sao carlos no toq",
-  "titulo": "Sandy e Junior esgotam ingressos de seis shows em poucas horas - São Carlos no Toque",
-  "fonte": "São Carlos no Toque",
-  "fonteUrl": "https://saocarlosnotoque.com",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdVF2WXpwSF9zU2FpXzlUY2luSEpfMG5BUGxxVGVJNU9DbFVkNWpFNmJFOVRoWWFTdllJbkpWeHAzSXV3M2MxdURHU0FacFBwODljbWdjZmEzcjJjYXZNNWlnX25CQ3RGQmxjOF9aZGZ4cFYyQkhlblZNeU9tSFc5UnZsLUo4Rm9lV01mc2dCdGQzamQyX1hN0gGcAUFVX3lxTE9aUHdyUGs5SmVtMGNraDJCZTVDMUFZYXBac0FpQTZ4UVBIT1A1Mk03ejFvcGdKT2pzLTlmQkZ6akVENVpadEV2VXhiT21IUlRhOXhMNWh0bUdEeTVIdFBWdlZ3N3puQVc0REg2LW5EN2ZLdVlwMUhpcG05aHlTcklPdzdQVkp3R2tXbXdwOS1SZ1REdnRuZnFuODd3QQ?oc=5",
-  "publicado": "2026-12-04T11:39:11+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-04T16:02:22.941071+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "luan santana alcanca marco internacional com show esgotado em portugal",
   "titulo": "Luan Santana alcança marco internacional com show esgotado em Portugal",
   "fonte": "CARAS Brasil",
@@ -28175,6 +28161,26 @@
    "f-anuncio",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sexta feira sera de chuva e alerta de tempestade em guarulhos fim de semana tera",
+  "titulo": "Sexta-feira será de chuva e alerta de tempestade em Guarulhos; fim de semana terá calor e pancadas",
+  "fonte": "GuarulhosWeb",
+  "fonteUrl": "https://guarulhosweb.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNklKQkVwYU9jM0RiejhCWDVaSnFfYWlmbDJwVWtYZVd1N0NXUDJQc1ktRTFhbTVmTzQ0UkM0dW9vWFdPVHc0Mm1yQUdFdEVEa1R5ZXItR0JfeFVuQ1VHM2gtVnZHVEMxbnVHTGk2WGpBMG5aSUZIRk0xVE90NVVnQzhJbUVsRWo2STZqckdrVnVGQ2VKd3NlNUFMMHgwT1VhOUZOS3RqNm1DWmk2S3NSR2V2ZlhzSUxVRVlWald0T1doOWlp?oc=5",
+  "publicado": "2026-12-18T10:51:26+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "show Guarulhos 2027",
+  "detectadoEm": "2026-12-18T17:11:37.192090+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://guarulhosweb.com.br/sexta-feira-sera-de-chuva-e-alerta-de-tempestade-em-guarulhos-fim-de-semana-tera-calor-e-pancadas/",
+  "tags": [
+   "chuva",
+   "calor-frio",
+   "l-grandesp"
   ],
   "enviado": false
  }
