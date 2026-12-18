@@ -1,15 +1,5 @@
 {
  "chaves": [
-  "incendio na 25 de marco afeta vendas de natal e pode deixar prejuizos para 2027",
-  "corrida 100 voce estreia em sao paulo com seis patrocinadores",
-  "logistica 2027 cinco desafios para a industria brasileira",
-  "granatt cria a gtt sistemas empresa de software saas para hospitais e clinicas",
-  "preparacao antecipada evita riscos na reforma tributaria",
-  "escala 5x2 deve comecar nesta quarta feira e comercio de uberaba vive expectativa as vesperas do natal",
-  "curso tecnico em enfermagem no hospital de clinicas esta com inscricoes abertas",
-  "concursos no es 14 editais e 656 vagas imediatas",
-  "thrice referencia do post hardcore volta ao brasil para dois shows em 2027",
-  "wi fi social do df passa de 200 pontos e gdf mira 300 em 2027",
   "copa do brasil 2027 por que os primeiros jogos serao regionais e quando entra a serie a",
   "bandai namco aposta em guia de presentes para o fim de ano",
   "niko vira rosto das cadeiras da razer no cenario competitivo",
@@ -4999,10 +4989,20 @@
   "botafogo vibra com conscientizacao sobre violencia contra mulher",
   "gael faye faz show em paris bercy nova data em 2028",
   "tasha tracie regressam a lisboa com concerto extra na dog house",
-  "temporais atingem 3 estados neste fim de semana com risco de alagamentos"
+  "temporais atingem 3 estados neste fim de semana com risco de alagamentos",
+  "paralisacao de onibus em bh e suspensa apos acordo no trt",
+  "orcamento 2027 congresso aprova loa de r 7 5 tri e bolsa familia de r 173 bi",
+  "barretos sediara a primeira edicao regional do congresso pan americano de iluminacao inovacao e cidades do futuro",
+  "fux devolve diploma de deltan orcamento 2027 tem recorde de emendas",
+  "cratera engole ciclovia na avenida nadir dias de figueiredo em sp",
+  "resumo do dia dolar cai e bolsa sobe emenda constitucional dos precatorios avanca no congresso",
+  "sp convoca populacao a atualizar caderneta de vacinacao antes de viajar nas ferias",
+  "congresso aprova orcamento de 2027 sob novo pacote fiscal e projeta superavit de r 35 2 bilhoes acima da meta",
+  "novo secretario da saude do estado de sp promete revisar filas e ampliar atendimentos em 2027",
+  "camara municipal de sao paulo aprova em primeiro turno projeto que libera cerveja em estadios"
  ],
  "iniciado": true,
- "ultimaExecucao": "2026-12-18T10:55:51.143019+00:00",
+ "ultimaExecucao": "2026-12-18T11:03:19.482255+00:00",
  "agendaAte": "2026-12-17T22:14:06+00:00",
  "cidadeAte": "2026-12-18T10:43:19",
  "avisados": {
@@ -5328,5 +5328,5 @@
   }
  },
  "avisadosSemeado": true,
- "resumoEm": "2026-12-17T17:00:00-03:00"
+ "resumoEm": "2026-12-18T08:00:00-03:00"
 }
