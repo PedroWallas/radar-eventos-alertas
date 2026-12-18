@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/34592/ingressos-para-menos-e-mais",
-  "titulo": "Ticket360: Sexta · 12 Março · 22h30 Menos é Mais Espaço Unimed São Paulo / SP",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34592/ingressos-para-menos-e-mais",
-  "publicado": "2026-12-03T22:01:35.739775+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-12-03T22:01:35.739775+00:00",
-  "enviado": false
- },
- {
   "id": "fonte:ticket360.com.br/evento/33896/ingressos-para-samba-sampa-2027-com-ferrugem-e-sorriso-maroto-e-belo",
   "titulo": "Ticket360: Sábado · 8 Maio · 12h Samba Sampa 2027 com Ferrugem, Sorriso Maroto e Belo Sambódromo do…",
   "fonte": "Ticket360",
@@ -27934,6 +27922,24 @@
   "artista": "Xuxa",
   "tags": [
    "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "roberto carlos adia show em sao paulo apos ficar resfriado",
+  "titulo": "Roberto Carlos adia show em São Paulo após ficar resfriado",
+  "fonte": "SBT News",
+  "fonteUrl": "https://sbtnews.sbt.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSkxEeW9qVjZfM2cxSkpvUkk5UE1fdnhpem5nQXZQdTgyUHd4LXdpR0s4UDVtaXRBVWtxQVRlUHpRZS1zSzRrMDI5Z3l1eFBiUnRaZEt2cnNHYlkyc3BVWmw3eE8zcUc3U09SaVpsUHhRLVhNYTEtVDhkd3hrd2JzWnA2Z3ZDTGlyOEZnNkVtOW83cEtNRFZhZWZNd05uU3pjdlE?oc=5",
+  "publicado": "2026-12-17T21:16:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Réveillon litoral paulista shows",
+  "detectadoEm": "2026-12-18T03:03:39.322621+00:00",
+  "tags": [
+   "pop-br",
+   "f-cancel",
+   "l-capital"
   ],
   "enviado": false
  }
