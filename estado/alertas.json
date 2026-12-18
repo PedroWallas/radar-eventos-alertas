@@ -1,32 +1,5 @@
 [
  {
-  "id": "vila natalina em sousas tem shows gratuitos feira criativa e chegada do papai no",
-  "titulo": "Vila Natalina em Sousas tem shows gratuitos, feira criativa e chegada do Papai Noel na Praça Beira-Rio",
-  "fonte": "Campinas.com.br",
-  "fonteUrl": "https://campinas.com.br",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZWl5R2UzWl9CVU9PNTl0ZEtPbmgwWWZkZEdHREhSOE9wNDE4X3NXUnZlakJYclZoVlVPMVJEbTVZR1VZS3YtZ3dfVEhGaXVaMDN2eS13OGYtZ0xsZjBYOU1MVjkyVUtRRy16dHVhYU5rck9qLWJFMlVYdmhnbXBZYi1oczdUMDVfYjJuR0hrNFJuZWVPNFB3dnJ3cXY2eVFoS3lfUE1iWWNyQ3V2TnN4MmQwY1owZnhLME84WU12YlpsWlZzQWFJMGxLVEhJUQ?oc=5",
-  "publicado": "2026-12-03T23:32:35+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Campinas 2027",
-  "detectadoEm": "2026-12-03T23:51:14.614122+00:00",
-  "enviado": true
- },
- {
-  "id": "shakira confirma quatro shows no brasil durante o verao veja datas e locais",
-  "titulo": "Shakira confirma quatro shows no Brasil durante o verão; veja datas e locais",
-  "fonte": "Tribuna do Planalto",
-  "fonteUrl": "https://tribunadoplanalto.com.br",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA0SjBuVl9MSDJxVF83NlVRX00zMjdqcDVNdjZPSDBuNXp6OTN1YXpldEJBS2RUNHZDRjA2clhsTktvaGdjUGM1emM3d2tpQjRnR1prME4wN2J4N1N4eWczbDhXSUQ0RGRkZzFaTkRJdzFScEQ5dnNiS21pdw?oc=5",
-  "publicado": "2026-12-03T11:44:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🌎 Show no Brasil (confira a cidade)",
-  "busca": "confirma show São Paulo 2027",
-  "detectadoEm": "2026-12-04T00:00:48.834937+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "falha em trem provoca explosoes fumaca e caos nas linhas 11 coral e 12 safira",
   "titulo": "Falha em trem provoca explosões, fumaça e caos nas linhas 11-Coral e 12-Safira",
   "fonte": "BNews SP",
@@ -27990,6 +27963,44 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "centimillimental de given cancela show em sao paulo e anuncia nova data no peru",
+  "titulo": "Centimillimental, de Given, cancela show em São Paulo e anuncia nova data no Peru",
+  "fonte": "www.jwave.com.br",
+  "fonteUrl": "https://www.jwave.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeWZzMUhSQ2l2NEFzRnpBdkt6Q1pRRnJsOE5yQzF3emdxaFBVOXIydnEtN0Y3NzBFR3pUNUNuQ0s2YnczYm00eFZaTXc5QThUWnVYNi16cjZfYTF2c1Y3emRqWkpWdHVSV2g0TzQ5YWJQQVhxaWFGa25UNWJQUlc3NDZ3V1NwSVVXVEh2Q1Z3ZDZKc1VGWWNYN2x3blJpdG5xcTJUSU9TRUFDdGlUdUF5SE1Dcw?oc=5",
+  "publicado": "2026-12-18T09:52:04+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-18T10:00:51.773459+00:00",
+  "tipoAlerta": "mudanca-data",
+  "tags": [
+   "f-anuncio",
+   "f-extra",
+   "f-cancel",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "jack johnson fala sobre projeto surfilmusic com documentario album duplo e turne",
+  "titulo": "Jack Johnson fala sobre projeto 'SURFILMUSIC', com documentário, álbum duplo e turnê mundial com passagem pelo Brasil em 2027",
+  "fonte": "UOL",
+  "fonteUrl": "https://www.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14SjZJY3pMdXpTRHBuckVQVnBkTklCdGlMMEs4d2lXM2syc3RBbEpzb2R5SjBGNHZtWUhBZ2hkcnVpdm5sUFlTMm5sTThLeHZlaC1CMnNoTmJTQ3RSMWRZVGtITkxfdXM?oc=5",
+  "publicado": "2026-12-17T22:12:04+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Jack Johnson\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-18T10:04:26.163655+00:00",
+  "artista": "Jack Johnson",
+  "tags": [
+   "pop-inter"
   ],
   "enviado": false
  }
