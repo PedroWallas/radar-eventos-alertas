@@ -1,37 +1,5 @@
 [
  {
-  "id": "bom prato movel de sao jose dos campos passa a atender em novo endereco a partir",
-  "titulo": "Bom Prato Móvel de São José dos Campos passa a atender em novo endereço a partir de segunda-feira (7)",
-  "fonte": "Notícias em Rede",
-  "fonteUrl": "https://noticiasemrede.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNekpRUENJSXhPSlFnMk42V0RXa0RndzdWVFNkOUZsQm9BdVBWendZbDA0b0hiNVRYVmgzWjVKQkoyZk9lRllRS09QU21tX0xVZFp3d2ZqTk54b2ZxUjNVcTJoTG1WTnpsVkVZb0F1aUNjOTN1U1haTlVFQng0aURjYmhzVjQ2RzY5eV9VUHdTZVc2STNqOEYtX1hGLXVKa2JETW5VcjRNSUMzVFNRd1Z1QjJHQVRVaUVBQmtGaldQbzNISnIzMjZTNW53MHpvWEVfQjRtM0RQaUdfTmdD?oc=5",
-  "publicado": "2026-12-04T16:42:07+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show São José dos Campos 2027",
-  "detectadoEm": "2026-12-04T18:11:21.808832+00:00",
-  "enviado": true
- },
- {
-  "id": "30e e pacaembu anunciam parceria de 15 anos para grandes shows",
-  "titulo": "30e e Pacaembu anunciam parceria de 15 anos para grandes shows",
-  "fonte": "89 A Rádio Rock",
-  "fonteUrl": "https://www.radiorock.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWVdBaC02TTR5eUJaLVlsallPM0x2UDV1SVJHSmluczJQNTNUaDJnZk5KdDRyc2tTZGU5VVo3ZmNBRHJIS0JlTnRJMFlWTU5SWERtOFZvRnQ0Wl9zS1dOUm83YkF0WGdkU01LOWxvQzdxTGVnQm5rS0pGaHl5WDd2SVZzN19xV0xWcXV3?oc=5",
-  "publicado": "2026-12-04T18:08:28+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-12-04T18:30:39.687066+00:00",
-  "anuncio": true,
-  "tags": [
-   "f-anuncio",
-   "l-pacaembu",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "paulo miklos leva coisas da vida ao palco em show inedito em sao paulo",
   "titulo": "Paulo Miklos leva Coisas da Vida ao palco em show inédito em São Paulo",
   "fonte": "RockBizz",
@@ -28226,6 +28194,45 @@
   "tags": [
    "l-interior",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao pedro anuncia show gratuito de thaeme thiago na programacao de natal 2026",
+  "titulo": "São Pedro Anuncia Show Gratuito De Thaeme & Thiago Na Programação De Natal 2026",
+  "fonte": "ABC Agora",
+  "fonteUrl": "https://abcagora.com.br",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WVEtxdXc5d1A5YnhseERiVEo2RzlNYTB4QWloeWVIckdtZzFCQXhIMFBlemM2ajM5UTB0WUJKYmVUMzhVa0sxVjlpRm4tU2JoSzhGVFhhbXcxT1puQUdBVnRGSHNmVk9jRW5uUW15bVpaMms4SVZBaDZYMi0?oc=5",
+  "publicado": "2026-12-18T18:50:58+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-18T19:00:50.218052+00:00",
+  "anuncio": true,
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "natal",
+   "f-anuncio",
+   "f-guia"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ser mais leva pop cristao e projecoes a show gratuito em sp",
+  "titulo": "Ser Mais leva pop cristão e projeções a show gratuito em SP",
+  "fonte": "Billboard Brasil",
+  "fonteUrl": "https://billboard.com.br",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBdzlVYUNoQ3BYd0ZKWmtqOVVpdmhvMmdyZUN5a1BteFZ1Ymx6WHBLcVRuSm1zSk9uYTdCVFBLWUFlMEJNYXNQUGJ3NHVtM09ybjg4eVEwVDVRLTNoU0N4QkMxaUtxOXkyUTJyOXFFTG5Zdw?oc=5",
+  "publicado": "2026-12-18T17:40:02+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gospel São Paulo 2027",
+  "detectadoEm": "2026-12-18T19:03:12.044840+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "l-capital"
   ],
   "enviado": false
  }
