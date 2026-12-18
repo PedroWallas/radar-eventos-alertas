@@ -1,18 +1,5 @@
 [
  {
-  "id": "nando reis apresenta show intimista voz e violao com seu filho sebastiao no mult",
-  "titulo": "Nando Reis apresenta show intimista “Voz e Violão” com seu filho Sebastião no Multi Arena em Campinas",
-  "fonte": "Campinas.com.br",
-  "fonteUrl": "https://campinas.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa2xMWkxHaHpLNFR2bkJhMDVDbTh4bEVCeERwbDV3M3ZnTmk3OHFDTzRnckhkZFFLSmN6eDEwbGkyVzFQMlRudFpuYWIyQWh4QkdWbUhMY2lZZjVTNExHejZKWGZhc2lTUi05c2dvbHNrOE5oV0Fic2NHWTZLblpOV3hxcF9PVEROckd2UHZMV2tvaDVOTEpQZlF1TDkxb212N1dHN19rTUtrWl9mN2tyWjk5bnFhc3F1UlF6Z1lDTGpfNDR6WEFjdmhiUQ?oc=5",
-  "publicado": "2026-12-03T23:12:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Campinas 2027",
-  "detectadoEm": "2026-12-03T23:51:14.613574+00:00",
-  "enviado": true
- },
- {
   "id": "vila natalina em sousas tem shows gratuitos feira criativa e chegada do papai no",
   "titulo": "Vila Natalina em Sousas tem shows gratuitos, feira criativa e chegada do Papai Noel na Praça Beira-Rio",
   "fonte": "Campinas.com.br",
@@ -27986,6 +27973,23 @@
    "gratuito",
    "natal",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ano letivo das escolas estaduais de sp termina nesta sexta feira 18",
+  "titulo": "ANO LETIVO DAS ESCOLAS ESTADUAIS DE SP TERMINA NESTA SEXTA-FEIRA (18)",
+  "fonte": "TV São Bernardo",
+  "fonteUrl": "https://tvsaobernardo.com",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQzVfWnp5QVRaUFJiV0paSUFBVlVRT29vVmZGeVpKWTZWa2xFNnBPLTFhNU1aSjZZVldJblFDSEFHTXMxQ29VN2w4T2E5VTNlS2pMd3R1bE04VzJNNHNpcG9STzJJRzQ3UmtXVkM3N1pVbVc5T3VCekxaQVdrNjZXV2diQ0JjdzZSa0dzZ3h3N2V6eHJ1RjRvaE9n?oc=5",
+  "publicado": "2026-12-18T09:22:58+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santo André 2027",
+  "detectadoEm": "2026-12-18T09:41:38.361840+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
