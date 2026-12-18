@@ -1,18 +1,5 @@
 [
  {
-  "id": "estacao verao show promete agitar praia grande no mes de janeiro",
-  "titulo": "Estação Verão Show promete agitar Praia Grande no mês de janeiro",
-  "fonte": "Globo",
-  "fonteUrl": "https://redeglobo.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOX09xZG5pRWpUZ1ZXSTdsSml2Ulp1OUtKOGltTFdSa0VOSlo1Q1MwTjlBeUNSd2lOSzB6SmN0Tkp6Z01KVlN6Uks4NndaMFg5cExKTFQ5WHdqNU9ZOUZXckRNXzhfTEhHZ0NlTWxsR0RzYjJBalJaNE51dVVLdEdvZlR1MWJSMEVyY29ib2V6by14bW9xei1DZzZoTlRSWVRQWm9RbnN4dTZvc25wWmZnSjNZd1FEb091bGs4VVJvMjUtRXNVSTh5MlhGSFVlTGp4QlpHQlhTdjF2Z2NVTzZ0RFNON0dZTmJJZFRJSUR4QTcwMkhXVzZZSGVYcUliQdIBjAJBVV95cUxPbkNQaFp4UHZnZDIxaTMtUmVJSXRybW44MVJvOHF6QWpMXzVwd05NMjVxUm9oVGxaRGtSbTdGVHhIbXJrakZ1N0VGaFhYbHdIYUQ5NmNfMWpvQjVkS2pSYXNvNnQ2X0xHb3dBZUVtRTJiWHlOT3BuSGVkUlZ0YTh2clVYakRzclZfOFVwaTF5WFFaV05tbWExU1Y1dzd6MkZvaHdlQWJ1YmJ6NnFKTVdwNFhGRGQxT0duUGJvRXNDQ1F4YjZWOEpFMEs4Zi1DZXBHc2ZQSHdtVHZYbTYxeEpqaFprcnRhdjdraVVTcmNRMmVsWWtDN2tPSHQ3ZWRSbmwyb0YyMmRrMTBFY21V?oc=5",
-  "publicado": "2026-12-03T15:01:27+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival sertanejo São Paulo 2027",
-  "detectadoEm": "2026-12-03T23:11:49.854342+00:00",
-  "enviado": true
- },
- {
   "id": "the town 2027 define valores para venda antecipada e confirma novidades na estru",
   "titulo": "The Town 2027 define valores para venda antecipada e confirma novidades na estrutura",
   "fonte": "The Music Journal Brazil",
@@ -27964,6 +27951,26 @@
    "transito",
    "rodovia",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "video chuva alaga terminais e afeta estacoes de metro em sp",
+  "titulo": "VÍDEO: Chuva alaga terminais e afeta estações de metrô em SP",
+  "fonte": "tmc.com.br",
+  "fonteUrl": "https://tmc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd1dCbGU5bm8xMDVqTDVIWlRQMmlKWnhZV2pmdzRGemZmNm16cUV5WlFjZUowWlJNQVhYb3ZYbldzSU5ac1E0TGhFQXdRbEhxMnp4RTZ0SXNGMFJLQXY3WExhUndodWl5UG1jUzZldFVsT0dDSkdmRFltdHd0SDBQZ1N4MA?oc=5",
+  "publicado": "2026-12-16T14:43:53+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve metrô São Paulo",
+  "detectadoEm": "2026-12-18T06:50:57.046393+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://tmc.com.br/brasil/chuva-alaga-terminal-itaquera-metro-sp-frente-fria/",
+  "tags": [
+   "metro",
+   "chuva",
+   "l-capital"
   ],
   "enviado": false
  }
