@@ -1,52 +1,5 @@
 [
  {
-  "id": "pre venda para shows de sandy e junior e adiada saiba novo horario",
-  "titulo": "Pré-venda para shows de Sandy e Junior é adiada; saiba novo horário",
-  "fonte": "Estadão",
-  "fonteUrl": "https://www.estadao.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS1VEYTdLUkdUZjl6dmZYdU9SbXpjZjcwNmhwYk5ieUQ4OUU2dWgyc1ZSMkhBVG0taFpnc3JOUlhzZkhpek9mdHlSNkNwU3ljdTZJMnJ2bHlPVzhTTGp1UnlQdURud18zcm8wZmx0aWE4WXNEVjZCeGljOFNRTzlFbXZIczJrR2lkTVprQ3lpN1E5TTlaNlZzTWxRRWhORVMwVUUwTzZMZDVLckU0VlpFYUxkUm5yVXo1Q0Fmc3p3?oc=5",
-  "publicado": "2026-12-04T12:33:58+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-04T19:29:45.726156+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br",
-   "f-venda",
-   "f-cancel"
-  ],
-  "enviado": true
- },
- {
-  "id": "reservistas devem fazer apresentacao anual as forcas armadas prazo vai ate 31 01",
-  "titulo": "Reservistas devem fazer apresentação anual às Forças Armadas; prazo vai até 31/01/2027",
-  "fonte": "Portal do Município de Piracicaba",
-  "fonteUrl": "https://piracicaba.sp.gov.br",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUXQ1VlBoajliaTVCRzN6aV9RSFF5YllFdE1EX1BDdm5XTjJDYV9fQXZCY0ttU1drMEVTSzkxMG00YWI4blNIRzNxcVNmelR5a2E2aW12cE8wT0M3RGNQb0tDSnJwN19rX3diTThUM2dmYTA2SnZ5M0tnTWJnZU4tal9Tb0xEUVNvUGhaU3hwRjl4UTExbnZvdWdPTlUtRi1fZ2FkbnNLNzNCZlBpN2JNcXFQbE82VmVxRUxPWlpZaUdTQQ?oc=5",
-  "publicado": "2026-12-04T17:48:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Piracicaba 2027",
-  "detectadoEm": "2026-12-04T19:51:27.589530+00:00",
-  "tags": [
-   "outros"
-  ],
-  "enviado": true
- },
- {
-  "id": "fonte:ticket360.com.br/evento/705/ingressos-para-tattoo-week-sao-paulo-2027/composto",
-  "titulo": "Ticket360: 19 NOV – 21 NOV 4 datas Tattoo Week São Paulo 2027 Expo Center Norte São Paulo / SP",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/705/ingressos-para-tattoo-week-sao-paulo-2027/composto",
-  "publicado": "2026-12-04T20:13:01.654496+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-12-04T20:13:01.654496+00:00",
-  "enviado": false
- },
- {
   "id": "primavera sound sp 2026 veja horarios ingressos e como ir de metro",
   "titulo": "Primavera Sound SP 2026: veja horários, ingressos e como ir de metrô",
   "fonte": "viva.com.br",
@@ -28232,6 +28185,66 @@
   "detectadoEm": "2026-12-18T20:11:27.922044+00:00",
   "tags": [
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "com 4 dias de shows e 27 atracoes nacionais e internacionais c6 fest anuncia pro",
+  "titulo": "Com 4 dias de shows e 27 atrações nacionais e internacionais, C6 Fest anuncia programação de 2027 no Parque Ibirapuera em São Paulo com ingressos a partir de R$ 316",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsUE5HYjBrZGdTRDZ0Qjh3MVphckl0LTN5WHhlX0tMcjB5M05WSGM2cmRsY2VqQ2xzY2pjQ1ZCaGJZSWdMYVRJaXV2cVFERWN3OFdkcWlBRkV6RnFPa292S19veGs5cTR4YXdCQTRKZmVUQQ?oc=5",
+  "publicado": "2026-12-18T20:20:50+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-18T20:30:55.464434+00:00",
+  "anuncio": true,
+  "tags": [
+   "festival-musica",
+   "parques",
+   "f-anuncio",
+   "f-venda",
+   "f-atracoes",
+   "f-guia",
+   "l-ibirapuera",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "feira na vila do papai noel oferece opcoes de presentes artesanais e personaliza",
+  "titulo": "Feira na Vila do Papai Noel oferece opções de presentes artesanais e personalizados",
+  "fonte": "Prefeitura de Campinas",
+  "fonteUrl": "https://campinas.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS1lJaFpKVmVhd1NMODFWN0o1bGQ4b2t6V1ZaMGM1WjRvMWxoelFOWVZMNElLdm80ZmxTRlhpVVJIdVpfb2laRFFaeEk2b3pfVXRYZm00cFk2TDI1Vld3azRmR0JReGpxU0dHZjZFcEVPUElDUWMtWjhHcXB6MG52UFAwTk4yNVBuQzRQYTh6TEZnWVh0bW9GdnRqYW91Nlhzd1Jpc2xDTVpjelY1TUc0aWdUWDdMem90MG1GZFZWV3JiVTFZ?oc=5",
+  "publicado": "2026-12-18T14:18:32+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2026-12-18T20:31:21.355141+00:00",
+  "tags": [
+   "infantil",
+   "natal"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "elymar santos faz show no natal da cidadania de volta redonda neste sabado 19 12",
+  "titulo": "Elymar Santos faz show no Natal da Cidadania de Volta Redonda neste sábado (19/12), na Praça Brasil - ABIH-RJ",
+  "fonte": "ABIH-RJ",
+  "fonteUrl": "https://abihrj.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjhicUd0b3dEdlFPdHdMa2xDRmZuMGVNdXduYV8ySUpXYWhRa1RSZXBHTnBnRjNVTkVfUWtLVWlJYzRhbnFtZDdPbEhfM1BkOHRkSEdmREpiM1VPdkVHQnNZSUZEdEE3LXJCUk1Fb2JtcHFjTXJLU0VxUHFreUp6Z1ZLOUczUVhCMGIxTUxKdmNvcHpqSnZkZy1B?oc=5",
+  "publicado": "2026-12-17T20:47:29+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-18T20:32:00.054142+00:00",
+  "tags": [
+   "natal",
+   "ocupacao",
+   "l-santos",
+   "show-outros"
   ],
   "enviado": false
  }
