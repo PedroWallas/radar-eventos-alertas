@@ -1,45 +1,5 @@
 [
  {
-  "id": "vintage culture no dna em sp line up horarios e ingressos",
-  "titulo": "Vintage Culture no DNA em SP: line-up, horários e ingressos",
-  "fonte": "Billboard Brasil",
-  "fonteUrl": "https://billboard.com.br",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RN05ETlVRMkJXZUdvbG1VZ0pZWDB6RUZNN2ROUkJUTUJLTUhnS3R6SG91V1M3Rmg5Q0Z2MXQ3U2RvN3VBVFBxUHlFMW45Z29oVDZJejE0c21EYnltMFp6VWZOd2hjYU9NX1ljdllvWlRYbE0?oc=5",
-  "publicado": "2026-12-04T20:47:15+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "anunciado festival São Paulo line-up",
-  "detectadoEm": "2026-12-04T21:10:50.274450+00:00",
-  "anuncio": true,
-  "tags": [
-   "eletronica",
-   "festival-musica",
-   "f-venda",
-   "f-atracoes",
-   "f-guia",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
-  "id": "que noite meus amigos o encontro com o elenco de vingadores doutor destino foi u",
-  "titulo": "Que noite, meus amigos! 😭 O encontro com o elenco de “Vingadores: Doutor Destino” foi um dos grandes destaques da #CCXP2026. A programação aconteceu em São Paulo, na noite desta quinta-feira (3), e contou até com a participação surpresa de Robe",
-  "fonte": "Instagram",
-  "fonteUrl": "https://www.instagram.com",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VVFVmcGdlTzVwTGluOTduR3FwVGpmSTUxN0ZQSGJWaDVtZG5WNGU2dE1jMVBVbVZBanhsQU9PV2twS19QcTNlY1dsYUNUdkpLckxtUEpR?oc=5",
-  "publicado": "2026-12-04T15:29:41+00:00",
-  "prioridade": "COMERCIAL",
-  "rotulo": "💼 Feira / congresso em SP",
-  "busca": "CCXP 2027",
-  "detectadoEm": "2026-12-04T21:11:16.527893+00:00",
-  "tags": [
-   "f-guia",
-   "l-capital",
-   "outros"
-  ],
-  "enviado": true
- },
- {
   "id": "chelsea wolfe anuncia show unico em sao paulo em fevereiro de 2027",
   "titulo": "Chelsea Wolfe anuncia show único em São Paulo em fevereiro de 2027",
   "fonte": "Agenda Metal",
@@ -28243,6 +28203,41 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo registra 123 mm de chuva em 72 horas temporais alagam vias e transbord",
+  "titulo": "São Paulo registra 123 mm de chuva em 72 horas; temporais alagam vias e transbordam rios",
+  "fonte": "OREPORTER.COM",
+  "fonteUrl": "https://oreporter.com",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qb3Y2ZkR6NVlKRHR4eERSMnRqb1J5VmxkNzJnTExtYVhSbkJ4dUpfSFM0dlQtNEFCZGJNVUdBeXptbjhlNFBZWWVVVXJqM3lRVHlVUjJaMUtBQUo3bXU4a21QR3pQLVhGdWJPQm5pbTFNclpJZUxF?oc=5",
+  "publicado": "2026-12-17T02:53:20+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-18T22:32:05.857291+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "slayer incendeia sao paulo com show memoravel veja fotos e set list",
+  "titulo": "Slayer incendeia São Paulo com show memorável; veja fotos e set-list",
+  "fonte": "Band",
+  "fonteUrl": "https://www.band.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbS1KTVdjX2ZMR1EzV2pqUm9FRDRPQlYwOVVrOXo5UmRFVHN5WVA1cGZHTWJ5eG5ZazFhYy1fcy1IM0Nwb2Y2TUxiOWNwV1E0QWpEZXBZWEp5Ul9Bd2dEQ1plYU5RUTEydmxDV0Y3WkpFRU1hcnItTDlyUmQ0Zl9wTWUxNmxMeTFXaDRXNWtNZHMwZHlacGY3ek04ZnYxalEzTWg3N3h3N1ZyZlZ4UE55T3RaUQ?oc=5",
+  "publicado": "2026-12-18T13:15:52+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Nubank Parque",
+  "detectadoEm": "2026-12-18T22:32:23.602779+00:00",
+  "tags": [
+   "rock",
+   "l-capital"
   ],
   "enviado": false
  }
