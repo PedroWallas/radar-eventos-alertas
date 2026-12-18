@@ -2179,6 +2179,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:1-aninho-do-samuka-818230":{
+"e":[],
+"em":"2026-12-18"
+},
 "e3:1-aninho-do-vitor-814657":{
 "e":[],
 "em":"2026-12-03"
@@ -3006,6 +3010,10 @@
 "e3:15-anos-yasmin-medina-814534":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:15-conferencia-municipal-de-saude-de-ribeiraozinho-818233":{
+"e":[],
+"em":"2026-12-18"
 },
 "e3:15-encontro-de-educacao-e-tecnologia-de-informacao-e-comunicacao-e-tic-5-encontro-da-linha-ticpe-4-encontro-de-egressos-ticpe-796688":{
 "e":[],
@@ -4846,6 +4854,10 @@
 "e3:I-Porto-MUN-790542":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:I-SILPTEC-817234":{
+"e":[],
+"em":"2026-12-18"
 },
 "e3:I-feira-da-agricultura-familiar-814278":{
 "e":[],
@@ -7164,6 +7176,10 @@
 "e3:aniversario-do-bqd-814964":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:aniversario-do-caua-818236":{
+"e":[],
+"em":"2026-12-18"
 },
 "e3:aniversario-do-davi-813672":{
 "e":[],
@@ -17238,6 +17254,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:escala-de-obreiros-818232":{
+"e":[],
+"em":"2026-12-18"
+},
 "e3:escola-de-conselhos-815637":{
 "e":[],
 "em":"2026-12-04"
@@ -21188,6 +21208,21 @@
 ],
 "em":"2026-12-03"
 },
+"e3:ic2-2027-817925":{
+"e":[
+{
+"cidade":"São Paulo",
+"fim":"2027-06-23",
+"inicio":"2027-06-22",
+"local":"Expo Center Norte",
+"nome":"IC2-2027",
+"tipo":"Curso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/ic2-2027-817925/"
+}
+],
+"em":"2026-12-18"
+},
 "e3:icee2027-811555":{
 "e":[],
 "em":"2026-12-03"
@@ -22558,6 +22593,10 @@
 "e":[],
 "em":"2026-12-17"
 },
+"e3:inauguracao-brecho-desapega-que-eu-pego-818220":{
+"e":[],
+"em":"2026-12-18"
+},
 "e3:inauguracao-casa-de-cultura-para-todes-810512":{
 "e":[
 {
@@ -22923,6 +22962,10 @@
 "e3:intensivo-de-epidemiologia-812918":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:intensivo-de-ferias-da-clinica-arco-818229":{
+"e":[],
+"em":"2026-12-18"
 },
 "e3:interavest-2027-812028":{
 "e":[
@@ -23412,6 +23455,10 @@
 "e3:iv_preceptoria_de_vasculites_sistemicas-797941":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:ivconager-758384":{
+"e":[],
+"em":"2026-12-18"
 },
 "e3:ivforumaptne-776721":{
 "e":[],
@@ -24361,6 +24408,10 @@
 "e3:lista-cies-721921":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:lista-de-espera-curso-massagem-relaxante-e-ventosaterapia-2027-818217":{
+"e":[],
+"em":"2026-12-18"
 },
 "e3:lista-de-espera-festa-da-firma-2025-670255":{
 "e":[],
@@ -26514,6 +26565,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:o-primeiro-passo-818218":{
+"e":[],
+"em":"2026-12-18"
+},
 "e3:o-quanto-vc-conhece-o-luzia-818277":{
 "e":[],
 "em":"2026-12-18"
@@ -26739,6 +26794,10 @@
 "e3:oficina-de-escrita-criativa-812535":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:oficina-de-ferias-818221":{
+"e":[],
+"em":"2026-12-18"
 },
 "e3:oficina-de-ferias-prescricao-de-treinos-818192":{
 "e":[],
@@ -27142,6 +27201,10 @@
 "e3:os-15-anos-da-julia-810602":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:os-5-pilares-da-inteligencia-emocional-818219":{
+"e":[],
+"em":"2026-12-18"
 },
 "e3:os-7-erros-da-secretaria-academica-que-reprovam-a-ies-na-avaliacao-do-mec-e-como-corrigir-antes-da-visita-816725":{
 "e":[],
@@ -28385,6 +28448,10 @@
 "e3:profissional-high-level-816232":{
 "e":[],
 "em":"2026-12-07"
+},
+"e3:programa-alfabetiza-para-818237":{
+"e":[],
+"em":"2026-12-18"
 },
 "e3:programa-de-acolhimento-do-estudante-dezembro-2026-815843":{
 "e":[],
@@ -32663,6 +32730,10 @@
 "e3:teste-seguranca-xyz-816259":{
 "e":[],
 "em":"2026-12-07"
+},
+"e3:teste-sistema-818228":{
+"e":[],
+"em":"2026-12-18"
 },
 "e3:teste-sorteio-809396":{
 "e":[],
