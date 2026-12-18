@@ -1213,6 +1213,11 @@
 "lat":-23.6302,
 "lng":-46.70693
 },
+"buteco de minas sp|sao paulo":{
+"b":"Consolação",
+"lat":-23.55571,
+"lng":-46.65723
+},
 "butteco caipira|salto":{
 "x":"2026-12-03"
 },
@@ -5816,6 +5821,11 @@
 "lat":-23.55106,
 "lng":-46.64924
 },
+"presidente epitacio|presidente epitacio":{
+"b":"",
+"lat":-21.76507,
+"lng":-52.11114
+},
 "primar plaza hotel botucatu|botucatu":{
 "b":"Jardim Peabiru",
 "lat":-22.89148,
@@ -6568,6 +6578,11 @@
 "b":"Marmelo",
 "lat":-23.33454,
 "lng":-46.4546
+},
+"santa lucia|santa lucia":{
+"b":"",
+"lat":-21.68618,
+"lng":-48.08368
 },
 "santana hall zona norte|sao paulo":{
 "b":"Santana",
