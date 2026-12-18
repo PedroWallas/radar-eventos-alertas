@@ -1,39 +1,5 @@
 [
  {
-  "id": "paulo miklos leva coisas da vida ao palco em show inedito em sao paulo",
-  "titulo": "Paulo Miklos leva Coisas da Vida ao palco em show inédito em São Paulo",
-  "fonte": "RockBizz",
-  "fonteUrl": "https://www.rockbizz.com.br",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOHYwVzFwYkxMa3pSZkh4YmZKVDJrU3NpSkVhNDVwbmQwNnIxS3FmVXd6VEdtMGlvMGg5ZVhRb21zRlp5anJUdUhoeTYyN3FucU5GaUFjMnBjTG1Yd0xweENVeXNTVkNsempxOW1KVjFJbHpRZzNWenlDV1VHbjhqZFdwTW9oRlhEaWJtdG5aZW1MclpVNmk3X3VXaERGeUls?oc=5",
-  "publicado": "2026-12-04T18:12:48+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Vibra São Paulo 2027",
-  "detectadoEm": "2026-12-04T18:31:13.603591+00:00",
-  "tags": [
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
-  "id": "marketplace trade show estreia em sp neste sabado",
-  "titulo": "Marketplace Trade Show estreia em SP neste sábado",
-  "fonte": "Portal Radar",
-  "fonteUrl": "https://portalradar.com.br",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EUFBaZmt0SmFoSzd6TmhjY2dGMi13cjVYaHZjdFBsMDlXU3JlSHZtNHlOMmNLa2E2U3BxQVBET1Fsdnh3SVRWSGNrQ1lxYUJGRm5JQkI3MTJvdUQ3MWE3QTg0dkhIYXVqeENBUWRBdnd0NHh1VTVJ?oc=5",
-  "publicado": "2026-12-04T18:52:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-12-04T19:00:39.769438+00:00",
-  "tags": [
-   "feira",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "regiao de campinas tem programacao natalina shows festivais e espetaculos gratui",
   "titulo": "Região de Campinas tem programação natalina, shows, festivais e espetáculos gratuitos",
   "fonte": "Zatum",
@@ -28234,6 +28200,45 @@
    "gratuito",
    "l-capital"
   ],
+  "enviado": false
+ },
+ {
+  "id": "david phelps anuncia show em sao paulo em janeiro de 2027",
+  "titulo": "David Phelps anuncia show em São Paulo em janeiro de 2027",
+  "fonte": "Viva a Cidade",
+  "fonteUrl": "https://vivaacidadenews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNnNxQWtyaWo4Y3V5TnQ2d1hRQ3BUMkI0WnV4YUlmODBBRkhLRHhibUI0NkozZEVZMmJLQnRabm5zZGxqV0g4OGNFRTBVdGNmZkpJMkJ6Y2hpbjZnQkY5U2NPN1pRc183YkhUd0xGcHZ1cUZ5dnEtQmVKdHBKaXkxRnluTm0?oc=5",
+  "publicado": "2026-12-18T19:31:01+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-18T19:31:37.773068+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "the town 2027 ja comeca fazendo historia roberto medina celebra ingressos do the",
+  "titulo": "The Town 2027 já começa fazendo história: Roberto Medina celebra ingressos do The Town Card esgotados e faz análise para 2027",
+  "fonte": "Sopa Cultural",
+  "fonteUrl": "https://sopacultural.com",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbVlFTy1jRlA4R2F0ZG80emxUY3JGOGhqaFpMZjN2ZF8yQ1JTS0tYWTFjd1VxU3NpdUYtQUtjM2pwNnA4WmxtSUdLRlNYMmNZVnU1ZnNrbDA4cnMxaFI1N1NHUGhPdGxhcDhxeFNEZHdWUWVTZ3V3bEllUDJycG9QVk5vSFQ5WnFFUkNyQmxhc3ZFcXZpUlBqTE9RMHlKODF5c1NsUklkaXJHZ0FFWENFbG5qaEplUWRNR0pRYU81S1RFZlREak5yR09yZmNwYUdHOW9rb3hmaVF3aGNRbWJJSFZTZDc?oc=5",
+  "publicado": "2026-12-18T18:29:19+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-18T19:32:24.445908+00:00",
+  "anuncio": true,
+  "tags": [
+   "the-town",
+   "f-venda",
+   "f-esgotado"
+  ],
+  "repetida": true,
   "enviado": false
  }
 ]
