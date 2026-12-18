@@ -1,19 +1,5 @@
 [
  {
-  "id": "luan santana retorna a curitiba com a turne registro historico neste sabado 05",
-  "titulo": "Luan Santana retorna a Curitiba com a turnê “Registro Histórico” neste sábado (05)",
-  "fonte": "Curitiba Cult",
-  "fonteUrl": "https://curitibacult.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQU1NV1ZkRDNpXzUxY3BFZUZjd2Facno3Slh6Q1JjRzU4dzlSR3pqRmJ0cjdsbkJid2M3V2lUeVVOMzRzX2REOXh6VXh5T1BJQlhUV2JKVzhzUkh1bHNicWJ5RjNtNnM0blFJWUZ3akdEUlljbmRfQmVyak5vZUpWRGF4WmdGclVfTTVwaVY0MUVzdG1PNXpkZTVUNTE5RV9WMkhuS1FrbE1Sa0E?oc=5",
-  "publicado": "2026-12-04T13:49:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-04T14:23:02.260880+00:00",
-  "artista": "Luan Santana",
-  "enviado": true
- },
- {
   "id": "vocalista do coldplay volta ao brasil para show de caridade na amazonia",
   "titulo": "Vocalista do Coldplay volta ao Brasil para show de caridade na Amazônia",
   "fonte": "bra1.com.br",
@@ -28107,6 +28093,25 @@
    "festival-musica",
    "f-anuncio",
    "f-atracoes"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "anime friends anuncia a cantora lisa em sua edicao de 2027",
+  "titulo": "Anime Friends anuncia a cantora LiSA em sua edição de 2027",
+  "fonte": "ANMTV – Anime, Mangá e TV",
+  "fonteUrl": "https://anmtv.com.br",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUkFFNXVEdXNxbUV4cWFpTUVFaVF6RjBtYjdoLVY4VDViVU5kcXdWeHhQSHBvSFMwNG9CZUdXY1gyLWotbEEtNWlSd3JqRXJCaGdLRFRUNmdhUzZZZzliSXBVN0lsb0J1eU9KcDFnWkhXRFVJYzN1dHhLTkZDcHlPb3QzcGlIbkU?oc=5",
+  "publicado": "2026-12-18T15:04:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "Anime Friends 2027",
+  "detectadoEm": "2026-12-18T15:22:23.430503+00:00",
+  "linkReal": "https://anmtv.com.br/anime-friends-anuncia-a-cantora-lisa-em-sua-edicao-de-2027/",
+  "tags": [
+   "geek",
+   "f-anuncio",
+   "show-outros"
   ],
   "enviado": false
  }
