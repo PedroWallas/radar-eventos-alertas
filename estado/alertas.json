@@ -1,33 +1,5 @@
 [
  {
-  "id": "primavera sound sp veja line up local como chegar e o que levar",
-  "titulo": "Primavera Sound SP: veja line-up, local, como chegar e o que levar",
-  "fonte": "Exame",
-  "fonteUrl": "https://exame.com",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRXliUkZzZXJfbXFXaGNPZkJpVGpqSklaNlFRUXpaaDVyRHFETV9kc1FEZ01iWjB3d1pwNmRNQ0NNdzA5R2MtVUNUOC1mdVlSQzRwNm1Jdl9PQXZqYmlMTy15a0tGQk03N3RUdnNwODJoOFpsTUtaSUdPbXpxckZRMWc5YldaOHZnWnRkOWM1QQ?oc=5",
-  "publicado": "2026-12-04T17:47:27+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-12-04T17:50:46.958807+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
-  "id": "paulo miklos anuncia show em sao paulo veja precos e datas",
-  "titulo": "Paulo Miklos anuncia show em São Paulo; veja preços e datas",
-  "fonte": "Billboard Brasil",
-  "fonteUrl": "https://billboard.com.br",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZUTJSLTZEOUcyT3Y1TzNQVVAzb2RSeHRSRG11WHppWVJDdDRkN1hjQ2liUENWV3lpYU1YeU1rRFRGREVyb2k3TjlDMmFYcXg4Q05LVUU2WGJ4NENoTUFyYlQycUJzOFNKUlRJLTRNejcyQQ?oc=5",
-  "publicado": "2026-12-04T18:09:08+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-04T18:10:41.481731+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "bom prato movel de sao jose dos campos passa a atender em novo endereco a partir",
   "titulo": "Bom Prato Móvel de São José dos Campos passa a atender em novo endereço a partir de segunda-feira (7)",
   "fonte": "Notícias em Rede",
@@ -28220,6 +28192,40 @@
    "futebol",
    "f-guia",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "fred e larissa curtem show agarradinhos em sao paulo",
+  "titulo": "Fred e Larissa curtem show agarradinhos, em São Paulo",
+  "fonte": "OFuxico",
+  "fonteUrl": "https://ofuxico.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUV82a1dWa3ZDUjBZcFVLaWpLRTVvT2NFN0NvQXpxTHJKelhBc2JoU2tLSjhfRVR2MW1Ua2czTGFJWGh5SlpZUDVnVGtzVVcwSzdMdElLZGd0cVplMkhKMG5mY1N2dHlwbTROR1BiR2JvQmp4alk1engtbG8zTkZiRXFNYTIxR0VfZzJ1OS0xbTluZ19PWFl2OFlWcTFWTDhNMHlaNHllNmFCZw?oc=5",
+  "publicado": "2026-12-17T19:59:51+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-18T18:50:49.455202+00:00",
+  "tags": [
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "operacao tapa buracos atende 10 bairros de campinas nesta sexta feira 18",
+  "titulo": "Operação tapa-buracos atende 10 bairros de Campinas nesta sexta-feira, 18",
+  "fonte": "Prefeitura de Campinas",
+  "fonteUrl": "https://campinas.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTjVjWHh0VG9PMWplSkhGaTZVeUMwbm5qcnp0UEFMN1AxUmo2eDN6NWhTaGpMMWFhbGlrcEx2SlNFR2Nud1VQSnkwcDg1M2Vxd0ZPZ1hsYkxnWm92bVpucjFfYWE0VXVHTEdDY0dkT1dVTUNzV0NYaWIzN2lwa21NNFhoLXl6SEdhOXdFR0lEeUNDTFNSNzE3Y0pMeHg0YTZXYjJZRzJ2RlZ5Mm9PQUZZTTJaT3RvUQ?oc=5",
+  "publicado": "2026-12-18T17:47:08+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2026-12-18T18:51:37.471832+00:00",
+  "tags": [
+   "l-interior",
+   "outros"
   ],
   "enviado": false
  }
