@@ -1,44 +1,5 @@
 [
  {
-  "id": "chelsea wolfe anuncia show unico em sao paulo em fevereiro de 2027",
-  "titulo": "Chelsea Wolfe anuncia show único em São Paulo em fevereiro de 2027",
-  "fonte": "Agenda Metal",
-  "fonteUrl": "https://agendametal.com.br",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNlg5cHF2OTdHcE51VWQ4NGd4WlpEMTRRTFpFX3Y0TnNUalZiNEIya1hwNW1uYS1peVB5VmRUTzl5WGNzSmJQdXhxc012QXJfd0htd2x1UktGaTVUUS1GbVhuNkRmbEE4b2dWd0gwRUx1dENXck1ncl9EY1FhOXFKSWlWWnI2aDgzUXBNbW1ORjJqRXh0aTRlZmh3?oc=5",
-  "publicado": "2026-12-04T21:27:19+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-04T21:40:41.625708+00:00",
-  "anuncio": true,
-  "tags": [
-   "f-anuncio",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
-  "id": "crypta anuncia dois shows exclusivos no estado de sao paulo em janeiro de 2027",
-  "titulo": "Crypta anuncia dois shows exclusivos no estado de São Paulo em janeiro de 2027",
-  "fonte": "Cultura em Peso",
-  "fonteUrl": "https://culturaempeso.com",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVm93U0RsaEJjVHdYb2V1dzRPODBFZzVEQ2NCVFduZFBBS2pzS1JNczZkNjFsVUU3NmFydnVEQ09NdkF1R1dfM29Pc192bFgxeURHYWdNTUthYUNBN2pJdEZFTW41ZzlWMDNRdzVLTUU4T05qWkRuWW5MbmZWcXQ4dGp5U0VBYmFrVDMwRmRQVXhCNE81VjhNempqVXpoQVFtM2Fja1pjZy0?oc=5",
-  "publicado": "2026-12-04T14:00:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-04T21:40:42.940437+00:00",
-  "anuncio": true,
-  "linkReal": "https://culturaempeso.com/crypta-anuncia-dois-shows-exclusivos-no-estado-de-sao-paulo-em-janeiro-de-2027/",
-  "tags": [
-   "f-anuncio",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "ciclone extratropical leva temporais para sp rj e mg nesta quinta feira veja pre",
   "titulo": "Ciclone extratropical leva temporais para SP, RJ e MG nesta quinta-feira; veja previsão para todo país",
   "fonte": "O GLOBO",
@@ -28238,6 +28199,43 @@
   "tags": [
    "rock",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "linhas 17 ouro e 5 lilas enfrentam interrupcoes apos falhas de energia",
+  "titulo": "Linhas 17-Ouro e 5-Lilás enfrentam interrupções após falhas de energia",
+  "fonte": "Diário de São Paulo",
+  "fonteUrl": "https://spdiario.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTTBpV0lXekk2SElKbkFCa0lRRTZ1MlZMRXdUUHc5SmVPTXEtSkgybjltSko2cmdOWXRVd0hQMTA5U3RPeTMwYjNzVElBSlpDS0JpMmR6MmNPUEx6azBSUzFvaGNiNHFJeWNQU0dPU1VXdUxzYTdaY29PTk0yNDBlSVkzaHVScHJIbloxelVzTmpGelZReC1EbmQyNmhzcEJyQTNjaHNucUMyTzZ1cUNuRF9SVS1KTUxjMk1vV3BlOFHSAcYBQVVfeXFMTVRWNjlRWGpQTkh4Tmk1R2hLWkExVmdYSFM3aF92TVJra1YyVHhZMGxmWG9fVE55V0ROSVc3WHJjT3dFQjhPQ0ZqX2ZZTHozQTdDVEVCMFp5akFfanJXbnJ4WVFjLXdlUEJHZnVIeW5DZEtMN1BEOVB3SXlpa3ZPSGF4ZDAzcVVSNjExbzZXZUVJTlFvam1UbG5JYVZyZHVreHMzQ1RJSnJTdl9RbUNwV1diUW1WTGZBWWpyb3FwcXdpaWxjNmpn?oc=5",
+  "publicado": "2026-12-18T22:06:28+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "Carnaval São Paulo 2027 blocos",
+  "detectadoEm": "2026-12-18T23:11:47.486658+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "estacao verao show 2027 celebra 10 anos em praia grande sp com grandes atracoes ",
+  "titulo": "Estação Verão Show 2027 celebra 10 anos em Praia Grande (SP) com grandes atrações; veja detalhes",
+  "fonte": "R7 Entretenimento",
+  "fonteUrl": "https://entretenimento.r7.com",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOXzhxZkFNQ3FRR2h2TmE0X1dMb2JieUd0LUk4ak8wVE9BdS1BNEdkZUlsY2pUd3Q3eS1YeHVDLUdSMkR6Mm5tWnZ2cTNDSVVaM3RxS0FiY1JOb0lLenhzckNNRFdhTGdKeWVGanVSbGhnbUUwMndkLWVDc0NiQTV4SlJGMTBKLTUwakl1QnV0anZSTFkwTC0yUlY5eGJ5dlVTbnB4VlVpOEtXa0c3a3NLeXZjbjlubGpyUHd4YzhVQWdHVTBnVFlpZkNUanYwOTYwWjFHQlR0Zw?oc=5",
+  "publicado": "2026-12-18T20:01:09+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival sertanejo São Paulo 2027",
+  "detectadoEm": "2026-12-18T23:11:55.233598+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-atracoes",
+   "l-santos",
+   "l-grandesp",
+   "show-outros"
   ],
   "enviado": false
  }
