@@ -1,19 +1,5 @@
 [
  {
-  "id": "fas pedem shows extras de sandy e junior e novas datas podem ser anunciadas em b",
-  "titulo": "Fãs pedem shows extras de Sandy e Junior e novas datas podem ser anunciadas em breve",
-  "fonte": "Banda B",
-  "fonteUrl": "https://www.bandab.com.br",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ09hVjMwRHBrV3BwNFp2clhCelVlak1FalZ4UkFEUklqb0l5NHdtMWdiT2U5Z29rb0RSU2lqU1N2ODU0SXZOa2VSckZCc29KdlNfQ1VISXp6YmJmWUZFLTJCQURXVUR1cjdwSDNJR3ViZFZmaEFrU04ydFNuQk9zU3B6UzMyem1sb21aUDFheEZHT0NuMDU5Mk5B?oc=5",
-  "publicado": "2026-12-03T19:47:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T20:02:25.502095+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "olimpia vai receber festival mundial de criatividade em 2027",
   "titulo": "Olímpia vai receber festival mundial de criatividade em 2027",
   "fonte": "Diário de Olímpia",
@@ -27912,5 +27898,24 @@
    "onibus"
   ],
   "enviado": true
+ },
+ {
+  "id": "starship featuring mickey thomas anuncia primeiro show no brasil em maio de 2027",
+  "titulo": "STARSHIP featuring Mickey Thomas anuncia primeiro show no Brasil em maio de 2027",
+  "fonte": "Boomerang Music",
+  "fonteUrl": "https://boomerangmusic.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYy00UVdlLUV5SHF2T21kVWFranpJZ2F1bHBPVTZtVUdhd2Fwd2hPVkt4MjQzU253dmJnaS1wS3htRGoybHM1Tml0MjhRbUFQWUQya1VjNzE0SGlESDZ2MmxMRFVUTkVxRjZIeGg5SjE3ek1FVTZfTnA3dEtsdnRSbXFzalZwQzZqWVMzemo2a1FmQ1YxdmE5bDlJbS1EUENweE11MmVhTlNiQnllMnJTSA?oc=5",
+  "publicado": "2026-12-18T00:36:55+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "musical estreia São Paulo 2027",
+  "detectadoEm": "2026-12-18T00:42:44.777818+00:00",
+  "anuncio": true,
+  "linkReal": "https://boomerangmusic.com.br/starship-featuring-mickey-thomas-anuncia-primeiro-show-no-brasil-em-maio-de-2027/",
+  "tags": [
+   "f-anuncio",
+   "show-outros"
+  ],
+  "enviado": false
  }
 ]
