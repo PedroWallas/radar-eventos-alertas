@@ -1,18 +1,5 @@
 [
  {
-  "id": "natal do ibira 2026 inaugura arvore gigante e show no lago",
-  "titulo": "Natal do Ibira 2026 inaugura árvore gigante e show no lago",
-  "fonte": "Portal ABC do ABC",
-  "fonteUrl": "https://www.abcdoabc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdjZpc3hkempiakJFZ3owcnp0dGk1UHVfT1VLeUFtbEFnSGdoeUtfcm1BcjNRNVRRTzl5c1ZoczBHUWtaMTUtdmI3aFdvVXNGVjVsRnJRQ1dIREJuNjRDdU9McFkwZVVHZV9xaDFlU3k0dUo2cm1xck5OSVlCMnFPWkJn?oc=5",
-  "publicado": "2026-12-04T13:12:25+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-12-04T13:20:38.291148+00:00",
-  "enviado": true
- },
- {
   "id": "k pop open air shows e documentarios gratuitos ocupam telao a ceu aberto em sao ",
   "titulo": "K-pop Open Air: shows e documentários gratuitos ocupam telão a céu aberto em São Paulo",
   "fonte": "Conexão POP",
@@ -28065,5 +28052,25 @@
    "l-capital"
   ],
   "enviado": false
+ },
+ {
+  "id": "lisa fara primeiro show no brasil durante o anime friends 2027",
+  "titulo": "LiSA fará primeiro show no Brasil durante o Anime Friends 2027",
+  "fonte": "MeUGamer",
+  "fonteUrl": "https://www.meugamer.com",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qT09ybWJZYzhUTldEc01jQXhKYVAzZFlvUm1pdzVhZTVWRG1kRXByMElqZlFRVndSWDRrb1h3cFhmNmlzcEdsWmxMTlZaekpmLXU5MEVmQXd4RkVZRk5CYVZMM3QtMHpJajlNQ0hTUUpLcElTX3Fz?oc=5",
+  "publicado": "2026-12-18T14:12:05+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-18T14:20:50.796959+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.meugamer.com/musica/lisa-show-brasil-anime-friends-2027/",
+  "tags": [
+   "geek",
+   "show-outros"
+  ],
+  "enviado": false,
+  "naFila": true
  }
 ]
