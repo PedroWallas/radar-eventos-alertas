@@ -1,4 +1,8 @@
 {
+"casa:3j ranch":{
+"e":[],
+"em":"2026-12-18"
+},
 "casa:a casa da rocha guarulhos":{
 "e":[
 "Rua José Martins, 15 - Parque Renato Maia",
@@ -94,6 +98,10 @@
 "casa:antigo bar do jaba":{
 "e":[],
 "em":"2026-12-15"
+},
+"casa:arca":{
+"e":[],
+"em":"2026-12-18"
 },
 "casa:arena belmira show":{
 "e":[
@@ -298,6 +306,10 @@
 "MS"
 ],
 "em":"2026-12-03"
+},
+"casa:bora bora beach club":{
+"e":[],
+"em":"2026-12-18"
 },
 "casa:boteco do elton":{
 "e":[
@@ -547,6 +559,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:cine theatro de variedades carlos gomes":{
+"e":[],
+"em":"2026-12-18"
+},
 "casa:circo spacial":{
 "e":[],
 "em":"2026-12-15"
@@ -567,6 +583,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:clube atletico indiano":{
+"e":[],
+"em":"2026-12-18"
+},
 "casa:clube cecap":{
 "e":[
 "Avenida Monteiro Lobato, 3415 - Parque Cecap",
@@ -575,9 +595,17 @@
 ],
 "em":"2026-12-03"
 },
+"casa:clube esperia":{
+"e":[],
+"em":"2026-12-18"
+},
 "casa:clube floresta":{
 "e":[],
 "em":"2026-12-15"
+},
+"casa:clube fonte":{
+"e":[],
+"em":"2026-12-18"
 },
 "casa:clube fonte sao paulo campinas":{
 "e":[
@@ -915,6 +943,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:guerreiro hall":{
+"e":[],
+"em":"2026-12-18"
+},
 "casa:halloween school of rock":{
 "e":[],
 "em":"2026-12-15"
@@ -926,6 +958,10 @@
 "SP"
 ],
 "em":"2026-12-03"
+},
+"casa:haras gba":{
+"e":[],
+"em":"2026-12-18"
 },
 "casa:hifive discos e bar":{
 "e":[
@@ -1003,6 +1039,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:jardim tibirica":{
+"e":[],
+"em":"2026-12-18"
+},
 "casa:joao dias chic bar":{
 "e":[
 "Rua Itapaiúna, 2884 - Vila Andade",
@@ -1018,6 +1058,10 @@
 "casa:jokers pub":{
 "e":[],
 "em":"2026-12-15"
+},
+"casa:juventus live hall":{
+"e":[],
+"em":"2026-12-18"
 },
 "casa:kingdom bar":{
 "e":[
@@ -1495,6 +1539,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:restaurante jambeiro":{
+"e":[],
+"em":"2026-12-18"
+},
 "casa:ribeira music":{
 "e":[
 "Rua Chile, 45 - Ribeira",
@@ -1579,6 +1627,10 @@
 "e":[],
 "em":"2026-12-15"
 },
+"casa:salao nobre sete de setembro":{
+"e":[],
+"em":"2026-12-18"
+},
 "casa:sambodromo do anhembi":{
 "e":[
 "Av. Olavo Fontoura, 1209 - Santana",
@@ -1623,6 +1675,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"casa:setor de clubes sul":{
+"e":[],
+"em":"2026-12-18"
+},
 "casa:sindicato dos metalurgicos":{
 "e":[],
 "em":"2026-12-15"
@@ -1654,6 +1710,10 @@
 "casa:sunset gigoia":{
 "e":[],
 "em":"2026-12-15"
+},
+"casa:tabacaria":{
+"e":[],
+"em":"2026-12-18"
 },
 "casa:tardezinha do broonks":{
 "e":[
@@ -1707,6 +1767,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:teatro da arena de eventos":{
+"e":[],
+"em":"2026-12-18"
+},
 "casa:teatro da unioeste":{
 "e":[
 "Avenida Tarquínio Joslin dos Santos, 1300 - Polo Universitário",
@@ -1714,6 +1778,10 @@
 "PR"
 ],
 "em":"2026-12-03"
+},
+"casa:teatro darci rossi":{
+"e":[],
+"em":"2026-12-18"
 },
 "casa:teatro de arena eugenio kusnet":{
 "e":[
@@ -1727,6 +1795,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"casa:teatro do colegio super humanos":{
+"e":[],
+"em":"2026-12-18"
+},
 "casa:teatro dona amelia":{
 "e":[
 "Rua Pacífico da Luz, 618 - Centro",
@@ -1734,6 +1806,10 @@
 "PE"
 ],
 "em":"2026-12-03"
+},
+"casa:teatro dos 4 shopping da gavea":{
+"e":[],
+"em":"2026-12-18"
 },
 "casa:teatro facisa":{
 "e":[
@@ -1919,6 +1995,10 @@
 ],
 "em":"2026-12-03"
 },
+"casa:teatro sir isaac newton":{
+"e":[],
+"em":"2026-12-18"
+},
 "casa:teatro solar":{
 "e":[
 "Av. Presidente Itamar Franco, 2104 - São Mateus",
@@ -1998,6 +2078,10 @@
 "SP"
 ],
 "em":"2026-12-03"
+},
+"casa:toinha brasil show":{
+"e":[],
+"em":"2026-12-18"
 },
 "casa:tork n roll":{
 "e":[
@@ -38231,6 +38315,21 @@
 ],
 "em":"2026-12-18"
 },
+"https://www.ticket360.com.br/evento/34755/ingressos-para-exclusivo-fiel-torcedor-corinthians-x-gremio-novorizontino":{
+"e":[
+{
+"cidade":"São Paulo",
+"endereco":"Av. Miguel Ignácio Curi, 111",
+"fim":"2027-01-10",
+"inicio":"2027-01-10",
+"local":"Neo Química Arena",
+"nome":"Exclusivo Fiel Torcedor Corinthians x Grêmio Novorizontino",
+"uf":"SP",
+"url":"https://www.ticket360.com.br/evento/34755/ingressos-para-exclusivo-fiel-torcedor-corinthians-x-gremio-novorizontino"
+}
+],
+"em":"2026-12-18"
+},
 "https://www.ticket360.com.br/evento/34757/ingressos-para-ze-ramalho-temporada-de-sucessos":{
 "e":[
 {
@@ -38245,6 +38344,21 @@
 }
 ],
 "em":"2026-12-15"
+},
+"https://www.ticket360.com.br/evento/34758/ingressos-para-camarote-fiel-torcedor-corinthians-x-gremio-novorizontino":{
+"e":[
+{
+"cidade":"São Paulo",
+"endereco":"Av. Miguel Ignácio Curi, 111",
+"fim":"2027-01-10",
+"inicio":"2027-01-10",
+"local":"Neo Química Arena",
+"nome":"Camarote Fiel Torcedor Corinthians x Grêmio Novorizontino",
+"uf":"SP",
+"url":"https://www.ticket360.com.br/evento/34758/ingressos-para-camarote-fiel-torcedor-corinthians-x-gremio-novorizontino"
+}
+],
+"em":"2026-12-18"
 },
 "https://www.ticket360.com.br/evento/34762/ingressos-para-armandinho-e-maneva":{
 "e":[
@@ -38366,6 +38480,21 @@
 ],
 "em":"2026-12-16"
 },
+"https://www.ticket360.com.br/evento/34798/ingressos-para-batuke-do-pretinho-com-participacao-de-leci-brandao-e-carica":{
+"e":[
+{
+"cidade":"Campinas",
+"endereco":"Rodovia Heitor Penteado, S/N",
+"fim":"2027-01-23",
+"inicio":"2027-01-23",
+"local":"Ginásio do Clube Concórdia",
+"nome":"Batuke do Pretinho com Participação de Leci Brandão e Carica",
+"uf":"SP",
+"url":"https://www.ticket360.com.br/evento/34798/ingressos-para-batuke-do-pretinho-com-participacao-de-leci-brandao-e-carica"
+}
+],
+"em":"2026-12-18"
+},
 "https://www.ticket360.com.br/evento/661/ingressos-para-camarote-samba-2027/composto":{
 "e":[],
 "em":"2026-12-11"
@@ -38397,6 +38526,10 @@
 "https://www.ticket360.com.br/evento/705/ingressos-para-tattoo-week-sao-paulo-2027/composto":{
 "e":[],
 "em":"2026-12-12"
+},
+"https://www.ticket360.com.br/evento/707/ingressos-para-anime-friends-2027/composto":{
+"e":[],
+"em":"2026-12-18"
 },
 "https://www.ticketmaster.com.br/event/alluz":{
 "e":[

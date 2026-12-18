@@ -3634,6 +3634,11 @@
 "ginasio de esportes eraclito dias de camargo|ribeira":{
 "x":"2026-12-03"
 },
+"ginasio do clube concordia|campinas":{
+"b":"",
+"lat":-22.89466,
+"lng":-46.99964
+},
 "ginasio do ibirapuera|sao paulo":{
 "b":"Moema",
 "lat":-23.57343,
@@ -4758,6 +4763,11 @@
 "b":"Parque Monteiro Soares",
 "lat":-23.50154,
 "lng":-46.69879
+},
+"largo sao francisco 95 centro historico de sao paulo|sao paulo":{
+"b":"Glicério",
+"lat":-23.55013,
+"lng":-46.63709
 },
 "largo sao francisco|sao paulo":{
 "b":"Glicério",
