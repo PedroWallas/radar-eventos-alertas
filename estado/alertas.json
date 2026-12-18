@@ -1,18 +1,5 @@
 [
  {
-  "id": "shows no morumbis em 2027 podem fazer sao paulo buscar outro estadio para jogos ",
-  "titulo": "Shows no MorumBIS em 2027 podem fazer São Paulo buscar outro estádio para jogos; veja datas",
-  "fonte": "Arquibancada Tricolor",
-  "fonteUrl": "https://www.arqtricolor.com",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02d1ktNXQ1eENCSjFkNEVsZjh3VExhd05DMW5LZ1g1M3VFMXA5VG5TSFdYZzRGa0c0RjFxUWhlbm9SZGwxUXg3dTdlV1BzV0ZYMDVLWm5xbDZsZmJrZUt4Z1BIQ3ozWXNOa1lCenUzU3BJNnZ1QkdJNkZCYWhtZU0?oc=5",
-  "publicado": "2026-12-04T11:00:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "Live Nation Avenida Paulista",
-  "detectadoEm": "2026-12-04T11:10:39.452262+00:00",
-  "enviado": true
- },
- {
   "id": "sandy e junior esgotam seis shows em 1h e neymar pede convite a xororo",
   "titulo": "Sandy e Junior esgotam seis shows em 1h e Neymar pede convite a Xororó",
   "fonte": "O Dia",
@@ -28052,6 +28039,26 @@
   "tags": [
    "prefeitura",
    "hotel-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sandy e junior esgotam ingressos de todos os 12 shows em sao paulo e transformam",
+  "titulo": "Sandy e Junior esgotam ingressos de todos os 12 shows em São Paulo e transformam reencontro em fenômeno histórico",
+  "fonte": "Banda B",
+  "fonteUrl": "https://www.bandab.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWnhrUU5yaEc2SDEyUVUzX2FwbWl3SjlPQW0xcHJNSkVnYkhGdU50OE5qRkx3c3pld1V0dlFqNi1DY2JBWVdXakNjSGgtRGlUSk1PU3NHME5mY3lfS0hkbjlDNTh3SmFfZmxHREhmaEJaRnVicEpGOVNpNnItdXRDdnBqdHBCTHVIVHlYRmJJYklQSHo1WEhBSkUwNUJqV0lXLXVPcGNSTGlJN1JUanNJaWJHYWhraUthQ280ODE4S0pFOHNUekVjaW41QldiLWZjV0FtcGpwM0hDX25IWWZ4Qm5CX090Yi1pVXJN?oc=5",
+  "publicado": "2026-12-18T13:35:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-18T13:50:51.949994+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-br",
+   "f-venda",
+   "f-esgotado",
    "l-capital"
   ],
   "enviado": false
