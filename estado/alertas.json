@@ -1,22 +1,5 @@
 [
  {
-  "id": "veja tudo o que aconteceu com sandy e junior desde a ultima turne em 2019",
-  "titulo": "Veja tudo o que aconteceu com Sandy e Junior desde a última turnê, em 2019",
-  "fonte": "Estrelando",
-  "fonteUrl": "https://www.estrelando.com.br",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcHRRb1lCWTE3V1ZidVlWZEVETlhKUFVqSElmWlRzalktNDNvWkxLV2ZwU0lXVkMwWWQ5eUdtUDlEWFZDdzdPWXAyWG5sM0hEellKSW8zR2dieDgtYzRJZ3BQNzhqeVl4cFRTQnZINkpDYU1yZDBjTWhpZGxkWkZPZzdibkRVTjFaUzl2b3BJUTFLVEgzYUsweUNTeHZ3RUlXWmdvcGk2SFMtczEtdXZCNk80TkNsSjI3RnZBSzdfa0psbUhN?oc=5",
-  "publicado": "2026-12-04T21:42:44+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-04T21:52:29.235780+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br"
-  ],
-  "enviado": true
- },
- {
   "id": "ceagesp anuncia resultado final do chamamento para expor na apas show 2027 ceage",
   "titulo": "CEAGESP anuncia resultado final do chamamento para expor na APAS Show 2027 - - CEAGESP -",
   "fonte": "- CEAGESP -",
@@ -28237,6 +28220,23 @@
   "tags": [
    "reveillon",
    "natal"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "joao bosco vinicius sao confirmados na 53a festa do peao de tabapua catanduva na",
+  "titulo": "João Bosco & Vinícius são confirmados na 53ª Festa do Peão de Tabapuã - Catanduva Na Net",
+  "fonte": "Howl.link",
+  "fonteUrl": "https://t.co",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1kT0NHWDd6Z2ZKU3pqUnd0TjNodFd2Y3lPUGRoYzBZeUthUzVWejMzck1xVHd3WURwYjhN?oc=5",
+  "publicado": "2026-12-18T22:30:21+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "📍 Evento no interior e litoral",
+  "busca": "festa do peão 2027 shows anuncia",
+  "detectadoEm": "2026-12-18T23:51:28.241882+00:00",
+  "tags": [
+   "agro",
+   "f-anuncio"
   ],
   "enviado": false
  }
