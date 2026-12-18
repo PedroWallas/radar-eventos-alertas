@@ -1,19 +1,5 @@
 [
  {
-  "id": "protesto na praca da se cobra respostas apos sequencia de panes e falhas nos tre",
-  "titulo": "Protesto na Praça da Sé cobra respostas após sequência de panes e falhas nos trens de São Paulo",
-  "fonte": "ncnews.com.br",
-  "fonteUrl": "https://ncnews.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUXVVeEM2LXZfb1Z3VlNTNDZSWVdleGJhVXVUcXlGQUJJTVdJcWEzV2o0cVRGWEdTYzI3M2liTjhoS2laR1V3NWtRYmVzZEh4cmlROTE2Y19lSFJ4Vk13eVp4blZod29FazJ1a1ZZZ3hLQkpid014RndGUUlUTUpiVEVrQWRUeXM2V3V3YWFYTnBLN2R4Z0c1OTBrVTNUeHZNWW1xNGc1QzQ3WFpOZExYNkRuVmQ5UkxhaUNjakFBc0Z1dUZwQ2tsMQ?oc=5",
-  "publicado": "2026-12-03T10:27:33+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "greve CPTM ônibus São Paulo",
-  "detectadoEm": "2026-12-03T22:31:02.398373+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
   "id": "ingressos para evento extra com federer e fonseca em sp esgotam em 9 min",
   "titulo": "Ingressos para evento extra com Federer e Fonseca em SP esgotam em 9 min",
   "fonte": "UOL",
@@ -27945,6 +27931,25 @@
   "tags": [
    "chuva",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "carol biazin encerra era no escuro com show esgotado em sp",
+  "titulo": "Carol Biazin encerra era ‘No Escuro’ com show esgotado em SP",
+  "fonte": "Billboard Brasil",
+  "fonteUrl": "https://billboard.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRE5EcGZjb25FTm1wOUtVdWNRMkgzMGM3Y1Q1cWVRcHpvWFU0TjVTazBwZ3Q3UVpUZWR4QnQ3UlMwZVU3YlFsZXRtemJveExjTHJlTlR3T2FiYlJyUlJLTV96Yml2c0g0MzhTNnNVNkZsdll5aXhIX1UyRnBSa192b2NwODlRRTlPNjJvZWJGRUdLVXcwME8ydEhxQW9RTlloTWF0X1JSSFlLU3RSR1VNNm16RlF1TDBheEdrMTNR?oc=5",
+  "publicado": "2026-12-16T18:44:53+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Primavera Sound São Paulo 2027",
+  "detectadoEm": "2026-12-18T05:03:03.551509+00:00",
+  "tags": [
+   "f-esgotado",
+   "f-balanco",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
