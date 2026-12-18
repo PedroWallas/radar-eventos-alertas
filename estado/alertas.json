@@ -1,18 +1,5 @@
 [
  {
-  "id": "hoje geek ccxp26 comeca nesta quinta feira 03 veja convidados paineis e destaque",
-  "titulo": "Hoje Geek: CCXP26 começa nesta quinta-feira (03); veja convidados, painéis e destaques da programação",
-  "fonte": "Hoje Diário",
-  "fonteUrl": "https://hojediario.com",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN3o4d3ZjYmtnMHR2UDkxZWx4SHBXd1pqVGRLWmdMTk1yVWdWYWNGdXc1Znh0VldXMnlrRlZ3NjVHMEkwLUNhNWJnd0o4ZkNfcGc4OFlPLTVmQUpyd1VvQTY2a0tTNm9pZDladVBJSDFZUFZSZm9ZOUhfZnF2clBYZWJDeDNOMmlYM25SX3NCbUZQNVVrSGF0ck5HWnZCdVNQTnNQU3pvcGxpZFNhQTlYUzNoXzM5WW80NWk0Q3k3VWtqU3UwNVpKV2ZFaw?oc=5",
-  "publicado": "2026-12-03T18:22:31+00:00",
-  "prioridade": "COMERCIAL",
-  "rotulo": "💼 Feira / congresso em SP",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-12-03T19:21:07.702883+00:00",
-  "enviado": true
- },
- {
   "id": "fas pedem shows extras de sandy e junior e novas datas podem ser anunciadas em b",
   "titulo": "Fãs pedem shows extras de Sandy e Junior e novas datas podem ser anunciadas em breve",
   "fonte": "Banda B",
@@ -27902,5 +27889,28 @@
    "l-capital"
   ],
   "enviado": false
+ },
+ {
+  "id": "reveillon da paulista tera shows de joelma jao e alcione e onibus gratuitos no d",
+  "titulo": "Réveillon da Paulista terá shows de Joelma, Jão e Alcione e ônibus gratuitos no dia 1º",
+  "fonte": "Tribuna do Sertão",
+  "fonteUrl": "https://www.tribunadosertao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWE9KZXF3a2x3VHc0ZWNmLXRtR192RGNvQkJacDlSQXBCdUZ4ek1QaGNzeXc3V195MXlOSzBvQ3lJWTZFbEZ5NzlJbU0zVi11ZEVkNXBfc1lUN3NzX2tIOERrRTlXOWNMZlhvQXRFZW1Wbnd3VXctYzdQeEQwZE0taDdaNTVUS19Ld2JENXBhNER3bkx1TUlBSUdFUDN4Z2R6T3Bad2hsN3YwZ1FhWk5FUTlLTXBqMjlNREx1alNZeHlSb2NNd25iLVZ2Vi0zOWhEVl8wOHc1b3pKVmlxWG80R0gwY0kzQQ?oc=5",
+  "publicado": "2026-12-18T00:06:38+00:00",
+  "prioridade": "CRITICO",
+  "rotulo": "🚨 MEGASHOW / PAULISTA",
+  "busca": "Prefeitura de São Paulo show internacional gratuito",
+  "detectadoEm": "2026-12-18T00:20:43.978500+00:00",
+  "linkReal": "https://sbtnews.sbt.com.br/noticia/brasil/reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao",
+  "tags": [
+   "pop-br",
+   "samba",
+   "nordeste",
+   "show-gratis",
+   "gratuito",
+   "reveillon",
+   "onibus"
+  ],
+  "enviado": true
  }
 ]
