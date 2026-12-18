@@ -1,24 +1,5 @@
 [
  {
-  "id": "starship anuncia primeiro show no brasil com sucessos dos anos 1980 veja precos ",
-  "titulo": "Starship anuncia primeiro show no Brasil com sucessos dos anos 1980; veja preços dos ingressos",
-  "fonte": "96FM Bauru",
-  "fonteUrl": "https://96fmbauru.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaHdUd2dRajdDd25Cc3ltdTY1bUVrNDQteUQ4aVl4VjVmTy0teXJvdE1JRVE5cDNOTm1fOExkOUdZNkUtbHp6TmtfNXBJd09CODhUSEVJN0hSYXRET3NiNEozOW1FajItMkhwTFM3Nk5BYm5ibEp0c3FvOEVtMW5hMXZpQmxkVEd5Ty1zSE1yajFIWmRMRldCUjNOUDJkVkpHY1FwNjdZdVdLcXltY0U4S0hpNTd5ZGZZT0E?oc=5",
-  "publicado": "2026-12-04T19:00:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🌎 Show no Brasil (confira a cidade)",
-  "busca": "anuncia turnê Brasil",
-  "detectadoEm": "2026-12-04T19:10:46.683179+00:00",
-  "anuncio": true,
-  "tags": [
-   "f-anuncio",
-   "f-venda",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "pre venda para shows de sandy e junior e adiada saiba novo horario",
   "titulo": "Pré-venda para shows de Sandy e Junior é adiada; saiba novo horário",
   "fonte": "Estadão",
@@ -28235,6 +28216,22 @@
   "tags": [
    "l-interior",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "luisao recebe gramado no campo de jogo a pouco mais de duas semanas da copinha s",
+  "titulo": "Luisão recebe gramado no campo de jogo a pouco mais de duas semanas da Copinha - São Carlos no Toque",
+  "fonte": "São Carlos no Toque",
+  "fonteUrl": "https://saocarlosnotoque.com",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM3hjQ2hhMUtNaGMtUk01RlBLQ1F0ZlRldnhSUlpFa2tfbmZrR0RZU3V5RktlSzh6T3BiQVByUkphMlRRWVNfUFNSd0N0akx0b002Xy1Kb0JjRVZfYUtkQnd6Q003YkV0T0VNdmwtY3RiLWtrRXViNmJOc0M5cWc0TXZDWUxGc2w0QkZGdEtPZ3B3bl9YOXlEY1VEOFhaX2NLeDI5TzQ2c0k0RmVq0gGyAUFVX3lxTE96V0d6QzZwcUZ4cVZudDA2OXl2QW91NEpMUUtNY3RLdDc0SU9ILTVXZHYwdndGUVJEXzlKYlJUV0Z1NnBTZGNUN1Z6UXdOQVFlR0tHT1JNN3dfTkFnV3F3OUd1ZFNfdS1yNE45djRKZnVNZDFuaUVJX2QzWEtkNFpBTnltMm54ZS15a0ZUd0poUG81Z3Y2NEZrUE1fa28tZEJaZUlPUGJuZ28yRjlOMFRILVE?oc=5",
+  "publicado": "2026-12-18T14:19:45+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "NFL jogo São Paulo 2027",
+  "detectadoEm": "2026-12-18T20:11:27.922044+00:00",
+  "tags": [
+   "outros"
   ],
   "enviado": false
  }
