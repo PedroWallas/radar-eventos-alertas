@@ -1,19 +1,5 @@
 [
  {
-  "id": "sandy e junior esgotam seis shows em sp e ganham declaracao de pedro andrade",
-  "titulo": "Sandy e Junior esgotam seis shows em SP e ganham declaração de Pedro Andrade",
-  "fonte": "Estrelando",
-  "fonteUrl": "https://www.estrelando.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEJsQXBDMjFFSGVLRDNMbUxrQlp2N3V3STFuYWV1THlHbkZtZkZZaW1Hb2xCS0t2RWdqaE9qNDU1ZzBZcEticnhZbVQtcXVLanBxaGlQQTczQlI1endSWno4Q0hLQ1gwUjNRYUpaM1FzQnJ6S3puRVFmZm90bXlpdDN1MFFRT1JOOHZzQVNZdEtMcDRPSW90WG00NGVGOE5VaHF1cGdPMjhEN1RGLTR1aHhhd096N1VmNXZZZXp6d3BkWGs1NFZQR0hlbXRfc2QxMkE?oc=5",
-  "publicado": "2026-12-04T12:40:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-04T14:22:41.080705+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "luan santana retorna a curitiba com a turne registro historico neste sabado 05",
   "titulo": "Luan Santana retorna a Curitiba com a turnê “Registro Histórico” neste sábado (05)",
   "fonte": "Curitiba Cult",
@@ -28101,6 +28087,26 @@
    "rock",
    "f-anuncio",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "c6 fest 2027 anuncia line up com justice caroline polachek james blake e alabama",
+  "titulo": "C6 Fest 2027 anuncia line-up com Justice, Caroline Polachek, James Blake e Alabama Shakes",
+  "fonte": "VEJA SÃO PAULO",
+  "fonteUrl": "https://vejasp.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRlVPRlVUN1RUN0c4bGpuM3o1WGF5OFRNeUN0eF84Rk1qR1BSQlhNdzdJdlFDRHYzbTRDZHFFRnRlUTB5SGFQRnFFV01YZC1yekxPVGM4MTU2ZTFCSF9haGEyNzJaVkxpX3l1OU9fNnNhclBBZjBsTXFDY1FkV1RkdzhsX28?oc=5",
+  "publicado": "2026-12-18T15:09:23+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-18T15:16:50.001088+00:00",
+  "anuncio": true,
+  "linkReal": "https://vejasp.abril.com.br/coluna/tudo-de-som/c6-fest-2027-line-up-ingressos/",
+  "tags": [
+   "festival-musica",
+   "f-anuncio",
+   "f-atracoes"
   ],
   "enviado": false
  }
