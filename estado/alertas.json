@@ -1,33 +1,5 @@
 [
  {
-  "id": "greve no metro decisao sobre paralisacao sai nesta terca feira",
-  "titulo": "Greve no Metrô: decisão sobre paralisação sai nesta terça-feira",
-  "fonte": "Gazeta de São Paulo",
-  "fonteUrl": "https://www.gazetasp.com.br",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaDJlcnRFX3ZkSXUxck9Kbk1CRzJZU09GV3lDc1o0a3NWMFA1NDhRM09WLWpwUUtRcTRDV2ZuSkoxcG11MEpiZEdKeEVYR0VkaUVsc3J6WlpkOExBbGhsRlpFRzJPMl9yTmp3VVEyVVgtRlhEdEYzb1BqODZYQmR1TllKWHNZREtjbTdkV0ZHV3FOM1k5VVZhcXJ2QkhTLTg?oc=5",
-  "publicado": "2026-12-04T16:40:34+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "greve metrô São Paulo",
-  "detectadoEm": "2026-12-04T17:40:54.060819+00:00",
-  "tipoAlerta": "ruptura",
-  "enviado": true
- },
- {
-  "id": "coldplay em bh chris martin anuncia turne no brasil em 2027 e fas pedem show na ",
-  "titulo": "Coldplay em BH? Chris Martin anuncia turnê no Brasil em 2027 e fãs pedem show na capital mineira",
-  "fonte": "BHAZ",
-  "fonteUrl": "https://bhaz.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbzFiZ2lkc05OMDdUZFpjN1VCRnBjMnkxZXdRWjh4aGYwYVZfMXFobEVQUnkySWhuNjFKN29jb213bnl2S3BZbklCbWtoSFBrZmNVMEwxZkhORTRMQ1lXb3N1LU83MDJJWUFoRUdJaTZINi1yMWd4TllWNG1hcmhPY0o1Uzh4Mkk1emFJ?oc=5",
-  "publicado": "2026-12-04T17:39:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🌎 Show no Brasil (confira a cidade)",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-12-04T17:50:39.268965+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "primavera sound sp veja line up local como chegar e o que levar",
   "titulo": "Primavera Sound SP: veja line-up, local, como chegar e o que levar",
   "fonte": "Exame",
@@ -28211,6 +28183,43 @@
    "gratuito",
    "feriado",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ferias no mam sao paulo tem oficinas e show gratuitos",
+  "titulo": "Férias no MAM São Paulo têm oficinas e show gratuitos",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://www.abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMlV1QzB4YUUxQklWXzk3b2p4cVFyQlAxOW1RZDF6c09zN2FWR3BDS1RsZi1oMWIzYVZ6NWhjQ3hZaU5ZaVRNNzd5UUxEa1IxSTVNQUFHM05MZGpoVzF5TDBfSWdHMmRDd2lta3hyelBYcTlWWFNJRVdpNTQ2aWdBZTdR?oc=5",
+  "publicado": "2026-12-18T18:18:46+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "calendário de eventos São Paulo 2027",
+  "detectadoEm": "2026-12-18T18:42:08.784221+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "feriado",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "santos na libertadores 2027 datas e horarios dos jogos contra o everton chi",
+  "titulo": "Santos na Libertadores 2027: datas e horários dos jogos contra o Everton-CHI",
+  "fonte": "Rádio Itatiaia",
+  "fonteUrl": "https://www.itatiaia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNblNfaTVpTlhKUnl4WnJWaUJLUHdad2lTdG1Cem1NTGRsUDBncG5XcUtYQ2VNMk1xdUNJQ3ZFYjJNVDVreEpTLXpRam8xTUFhcE83ZHNlS1BPSVZVVWR5S1dfU1U2UWItekM3dUYxUHZGeko1OUw1d2dqSkZNZjVOckM3bU81SXhUelY2QUxwd1habkxOdW5RTDRkMDRwWFp0QVptWWtod0RqdHQ1ZDNmNUxseWNFMG4tMVpOWUdIbXlmMzBRcFBFSU84ZmdVUUwtaWxlSzdJQWxVeU9VbWNWMm5WUXFfVGE0cjZHRnd6YWhJQ1l4?oc=5",
+  "publicado": "2026-12-18T18:00:34+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "São Silvestre 2027",
+  "detectadoEm": "2026-12-18T18:42:28.394279+00:00",
+  "tags": [
+   "futebol",
+   "f-guia",
+   "l-santos"
   ],
   "enviado": false
  }
