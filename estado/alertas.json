@@ -1,34 +1,5 @@
 [
  {
-  "id": "ingressos para sandy e junior pre venda comeca nesta terca saiba horario precos ",
-  "titulo": "Ingressos para Sandy e Junior: Pré-venda começa nesta terça; saiba horário, preços e como comprar",
-  "fonte": "Estadão",
-  "fonteUrl": "https://www.estadao.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQejRCY295R3ZvY3pJYk12T2hNVDFDc012SWpBLXRvbDJBeTlYd1FxcUdCNUt2aUhzTnRJaWNZSDRTTklNZEZPRzNDajVpdzlmZTVkMGlfVU1BUk51b0ZUZmttMTQxUXEzeTUxd2trWUQ0SFJOdTFnX21MdFhReUdMckFPRGFVdkxHT3pyMmhQMjAwdl9EdDVVR3NCRWJWTjNiUy1tMUlEbFAzZHZFVXM5czM2dFZ1Wm43VDBndTZuZTBBM0VWMENoVkZjdF9IQ0RQZW9pQ2tiVGJiQnBiSG42UnlRNzA?oc=5",
-  "publicado": "2026-12-04T13:06:42+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-04T15:12:25.673732+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
-  "id": "corre para garantir ingressos para a turne de shakira no brasil ja estao a venda",
-  "titulo": "Corre para garantir: ingressos para a turnê de Shakira no Brasil já estão à venda (mas fora do eixo Rio-SP)",
-  "fonte": "São Paulo Secreto",
-  "fonteUrl": "https://saopaulosecreto.com",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTkc2bGo1SmhJWEljUnZidUp1c2t2TXNwcTVidnBVWjdXTlBGVkZpUlEwYm9nMWRMdllpVVJkTHNvMldvbzJEeHFhOE9LT0JXcV9FWVJZbUUyZmtuOGFiallJM3hLN2k4VV8tMlVMaEFjcEQ0czRMazF5c3hHWUNrZA?oc=5",
-  "publicado": "2026-12-03T22:43:10+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-12-04T15:20:36.114505+00:00",
-  "anuncio": true,
-  "linkReal": "https://saopaulosecreto.com/shows-shakira-brasil-festival-verao-atmosphere/",
-  "enviado": true
- },
- {
   "id": "ccxp26 celebra 25 anos de o senhor dos aneis com encontro especial do elenco con",
   "titulo": "CCXP26 celebra 25 anos de ‘O Senhor dos Anéis’ com encontro especial do elenco; confira programação e os horários desta sexta-feira (4)",
   "fonte": "Conexão POP",
@@ -28124,6 +28095,40 @@
   "tags": [
    "f-venda",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "aos 100 anos atleta disputa festival de tai chi chuan em sao paulo",
+  "titulo": "Aos 100 anos, atleta disputa festival de Tai Chi Chuan em São Paulo",
+  "fonte": "UOL",
+  "fonteUrl": "https://www2.redetv.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRVJ6Q2hIalhVZUYwQ3hnMmRuaDVVc09xNGV3c3pQU19OaktOQkotY0NJZ01xd01QUjJKb1UxNFdyTU1qRjhNbkY4V0pEdllYUlc1VVZLSlI0TThONXotUFVueDlEMWFQam1tQ1pHZERNU2RaV0NZTU9OdHFGOU5IcmMzeFRNUlJHWm0wLTdKT3ZpRk0yYUxDY0Y4VTNicldTVDh3cjdxQ3dsQnNhU1lBcG9jSkk?oc=5",
+  "publicado": "2026-12-17T15:07:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Jungle Fight São Paulo",
+  "detectadoEm": "2026-12-18T15:41:19.729016+00:00",
+  "tags": [
+   "festival-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "pain of salvation e soen fazem show em sao paulo em 2027",
+  "titulo": "Pain of Salvation e Soen fazem show em São Paulo em 2027",
+  "fonte": "Viva a Cidade",
+  "fonteUrl": "https://vivaacidadenews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQVJmbndhUGU4R1BCQWxTWVR2XzFwMmJNdDFDVzJUeDdzdC1ROEp4dnJLemxSeWc1UTdmZ3NhR3Q1Tm5KMlQ1emlzLUFfYWZodFF3dHhBY3N6U0VtSDNDWnFPd0k4a2FXRTdpUjhtVmVtRXJWWkdScUs0U0wxejdPX01JMG51aC03RUE?oc=5",
+  "publicado": "2026-12-18T15:14:54+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "stand-up comedy São Paulo 2027",
+  "detectadoEm": "2026-12-18T15:41:52.315219+00:00",
+  "tags": [
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
