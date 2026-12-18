@@ -1,19 +1,5 @@
 [
  {
-  "id": "sandy e junior esgotam shows em sao paulo e namorado da cantora celebra retorno ",
-  "titulo": "Sandy e Junior esgotam shows em São Paulo, e namorado da cantora celebra retorno da dupla",
-  "fonte": "Surgiu",
-  "fonteUrl": "https://surgiu.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV19ObndSd3VPTXJydGpMTDJSZ3AwWnB1ZHRRM1FpY3o0bE5PWEwyQjJRV1B6RFR6RkRlekVfLUFEdFRETEg0bW4xSGp5QVJfZlU4X2p1a2JCOTZPMGtCc3BXQ0VfRktYMlU0V3R1bDdvXzV5S2JXeVRyY2RVbXdxZkhWeGFpTzVra1lBWllaRW8wNU96a0duZmE4U09yQ1BYV0FKLXduY2lhQ0Z6ZlRScDV3YlVvaXVxSHBETVRwQQ?oc=5",
-  "publicado": "2026-12-04T11:26:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-04T16:52:36.270202+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "sylvester stallone cancela sua participacao na ccxp em sao paulo neste sabado",
   "titulo": "Sylvester Stallone cancela sua participação na CCXP em São Paulo neste sábado",
   "fonte": "THMais",
@@ -28193,6 +28179,24 @@
   "tags": [
    "f-venda",
    "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "transforma musica festival gratuito coloca a musica trans brasileira no centro d",
+  "titulo": "Transforma Música: festival gratuito coloca a música trans brasileira no centro de debates e apresentações em SP",
+  "fonte": "Observatório G",
+  "fonteUrl": "https://observatoriog.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWWRFdFFjY0NEeXpRUGVkSjVCbDhtdzhYVmRBNU5MZXV1YVcybzFmc1RYbGpGaG1KNm96SmJnRmZJdjA4azdKQUVDelFvRVhwNmZuUGRaaEJwdFZIZGNPUzNJd2hQUnFtQkJ2OU5vR3RkcUdUWWE1RVU3WmNSRGZKMTNBU2tCS29qUWZnb1d0MGF4SXhONjNKckNzZFpENHgyV2xENFdtTFdsYkJFX2tlQTloMkE1bUZXT01ZN2dYbXI3M0NkQkx4a3Fxd3NJdUVLekEzenBUaHpYTXhGb2RUeXZIMA?oc=5",
+  "publicado": "2026-12-18T12:49:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Parada LGBT São Paulo 2027",
+  "detectadoEm": "2026-12-18T17:52:30.568739+00:00",
+  "tags": [
+   "festival-musica",
+   "gratuito",
    "l-capital"
   ],
   "enviado": false
