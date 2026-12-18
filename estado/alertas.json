@@ -1,19 +1,5 @@
 [
  {
-  "id": "anna no caos em campinas ingressos e informacoes",
-  "titulo": "Anna no Caos em Campinas: ingressos e informações",
-  "fonte": "topingressos.com.br",
-  "fonteUrl": "https://topingressos.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vQjBUV3diN3VRUmUwLVJKQ283TTQzSXVmWDJ0ZFUyTkxiS0dHNDNHR2FwRF9NQnpUazBUWjdjaE9BckVvbG0wXzgzZXpkZ2tHSjljSnluY1VPU0tMVnVIa1lR?oc=5",
-  "publicado": "2026-12-02T08:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival Campinas 2027",
-  "detectadoEm": "2026-12-04T04:51:39.744266+00:00",
-  "anuncio": true,
-  "enviado": true
- },
- {
   "id": "primavera sound confirma exibicao na tv mas nao preve encontro de isabela garcia",
   "titulo": "Primavera Sound confirma exibição na TV, mas não prevê encontro de Isabela Garcia com Strokes: entenda a campanha",
   "fonte": "Extra online",
@@ -28017,6 +28003,23 @@
   "tags": [
    "pop-br",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sorocaba conquista o tetracampeonato estadual dos jogos regionais do idoso",
+  "titulo": "Sorocaba conquista o tetracampeonato estadual dos Jogos Regionais do Idoso",
+  "fonte": "Arena de Notícias",
+  "fonteUrl": "https://arenadenoticias.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN0NBcldPNkM5ZHM1aG1JTXh5cXpQdmpFaXM5d3ZuRXpUdkRhV25tR2Nac05JUlRjeEFzM2hTYWZGYWZnQVc3QUwwYzZuOGlGS1dLdk5YM0xpdVpGMW94S2pNT19neFdYUVNvRkFYSXRqMTI4NlVIRTdtWDhQRXpTRTFDajg1d3JqSXRWcWdSbzVyVk83ZGpIdUNRZ1hQWlpiWERTME05WGFGQ1RaRXA5d2pfaG1keXVsb0Y4eQ?oc=5",
+  "publicado": "2026-12-18T11:53:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Copa do Mundo Feminina 2027 São Paulo",
+  "detectadoEm": "2026-12-18T12:21:21.687435+00:00",
+  "tags": [
+   "l-interior",
+   "esporte-outros"
   ],
   "enviado": false
  }
