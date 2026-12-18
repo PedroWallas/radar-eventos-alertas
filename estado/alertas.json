@@ -1,21 +1,5 @@
 [
  {
-  "id": "fuvest aplica segunda fase do vestibular 2027 neste domingo e segunda feira veja",
-  "titulo": "Fuvest aplica segunda fase do Vestibular 2027 neste domingo e segunda-feira; veja orientações",
-  "fonte": "Click Guarulhos",
-  "fonteUrl": "https://www.clickguarulhos.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWnlWbXBLZzAwMmllcTJ3bUk3QmM4TlNQYmh0aG5MN3VRZ3lyZUZMa1VMQUI4LW5zdmhxWFB2Nl9wdENOU1BFZElPbXVGN3VvcUc0S29iRk92RmR4dGNqTkZPS0I2Tkl2czdmYVZVNzdPVkhYZ0VHTlM1UW45Rk1sRTRRdEN3S3Y2SDM3VVc0S3pxVVhvV3BBcUtPY2xSV3RZT3FDNW80MVFrNVJzSVRsWkhPWHNEVm8yZjFydnpNcUxHV2dlX2VKcks0VnlGaWZwYjBvWQ?oc=5",
-  "publicado": "2026-12-04T20:15:12+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Ribeirão Preto 2027",
-  "detectadoEm": "2026-12-04T20:41:15.536786+00:00",
-  "tags": [
-   "prova"
-  ],
-  "enviado": true
- },
- {
   "id": "noroeste inicia a venda de ingressos para o paulistao sil 2027",
   "titulo": "Noroeste inicia a venda de ingressos para o Paulistão Sil 2027",
   "fonte": "96FM Bauru",
@@ -28241,6 +28225,25 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "voos sao cancelados e passageiros denunciam falta de assistencia no aeroporto de",
+  "titulo": "Voos são cancelados e passageiros denunciam falta de assistência no Aeroporto de Guarulhos",
+  "fonte": "Click Guarulhos",
+  "fonteUrl": "https://www.clickguarulhos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS2YyTUFpbm11aTg3WVRFTXhBX0FaSDI4SmZoVDhRVHotSXFGOGJHa0c0RFY3eklIWDA1eGRCQ3BYNDd1dUxzZUVjakF2VGtzUjNCekNvVm50cVVCSXVtQ21vWVRMSnhBQnFMUW80R09BRVczdndyTVozUVUtQ3F2ZFVyU0pXVnBMRUM0eWl3cTVBLWV0MDdOR1VXR0tuSTFtWHV4M3NmWmVXeUp3R3dYcG5qV21aVU95RlZ5bi1NMDVEbnZvbjl0VHRIMncxejdLTlE?oc=5",
+  "publicado": "2026-12-18T20:30:22+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "aeroporto de Guarulhos parceria hotel",
+  "detectadoEm": "2026-12-18T21:11:35.530391+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "aeroporto",
+   "f-cancel",
+   "l-grandesp"
   ],
   "enviado": false
  }
