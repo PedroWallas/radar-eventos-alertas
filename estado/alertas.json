@@ -1,26 +1,5 @@
 [
  {
-  "id": "primavera sound sp 2026 veja horarios ingressos e como ir de metro",
-  "titulo": "Primavera Sound SP 2026: veja horários, ingressos e como ir de metrô",
-  "fonte": "viva.com.br",
-  "fonteUrl": "https://viva.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUEhBVGdtcHBRUFdBSVZnVVp6N054c3N0SmJLVzhIcGFreWRnZVpLZlExYjhSdnNkblNaRGRVdmtuRlJVel9FLUhZQ2Q4UEUyRGtUREhVbzNlNHJaQTJyX2JyZWYxUkFMOGNkVU1FUjNLYlN1eEk0NHBoRm9tUVBzcTR4a3dPWUtKNS1EdkpUb0RidXZjaFVOUGF0YjhqTWFUbDNqeTk5cm5USzQ?oc=5",
-  "publicado": "2026-12-04T20:23:00+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-12-04T20:30:45.773619+00:00",
-  "anuncio": true,
-  "tags": [
-   "primavera",
-   "metro",
-   "f-venda",
-   "f-guia",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "fuvest aplica segunda fase do vestibular 2027 neste domingo e segunda feira veja",
   "titulo": "Fuvest aplica segunda fase do Vestibular 2027 neste domingo e segunda-feira; veja orientações",
   "fonte": "Click Guarulhos",
@@ -28245,6 +28224,23 @@
    "ocupacao",
    "l-santos",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "presidente do sao paulo admite possibilidade de reapresentacao com reforcos",
+  "titulo": "Presidente do São Paulo admite possibilidade de reapresentação com reforços",
+  "fonte": "O Tempo",
+  "fonteUrl": "https://www.otempo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRXoyUDlNTjEyNXBiRWdPVHNfQlpvRDYtMC1GQ1hWaFJnY0QwY3RqQWc2ZTJ4UTUtWFVxZ1lnaDQ0MU02ZkZDN0NBMFlNN1VvYWo1VERvLXpENXF4TkJkZ3l0QW5GR3Z3YV9XLU1EY3pMeGpLZkdJX1BDbFkzYzAxTkEwU1lXQzM0V01jNEFSQl9tTF84NHAyNFJ1bU5LbVRSMTJPbnBVa1lURXRJMGRGcFVIZWZXcEoySWhySm9Lel9qaGwydllUaWlhbURPUzhZV09nbnNkaG9HQXFsNjJr?oc=5",
+  "publicado": "2026-12-18T20:45:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "NFL jogo São Paulo 2027",
+  "detectadoEm": "2026-12-18T21:03:21.783364+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
