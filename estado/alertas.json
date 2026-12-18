@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/33896/ingressos-para-samba-sampa-2027-com-ferrugem-e-sorriso-maroto-e-belo",
-  "titulo": "Ticket360: Sábado · 8 Maio · 12h Samba Sampa 2027 com Ferrugem, Sorriso Maroto e Belo Sambódromo do…",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/33896/ingressos-para-samba-sampa-2027-com-ferrugem-e-sorriso-maroto-e-belo",
-  "publicado": "2026-12-03T22:01:35.739775+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-12-03T22:01:35.739775+00:00",
-  "enviado": false
- },
- {
   "id": "protesto na praca da se cobra respostas apos sequencia de panes e falhas nos tre",
   "titulo": "Protesto na Praça da Sé cobra respostas após sequência de panes e falhas nos trens de São Paulo",
   "fonte": "ncnews.com.br",
@@ -27940,6 +27928,23 @@
    "pop-br",
    "f-cancel",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "regioes de campinas e piracicaba tem risco de temporais nesta sexta feira 18",
+  "titulo": "Regiões de Campinas e Piracicaba têm risco de temporais nesta sexta-feira (18)",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOcWt4YkJ6NGhlUEoycm1FU3ZlcElzUms0dE8taDZMSU9OMUkxUVZWV2tKQ3RVOXpxS1lzVHg4Q0ZmdmptdFU0R0hjM0RXZUNHZ3BzcTUyREtWLVExWE54T2ZlWUZCODFtX0tzMFdwRnlKaVN2ZjdZc1lSRHRnZnJtVmFmd29zRFVwZWFaRkxYVmE0N1A1cnc3TGNqcXBFSE9ockRuUzlvOWh1T1JUSEd1dEVSM3gtS2hQZFNNd0NXdWVGRC01Q1llcEhUTUhSUGdKMkgxejBIdHNpMWotQmNOYnVPR3pGMmkwWEI4a2tRNC1admdjVkhZU1BSeUZPVHlNdHNpTUs3UXZBUDJxRGM4Q2JlTXg2aC11SEHSAagCQVVfeXFMTUFUZ0tTbkdMaEJiazRQX0c1elh4b1pKR28xckNPSGxDS0xFV0RxV1A5X2dGRHY5N2Q4QlRXaXBCZGx1aHdXLWdVRFlVZ2J1T2dsT0l6bDUxWlVwbWV3UDBPT1hyaDZpYlM1bkNmV0x3VHZ5SXdNb1JHaXhadFBtem84UDdKdFJQTWVOenNjSUJXWEg2cGhwa29hYlJubEVmTjF6NUJCaW5CNG43UnA2N1JPa1RjYl92NkhYOC0yMGNlY0EtNEdwN3FGeThkUzJvalpUWUhxV1FMSEtJVG53S0x5cWxJaTJERlBVZllXUUhJNDRhOU1GUXl2cDAtRkpWYmppcmtRUmltc0Vnb0hJQVQzVVRkWElnbHoydlF0ODJudnE1VUY4dko?oc=5",
+  "publicado": "2026-12-17T23:06:42+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Piracicaba 2027",
+  "detectadoEm": "2026-12-18T04:42:11.570580+00:00",
+  "tags": [
+   "chuva",
+   "l-interior"
   ],
   "enviado": false
  }
