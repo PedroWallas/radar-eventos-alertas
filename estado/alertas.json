@@ -1,18 +1,5 @@
 [
  {
-  "id": "leleco do pagode na praia faz show gratuito em hortolandia",
-  "titulo": "Leleco, do “Pagode na Praia” faz show gratuito em Hortolândia",
-  "fonte": "Campinas.com.br",
-  "fonteUrl": "https://campinas.com.br",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTGRKaEs0clcyejUtN1QtYUM3ZFMySlZhc2FvQU94Y1BSdlBka1FEWGJPYUNndnlMS2VTWXY1YW56ZlRLUXpFRDNkWU45Nl9RRTRXYnlnWnhRVWt0Y3JMeUNqR0poUkVqaEpiUUVOWTZDMjlLVWFleGRWaXdWbFd0UGljR01TYjdUWVF3VEM4blo1V2Nk?oc=5",
-  "publicado": "2026-12-03T23:32:35+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Campinas 2027",
-  "detectadoEm": "2026-12-04T01:31:12.531501+00:00",
-  "enviado": true
- },
- {
   "id": "2o festival gastronomico natalino acontece ate 24 de dezembro em socorro sp",
   "titulo": "2º Festival Gastronômico Natalino acontece até 24 de dezembro em Socorro (SP)",
   "fonte": "Diário Zona Norte",
@@ -28008,6 +27995,23 @@
    "l-grandesp",
    "l-interior",
    "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "hatebreed show em sao paulo no carioca club brasil",
+  "titulo": "Hatebreed : show em São Paulo no Carioca Club , Brasil",
+  "fonte": "Cultura em Peso",
+  "fonteUrl": "https://culturaempeso.com",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSkl3RlBVaEpDTlZhSzktdHlfSlVfODJOOFJzb0tMdFgtM1JfSHoxMXVYR3dQZkdFNFhVOHlQSjZxVjJ1dUhZNDFZVzd4WjZ0WWlXWU01R3JxcDR2eEJfMGdxdVZxMDRSMG1MYUpIclVwX0dHNGV2S25fV0V2QUpmZXVuVQ?oc=5",
+  "publicado": "2026-12-18T11:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "stand-up comedy São Paulo 2027",
+  "detectadoEm": "2026-12-18T11:32:45.860161+00:00",
+  "tags": [
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
