@@ -1,22 +1,5 @@
 [
  {
-  "id": "festival petiscaria segue ate 13 de dezembro na baixada santista",
-  "titulo": "Festival Petiscaria segue até 13 de dezembro na Baixada Santista",
-  "fonte": "Jornal da Orla",
-  "fonteUrl": "https://jornaldaorla.com.br",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QYWJFeFVKcWgwT04xOHZWUmxqUzVBTUo0Tl9oZ3NiTTZjQVBoNlpCRGI2RDZRV2tHdUUwV2lNVmRsRnBfaHVuVGZyX01SakZiaklGU0RObFpfU1ZUY2hnT1ZFeDNRU1NyMXBPbTJHQlVwYnQyV0tVZXNWNlpHVUk?oc=5",
-  "publicado": "2026-12-04T20:30:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Guarujá Praia Grande show verão",
-  "detectadoEm": "2026-12-04T20:41:48.324265+00:00",
-  "tags": [
-   "l-santos",
-   "festival-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "babymonster chega a sao paulo em 18 03 2027 ingressos a partir de r 260",
   "titulo": "BABYMONSTER chega a São Paulo em 18/03/2027; ingressos a partir de R$260",
   "fonte": "93 Notícias",
@@ -28244,6 +28227,25 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "omnium gatherum anuncia estreia no brasil com show em sao paulo",
+  "titulo": "Omnium Gatherum anuncia estreia no Brasil com show em São Paulo",
+  "fonte": "89 A Rádio Rock",
+  "fonteUrl": "https://www.radiorock.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmQ1VXoxNmljbkNVc1pBVkhNc1RrYmltV1ZBdGxlcHlvNDlfMGlROGczak82bmt0QnRrM2Uxekx1ekVscDZodFBXVkkweGl6LUptRWRfUEdjRFdtTm5SSnppUTJOQ1BrTGZSUGFEUVNHbm5fS1p6NC0wTUJlQ1JOVVBYc3l3TTgy?oc=5",
+  "publicado": "2026-12-18T21:25:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-18T21:41:02.076420+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
