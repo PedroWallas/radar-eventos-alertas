@@ -1,19 +1,5 @@
 [
  {
-  "id": "golpe do cartao de credito indisponivel usa sites falsos de ingressos para shows",
-  "titulo": "Golpe do 'cartão de crédito indisponível' usa sites falsos de ingressos para shows de Shakira e de Sandy & Junior",
-  "fonte": "Extra online",
-  "fonteUrl": "https://extra.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVjVvQWhVQU9lNGpiWENZdFVXRXAtRkFFNUU0c2pQZ3Ixd0dvODZWVmpWUE5TY2FIcDVTZG1rcjV4cVFLalQ0dF96V21wQ1J3YTVxUndibHo0T3NLclFabWNFeURzWXRDOEFaVlMzODNNdjlyemoxWWNKc1ppM0xEaTZwSDlhdnVSTmRNQ2N1ZkR5ZTNnRWdOM0JRSFdOV2hXNVFaWHBUcUZqdEJWT2I2OURGOVkyOEIxb0FGbERaTURBTlVEZEVzLWJRcHQ1elA0U05vX3B1X25fQjBrRlBCcTAyejFDUjItVWNGdUFIUnlHWml5dUM4ODg4UGTSAYsCQVVfeXFMTkJCMXRyY1FZT0lIWU04WjVsOFk5ZWlSU2ZucjFfN2locmZ5dkprN3R0MjVyQ3oxRkhqRlpHX1g4RFBWYVNud3JRd29nUFVfTlNyWkpESTdoekFqSU1odWdjZzV4SHFsUHhJTVVoRWlGZXZDTXJzOHVhQ3BRZmJES0dVaHUyeF9kRjJJclVLZEYzQWJFb2hpbnc4d0pZOEllZXd0TnZJM0RNOHQwbmZ3XzlEeFpabDIxTFg2d3ljSGEwbXVVRHVJQ0ZNZFYzVzMzMUVwQXZka3FOdURrQTJFQWhqbjM5MlJXUHNGWDUtM0pQQmhWLXNXQ2t1U0lCblJRQmNtTFNJeHBqQm9v?oc=5",
-  "publicado": "2026-12-03T23:01:42+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-03T23:22:33.574895+00:00",
-  "artista": "Sandy e Junior",
-  "enviado": true
- },
- {
   "id": "nando reis apresenta show intimista voz e violao com seu filho sebastiao no mult",
   "titulo": "Nando Reis apresenta show intimista “Voz e Violão” com seu filho Sebastião no Multi Arena em Campinas",
   "fonte": "Campinas.com.br",
@@ -27981,6 +27967,25 @@
    "f-anuncio",
    "f-guia",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo distribui livros gratuitos no natal e promove feira de troca de gibis",
+  "titulo": "São Paulo distribui livros gratuitos no Natal e promove feira de troca de gibis",
+  "fonte": "Portal G",
+  "fonteUrl": "https://www.portalg.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3hBMUZhbG1wWUNDck13Y1lmM09fX3I4QWpaS2FYSk9JUWoxVnlnZk8zYU5hNFlNemlqbDc5eWdaRlU4Skk5N1M0cGp0amhvS2hlNHRSVG0tTE1pVDAyT1dmSUI0M3kzajNYZUdKcXg5LUQyZV9INnJXc0hlOFIzUUFmQkRzUklOSVFocy1XYUVvMnA1?oc=5",
+  "publicado": "2026-12-17T21:01:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Primavera Sound São Paulo 2027",
+  "detectadoEm": "2026-12-18T09:13:02.256368+00:00",
+  "tags": [
+   "livros",
+   "gratuito",
+   "natal",
+   "l-capital"
   ],
   "enviado": false
  }
