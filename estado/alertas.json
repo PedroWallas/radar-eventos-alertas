@@ -1,18 +1,5 @@
 [
  {
-  "id": "centro de convivencia recebe feira hippie de natal todos os dias ate 24 de dezem",
-  "titulo": "Centro de Convivência recebe Feira Hippie de Natal todos os dias até 24 de dezembro",
-  "fonte": "Campinas.com.br",
-  "fonteUrl": "https://campinas.com.br",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMV8yTWpBTHVKRlNsSkd2OFhaRVpnaEg5azM5YjJfVDlVZzVWNW9keFlIa1lPaXVkSUQ4ekFzSkVSZDFjTnphTTcwcFVRTEY5Z0tWUmZfYWxINFhFRGh1OFMxdVpEZ2FPRHJNNmZucmlNd2t2dTVTdk9SdDJQNGdLcVlEekhLU0V0WkUwSFcyRUZWZ2VMcXczV1hFSXEzQmpaRFh4ZGJ4dkprMU95NUIzMzRwLU9YUQ?oc=5",
-  "publicado": "2026-12-03T19:06:40+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival Campinas 2027",
-  "detectadoEm": "2026-12-03T20:31:27.887052+00:00",
-  "enviado": true
- },
- {
   "id": "feira gastronomica rega bofe agita sao paulo no fim de semana",
   "titulo": "Feira gastronômica ‘Rega-bofe’ agita São Paulo no fim de semana",
   "fonte": "Viagem e Turismo",
@@ -27924,6 +27911,23 @@
    "f-anuncio",
    "f-venda",
    "f-atracoes"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "prefeitura de sao sebastiao promove shows musicais nas praias durante a temporad",
+  "titulo": "Prefeitura de São Sebastião promove shows musicais nas praias durante a temporada de verão",
+  "fonte": "BOM DIA SOROCABA",
+  "fonteUrl": "https://bomdiasorocaba.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaXY2YV9jN05jX1N2eEowMW16VXhFVkx1aTZfWDdiSjUtWDU4WU13SWNsd3VvLWVkcUU0UWVkLXFCUzItdkhaVXZiZFJGN29aXzdVZW52eExENzR4VzhGWXNSWVFHTGt5MGhYdExId1VvNXVSc2tHU1ZYZzRjRWE0V0M4bzVRcDN6OXk1NU5jRzV5SmlkcUtQdWVOdFd6SVBYS3l2U1YtcFVRMWt4Zk51Z3M5SERERHE2UnpzS2ppZEZFS0ttb1o3ZHhJNFZkNzNr?oc=5",
+  "publicado": "2026-12-17T20:57:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agências de viagem evento São Paulo",
+  "detectadoEm": "2026-12-18T02:02:24.727497+00:00",
+  "tags": [
+   "prefeitura",
+   "show-outros"
   ],
   "enviado": false
  }
