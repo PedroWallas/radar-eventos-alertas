@@ -1,24 +1,5 @@
 [
  {
-  "id": "babymonster chega a sao paulo em 18 03 2027 ingressos a partir de r 260",
-  "titulo": "BABYMONSTER chega a São Paulo em 18/03/2027; ingressos a partir de R$260",
-  "fonte": "93 Notícias",
-  "fonteUrl": "https://93noticias.com.br",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZUdDUnRTTzg1MTNmUkJrNkQtQlFWQ3FyVlRoaHBkVXduUVl5T0VfcGZaNE9KN0ljZXpjVFlGcE5HLTdZZHhZLVd6WU1TeElTb094b2otNUdidHJLalhXU01naEtKQzE2SGpxZDc4SzMxUkVJdU16VWJmXzdNUk0zZzN4UUFvYVE?oc=5",
-  "publicado": "2026-12-03T18:55:28+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "k-pop show São Paulo 2027",
-  "detectadoEm": "2026-12-04T20:51:55.969909+00:00",
-  "anuncio": true,
-  "tags": [
-   "kpop",
-   "f-venda",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "pacaembu vai virar palco de grandes shows em acordo bilionario",
   "titulo": "Pacaembu vai virar palco de grandes shows em acordo bilionário",
   "fonte": "Pipoca Moderna",
@@ -28246,6 +28227,22 @@
    "f-anuncio",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "verao show em sao sebastiao amplia estrutura para 2027",
+  "titulo": "Verão Show em São Sebastião amplia estrutura para 2027",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://www.abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qWm8tcW9kMFd4ZV84Z1BlMV9aeE12SXc3c3JBOGZ4Q3FXdTBTaGVFN0puMGtlWXZTckZrUl9fOGZoc0E1c3hpemYwZC1WVUlseTZMdnNIQWcwY0p2ZU9sVE9weWx5VnpTOVlyNlFRNU5lVVJuN3NWWHhoWQ?oc=5",
+  "publicado": "2026-12-18T21:32:04+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2026-12-18T22:11:38.999610+00:00",
+  "tags": [
+   "show-outros"
   ],
   "enviado": false
  }
