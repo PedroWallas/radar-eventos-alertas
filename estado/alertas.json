@@ -1,18 +1,5 @@
 [
  {
-  "id": "cara delevingne chega a sp para show no primavera sound",
-  "titulo": "Cara Delevingne chega a SP para show no Primavera Sound",
-  "fonte": "Billboard Brasil",
-  "fonteUrl": "https://billboard.com.br",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xQkZIVmdkcHlOcVpTeERFdGRhX2xfWnM4d2VkOGk5emtwZXhuRWVEc0JxT2xFWFpLbTI3aDhSVFM1dDVlYmoxcmF6emlVYnhEMzNCZGJNcUxpTG1JZjJZQlJpcmZVZjNGMWE2NldVUHJOa29IeWc?oc=5",
-  "publicado": "2026-12-04T16:03:19+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "musical estreia São Paulo 2027",
-  "detectadoEm": "2026-12-04T16:41:25.402718+00:00",
-  "enviado": true
- },
- {
   "id": "sandy e junior esgotam shows em sao paulo e namorado da cantora celebra retorno ",
   "titulo": "Sandy e Junior esgotam shows em São Paulo, e namorado da cantora celebra retorno da dupla",
   "fonte": "Surgiu",
@@ -28186,6 +28173,26 @@
   "tags": [
    "aeroporto",
    "f-cancel",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "carlos santana no brasil ingressos a venda para shows em sao paulo e rio de jane",
+  "titulo": "Carlos Santana no Brasil: Ingressos à venda para shows em São Paulo e Rio de Janeiro",
+  "fonte": "Wikimetal",
+  "fonteUrl": "https://www.wikimetal.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVF9aUzB0bHpTZXZuSk9PeXdCdkZ1a3NjR2syUmRtY2F3MDFlczctMmF1cG13VG9iZzU2OUpjdHJ4TlRGanhJLVR1ekxWbk1HcmkxOEt6OTBGazJweXVfWHdETjJpQmNqbE5DdU4wLW1qbk1DSVRmWDZFRGg1U1JlcFltU2Y5RnZWa2hvRWF0VmJHaHNzN2FmeXZ1VHBOLW5acGfSAacBQVVfeXFMT3FPNHdVS3FvdVFURlYzUXJDcXdjeFd1d25IMGk2QVVWRm11RDF4WWZNZ25CalA3ZU5jQUkwVkNXNzJWOVJWRUdPckhhbEVqSUt4bFJpeVdKOTVIVlZ4QU1KLS00c2dBejQ5Rmh0WXNCOVFrMVRqdmJacDhjeHg5MFgyY0FUZmtjQVVlTTBER3R2UW01MktFa093QVdleVZyTWt6TWoxOGs?oc=5",
+  "publicado": "2026-12-18T17:06:10+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-18T17:32:16.504592+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.wikimetal.com.br/carlos-santana-brasil-ingressos-a-venda-shows-sao-paulo-rio-de-janeiro/",
+  "tags": [
+   "f-venda",
+   "show-outros",
    "l-capital"
   ],
   "enviado": false
