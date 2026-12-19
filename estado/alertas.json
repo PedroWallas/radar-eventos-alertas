@@ -1,23 +1,5 @@
 [
  {
-  "id": "ceagesp anuncia resultado final do chamamento para expor na apas show 2027 ceage",
-  "titulo": "CEAGESP anuncia resultado final do chamamento para expor na APAS Show 2027 - - CEAGESP -",
-  "fonte": "- CEAGESP -",
-  "fonteUrl": "https://ceagesp.gov.br",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUzZZNUFEaXdWbEFBUHp0TkdSaTlvdlEyVTJObW5wbXhWN09JdWF0Y3FWa0xOWk4zQjZMU1dsS3ZvSFBTTmNZTExOM3h4elY4dnhKcXR4VXA2V3FZVENfT3VaSHMtX0JraGZpTG1valNRUDA5VVVlSGZaNmZySjlmeUxyQkx1Y3dLMzVCLUNMRmJKdjV5ekVqRFVZcDd3VV93ZTJoVHV6SGpsb0M2OE82ZEpUaUEzdw?oc=5",
-  "publicado": "2026-12-04T15:04:12+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "APAS Show 2027",
-  "detectadoEm": "2026-12-04T22:01:12.182528+00:00",
-  "anuncio": true,
-  "tags": [
-   "feira",
-   "f-anuncio"
-  ],
-  "enviado": true
- },
- {
   "id": "ana curra anuncia show em sao paulo para celebrar 45 anos de el acto",
   "titulo": "Ana Curra anuncia show em São Paulo para celebrar 45 anos de “El Acto”",
   "fonte": "Agenda Metal",
@@ -28237,6 +28219,24 @@
   "tags": [
    "agro",
    "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "prefeitura fecha parques da regiao noroeste de campinas nesta sexta feira 18 12",
+  "titulo": "Prefeitura fecha parques da região Noroeste de Campinas nesta sexta-feira, 18/12",
+  "fonte": "Prefeitura de Campinas",
+  "fonteUrl": "https://campinas.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTkhVNGZoZUkxUnFfeTZlUGVVd05VblVwMUgwZ2oyem9aRlBGSXA2REZfazhMYjRtOG8tZ1k5RnJSaTF4MGJFaFFySnNfcjZNT2JyY2tEU3lVWDAyNGhLMWhvb2NZS1hkM0gzdXE5bkpiRkVrTWE4RlIwNGF1UWJwNHE0YlRmNXV5bHhLMHpGc2Q0VU5vNkJLazZ3RnBvRmxvZjVuOF9xbi1wd1hGQXdNeEdtbS1nZlU4bFY5aTFQdw?oc=5",
+  "publicado": "2026-12-18T12:50:11+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "São Paulo Innovation Week 2027",
+  "detectadoEm": "2026-12-19T01:11:52.177409+00:00",
+  "tags": [
+   "parques",
+   "prefeitura",
+   "l-interior"
   ],
   "enviado": false
  }
