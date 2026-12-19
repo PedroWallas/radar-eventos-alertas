@@ -1,42 +1,5 @@
 [
  {
-  "id": "ccxp 26 animacao de homem aranha ganha poster oficial e data de estreia",
-  "titulo": "CCXP 26: animação de “Homem-Aranha” ganha pôster oficial e data de estreia",
-  "fonte": "CNN Brasil",
-  "fonteUrl": "https://www.cnnbrasil.com.br",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaUphTEpNUGljdmg4TnVfTEFUMGdhc1R4bHJvNm00V1g1WDZRZG93Q2EzZ2dNZ3FUTFVGazlJeElZV0xPRm1HUU1FLVotZVVKYUxDR210U25LcE96bFVFaTduR09vdkttempXd3JSc3VDTldBbjA2ZS1aQ0ZZazJpUEFrbjRXTmhkeHVMN2V0MVJUUldzajBnNGFNNU9PSXZZeEJ2dm1Gdw?oc=5",
-  "publicado": "2026-12-04T21:45:11+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "CCXP 2027 datas",
-  "detectadoEm": "2026-12-04T22:11:42.565046+00:00",
-  "linkReal": "https://www.cnnbrasil.com.br/pop/ccxp-26-homem-aranha-ganha-poster-oficial-e-data-de-estreia-definitiva/",
-  "tags": [
-   "geek"
-  ],
-  "enviado": true
- },
- {
-  "id": "sandy e junior anunciam seis novas datas de shows da dupla em sao paulo",
-  "titulo": "Sandy e Junior anunciam seis novas datas de shows da dupla em São Paulo",
-  "fonte": "Gshow",
-  "fonteUrl": "https://gshow.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNVVwYlFLczRrWXo3VHg2TUhTdTBVaUszUjBVZDQ2b3NSaXo4LXBrODNHU2pZa0htLXNaT3M4TTRZeHl4dDhEd2EyaFNyTzh4aU00aFl5S3M4T0R4WldPb1lqVFFkcGdHOU1uUk5OSkZianZubDZIYWhQRjVIZ3hxVVh2V0NqdmtnLXc3elYxRDR6d2NNV05PczRNNDBZYkM0aTJ30gGyAUFVX3lxTE9JSlcxU1lnRGdqempYamh5S0hxSE1QY3dSeW56eklXUEU4T3VHRWlzamFQVkZtMmJGalNGcHdnR2o1UUtqdi1RWV95RW1TMmRtUkZQZlVXU3RsWmdwcXJQQWRTYnN0d3QzQnBWWUtIWndtTDZCRkFHbnpmQ0QtSWlUeGRqdFZadzh2RHhnbmM5LWhISnBWQUtiRzFRVGpvdEl0d2Ywd1N1UG9XVHZuTVpTaEE?oc=5",
-  "publicado": "2026-12-04T22:17:29+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-12-04T22:30:45.573431+00:00",
-  "anuncio": true,
-  "tags": [
-   "pop-br",
-   "f-anuncio",
-   "f-extra",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "confirmado sandy e junior anunciam shows extras em sao paulo apos ingressos esgo",
   "titulo": "Confirmado! Sandy e Junior anunciam shows extras em São Paulo após ingressos esgotarem em tempo recorde",
   "fonte": "Banda B",
@@ -28240,6 +28203,42 @@
    "f-anuncio",
    "l-interior",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa leva a turne o ultimo voo da nave a salvador em agosto de 2027 venda geral ",
+  "titulo": "Xuxa leva a turnê “O Último Voo da Nave” a Salvador em agosto de 2027; venda geral começa nesta quinta",
+  "fonte": "Aracaju Magazine",
+  "fonteUrl": "https://aracajumagazine.com.br",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwUjlYck5iVGZqREs4bFZSSGRRc1NmVEpHb2VpVXBEUmo5WXVsa2NxZk9QMElBOE56UVFhZkpwbkpxd2Y1VzEtR2FGY3lSZExQUG5lamFNRVp2cWtsNTc4VUhNSk5OMmFGaHRqcC1nb054QnkwUWtVaQ?oc=5",
+  "publicado": "2026-12-17T14:13:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-19T02:43:17.341491+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "aeroporto",
+   "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "duas rainhas ivete sangalo fez uma participacao especial no show de liniker na t",
+  "titulo": "Duas rainhas! Ivete Sangalo fez uma participação especial no show de Liniker, na turnê “Bye Bye, Caju” nesta sexta-feira (18), em Salvador. As cantoras apresentaram o feat. “Seus Recados”. Lindas! (🎥: @ivetesangalo)",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrdkNrV1JPMnJacFhibFRrcHNMR1FpSS1fdElPWmYtejd3SlQzbDdmWTlVX3kyQXYyWDFLQ0ZGMU02aHc1SnBiRkxvOUJjNFBDdUhkOVln?oc=5",
+  "publicado": "2026-12-19T01:59:44+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Ivete Sangalo\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-19T02:43:25.228257+00:00",
+  "artista": "Ivete Sangalo",
+  "tags": [
+   "pop-br"
   ],
   "enviado": false
  }
