@@ -1,42 +1,5 @@
 [
  {
-  "id": "novas datas sandy e junior anunciam mais seis shows em dois estadios diferentes",
-  "titulo": "Novas datas: Sandy e Junior anunciam mais seis shows, em dois estádios diferentes",
-  "fonte": "A Redação",
-  "fonteUrl": "https://aredacao.com.br",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNkMtX3FBS05wZEI0cGx3Vk1hRlRJS0NVRXg1OFJzQk1NVFFNZVJhS3hRSnBCWXBjd0pFNV9ScVhNVkliUFAwSEdTZGo5TmE5OFk1Y18tbXVCUmFCWEI3eWdYalA0dDl3YWVyakhtWlh3SThKNzRTelhrNkJJc2xlWmtDV2FJeTEydXc3LW43N21hWkQtaWFpbGhnVmVVX0Fyd1hnYmE3V0c1SG9ISlBOdUs3WnhNZw?oc=5",
-  "publicado": "2026-12-05T00:47:11+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-05T03:42:28.174555+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br",
-   "f-anuncio",
-   "f-extra"
-  ],
-  "enviado": true
- },
- {
-  "id": "sandy e junior ampliam maratona de shows em sao paulo para 2027",
-  "titulo": "Sandy e Junior ampliam maratona de shows em São Paulo para 2027",
-  "fonte": "EGOBrazil",
-  "fonteUrl": "https://egobrazil.com.br",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObkdRUGJST0E2V3lsMDFscWs4a1MwSUM4M2o1OTNCa0NhNVoybGl0SlNWTVF4Q2x3dEhDeXp6U1VpUFhpRHRWanU1ZFgtMURTZ09qR1RkUFhFZnlnb3U1MHExcVE3bTRHeHdES3ZFeUIzRnVGN0RpSVIteTNYTXYxSGV5SS11dkpCSWJDRXFjbFZWNGM?oc=5",
-  "publicado": "2026-12-05T03:38:21+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival São Paulo 2027",
-  "detectadoEm": "2026-12-05T05:21:35.134099+00:00",
-  "tags": [
-   "pop-br",
-   "corrida",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "como era o mundo na ultima vez que o santos jogou a libertadores",
   "titulo": "Como era o mundo na última vez que o Santos jogou a Libertadores?",
   "fonte": "Jornal da Orla",
@@ -28220,6 +28183,41 @@
   "tags": [
    "futebol",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "anime friends 2027 em sao paulo lisa no distrito anhembi",
+  "titulo": "Anime Friends 2027 em São Paulo: LiSA no Distrito Anhembi",
+  "fonte": "topingressos.com.br",
+  "fonteUrl": "https://topingressos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrQTNMOVBYSm51SWF1VzdTR2ZQYkJGQ1czeUpfV2dLVzB5dTgtaHpNak03UVdlcWFxVmtXV3ZEeHRsaXVpeUN5U3ZoUDFXZ05nd3VacTFISUhLV0VuX3IyekRRUHRNY3pY?oc=5",
+  "publicado": "2026-12-19T15:50:51+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "Distrito Anhembi 2027 evento",
+  "detectadoEm": "2026-12-19T22:51:08.876902+00:00",
+  "tags": [
+   "geek",
+   "l-anhembi"
+  ],
+  "repetida": true,
+  "enviado": false
+ },
+ {
+  "id": "ex sao paulo revela que quase jogou no nautico mas greve dos jogadores impediu a",
+  "titulo": "Ex-São Paulo revela que quase jogou no Náutico, mas greve dos jogadores impediu acerto",
+  "fonte": "ge",
+  "fonteUrl": "https://ge.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeXRLSzlKRVhwQ3ZVOVE0ejdIUGtFYWpKYVZhVFJhUUR6S0hzWDNKYW94bVZGT3E0bDE4eUF6NXZFdDkyaGszLUEzci1SRENSazU5ZHcwUjFSeFh5N3hLZ1MtNTY2TXAzcXhFVFFtOGYyV0N5dFNyUjRvRmdHTHNQakZYNkpSY0RGbGtDNk5ESXVzQXdXQTdjODUzTDBGYlpDYkE0NXF3SlNaUlVaaHRQWDA1WHJ3TnA0NmdJRFZPOG1XOGRZTjR4X2QwUzZHejZtNnNmeTk1LUV2d1VaNTlGWTFzSG14alZ5NHhwMEhB0gH8AUFVX3lxTE1nNFpRZFpUZkpReVRGaXJVRmVXbk9IQnJtclRscnF2bE1tYUhCa0oxYlZ3SHotdjdwSlJqcDVpS01sMThnSHJjMVpiNDlieGIxTmI2T3o3bzgtS3U4OWdRMGJTd05XaC1FbUVXdkJFMjYwelRRaWhaR01XRHhjMHIxQkNLcFdXYndPOG9SYVZhcnhzb0Y4TlRfQ2x0NE1LdHZKZVREOGZtaEFldDVlTUVsc0Uwd1lUYlNmaS1vM2tDeHpqTTIxZmlDUVU4dFdSV0NFclRoVnRLUkJLUkY4OE5pMnZzMWNhd2pnSDNrZTdnM0xjY1ZRMWN6eFNCXw?oc=5",
+  "publicado": "2026-12-19T12:50:33+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "NBA jogo Brasil São Paulo",
+  "detectadoEm": "2026-12-19T22:51:49.757879+00:00",
+  "tags": [
+   "greve",
+   "l-capital"
   ],
   "enviado": false
  }
