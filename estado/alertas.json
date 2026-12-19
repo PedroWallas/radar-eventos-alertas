@@ -1,25 +1,5 @@
 [
  {
-  "id": "sandy e junior anunciam datas extras e chegam a 12 shows em sp",
-  "titulo": "Sandy e Junior anunciam datas extras e chegam a 12 shows em SP",
-  "fonte": "Caderno Pop",
-  "fonteUrl": "https://cadernopop.com.br",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPejlmRU15SzNxb1BTalk2YnpuYzRLWUxNV29UaTQ1QmdGTXhmUS1XdXJOYUNwWU15clFZZFUwMXhmNEpndzVKUkdEWkhTMVYtYk91RUJ1YmNmR24yazNnS0pEVlhwTGJvQV9hcVVnYkpNT0xTMjJCaV9IRlBBUy1xMTVCanFGQU45Z2Z5Z0JjRS00LTg?oc=5",
-  "publicado": "2026-12-04T22:51:56+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "musical estreia São Paulo 2027",
-  "detectadoEm": "2026-12-04T23:21:23.162862+00:00",
-  "anuncio": true,
-  "tags": [
-   "pop-br",
-   "f-anuncio",
-   "f-extra",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "sandy e junior anunciam quatro shows no morumbis",
   "titulo": "Sandy e Junior anunciam quatro shows no Morumbis",
   "fonte": "Arquibancada Tricolor",
@@ -28234,6 +28214,23 @@
   "tags": [
    "musical",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "fora da turne da xuxa integrantes do you can dance seguem amigos ate hoje vejam ",
+  "titulo": "Fora da turnê da Xuxa, integrantes do You Can Dance seguem amigos até hoje; vejam por onde andam",
+  "fonte": "O GLOBO",
+  "fonteUrl": "https://oglobo.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZWl0S0tRQjB2V3ROTFU3WjV3NFNfNV91QUpJR0ZPSUNMMHlYb0EybWVVTVFxWXFlaUhsY2p0ZVhBanBoWjlmYktuUkhSQkhYamVRaEp5NEtkaEdXbXNkSlh4R1VRc1d2b3R2cTFOWU13a1hNU3JyZjdvNW43RlZyVXpZRERXWmdrZk15bXZZcjJuWVVfRzVDS2FYbDNwcXhHNXJUQW1fQlFPTGFxcXVzelpKTWZJbW4tajBsM3BWamc1UTdyQzd6UzhqWTh2U2I2V25VOGhKeXF2RGdBeEkwaW11TzFlTVB3OW10dnE1SlUwdlHSAYICQVVfeXFMUFRwVUkxNDFBVklEUjA1eHpaaE9yckhFNnY2MkM4WTY4b3U5UTNodGlVRlNLS1pMOWhySWVBY2hueXNmTnk5UUFud3NDeklUZE0zbDF1MmtPTWU1ZF9RRVFFSjBubzJkOG9qWDItVWRUc3FqeU5KN3k0eEk4MzV1bjVGNEIycm4zN0JUZUVKYTJRU2NsYVB2RGFRa0RaS1VTWE4zTkF4QmU3bmZsSXBuMy11ZGpFUVV2WGo4bHRsUzAzMnJ5NC13b0xsbkE4MHVyMTdBdFhKV3VrVnFmbHRpckFlSFVKTm85WTJEbF9tVFY1cXk5bURGc2VLMk9Mb25UNkF3?oc=5",
+  "publicado": "2026-12-19T07:04:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-19T07:43:24.997911+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br"
   ],
   "enviado": false
  }
