@@ -1,25 +1,5 @@
 [
  {
-  "id": "nada e por acaso apos esgotar ingressos para seis datas sandy e junior anunciam ",
-  "titulo": "Nada é Por Acaso: após esgotar ingressos para seis datas, Sandy e Junior anunciam shows extras",
-  "fonte": "Folha PE",
-  "fonteUrl": "https://www.folhape.com.br",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSFZkbHpDYUNJLXJkWHJjanY3akpIeWoxdV9PYzEzbzBUV003VTd4bXFuN1hiS1JJaWpYN0JRcnQ5MHpDTGw0MDlFY3RHM252T2VMRkwxcGtQS2JLSHpkZzlNZWpzaUF6U3BuQUlKWnJkbkNWbjQwcFVzSmZwbGZHMkYtNNIBiAFBVV95cUxOWWZzQm9zWk44dy0yTThQYXdiVEthcVh5d05nR2JCV0pFNnNSY2NoR01ZOWVVZHBlT1RrY3JMVm5OYVVyWFcxbnhlcWNWVGlqYVluWDUxOWJCV1h5bFZnYkU4TTJUZ05WTk1WcXY3eHFhUEJEV1FuWGNiMFVrdzZpQllYR3VwQms3?oc=5",
-  "publicado": "2026-12-04T22:17:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-04T23:32:24.788041+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br",
-   "f-anuncio",
-   "f-venda",
-   "f-esgotado"
-  ],
-  "enviado": true
- },
- {
   "id": "g1 em 1 minuto fa monta forca tarefa para comprar ingressos para show de sandy e",
   "titulo": "g1 em 1 minuto: Fã monta 'força-tarefa' para comprar ingressos para show de Sandy e Junior",
   "fonte": "G1",
@@ -28229,6 +28209,25 @@
   "artista": "Cavalera",
   "tags": [
    "rock"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "rodrigo amarante anuncia rara turne pelo brasil em 2027",
+  "titulo": "Rodrigo Amarante anuncia rara turnê pelo Brasil em 2027",
+  "fonte": "VEJA SÃO PAULO",
+  "fonteUrl": "https://vejasp.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORld5eVBDQ084Y2NJRXpIeFVENGFVR3d1TmtIcDdnbF85V3hGeWUwdHJ0Mko5SDZFTURlaDR5VXgxMl93WmJyWHZYZGIySFBxVzJ1Z0d5bF8yY1pCdDJXV1k4SXFpQkVSX1E4RFVMOW9MMWpBeXladFptYjlMYThlcHBwaXBIVWw5?oc=5",
+  "publicado": "2026-12-19T11:00:06+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-19T11:11:04.079306+00:00",
+  "anuncio": true,
+  "linkReal": "https://vejasp.abril.com.br/coluna/tudo-de-som/rodrigo-amarante-nem-sempre-turne/",
+  "tags": [
+   "f-anuncio",
+   "show-outros"
   ],
   "enviado": false
  }
