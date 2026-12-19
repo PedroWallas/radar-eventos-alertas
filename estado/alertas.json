@@ -1,23 +1,5 @@
 [
  {
-  "id": "contagem regressiva parque tematico da cacau show em sp pode abrir um mes antes ",
-  "titulo": "Contagem regressiva! Parque temático da Cacau Show em SP pode abrir um mês antes do esperado",
-  "fonte": "Melhores Destinos",
-  "fonteUrl": "https://www.melhoresdestinos.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JVVRpQlp0b05oeElnc1NLSzJFQktCVnpyV3JPT1hLZlRwaWl4UUk2QU9EMDZuMHh3ZmVYRUpIVnJFaU5xYmU3SmM4dk5HamhFRktDMHl2dGd6ZjlrQy1zMkJrLVJjZWpWSkwwRThUWkVKelhkaVc4dDhB?oc=5",
-  "publicado": "2026-12-04T15:37:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Allianz Parque 2027",
-  "detectadoEm": "2026-12-04T22:41:03.393366+00:00",
-  "tags": [
-   "parques",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "downey jr surpreende na ccxp e abre turne marvel portal in",
   "titulo": "Downey Jr. surpreende na CCXP e abre turnê Marvel - Portal IN",
   "fonte": "Portal IN - Pompeu Vasconcelos",
@@ -28233,6 +28215,24 @@
   "tags": [
    "chuva",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "stock car anuncia calendario da temporada 2027",
+  "titulo": "Stock Car anuncia calendário da temporada 2027",
+  "fonte": "Terra",
+  "fonteUrl": "https://www.terra.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX1VXaWlqYlA0SHdHVWltOU53OUxpQkxMVWIzNnVZY1RhcWI2RWpselJrWkppbExISDRfdFpFR2ZvRWtCaFFVQW9SbWxHUVJtbGFLckFHNjdyYzBqVDhWSGdSTG96bktYZEJpV0hRZTd4TW9VOGZfWjNLODVMSGFRVlNrcVJKYnlKZVJOQzlra2hjWlVSTTFmVE83c1h5WFBSLUtDYWxCT3NfUExHRE1veXFXUEYtbnBaMEUyMTJuNDVwbzdvalpkN2Q5b3VfbG9ScUtRVjhKUEZhMU81YUJqR3Nnc1Y?oc=5",
+  "publicado": "2026-12-17T18:36:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "Stock Car Interlagos 2027",
+  "detectadoEm": "2026-12-19T03:41:42.762138+00:00",
+  "linkReal": "https://www.terra.com.br/esportes/automobilismo/stock-car/stock-car-anuncia-calendario-da-temporada-2027,98277c8e23cfc734b6f108122843f32drx9jc4o4.html",
+  "tags": [
+   "motor",
+   "f-anuncio"
   ],
   "enviado": false
  }
