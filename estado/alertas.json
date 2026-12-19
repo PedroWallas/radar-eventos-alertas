@@ -1,22 +1,5 @@
 [
  {
-  "id": "primavera sound sao paulo comeca neste sabado festival tera strokes gorillaz e l",
-  "titulo": "Primavera Sound São Paulo começa neste sábado; festival terá Strokes, Gorillaz e Lily Allen",
-  "fonte": "G1",
-  "fonteUrl": "https://g1.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNGlLbkhMQndFYVVYNENWbUY3dy1rSk5pUVUzWjViWktjeFp6aWszMEJDTTdrQy1ETHhCTlV0M1BRajJuV1ZSbWZaZGRjUFA4RFJwSXJOZW45SUl5Vmd0SVl4a0t6ZEg2dzgwZldDRk5BNXprNjdiamJxVXNKLXRLVmdzS3gxWE1Hd1BlbjBla2ZOSEk0MHRSUF9WNXZmYnRhWnRpbkMtckFQMTBEenhsZVU3U0tZV1dLZElfOEFYTXFXRnFjRXdpc2Q3b0dfY0lldUxYQkprR0pCM3FMUmcyU01CMnZRUdIB9AFBVV95cUxQVnhYMGp1WTQ4Wkh6a1pBTnJYN3RXaklJR2hjQjAtRm9GX3RfdW5JS1VkUHVhdVJsamJBcHdTODdsWEJTSzA4bnFWOWpvTWtfOHZGcnpldHNyOVM3RTBQWVVNWUotc3RMUXhZb1lIcFpDQkxLQW5sWnh4ZThDRjBpbkhFVy0tVXd5b1JYSFhuQVlfNXFKSWh3UFp6NUp3RWVWMXMtdVYxM2tfR1pnbFJ6THFpV3IzVmNaOWtCdnRoSXlPbzB5cEFlOVk3NFZfWlllQnloLUlWcWdwb1NIaXpTbjRYTWtiRmFyVFhGVndMdzRRMjFW?oc=5",
-  "publicado": "2026-12-05T03:01:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anunciado festival São Paulo line-up",
-  "detectadoEm": "2026-12-05T03:10:50.830502+00:00",
-  "tags": [
-   "primavera",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "ferrugem e pixote fazem dois shows completos no samba premium campinas no shoppi",
   "titulo": "Ferrugem e Pixote fazem dois shows completos no “Samba Premium Campinas”, no Shopping Parque das Bandeiras",
   "fonte": "Campinas.com.br",
@@ -28218,6 +28201,26 @@
   "detectadoEm": "2026-12-19T20:21:54.133487+00:00",
   "tags": [
    "esporte-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "thrice abre venda de ingressos para shows em sao paulo e curitiba em julho de 20",
+  "titulo": "Thrice abre venda de ingressos para shows em São Paulo e Curitiba em julho de 2027",
+  "fonte": "Rato de Show",
+  "fonteUrl": "https://www.ratodeshow.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRktySTZyU0ZGZkUtRDRDRkJxOGVsTUhHNjBtNXY2OU5VeVkyNGFxSGhVdDZCb015ekc4aWtEQmhhUjVjLVJKY3NEck9wcmFIdkVVdGZZd0gyQnhZNXdGMWY4Rjg3MWdrUVdUdHdVOE1vQ3QySlJQSHR0UVhxUTlLNmVmTklxZEtpRzlITG9WUExhV2p4T2dBMnI1U2tpaHZ5V3F5d3JJYUF2RzBRdWZLdF9R?oc=5",
+  "publicado": "2026-12-19T20:39:44+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-19T20:40:46.042524+00:00",
+  "anuncio": true,
+  "linkReal": "https://ratodeshow.com.br/thrice-abre-venda-de-ingressos-para-shows-em-sao-paulo-e-curitiba-em-julho-de-2027",
+  "tags": [
+   "f-venda",
+   "show-outros",
    "l-capital"
   ],
   "enviado": false
