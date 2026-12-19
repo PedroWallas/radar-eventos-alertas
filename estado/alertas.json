@@ -1,24 +1,5 @@
 [
  {
-  "id": "ferrugem e pixote fazem dois shows completos no samba premium campinas no shoppi",
-  "titulo": "Ferrugem e Pixote fazem dois shows completos no “Samba Premium Campinas”, no Shopping Parque das Bandeiras",
-  "fonte": "Campinas.com.br",
-  "fonteUrl": "https://campinas.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPemZiU0w5Tk15cHlmUU12WVRqM01BaHVOQmVUak85Qm5OZHhLbmdrWFhTa0MxWmV1bGlSRXU4VlhEbFdWUmtzdzM2cUw2MUtlOVBrRE9qRzlpY0g5bDJYd2ljNlZOLXo1UGdfTEdrWGMzb0F1T3Fnamt2TlN1NDVWclJVMDZhYWtIRzNFSl9wVjM3bGxSVGd0aUZXTTJjQTlDYUdtVlJUSU1BQlFHRWQ1Ml9SWHFmQVFtMUJ1QTByc2tGZmhXMVB0MWExRmZqUTRj?oc=5",
-  "publicado": "2026-12-05T03:07:15+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Campinas 2027",
-  "detectadoEm": "2026-12-05T03:21:16.456767+00:00",
-  "tags": [
-   "samba",
-   "parques",
-   "abertura-loja",
-   "l-interior"
-  ],
-  "enviado": true
- },
- {
   "id": "ccxp26 apresenta mapa oficial e convida publico a explorar experiencias atracoes",
   "titulo": "CCXP26 apresenta mapa oficial e convida público a explorar experiências, atrações e espaços do festival",
   "fonte": "CCXP",
@@ -28220,6 +28201,25 @@
   "linkReal": "https://ratodeshow.com.br/thrice-abre-venda-de-ingressos-para-shows-em-sao-paulo-e-curitiba-em-julho-de-2027",
   "tags": [
    "f-venda",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "point of no return anuncia show de despedida em sao paulo ao lado de nueva etica",
+  "titulo": "Point of No Return anuncia show de despedida em São Paulo ao lado de Nueva Etica e Catharsis",
+  "fonte": "Rato de Show",
+  "fonteUrl": "https://www.ratodeshow.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWmswRElScnFmNDA4bVIxSmNTMmdtVlJLdTVDSFRoS1JGM0N2RDRza3ZQQVVzRm5jQUwtS2NKQmV0R085VG9WQTdJQW1pSU5ZYVBpZmZGYnpUX1RaQnJHRmFVNDE1NlV1Zml2WkhmczItTzJSZHAxSkdzeUhjN0RnT2lGbkRBMkhoTFc3QnJyaFpRaEdKNFMxZ0VmRDd4T2k1Q2VxUmk2bDQ2LVh2b1pFbzlMeS15SEZEWjMxY01BMA?oc=5",
+  "publicado": "2026-12-19T21:09:05+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-19T21:10:46.115551+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
    "show-outros",
    "l-capital"
   ],
