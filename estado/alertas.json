@@ -1,27 +1,5 @@
 [
  {
-  "id": "sandy e junior anunciam novas datas de shows em sp apos ingressos esgotarem",
-  "titulo": "Sandy e Junior anunciam novas datas de shows em SP após ingressos esgotarem",
-  "fonte": "R7 Entretenimento",
-  "fonteUrl": "https://entretenimento.r7.com",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVW52NWg4NU9YeFZLR1o1ODZqZXl3R0dpYjU5SHJSWGxpZXRGNFVFWnBoWS1wMW5udjNhUnJiTTZUbXJtQUlZMm40ZUlhc2VWcDl0djRIRnN4X2dNLTNPZUNNRzV4MGxqdkxhdG0waWdYNnIyMzR4a21SWE5TdEc4TnlVWGRqUDVLSkp5cTJDWE1JUkZ1U09ybzJWZ3ZMYUxOR3RHRWtZNFNJa2lleXNSOVJtUER6cWtFQWJRSEZB?oc=5",
-  "publicado": "2026-12-04T22:48:17+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-04T23:32:24.788901+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br",
-   "f-anuncio",
-   "f-venda",
-   "f-esgotado",
-   "f-extra",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "sandy e junior anunciam datas extras da residencia de shows em sp apos alta proc",
   "titulo": "Sandy e Júnior anunciam datas extras da residência de shows em SP, após alta procura",
   "fonte": "Alô Alô Bahia",
@@ -28227,6 +28205,24 @@
   "tags": [
    "futebol",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "dominic miller guitarrista da banda de sting anuncia dois shows no brasil confir",
+  "titulo": "Dominic Miller, guitarrista da banda de Sting, anuncia dois shows no Brasil; confira",
+  "fonte": "Alpha FM 101.7",
+  "fonteUrl": "https://alphafm.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaHdEaG5ERjk2UnhuaEJmdWZuSVlVY3UxWTNna1NUc21oWm14cHptMG9qSWVNcFIxMFN4TmZXcmg3MmZlUVE4V3FXbjA3aTdtWktzckgzRmRscndmcjNXaHFxd3dEX2oyQUd4STVCclY2YmtwclZoMmhNbThLTW9Ea001VGd0aFhuNG02MWRKUG5iczUtalc3YmRrb21LRVAxaTJvei1scmFsY2JFTDBGVTJ3?oc=5",
+  "publicado": "2026-12-18T20:24:10+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia turnê Brasil",
+  "detectadoEm": "2026-12-19T12:20:50.054635+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros"
   ],
   "enviado": false
  }
