@@ -1,25 +1,5 @@
 [
  {
-  "id": "jingle bell rock tera shows gratuitos em sao caetano",
-  "titulo": "Jingle Bell Rock terá shows gratuitos em São Caetano",
-  "fonte": "Portal ABC do ABC",
-  "fonteUrl": "https://www.abcdoabc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90OUJNcWV2Sm9RaGZjYVcxWndaYlFfbVpTT0d6Y0xZZFB0d25HQkVKOXBoZmFvbE1rWlVIaGhGZzl6cGhkb3h6MlhMMG9lZUU3a0s3YjFTbDcyY0x2UkYxRkNCbEg3M0hodHNpdzluandNZWlLVG9jSmdjT0hOUQ?oc=5",
-  "publicado": "2026-12-04T18:42:48+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-12-05T00:50:35.395145+00:00",
-  "tags": [
-   "rock",
-   "pop-br",
-   "show-gratis",
-   "gratuito",
-   "l-grandesp"
-  ],
-  "enviado": true
- },
- {
   "id": "grupo vou pro sereno faz show na honey club neste sabado 5 em sao jose dos campo",
   "titulo": "Grupo Vou pro Sereno faz show na Honey Club neste sábado (5) em São José dos Campos",
   "fonte": "MEON",
@@ -28219,6 +28199,23 @@
    "show-gratis",
    "gratuito",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "calendario letivo de sp preve 200 dias e reposicao apos jogo em itaquera",
+  "titulo": "Calendário letivo de SP prevê 200 dias e reposição após jogo em Itaquera",
+  "fonte": "Espaço do Povo",
+  "fonteUrl": "https://espacodopovo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnBpN1UwaGVWT2RSRTg2aThfYTBoaUdCNHBBSjl0UEhrWmNqajJCcmg4VVFBWFZRVTh6RXN5NlYwclRRc0t1d0xXX3BRQVJkZUxrUm9IR0Q3Q3VIZVV3N0w5azFaSkhZZk4xY3gzZFV4aTRId1VfZk15X213Q0F4QjNPY1lmY3JYeHRwRHBsTWdDcUU?oc=5",
+  "publicado": "2026-12-19T16:19:42+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Copa do Mundo Feminina 2027 São Paulo",
+  "detectadoEm": "2026-12-19T16:41:43.010655+00:00",
+  "tags": [
+   "l-leste",
+   "outros"
   ],
   "enviado": false
  }
