@@ -1,22 +1,5 @@
 [
  {
-  "id": "como era o mundo na ultima vez que o santos jogou a libertadores",
-  "titulo": "Como era o mundo na última vez que o Santos jogou a Libertadores?",
-  "fonte": "Jornal da Orla",
-  "fonteUrl": "https://jornaldaorla.com.br",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VRERzVUY2Wm1KVl9xQ0lpLWtfb2d6ZkZtMURaMFdrVnE0RWk2RGdzUTBDSGpCSmtRQ1NCODgwcGZFTFh2ejFhazFRekUzc3NNdHFzVWtyTEg5andlTFdOSF9KOWs1OEFEck5uOHdhU2FVX2o3ZlQw?oc=5",
-  "publicado": "2026-12-03T16:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Santos 2027",
-  "detectadoEm": "2026-12-05T05:51:22.885693+00:00",
-  "tags": [
-   "futebol",
-   "l-santos"
-  ],
-  "enviado": true
- },
- {
   "id": "greve do metro de sp pode parar 4 linhas nesta quarta veja quais",
   "titulo": "Greve do Metrô de SP pode parar 4 linhas nesta quarta; veja quais",
   "fonte": "Gazeta de São Paulo",
@@ -28218,6 +28201,22 @@
   "tags": [
    "greve",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "tabela da copinha 2027 jogos grupos e classificacao",
+  "titulo": "Tabela da Copinha 2027: jogos, grupos e classificação",
+  "fonte": "Olimpíada Todo Dia",
+  "fonteUrl": "https://www.olimpiadatododia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VcmtZLTJTQ3VQTEU2LUhObE80MDJJLVVCRUd4U2Jjdlk4VDQ5NjRBQlVxN2ExRHN4aW11X1dKWURfV0JHUGg1M0ZqT2ZUejNpMDR3ajYxbzJLNnhuOHlqSUluR1o4MTQ?oc=5",
+  "publicado": "2026-12-19T22:47:54+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José do Rio Preto 2027",
+  "detectadoEm": "2026-12-19T23:11:40.343968+00:00",
+  "tags": [
+   "esporte-outros"
   ],
   "enviado": false
  }
