@@ -1,22 +1,5 @@
 [
  {
-  "id": "influenciador japones visitam bauru e aprovam sanduiche que leva o nome da cidad",
-  "titulo": "Influenciador japonês visitam Bauru e aprovam sanduíche que leva o nome da cidade",
-  "fonte": "G1",
-  "fonteUrl": "https://g1.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdVNCaDZPeEo2SHE0X0VOU1YxRTZlWFo3bkpGRFdDMU1oZF9RcUlRMlIxeFp0alJXdy1fRExweUlQWjZVc1hHVDZnYnhBWHFYelBGNFVyWHFQYVFTUXBwdkYwT2MwdjhJcVNxSjR6NFZNTnAycTRTQWVOdkk2RF9FZC1pSXNOT3hGNWM1VjNYQlNwVFk1X2RGdk11bk8xMUc0bGtBZTJYVDc2NlNlVEZIZ3FMb3lrVDIwN1FORWhnZWVfT3VRUllXMnJSTF9ZNEtmSGg5c045bHZLZm9QM3czX1RTanpheXk1akHSAeoBQVVfeXFMUHVTQmg2T3hKNkhxNF9FTlNWMUU2ZVhaN25KRkRXQzFNaGRfUXFJUTJSMXhadGpSV3ctX0RMcHlJUFo2VXNYR1Q2Z2J4QVhxWHpQRjRVclhxUGFRU1FwcHZGME9jMHY4SXFTcUo0ejRWTU5wMnE0U0FlTnZJNkRfRWQtaUlzTk94RjVjNVYzWEJTcFRZNV9kRnZNdW5PMTFHNGxrQWUyWFQ3NjZTZVRGSGdxTG95a1QyMDdRTkVoZ2VlX091UVJZVzJyUkxfWTRLZkhoOXNOOWx2S2ZvUDN3M19UU2p6YXl5NWpB?oc=5",
-  "publicado": "2026-12-04T23:07:23+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Bauru 2027",
-  "detectadoEm": "2026-12-05T00:51:21.050246+00:00",
-  "tags": [
-   "marketing",
-   "l-interior"
-  ],
-  "enviado": true
- },
- {
   "id": "sandy junior dobram numero de shows em sao paulo apos ingressos esgotados",
   "titulo": "Sandy & Junior dobram número de shows em São Paulo após ingressos esgotados",
   "fonte": "Pipoca Moderna",
@@ -28219,6 +28202,24 @@
    "pop-br",
    "f-anuncio",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sesc parque dom pedro ii abre neste sabado com shows de vanessa da mata e luedji",
+  "titulo": "Sesc Parque Dom Pedro II abre neste sábado com shows de Vanessa da Mata e Luedji Luna",
+  "fonte": "Diário de São Paulo",
+  "fonteUrl": "https://spdiario.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWlQ1LW1mSGJ5dWN2NW9LaFJ2b1pqazk5OVlwTDJ3Z3RRcHI4WDlrTVNycmVGb0pwUi1RZ3E5MFp2cXYyTnpmTVQ3MkRKblQzME1FNWlSMVZ1ME1FQi1xWTZXT2VVTVJzTl9UMldJZXNsdlVia1hERlFxeDRNVVh2VE1tZXVmSlNzbFpyUm1qZDlTNW5sam1xS1BmeGRKX202bGxMNnliLWF0WDF6dWJicm5EYWw0R0dwTVREVmJ1cnRORUZzSVF6cmx2UUpVX1F4ek4yZdIB2gFBVV95cUxQU2J1ZGVjaGljc013RE9nTy1zN2pLOTFvYURjcGVjMEp6VWl6WjVfOTk4TEhYdHFaV2M2NlVoVjM1R284R3hJSzN4TUpYd3I0R09Fb2NoeWZxSnpLcUxUckpIelFBWUxiZ3V4MjVTSkZIdGE4RTJTSEowY2d0T0NHV2tQdlFNQmp0dlJ0NnpGVXRUMmhLLU1yR3R1Y1VmbGUxYXJfLV9FWURvNjUyUWhIZDlKNUZ4SS15SmZCeGh6blhDWTIwMlFaUnhHOTcxOFZuRU1SS0k2WGR2UQ?oc=5",
+  "publicado": "2026-12-19T16:21:59+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Prefeitura de São Paulo show internacional gratuito",
+  "detectadoEm": "2026-12-19T18:20:44.717220+00:00",
+  "tags": [
+   "pop-br",
+   "sesc",
+   "parques"
   ],
   "enviado": false
  }
