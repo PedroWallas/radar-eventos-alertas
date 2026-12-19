@@ -1,25 +1,5 @@
 [
  {
-  "id": "jao abre o natal encantado de barueri com show gratuito no sabado 5",
-  "titulo": "Jão abre o Natal Encantado de Barueri com show gratuito no sábado (5)",
-  "fonte": "jornaldebarueri.com.br",
-  "fonteUrl": "https://jornaldebarueri.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTkNiSjIzbW11VnFuQVlpcndnREpjVERoRHQ5N3pIQmlRU3U2eDRxWGhHeG5KMVNXWFZQbjgzLUFHalVHeXpySENvV1BpTy1fZ19EM3h5S2ZqR0ltVDA5b3h6Z3E4SzBObUx0TkRCZzcySDd0ZVBCLW82TW1FdlBQc0NRTklKMEJwSVgwanJRZDV4anoyX3A5OUNQUUpUY1VORlhiYmxPcXVuUQ?oc=5",
-  "publicado": "2026-12-03T15:58:51+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-12-05T02:20:35.975283+00:00",
-  "tags": [
-   "pop-br",
-   "show-gratis",
-   "gratuito",
-   "natal",
-   "l-grandesp"
-  ],
-  "enviado": true
- },
- {
   "id": "primavera sound sao paulo comeca neste sabado festival tera strokes gorillaz e l",
   "titulo": "Primavera Sound São Paulo começa neste sábado; festival terá Strokes, Gorillaz e Lily Allen",
   "fonte": "G1",
@@ -28222,6 +28202,23 @@
    "f-venda",
    "f-esgotado",
    "f-guia"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "kinho brito aprova preparacao em sp e traca estrategia para a copinha jogos de i",
+  "titulo": "Kinho Brito aprova preparação em SP e traça estratégia para a Copinha: \"Jogos de inteligência\"",
+  "fonte": "ge",
+  "fonteUrl": "https://ge.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMU95RzJVcmJ5dFVUTlR3VUg5VTVzOEpIcUh1NVhVX0tGTWJTUFZZRnhqNlRBOXRPZ3Z2WUtzQWdlUjE3Q2tBSUM5X3M1eUxtaVI0amZnTnhKeG5abld4WGV1X2tHLWRhams3bEdPdmNNV2o5dG90ZktJWG9hWklhaGF5b2ZHQUFIZEtIaFpBV0xVcDdORFVHa2xiVHZXY3gxZzJOOEZyUFg2VXNUQUdXUVFxWWpVa0x5b2hQd2JHc19vRUl6MkIxTkxhbThRUEtTZUdpbnBYdGpVeWljV3RNU1VTLWpPdlY1cDB6QmJLM1dDbExDNWNXVFh2Y0jSAYsCQVVfeXFMTWstazgyTnJjc2NGTlMwVl82YlpZNG5zdkwyc1MwMlY1b0U3eDFBZGJKNlRMM21kYmNVbjBNRUFRS3ZSeTZjZ09rZVZEcnZuLWhpLTNrZGJqczFwWndDaGgxeDdhSHhOQTFDOGQ2aTJwbXlxOGNmdzRrVDZadTA1NkVyWi1mTzJtQkpqeEs2QV8zX2MtYXd4eUh1VXlvRG9Kd3dVY3k2V3R0cmRkNElGVE9KLTVpZFg4allmSzJBOXZ6X0JMcWRDM0VUdk5wdTlVZTdWOXlqSTZJTDV2OWpIRzBMNnYzdFIxX0pST19qOHcxTmtscEwza3VOUC1zaEo2RWRJWWVtcnVBLUFV?oc=5",
+  "publicado": "2026-12-19T19:47:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "NFL jogo São Paulo 2027",
+  "detectadoEm": "2026-12-19T20:21:54.133487+00:00",
+  "tags": [
+   "esporte-outros",
+   "l-capital"
   ],
   "enviado": false
  }
