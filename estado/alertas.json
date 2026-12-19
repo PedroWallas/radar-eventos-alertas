@@ -1,24 +1,5 @@
 [
  {
-  "id": "ana curra anuncia show em sao paulo para celebrar 45 anos de el acto",
-  "titulo": "Ana Curra anuncia show em São Paulo para celebrar 45 anos de “El Acto”",
-  "fonte": "Agenda Metal",
-  "fonteUrl": "https://agendametal.com.br",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbmI2NDlGVzlPeVdNVV9nQzdNc3lPSTZDMjZ2U0NSRkk4SFpiSm1HVHU5X29ac0tHNFh1dGRtN2hJcGhtVnY1VjY2WDdoNkhsRTV4TkRrRnVMR2RhZGpvT1FWNlBfQ2hmcW9wdUZiakFjakNicGhXRVRwc3E1ZkhXclBGMmpmbUFaYkp5NmxNOEtOa2Z1Y3JZMk8xckY?oc=5",
-  "publicado": "2026-12-04T22:00:16+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-04T22:10:49.764246+00:00",
-  "anuncio": true,
-  "tags": [
-   "f-anuncio",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "ccxp 26 animacao de homem aranha ganha poster oficial e data de estreia",
   "titulo": "CCXP 26: animação de “Homem-Aranha” ganha pôster oficial e data de estreia",
   "fonte": "CNN Brasil",
@@ -28237,6 +28218,28 @@
    "parques",
    "prefeitura",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "prefeitura anuncia show de marilia tavares no reveillon de porto velho",
+  "titulo": "Prefeitura anuncia show de Marília Tavares no réveillon de Porto Velho",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZEZiYVg5VDRpbEpfcS1jUFZjMV9qUUZPYXM5VmR4aml4NnUtTkM0bklEY3p1dTZPNHl2NFRDeTRCOE1rY0J3d0p0bXYyZTQ5RUN6QlZQRzB0QkVYVFk5ZkR0OFVTZjRnSHdnLVNwU1FiSmlOTHY2WTRmSlhkb3hoX3d1TmM4UHdqdWRzRjZvUkRoaEIwQlVwcm5DcHJwTzZ5UVBubzJtQUM4MlU0cjY00gG-AUFVX3lxTFBzUzZaYTBfQ1FZQUtPMnRtTWpGTGtGZVBoNmIyVC1QaXVJN2JMTVFEZ0VWbnJpOW12WEoxQ0tmbVZQMDN6c0J2bWRkTF9OOTctcWV4Z2VOR1loY3Rxa0tqb0F1TExaZjFMejJqNFZCYjdlRncwTDNOTGVaQ1Vlc09SaE1VSlQ4bUotaFVKQjhVSG9GaVg2M1hUQnVHNHpocDRFNm9ib0lXdU9pT3NwSTJiaXhfc3U1WkxwS3E4eWc?oc=5",
+  "publicado": "2026-12-18T21:01:48+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "📍 Evento no interior e litoral",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-19T02:10:44.311162+00:00",
+  "anuncio": true,
+  "linkReal": "https://g1.globo.com/ro/rondonia/noticia/2026/12/18/prefeitura-anuncia-shows-de-reveillon-de-porto-velho.ghtml",
+  "tags": [
+   "reveillon",
+   "prefeitura",
+   "f-anuncio",
+   "l-interior",
+   "show-outros"
   ],
   "enviado": false
  }
