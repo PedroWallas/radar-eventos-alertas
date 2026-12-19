@@ -1,22 +1,5 @@
 [
  {
-  "id": "1fronteiras participa do google news summit em sao paulo",
-  "titulo": "1∞fronteiras participa do Google News Summit, em São Paulo",
-  "fonte": "100fronteiras.com",
-  "fonteUrl": "https://100fronteiras.com",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVhTaXVUSC0yUk4xRG1IVzhUeW0zcjE1WExqbUs3bTFEQlItUmpUdHduYmR6S0NEQXQydzZHWXR2VFo5WV9uT21GR2lyckJyeTlqdmFydWcxeVRSTHJmUWZodFE2S2FjQ1dQNERIVjFrZ2F5dDNRTzg4RllqTF9fS09FbjJLTVpxbUh0bTdoQ0ZWUDNkR0NJZ3R2MjR1emxTdDc4RDZETEg1dw?oc=5",
-  "publicado": "2026-12-03T17:14:11+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "feira de hotelaria São Paulo",
-  "detectadoEm": "2026-12-04T23:00:59.588455+00:00",
-  "tags": [
-   "summit",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "pedrinho bh abre o jogo no cruzeiro sobre venda de gabigol para o santos",
   "titulo": "Pedrinho BH abre o jogo no Cruzeiro sobre venda de Gabigol para o Santos",
   "fonte": "Fato Paulista",
@@ -28233,6 +28216,24 @@
    "show-gratis",
    "gratuito",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa volta a rebater as criticas aos figurinos usados em sua turne o ultimo voo ",
+  "titulo": "Xuxa volta a rebater as críticas aos figurinos usados em sua turnê “O Último Voo da Nave”!",
+  "fonte": "Farol da Bahia",
+  "fonteUrl": "https://www.faroldabahia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSXZMU3l5M2pBZHZlS3BRN2hTTkxzYTNmSDFhRG05dkZkQWc5ZDkxbVcwU09jZVBQb2NpMnRHdVFEdUxETll6ZGU5ZGtCa0xHdFZsVDZlNWRzYTFpSFBqdEFjRGlWLWZZWnJMZ3VTb3ZPT0Y2dk5fUEVpU1htMWZFRVdoNDFFZW5LcF9pcktneGt1X0k2UEI4MzU0cmNXYjFnTWpyeTZmN3hORWZrbTRDU2prSTdERFRrY0N3ZUxlSHYtb0kwV2c?oc=5",
+  "publicado": "2026-12-19T05:58:49+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-19T06:52:34.046832+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "aeroporto"
   ],
   "enviado": false
  }
