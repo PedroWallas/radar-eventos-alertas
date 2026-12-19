@@ -1,28 +1,5 @@
 [
  {
-  "id": "confirmado sandy e junior anunciam shows extras em sao paulo apos ingressos esgo",
-  "titulo": "Confirmado! Sandy e Junior anunciam shows extras em São Paulo após ingressos esgotarem em tempo recorde",
-  "fonte": "Banda B",
-  "fonteUrl": "https://www.bandab.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRlhrTnk5RmliZC01X2hiZl9qUUlmdW9Wa25RN0FvVVMzT3lsUzVsOG03NzhGYzQ0Nk9TX2hLSXdZSVNBRlY5YlVkVGVJc1hNcEk3TVRJaEx5M2ZQTVc2RmNGVmk4TmdOVjBPVmJqYkp6elQ1Z3dRY1ZPYzJuTWt5bUhlTU94WE1oQl9Bdkx3QU9sVkN3RFppckFvblhlZFpnclpnVnR1R1A?oc=5",
-  "publicado": "2026-12-04T22:31:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "show MorumBIS 2027",
-  "detectadoEm": "2026-12-04T22:41:00.597923+00:00",
-  "anuncio": true,
-  "linkReal": "https://www.bandab.com.br/cultura/musica/sandy-e-junior-anunciam-shows-extras-em-sao-paulo-tempo-recorde/",
-  "tags": [
-   "pop-br",
-   "f-anuncio",
-   "f-venda",
-   "f-esgotado",
-   "f-balanco",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "contagem regressiva parque tematico da cacau show em sp pode abrir um mes antes ",
   "titulo": "Contagem regressiva! Parque temático da Cacau Show em SP pode abrir um mês antes do esperado",
   "fonte": "Melhores Destinos",
@@ -28239,6 +28216,23 @@
   "artista": "Ivete Sangalo",
   "tags": [
    "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chuva forte deve atingir sao paulo nesta quinta feira 17 com risco de alagamento",
+  "titulo": "Chuva forte deve atingir São Paulo nesta quinta-feira (17) com risco de alagamentos",
+  "fonte": "MT HOJE",
+  "fonteUrl": "https://www.mthoje.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnhkMGlZeUNIVVF3V19Ja3d1MG9vdXBMbHdFZEVDMzFkOEJobzk3dTBSZ3RqQ2hQV0hVQllEVnk2eXN0c2QwT0piVnhHemFOYnRBRDIxVjNyQXlpZ1Ewd0pIVEJVc1NKNlNmQ2JBRW5YX3hadTNicGYzRURyU3BvNVR3c0FqQWJPSlV2NGRNMjlnSUpOal9SYjJ4Ykg5dzlBR0NzRjFZS29zUHA1UUZzRlAwcXZXSzRLM1dxMHVMM2dTYVk?oc=5",
+  "publicado": "2026-12-17T12:11:03+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-19T03:21:10.142559+00:00",
+  "tags": [
+   "chuva",
+   "l-capital"
   ],
   "enviado": false
  }
