@@ -1,22 +1,5 @@
 [
  {
-  "id": "estadio do sao paulo tera 4 shows de sandy e junior em 2027 e deve tirar time de",
-  "titulo": "Estádio do São Paulo terá 4 shows de Sandy e Junior em 2027 e deve tirar time de casa",
-  "fonte": "Portal ABC do ABC",
-  "fonteUrl": "https://www.abcdoabc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPZ3JoenUyOTVDZHVVRlhYRDRFUG5nSy1NcG5UQVRPbGVpRm5VbVpkYlc4VVdxWnNRZC1oUEpsWTNwNnZxcFdfcmt2akhIY3BwQ1h3dV9oYV82bUtxSWxfemdHeTBLV1JKUzRZekF5WnFjYXl1MGNkOEFDQQ?oc=5",
-  "publicado": "2026-12-04T23:23:33+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Campinas 2027",
-  "detectadoEm": "2026-12-05T00:01:21.849697+00:00",
-  "tags": [
-   "pop-br",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "sandy junior anuncia novas datas em sp apos ingressos esgotados confira",
   "titulo": "Sandy & Junior anuncia novas datas em SP após ingressos esgotados. Confira",
   "fonte": "Metrópoles",
@@ -28220,6 +28203,25 @@
   "tags": [
    "turismo-sp",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "soul asylum retorna a sao paulo para show unico",
+  "titulo": "Soul Asylum retorna a São Paulo para show único",
+  "fonte": "Ligado à Música",
+  "fonteUrl": "https://ligadoamusica.com.br",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS3dPOHVqVmt6eW9wWVFtMjM3SWlWRFpHbERBaGlGOUp1UVg1amUydnNuamZsTVh1VVVBZDhxaE5sTVVSVG5pbWlHQUs2dXBjazVFTmlnV1VTWTI2Tm5lUzhUVlVPN1FMbFVGbmxSdHcySEw1S20yVDdDaVVPZEJESUl0TQ?oc=5",
+  "publicado": "2026-12-19T14:56:15+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-19T15:01:26.083805+00:00",
+  "anuncio": true,
+  "linkReal": "https://ligadoamusica.com.br/soul-asylum-retorna-a-sao-paulo-para-show-unico/",
+  "tags": [
+   "jazz",
+   "l-capital"
   ],
   "enviado": false
  }
