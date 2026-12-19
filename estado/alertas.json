@@ -1,22 +1,5 @@
 [
  {
-  "id": "pedrinho bh abre o jogo no cruzeiro sobre venda de gabigol para o santos",
-  "titulo": "Pedrinho BH abre o jogo no Cruzeiro sobre venda de Gabigol para o Santos",
-  "fonte": "Fato Paulista",
-  "fonteUrl": "https://fatopaulista.com.br",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qbG91S09BVjJiYjVCckxSTkxRNGh2WnlRYW5EdkhXZVQ4VkVFLUZCSGR5NU9lSDFseHUzeEhVV2ZtN3gtSXZsaHBtai1zZ1NwaDJFb2g3RUI0Q2YxTVhtTDlvTDJwVU5rN3RWWnZPLVN4UQ?oc=5",
-  "publicado": "2026-12-04T22:50:17+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Santos 2027",
-  "detectadoEm": "2026-12-04T23:11:21.160496+00:00",
-  "tags": [
-   "l-santos",
-   "outros"
-  ],
-  "enviado": true
- },
- {
   "id": "sandy e junior anunciam datas extras e chegam a 12 shows em sp",
   "titulo": "Sandy e Junior anunciam datas extras e chegam a 12 shows em SP",
   "fonte": "Caderno Pop",
@@ -28234,6 +28217,23 @@
   "tags": [
    "pop-br",
    "aeroporto"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo na broadway showtime sao paulo",
+  "titulo": "São Paulo na Broadway Showtime | São Paulo",
+  "fonte": "Ticketmaster Brasil",
+  "fonteUrl": "https://www.ticketmaster.com.br",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcXVEQS1NRG04d0ltWlR5OEltaXhXdDMtNHh3Z3ZyZjZmaUZaRGhSSHk5Sm9LZkZLUUQ4Q2EwOC1sbE1YWjJ3SHJNZEVKQmltSkhYRTZvX1pZS252OG1WZnFsdEI1cXhaTy0zNHlKSm1lWkRQaURMdFRiV2lxcWREWVZNaUVzUQ?oc=5",
+  "publicado": "2026-12-18T20:33:12+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "stand-up comedy São Paulo 2027",
+  "detectadoEm": "2026-12-19T07:33:01.237563+00:00",
+  "tags": [
+   "musical",
+   "l-capital"
   ],
   "enviado": false
  }
