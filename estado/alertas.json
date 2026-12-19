@@ -1,25 +1,5 @@
 [
  {
-  "id": "sandy e junior anunciam datas extras da residencia de shows em sp apos alta proc",
-  "titulo": "Sandy e Júnior anunciam datas extras da residência de shows em SP, após alta procura",
-  "fonte": "Alô Alô Bahia",
-  "fonteUrl": "https://aloalobahia.com",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOEdrWlU4Q2xJQ1FfTmRKSHdTbkJJUXNReS1oRXJjRERGTUhPc2QyMjIxcUhwTGFoOHhsRlJZdy1PRTM3UEpYMXA2OGplX0hfcjBmajhXaEV3VUV1cUdzQWw2NVphTS1IeTg5d2xCWDNOVG03MXdURG5iMUlwYnR1NkRVU2lfOHhSWEZoWlhrTmZWS2laMG8yUEtQNUp0Zkw3YXQ5VFVuNHF4bVpoWk1DN0ViY3REN1ZVU3BvMEZzMXgtU016Q240?oc=5",
-  "publicado": "2026-12-04T23:08:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-04T23:32:24.789134+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br",
-   "f-anuncio",
-   "f-extra",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "r3hab no brasil informacoes sobre sua apresentacao em sao paulo",
   "titulo": "R3HAB no Brasil: informações sobre sua apresentação em São Paulo",
   "fonte": "topingressos.com.br",
@@ -28223,6 +28203,23 @@
   "tags": [
    "f-anuncio",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "cairo santos exalta pedro e lamenta desencontro com atacante do flamengo em jogo",
+  "titulo": "Cairo Santos exalta Pedro e lamenta desencontro com atacante do Flamengo em jogo da NFL",
+  "fonte": "ge",
+  "fonteUrl": "https://ge.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMHpka29YLU9GNnJ1eDBYZW9kU3ZYRmFvZmdraFh3Q2pUYS1iQWdvWWhmX3F4WlhBY1UtUWVGX0VzSmZTVnZkb1luaVoyenNSeWtpNm5GTlBjdkZzWEU1YVZ0VGVscDFXUTllUlFoTGhxWWZOSnlHZTJ1azV0QWZCX3lva2FmWk10c1NqSzNybG5ieW8xdGtCVlB3d0V5Sk5RREJISjYzcV9kdHNSeF84Yk52aDdRRnROZ05vNFk5T0twT2dQYmJvV1dCSEZBSEtybGE3ckFTWXRITUhFN0xfb3I3TllFOFpwalpn0gH6AUFVX3lxTE9aRFRYVnpaTnZqd3hzTHBkNlR6X2hpVndLM0hNYWRzNzNKVl95eDhoLV8zZ05kWHdEY2tOdG1zaTFSdFlTQkZTRTc4ZkcyTnBkMnRDendDMU04cXUzZk50cjJha3BLVWIyWFY1TGtneENiRjZaV3gwYl9OS2RTUWYzdmxOeVQ1bzJGS3RlWEdkTU1zMldxQ0gxaE1JNUw3VWRvc05fLS1FVjU3NzhrQVF0SUU0VTFaUHk2ejlXUkRYOGpQMWlBc01ZYlRLUF95d0J4TThQa2NsSkhMU28tMzdaRGVkV0tCeHYxbm5QRERaX0tuYkl4ZEZfNkE?oc=5",
+  "publicado": "2026-12-19T12:59:26+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "NFL jogo São Paulo 2027",
+  "detectadoEm": "2026-12-19T13:42:44.735874+00:00",
+  "tags": [
+   "nfl",
+   "l-santos"
   ],
   "enviado": false
  }
