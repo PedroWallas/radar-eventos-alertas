@@ -1,25 +1,5 @@
 [
  {
-  "id": "sandy junior dobram numero de shows em sao paulo apos ingressos esgotados",
-  "titulo": "Sandy & Junior dobram número de shows em São Paulo após ingressos esgotados",
-  "fonte": "Pipoca Moderna",
-  "fonteUrl": "https://pipocamoderna.com.br",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wNm1BU3Rld0p0N0tLdWFoZG51V2N4RU9ZUVdJUWhSVWNOWHlRcWV2dndvSWRfaVZTOElKbXNJVWIwTF9mVk9EQmNJMzdxdmJhVkk4YVFGYjhaVHVWSElFT255RTdKekRVSDFQS2NfenM?oc=5",
-  "publicado": "2026-12-05T00:46:43+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Allianz Parque 2027",
-  "detectadoEm": "2026-12-05T01:11:00.700624+00:00",
-  "anuncio": true,
-  "tags": [
-   "pop-br",
-   "f-venda",
-   "f-esgotado",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "pre venda para residencia inedita de sandy e junior em sao paulo ja esta aberta",
   "titulo": "Pré-venda para residência inédita de Sandy e Junior em São Paulo já está aberta",
   "fonte": "Tô Na Fama!",
@@ -28220,6 +28200,25 @@
    "pop-br",
    "sesc",
    "parques"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "faith no more realiza primeiro show em mais de uma decada com ingressos esgotado",
+  "titulo": "Faith No More realiza primeiro show em mais de uma década com ingressos esgotados em Oakland",
+  "fonte": "RockBizz",
+  "fonteUrl": "https://www.rockbizz.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ3M2emh4WndmbmNkOHRBYnJ4c212Q2UtbHhiS0d5UXE2WEF0dm5oRDVjMkNDeTFjdmJHdjVmZnNXeHhNZWZCZUZwUlVUc05MRmo1MDdfNFAtX2ZBZmxpMmhFVEtRSENDbTFGX0lxdUxhR0F6MlNINFJMRkcwbzNUbXgyVlpUcUJUTmlGY0JKUGZab3Y2Rm5sV2I3MkplMUUxX0RtaTFfWEY4bVZUZ3dnbXdLU2xRZUhhOEFaeWlR?oc=5",
+  "publicado": "2026-12-19T18:28:45+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Faith No More\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-19T18:34:55.858772+00:00",
+  "artista": "Faith No More",
+  "tags": [
+   "rock",
+   "f-venda",
+   "f-esgotado"
   ],
   "enviado": false
  }
