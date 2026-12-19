@@ -1,12 +1,5 @@
 {
  "chaves": [
-  "visite sao paulo promove encontro sobre comunicacao digital e conteudo para o turismo",
-  "wtc sao paulo se reinventa e aposta em gastronomia cultura e entretenimento para se tornar novo destino da capital",
-  "visite sao paulo aposta em creators e capacitacao para fortalecer promocao turistica no ambiente digital",
-  "wyndham ibirapuera oferece descontos de ate 30 para atrair familias no verao",
-  "sudeste tem aprovacao de ate 99 em gastronomia atrativos e seguranca aponta pesquisa do mtur",
-  "alagamentos e atrasos como se preparar para viajar de aviao durante periodos de chuva intensa",
-  "hilton porto alegre anuncia sebastian orosa como gerente geral",
   "cruzeiros de natal e reveillon devem gerar quase 429 mil visitas a destinos brasileiros",
   "abav nacional celebra 73 anos com plantio de arvore em sao paulo",
   "agencia de comunicacao indrive reune motoristas para falar sobre seguranca",
@@ -4999,12 +4992,19 @@
   "atletico mg gremio e sao paulo regularizam situacao financeira",
   "guarda e agentes de transito recuperam carreta roubada com 11 veiculos no tambore",
   "cyan resort em itupeva tem programacao especial de natal e reveillon",
-  "salario minimo de 2027 e confirmado em r 1 743 veja o que muda"
+  "salario minimo de 2027 e confirmado em r 1 743 veja o que muda",
+  "o nivel do rio tiete subiu significativamente em salto no interior de sao paulo em consequencia das chuvas registradas no estado nesta quart",
+  "titas encontro acustico venda geral de ingressos abre hoje veja precos",
+  "santana volta ao brasil apos duas decadas veja como comprar ingressos para shows no rio e em sp",
+  "cpm 22 leva a turne de 30 anos a salvador neste sabado",
+  "black pantera revela planos para 2027 apos ano marcado pelos premios multishow e musica brasileira",
+  "heineken lanca campanha promocional nacional com premios e experiencias",
+  "rooftime veja agenda de shows para dezembro 2026"
  ],
  "iniciado": true,
- "ultimaExecucao": "2026-12-19T10:53:21.092071+00:00",
+ "ultimaExecucao": "2026-12-19T11:06:28.229897+00:00",
  "agendaAte": "2026-12-18T16:03:44+00:00",
- "cidadeAte": "2026-12-19T09:53:54",
+ "cidadeAte": "2026-12-19T10:53:48",
  "avisados": {
   "primavera sound": {
    "a:conheca": "2026-12-03T16:41:34.405536+00:00",
@@ -5336,5 +5336,5 @@
   }
  },
  "avisadosSemeado": true,
- "resumoEm": "2026-12-18T17:00:00-03:00"
+ "resumoEm": "2026-12-19T08:00:00-03:00"
 }
