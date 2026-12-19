@@ -1,24 +1,5 @@
 [
  {
-  "id": "sandy e junior anunciam quatro shows no morumbis",
-  "titulo": "Sandy e Junior anunciam quatro shows no Morumbis",
-  "fonte": "Arquibancada Tricolor",
-  "fonteUrl": "https://www.arqtricolor.com",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xM2VXU2wzN0h6NjEyR2ZVN0VmXzJfeS1yVUhlZlhPbmNSNlhIYW54ZmNSQkR0eUJsdktQM1pyemJBbTRrRHlRQkIzSTBHSDdKTlk5YXpYS2VnaTRDdk5BaXEwV3VBSGNrY2h3MHQ1NzV2M01SZ1VKNA?oc=5",
-  "publicado": "2026-12-04T22:47:42+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "show MorumBIS 2027",
-  "detectadoEm": "2026-12-04T23:30:59.564300+00:00",
-  "anuncio": true,
-  "tags": [
-   "pop-br",
-   "f-anuncio",
-   "l-morumbis"
-  ],
-  "enviado": true
- },
- {
   "id": "nada e por acaso apos esgotar ingressos para seis datas sandy e junior anunciam ",
   "titulo": "Nada é Por Acaso: após esgotar ingressos para seis datas, Sandy e Junior anunciam shows extras",
   "fonte": "Folha PE",
@@ -28231,6 +28212,23 @@
   "artista": "Xuxa",
   "tags": [
    "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "max cavalera leva soulfly e nailbomb a turne com incite nos eua em 2027",
+  "titulo": "Max Cavalera leva Soulfly e Nailbomb à turnê com Incite nos EUA em 2027",
+  "fonte": "MND Metal Never Die",
+  "fonteUrl": "https://metalneverdie.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkh1NjFwVGFrSEFleHZUSWJRaDhMbGFVRjhkcFRRTGt2YmRHTUl2a0lxemtqNFVpam4ybDRqZVIyNk8zWHM1eGJhRmJHeU4xV1BaUjBVUEtOQlctMGFXdTFNT3BUQzZGaVU2MEh2T1VMWmp3ZWdWUlNaWkxESWZKYXZVMHNSdWpZV05MSWRfeW9BM18yUkpDUTVMZ2VBNnMyQnc?oc=5",
+  "publicado": "2026-12-19T10:06:30+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Cavalera\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-19T10:12:20.724556+00:00",
+  "artista": "Cavalera",
+  "tags": [
+   "rock"
   ],
   "enviado": false
  }
