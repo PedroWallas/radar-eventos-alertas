@@ -1,22 +1,5 @@
 [
  {
-  "id": "r3hab no brasil informacoes sobre sua apresentacao em sao paulo",
-  "titulo": "R3HAB no Brasil: informações sobre sua apresentação em São Paulo",
-  "fonte": "topingressos.com.br",
-  "fonteUrl": "https://topingressos.com.br",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSDlKNE5pOXV4ZS15MW1HNHYtdUFPN3JsYkt2elNXZXk5ajF5eFpfOVRfTmpWUGdreFVBZkF6OEZSVEI4TVlaZ2s0Tkp0Y3hIYkxQMmF4SzZCVnVXd0FXNkE2OVhHOGtvZS1LMFhJblpRNjlHc1NaTjBWNWc2NU9zUWtnbTFPZmdkRkR1NVZnWC0tODg?oc=5",
-  "publicado": "2026-12-04T22:21:20+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "confirma show São Paulo 2027",
-  "detectadoEm": "2026-12-04T23:50:48.495595+00:00",
-  "tags": [
-   "l-capital",
-   "outros"
-  ],
-  "enviado": true
- },
- {
   "id": "morumbi tera 4 shows de sandy e junior em 2027 e amplia desafios no sao paulo",
   "titulo": "Morumbi terá 4 shows de Sandy e Junior em 2027 e amplia desafios no São Paulo",
   "fonte": "ABCD Jornal",
@@ -28220,6 +28203,23 @@
   "tags": [
    "nfl",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "castelao e nhozinho santos vao sediar 64 dos jogos do campeonato maranhense de 2",
+  "titulo": "Castelão e Nhozinho Santos vão sediar 64% dos jogos do Campeonato Maranhense de 2027",
+  "fonte": "Jornal Imperatriz",
+  "fonteUrl": "https://www.jornalimperatriz.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPellKVnJYMDFKUnlvbS1yQUZjR0xRZGktUjU3NzFNWkFaRkJuVHhtcVRoOFpqc0VZREpBdEhTendyWmVrbnMtYTJzWV9hOHJzTUt2QmdURHE2MHN1VTJyZl9XV1ZDUWZnR1IyOUlLb096T1g2Y2QyTDdYblVCRnVFTEMyZmtHTHRvWGFJdnBCLWVTaERwV0VZZTE0RVBpa2puU3VBdEZOcFh5TmVJcVV2NlN0NlB1a3BvbG42QWdNbkU2Q2Z5dVE?oc=5",
+  "publicado": "2026-12-19T13:29:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-19T14:02:37.725202+00:00",
+  "tags": [
+   "l-santos",
+   "esporte-outros"
   ],
   "enviado": false
  }
