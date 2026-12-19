@@ -1,40 +1,5 @@
 [
  {
-  "id": "ccxp26 apresenta mapa oficial e convida publico a explorar experiencias atracoes",
-  "titulo": "CCXP26 apresenta mapa oficial e convida público a explorar experiências, atrações e espaços do festival",
-  "fonte": "CCXP",
-  "fonteUrl": "https://ccxp.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtVlo1S2c0Y1hNV1RCX1Ruc1locGpCV0tiallUTWhsSWFqeXRlMVAzOWVONXdkN2sxSTR4ZnJLZmRQMmJEbDRfMDJLQlpkYTU1UHYtSg?oc=5",
-  "publicado": "2026-12-04T02:57:05+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "festival gastronômico São Paulo 2027",
-  "detectadoEm": "2026-12-05T03:31:37.598482+00:00",
-  "anuncio": true,
-  "tags": [
-   "f-atracoes",
-   "festival-outros"
-  ],
-  "enviado": true
- },
- {
-  "id": "shows para curtir em sao paulo em dezembro",
-  "titulo": "Shows para curtir em São Paulo em dezembro",
-  "fonte": "Estadão",
-  "fonteUrl": "https://www.estadao.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSkNicEQ5amNVOFBqRUxacFl4NjFNRFk2RTNMOGY0dVJSY1lVSkV4Tk5VLUhyaVBlUkMzQ3ZJMHhuenY0NW9Rc1cxbmVwbFVuUWlGZGtybWxXUEJ2SUFxTXJlMHZCbkc3RHcwejhTREpteVpZbGpVWXM4TWppcGdRLWwtQ1lzcG9wU0hBS3JfcUhOZUdWRUtlVFNNN0pOZEZYV1ptLVBvVHVPUGtNc1ZvNEtGNkhhVGJ4T3VvbXVIRQ?oc=5",
-  "publicado": "2026-12-04T14:04:20+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-12-05T03:41:01.386806+00:00",
-  "tags": [
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "novas datas sandy e junior anunciam mais seis shows em dois estadios diferentes",
   "titulo": "Novas datas: Sandy e Junior anunciam mais seis shows, em dois estádios diferentes",
   "fonte": "A Redação",
@@ -28222,6 +28187,39 @@
    "f-anuncio",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "brasileirao 2027 cbf divulga tabela completa saiba todos os jogos",
+  "titulo": "Brasileirão 2027: CBF divulga tabela completa; saiba todos os jogos",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQNFdTNWtlMHZINnRVaHhnVS1Gci1IT0F1NnI4dV9JVUFNVUh1bFN5SzFvdjJBOExteHlKbGdZMFFnREVQLXFXdWNtcENyOFgzQml5VFR1QUZ0bjltQTgza1hoaXphVTJEanNKVFhHZDJJSGdSdVd4ZQ?oc=5",
+  "publicado": "2026-12-19T21:57:59+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-19T22:22:29.591975+00:00",
+  "tags": [
+   "futebol"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "arao abre o jogo sobre atrito com cuca e ve santos forte na libertadores",
+  "titulo": "Arão abre o jogo sobre atrito com Cuca e vê Santos forte na Libertadores",
+  "fonte": "Bolavip Brasil",
+  "fonteUrl": "https://br.bolavip.com",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqN2hRdFFialF6VEktdzZjS0lqTnk4ajZBcVVMSFAtaW5XZmthYnFnRm1oenFQaWlrY0NCZ2RVQWdXblQxbm9oaEhXLUZMdmY1Zl95SlktTUNmbkwyWDNhMHdWbXliVTJRMWJxbzBmTE9pcUtlUlZMYVYzczU?oc=5",
+  "publicado": "2026-12-19T21:56:20+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-19T22:22:29.593462+00:00",
+  "tags": [
+   "futebol",
+   "l-santos"
   ],
   "enviado": false
  }
