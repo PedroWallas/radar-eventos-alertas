@@ -1,27 +1,5 @@
 [
  {
-  "id": "sandy junior anuncia novas datas em sp apos ingressos esgotados confira",
-  "titulo": "Sandy & Junior anuncia novas datas em SP após ingressos esgotados. Confira",
-  "fonte": "Metrópoles",
-  "fonteUrl": "https://www.metropoles.com",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEdMb0tVR2lQMHBXSm5XbDhwMDROekZJd045b0lFMnpfUkZuRThPWFpfaU04RFcxX0tPdDJHYllCOGV1QTZ2eXctTVNpWnFvWGlncDQ1OER4ZUFaN2RIbDQ4MlBheEZwYkNTWFdzMk1UX2JqazgtYi04MUdMd0FDNUZZeUxvUi0wQkJ1MkRzaXc2aUF1LW1URU1kcmd5WVQ1c0h2RGpZTTVPWHFhTHFXSEJQWQ?oc=5",
-  "publicado": "2026-12-04T23:49:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-05T00:22:32.538723+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br",
-   "f-anuncio",
-   "f-venda",
-   "f-esgotado",
-   "f-extra",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "mongagua comemora 67 anos com shows gratuitos veja programacao",
   "titulo": "Mongaguá comemora 67 anos com shows gratuitos; veja programação",
   "fonte": "G1",
@@ -28222,6 +28200,23 @@
   "tags": [
    "jazz",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "liniker reune melly baianasystem e ivete sangalo no encerramento da turne em sal",
+  "titulo": "Liniker reúne Melly, BaianaSystem e Ivete Sangalo no encerramento da turnê em Salvador",
+  "fonte": "Anota Bahia",
+  "fonteUrl": "https://anotabahia.com",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY3lmRXBZWkRmUlV5VUxadEw4RjVRaVVOX29TV1JHUFhYUTItOGxTdmJGajI2MjN2cG9OOXdQeTBWem0zUHROTlowbXNSM1d2SnZ0eDJMdE1MSk96Q1VXdDMzX20xNHJVN19qVm1vMFZrd2FUb3EzNWZ4ei0ybGY5SzhzdERnaHB4Rjhzd0JFVFNCMU1aQ0F3V1FnUUVQS2VJOVpUQkhTVzFTeFJjYlE?oc=5",
+  "publicado": "2026-12-19T14:47:37+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Ivete Sangalo\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-19T15:13:32.413526+00:00",
+  "artista": "Ivete Sangalo",
+  "tags": [
+   "pop-br"
   ],
   "enviado": false
  }
