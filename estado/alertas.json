@@ -1,22 +1,5 @@
 [
  {
-  "id": "grupo vou pro sereno faz show na honey club neste sabado 5 em sao jose dos campo",
-  "titulo": "Grupo Vou pro Sereno faz show na Honey Club neste sábado (5) em São José dos Campos",
-  "fonte": "MEON",
-  "fonteUrl": "https://www.meon.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYnhUM0lkMDRJSWNyTHlySERzUUd5aDNJLW9jdXFxcHdqRktrVENfcDhEa2Rnd1locWFrSTZERjczREsyLW9yWmpHOFpEajVWSVlhS0J3WmRyaVI3emYyV2hPU0Zid2Z0RDZUS25vRVFTWVlOTGljU2QyYW1LWldsM0JNVTIxQ0JJRnIxZFVSWVBwOVZwWmYwb1BMZGtYN29wV0lieXktdWMtQ0VOVUlHUjNySDcwOVkzQ0cyLXU0YlQtYk1nb0M1VERqTmtteEZoQkVrTVFWbG4xZ3RxS2hGamVzdVN2U1o0OWVIY2xn?oc=5",
-  "publicado": "2026-12-04T23:50:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show São José dos Campos 2027",
-  "detectadoEm": "2026-12-05T00:51:17.973883+00:00",
-  "tags": [
-   "l-interior",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "influenciador japones visitam bauru e aprovam sanduiche que leva o nome da cidad",
   "titulo": "Influenciador japonês visitam Bauru e aprovam sanduíche que leva o nome da cidade",
   "fonte": "G1",
@@ -28216,6 +28199,26 @@
   "tags": [
    "l-leste",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa anuncia show em brasilia e confirma quinta apresentacao da turne em sao pau",
+  "titulo": "Xuxa anuncia show em Brasília e confirma quinta apresentação da turnê em São Paulo",
+  "fonte": "Rato de Show",
+  "fonteUrl": "https://www.ratodeshow.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTZnMFR4S0hVSUppOEdDZmxjb0hjeWYwWmtPSTd5aWxlSk01Q1dNYlRZYzRwZU5aTmlIc3N1RTVMMkZGUHh6T0JYWHRUb1ExY1Btb3FIT0RTcHAzVGZ1WXVUMVBrNHI1QVBrLWlWblpkRENqZ2xGTEU1c196aUM2bGZZUC1KdnUwTmVheVozZWpyQmhWN0laVEFiUUNoclp3YVNzdGc1TnUtZFF2ZEtzSk9n?oc=5",
+  "publicado": "2026-12-19T18:03:25+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-19T18:10:47.541247+00:00",
+  "anuncio": true,
+  "linkReal": "https://ratodeshow.com.br/xuxa-anuncia-show-em-brasilia-e-confirma-quinta-apresentacao-da-turne-em-sao-paulo",
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "l-capital"
   ],
   "enviado": false
  }
