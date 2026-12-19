@@ -1,40 +1,5 @@
 [
  {
-  "id": "pre venda para residencia inedita de sandy e junior em sao paulo ja esta aberta",
-  "titulo": "Pré-venda para residência inédita de Sandy e Junior em São Paulo já está aberta",
-  "fonte": "Tô Na Fama!",
-  "fonteUrl": "https://tonafama.ig.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRm9lSGxwUWJZaWlPREJ6RlR6VktOSWVqTlViUWhZb21YaTNNQnRYTV9BUmdPQmEwbGdvR3VyZUpMV0xBaFNzX19kdXU1cF9hd0o4NlI0N2F5c1NwNUlkREx4UTNLWnlmOFEyRWx3c0VFdFllZDdLcmgtazBqdXlsczBkZTNiYXNJand3MmhJYnpkdWx6V0NSUUVUWHlGLW9Ka2Z1VWNONUE0LW8?oc=5",
-  "publicado": "2026-12-03T03:08:27+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-12-05T01:11:19.515162+00:00",
-  "anuncio": true,
-  "tags": [
-   "pop-br",
-   "f-venda",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
-  "id": "show de magicas do barto",
-  "titulo": "Show de Mágicas do Bartô",
-  "fonte": "Sesc São Paulo",
-  "fonteUrl": "https://www.sescsp.org.br",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zb1RSZ3JYV2hGRVc2dnFQMFdnMnpuZE9sMzFBY29iOEl0c1M1MG5IWDlJWmVlZ201OFBObkMybXNQWldtd1ZpRDhLVVFVeDhsQ3R3MnVmZk9MenRLSklQVlJ2X0NyeW51OWNFTDJBdm0?oc=5",
-  "publicado": "2026-12-05T01:20:01+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "data extra show São Paulo",
-  "detectadoEm": "2026-12-05T02:01:24.444370+00:00",
-  "tags": [
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "jao abre o natal encantado de barueri com show gratuito no sabado 5",
   "titulo": "Jão abre o Natal Encantado de Barueri com show gratuito no sábado (5)",
   "fonte": "jornaldebarueri.com.br",
@@ -28219,6 +28184,44 @@
    "rock",
    "f-venda",
    "f-esgotado"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "assessoria de marlene mattos nega que empresaria tenha pedido ingresso para show",
+  "titulo": "Assessoria de Marlene Mattos nega que empresária tenha pedido ingresso para show de Xuxa no Rio",
+  "fonte": "URB News",
+  "fonteUrl": "https://urbnews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdXA0eFRsNnhPS3JsS0FHVjRUTXJZTEpKR3VYdWt3VkNYT0VXX3NNX2RSVDVxSHQ0WDJyWW9WTWdSZHV6LW9tWE5hZEJMeWNEX1FxVlY1cmlkRWI3bzhrNTJpMjBqQ0dvT0h1akNvS2M3dldCTXJjY2lBV3g5UXVLOWRiRjQ1amJIOEJudXpaYzFWSS1iZ3lKaVk0d250MWdPaGdJOXM5eWVBbzAxYktnVUM1WkdFd0l4N0RVc1I3dG5aZGJQRE54SXpB?oc=5",
+  "publicado": "2026-12-19T18:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-19T20:13:27.407418+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "show da xuxa no maracana guia de servico com portoes as 15h e ingressos esgotado",
+  "titulo": "Show da Xuxa no Maracanã: guia de serviço com portões às 15h e ingressos esgotados",
+  "fonte": "Diário da Guanabara",
+  "fonteUrl": "https://dgrj.com.br",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tRjFRRVY3c2RrOVQ0cndob0F1Tnd1N0paMzlZT2tTby1YRGp0eVBEVEo1eHBwTW5lUHYySDQzN0loTHNkRVJCNl90Skh4eFFya3ktYl9wa29mV2pfcXp4ZUt3aUc5bUk4OHJESWM1Z1Vqdw?oc=5",
+  "publicado": "2026-12-19T19:18:18+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-19T20:13:27.407780+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda",
+   "f-esgotado",
+   "f-guia"
   ],
   "enviado": false
  }
