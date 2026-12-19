@@ -1,23 +1,5 @@
 [
  {
-  "id": "g1 em 1 minuto fa monta forca tarefa para comprar ingressos para show de sandy e",
-  "titulo": "g1 em 1 minuto: Fã monta 'força-tarefa' para comprar ingressos para show de Sandy e Junior",
-  "fonte": "G1",
-  "fonteUrl": "https://g1.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR1d4SWF1ZENFNjk3WEtPRDZmXzk2N1RiSC00WmFlZHlFc0JNV2JTb18wV2lIeFlaWHVLT2V6bmExMTZjM3p2dkFaRTBIYWpJNVZmYktCbkFJU09yTjFyUHhsYUdVNWI1SUZWb0FZaV81eEw2WFJNVlBEdGs3TTZoVmJES1VWZl83WFJJOWRnWS00WnhMMGNFU2xCRTRuSi01MFJBdF9jRmFTMkY2SFZ2aExFeUU4YTAyYjBwMjNMV2tLLUE1d0pGaUU3VGVPWWZZQUEzSnM1bVVLeVM4b0RfNkRsY9IB8gFBVV95cUxPbnM2cGx1dWJpekxmSVVWOVJpa0x2aGJRUU1qTTBDVDlrc3o0RGQybmE0WmdDem43TXVhT3pOdEhlYXFCQW5Ja3JqenNMaE16RWNKTjJRWmp6MnJLaU9XVkRadklhUDVpZnY2MUphNnFnaE9Vd09kUldxOVRtRXdQdjVYN1ExRjV0VzBLRk9yb3pMZERGLS1XYkdEMFJtRXdQbWZ6X3pGZWotY3NDN2p3QjdDZloxZkp5MVZUWWF0QUpIbnJBejB5NTZrUWRpOWZVTjV4ZjBTUkE3X1hyVGdWNWRFUDdRcEJ3enJFaTBWVG9iZw?oc=5",
-  "publicado": "2026-12-04T21:51:28+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-04T23:32:24.788616+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br",
-   "f-venda"
-  ],
-  "enviado": true
- },
- {
   "id": "sandy e junior anunciam novas datas de shows em sp apos ingressos esgotarem",
   "titulo": "Sandy e Junior anunciam novas datas de shows em SP após ingressos esgotarem",
   "fonte": "R7 Entretenimento",
@@ -28228,6 +28210,23 @@
   "tags": [
    "f-anuncio",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "conmebol divulga datas de jogos de santos e athletico na libertadores",
+  "titulo": "Conmebol divulga datas de jogos de Santos e Athletico na Libertadores",
+  "fonte": "UOL",
+  "fonteUrl": "https://www.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamtSN0xhMTY1SU9NYlljeGxSVEdUMXRHbGFEYlJlb3NBaVR5dXl0VXBzQlRXbHozclh3WkRuemtMMUJjTlBwTC1FVWF0MUVYZnFCd09GRl9DSkdJdkdWbkQxU2ZpRjFTMkVCVnRIZjd0ZlNDWlZtcUpycFF1OHU4V0twNHhDRGIzNnEtR0NPcnY2cmlMXzNPVDhQZGNJdW9WaHZ5M19CWXJSRGpXVlNWRzVhY2Y?oc=5",
+  "publicado": "2026-12-18T22:45:12+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-19T11:32:34.468798+00:00",
+  "tags": [
+   "futebol",
+   "l-santos"
   ],
   "enviado": false
  }
