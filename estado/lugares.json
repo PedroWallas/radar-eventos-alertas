@@ -1561,6 +1561,10 @@
 "lat":-23.16933,
 "lng":-46.91752
 },
+"catec centro de acesso as tecnologias e inclusao digital|braganca paulista":{
+"v":2,
+"x":"2026-12-19"
+},
 "catedral anglicana santissima trindade|sao paulo":{
 "b":"Campos Elísios",
 "lat":-23.53432,
@@ -3160,6 +3164,10 @@
 "b":"Butantã",
 "lat":-23.55918,
 "lng":-46.72934
+},
+"faculdade de educacao da unicamp|campinas":{
+"v":2,
+"x":"2026-12-19"
 },
 "faculdade de educacao da universidade de sao paulo feusp|sao paulo":{
 "b":"Caxingui",
