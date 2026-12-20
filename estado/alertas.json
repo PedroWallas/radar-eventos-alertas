@@ -1,22 +1,5 @@
 [
  {
-  "id": "ccxp divulga data do festival em 2027",
-  "titulo": "CCXP divulga data do festival em 2027",
-  "fonte": "Gshow",
-  "fonteUrl": "https://gshow.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYW11U3dXQmhrZ1hOekNlX01GdXVwUWVYekN3bE5GcXVpUy1pdzR5Uzl5eEtCdk9lZjAzZkhMQVpiY3BuVGNyNHE1bzhWNm5XOUY5d1htUldrU0J5OUhMVjdnWkhsTGdGOE5SN05Hb1dqVE9sQTd2UnZfZzhWT3JCYXdjT2FWSHEzLURZUTBoc1bSAZ8BQVVfeXFMT0ZVNmdQU3NpNXRud2MzczNzaW1lbjN1TkJtMmh5UlRqQ09pVnFTbUR4NEpSb1FaRTF1d1duT2Qzc3BBMFMzb3BiNnF1d0lHRmRPdUpaeTc4R0hNc2JtQnJWc0VnOFQxWXA2TEFrVXRLaWtFOVdLV2lzS2VLdTEyME5LRnQ2a1BJd1NzVGZ0YWN4QTI4V2piOEpSZmFkN0pr?oc=5",
-  "publicado": "2026-12-05T21:25:13+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "CCXP 2027 datas",
-  "detectadoEm": "2026-12-05T21:31:26.607636+00:00",
-  "tags": [
-   "geek",
-   "festival-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "famosos curtem primeira noite de primavera sound em sao paulo",
   "titulo": "Famosos curtem primeira noite de Primavera Sound em São Paulo",
   "fonte": "Gshow",
@@ -28188,6 +28171,24 @@
   "artista": "Xuxa",
   "tags": [
    "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "luan santana chama fas de sofredores em show e quebra recorde de publico com tur",
+  "titulo": "Luan Santana chama fãs de ‘sofredores’ em show e quebra recorde de público com turnê",
+  "fonte": "R7 Entretenimento",
+  "fonteUrl": "https://entretenimento.r7.com",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZy1Xc3pvc091MzJwM2xEZ0VUQWRweXdSWDhkYU5xMVN2NGlFQjdUYlM5UXRCNTN0b0w0bTV1ZlJDSEVySTE2aHdxeHpoTlJfMklRV0ZqalllWWJ4OGRVMnZVWUtCWnhveW03OUk3UHdvTXQyOVF4Z3pTZERtQy1DQ2R2VlZvbWVabXdIY0VUQUxuWENaaV9iSm1HVWltanUwdUg2d2s2VVM0SkFvWERZVnVOZGFRaFVubHRTUHNKN1k0QTJZcHpPVg?oc=5",
+  "publicado": "2026-12-20T20:42:40+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-20T22:05:18.986466+00:00",
+  "artista": "Luan Santana",
+  "tags": [
+   "sertanejo",
+   "f-balanco"
   ],
   "enviado": false
  }
