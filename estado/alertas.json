@@ -1,43 +1,5 @@
 [
  {
-  "id": "sandy junior anunciam residencia historica em estadio esgotam seis shows em uma ",
-  "titulo": "Sandy & Junior anunciam residência histórica em estádio, esgotam seis shows em uma hora e ganham datas extras",
-  "fonte": "Terra",
-  "fonteUrl": "https://www.terra.com.br",
-  "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOQ2hqU2VlQUx3TEZqSERIdWgtQ2htMVlaYWNuZFZVVlhtcUVfbDA4eGRkSTE4MU1wYUgzSTdGc0ducGQxVlYyMWJsZ2dabmg4Qm1nUll2Nm5jcGJBQXVEXzBkN19ydC1ibk5wOGFGVW53SVJHOE9LY3F5RUZZR1dmZ3pyREZuUGNnbVc2a3o2TFo0RzM5OHRKYnd5R0pLVFdTUmc4dUhtQjVOUkpKT092QUR6bU10djk1eTZpdW5UUUtYa3lhWjRtMEdFRDZ4QmlRWGpCekZ5S09yUlhpaDIzVTQxUDFSVktuTVhZM1NiYWo4QXVhcE1EcVp6T2tqVlZNRm1TZXNVTlhGUl9wLV9HQ3V6TFFaQWthaGNZQW1n?oc=5",
-  "publicado": "2026-12-05T08:57:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-05T12:02:22.074944+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br",
-   "f-anuncio",
-   "f-esgotado",
-   "f-extra"
-  ],
-  "enviado": true
- },
- {
-  "id": "primavera sound sao paulo lanca colecao oficial de produtos do festival",
-  "titulo": "Primavera Sound São Paulo lança coleção oficial de produtos do festival",
-  "fonte": "Rato de Show",
-  "fonteUrl": "https://www.ratodeshow.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa2FEQlhXUkhlVUFJdnF3Q0pOb3JPc2RnMHp2US1EcmFDeEZYV1lReURjMXdaUTdyNlY1UU5lenVRTDhlRElRNld2eXh0X2pjT3FQWjJCTkVRNzdQZTE0eTNLSkpPZlY1QlhTNFVaRzRDZmJRYW9SOVhXNk5iRkJLSExkeDdRSVc0R2VzSm9TbEI3RjZ4WTlGVWJ5TkRZU3RjMFU0?oc=5",
-  "publicado": "2026-12-05T12:29:22+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anunciado festival São Paulo line-up",
-  "detectadoEm": "2026-12-05T12:30:51.002930+00:00",
-  "tags": [
-   "primavera",
-   "lancamento",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "sandy e junior dobram shows em sp depois de boicote da direita flopar",
   "titulo": "Sandy e Junior dobram shows em SP depois de boicote da direita flopar",
   "fonte": "Jornal de Brasília",
@@ -28210,6 +28172,44 @@
   "tags": [
    "pop-br",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "lionel richie abre venda de ingressos para show intimista na sala sao paulo",
+  "titulo": "Lionel Richie abre venda de ingressos para show intimista na Sala São Paulo",
+  "fonte": "Terra",
+  "fonteUrl": "https://www.terra.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNTZNMHFTOWFqT1JkQld0M2xaaGgxaUFZNmczdEprcVVzM0JiZi10MGJjZkl2ZC1NX0hzMUdTS093Ny1maVl6MUJZTVdMTVlaN2Y4V1I3UV9GVWl4RzlHZ3FTWHhjdHJ5bThQQ1RYWm1vdEhMWHNGZ2ZMMjFJU1lQM04xd3JGdmNpU21HQm9QT3N0UWdmLW9NNDBYTjAtOXpVdVRWVW5EdXlfS2Q1bC1FTU5sT1pLM2p4eUVpRUpjeUlOM1BGWEhmcWphSHlyaDdYempwc0Vsck9zc3h1ZngwQ0MxZ2ZXNmNoTmxOYzJHdG5zNURn?oc=5",
+  "publicado": "2026-12-20T04:20:28+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "pré-venda ingressos São Paulo show",
+  "detectadoEm": "2026-12-20T08:41:27.666163+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.terra.com.br/diversao/musica/lionel-richie-abre-venda-de-ingressos-para-show-intimista-na-sala-sao-paulo,3fc1149e13711aa009fcf3a10d934587tzzjemoi.html",
+  "tags": [
+   "pop-inter",
+   "f-venda",
+   "l-municipal"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa celebra show esgotado no maracana e a espera pelo primeiro neto",
+  "titulo": "Xuxa celebra show esgotado no Maracanã e a espera pelo primeiro neto",
+  "fonte": "O Dia",
+  "fonteUrl": "https://odia.ig.com.br",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcGVaMmltbm1iVGR0UnBVY3FwdlotTHZrY0NTLUJBaTBmbXNnUlJWNERMeDA1TjZBLVVCMk5DVl8xQ1VIYkNCZWl2ZW01Uk5uR2VIYWwxaE1pWmE1b3BESmNQTlItbVlscjNWU01UQm5Ea0kxbk5OdU93Y1RwNmhWRWNLQnpQRVY5WUEwTnBMelNfVDB2dDZGUVZBRWZDWW4wMFVINDFZeTRBRERUOUtFVktMS1hOYk5PbC1LajNTOURTUXphX1ZrYWk5UEpYX1XSAdQBQVVfeXFMT2pOSUhhTXJaSHB2Y2NBV1B1SmU0MW5DdUZaU3ROODFCaFBGTU01SDVzOFU1QTRiMVFwVm9oLWFGQnJSWXpubW5NVldLalNTUktsMWpYcHFTUVFZMU0tb3VwOGZtWl9oYmJRZmxTbUNFZ015T0xrTW5vTFhQUUdFeENwQjV5Z3EwckNEbm96VmNuaUxINlNScDhFU2JfOEpZYXhnTnB5QVlCMmZWbXZMcjZBaXhHR0NVUnpMTTdocnFvakF2bnFLMktqUGFlRHl4YVJxcnE?oc=5",
+  "publicado": "2026-12-20T08:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-20T08:42:43.532093+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-esgotado"
   ],
   "enviado": false
  }
