@@ -1,24 +1,5 @@
 [
  {
-  "id": "gop tun festival anuncia edicao de 2027 no pacaembu",
-  "titulo": "Gop Tun Festival anuncia edição de 2027 no Pacaembu",
-  "fonte": "Canal Tadeu Ramos",
-  "fonteUrl": "https://www.canaltadeuramos.com.br",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSFctU3N0ZmNRMlBBRkZJTVVrNnRUT0JoT2pLc2Ytamd2WGFUdzU4TWx3dEVVWkJzTFphdWNrT25vbzV2N2lRX3NoVjYzejhwT3N4MGNkVG5uSW1iMU5HQmROUV9oNlVfaHIwdDB5d2xHbTNSLUVyR0RweTBoMGc4X2VMVy15T185TzFaVlFIVFNqTXNWalEyVjdHdVNPN2JTa2lHZC00UEN1SFE1UmY0TA?oc=5",
-  "publicado": "2026-12-05T19:32:00+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "anunciado festival São Paulo line-up",
-  "detectadoEm": "2026-12-05T19:40:48.573289+00:00",
-  "anuncio": true,
-  "tags": [
-   "f-anuncio",
-   "l-pacaembu",
-   "festival-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "ccxp26 rent anuncia thales cesar como tom collins na montagem brasileira de 2027",
   "titulo": "CCXP26 | RENT anuncia Thales Cesar como Tom Collins na montagem brasileira de 2027",
   "fonte": "www.jwave.com.br",
@@ -28190,6 +28171,24 @@
   "tags": [
    "pop-br",
    "aeroporto"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "jcb confirma presenca na festa do peao de barretos em 2027 e reforca expansao at",
+  "titulo": "JCB confirma presença na Festa do Peão de Barretos em 2027 e reforça expansão até 2030",
+  "fonte": "Brasil Inovador",
+  "fonteUrl": "https://brasilinovador.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalRTQU9lSHJrM0piM0xwX0RweGVIbmpOS0swYWtiNnFYQ2hiS0N1c3VRNFdnZldCNGZVeGlSUkFPNGM3cnREQTFvdFBSU0VrZWtsa3ozQU9hZGtUNUkzUmtsWG9fLTVma0NNOWF1UXhLWDdhdFYxdThFdzBFZkJpY3NYVUhaZkNoem15dXZsUHVyUlBBR2dDcEFaOWNZT1RfblV2eW5XcVZBS3o4RVlpWUxmYUo4dnZD?oc=5",
+  "publicado": "2026-12-20T17:45:05+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "📍 Evento no interior e litoral",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-20T18:00:52.899598+00:00",
+  "tags": [
+   "agro",
+   "f-anuncio",
+   "l-interior"
   ],
   "enviado": false
  }
