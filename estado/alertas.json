@@ -1,21 +1,5 @@
 [
  {
-  "id": "dc versus marvel volta em nova edicao da panini na ccxp",
-  "titulo": "DC Versus Marvel volta em nova edição da Panini na CCXP",
-  "fonte": "Cabana do Leitor",
-  "fonteUrl": "https://cabanadoleitor.com.br",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2UnZTRFQ5SWxnNW5wblctcGczX0JFY0diRjlqU2JWNG9KTkM4c24tZ1RERFFoRkNrN044VTBnV0tDY3ZDRzJDbUlnR0NCYXVsMVY3X08yODZseGk3LUJLdC14dXlmaWlFYThKbzFn?oc=5",
-  "publicado": "2026-12-05T21:34:44+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "CCXP 2027",
-  "detectadoEm": "2026-12-05T22:11:11.737305+00:00",
-  "tags": [
-   "geek"
-  ],
-  "enviado": true
- },
- {
   "id": "coral villa voice faz apresentacao gratuita na programacao de natal do polo shop",
   "titulo": "Coral Villa Voice faz apresentação gratuita na programação de Natal do Polo Shopping Indaiatuba",
   "fonte": "Campinas.com.br",
@@ -28189,6 +28173,25 @@
   "tags": [
    "carnaval",
    "f-anuncio",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "alagamentos e caos no transito marcam semana de chuva em sao paulo domingoespeta",
+  "titulo": "Alagamentos e caos no trânsito marcam semana de chuva em São Paulo | #DomingoEspetacular #Shorts",
+  "fonte": "R7",
+  "fonteUrl": "https://record.r7.com",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcm5TUmt4R05CSWViU3VBUktkMEZTOS1yeUlCQ28wLXdqVWgyUmQ1S21KLUl1QUFWUng3WkJvalVpQVBJNEg2OFl0d1E4cVRRMHNFNzgydU9tbGI0cGZUbVpnXzVSanc2NEJNTlE3TXZ5VlNOblR5RUdsWjhlY2EtMHI2aVNMd1paRE9oMWh2S1U0d2Z6SzhTYzgxeE1oZzh0eWpqNi1Dc25abkZMeDBMWVJCS3ZMMWtpVF9jSWxxMjQ5NjRfOGpYOF9HT0F6MUNiM1pmTHlSTV85VE4y?oc=5",
+  "publicado": "2026-12-20T22:34:44+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-20T23:20:57.814816+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "transito",
+   "chuva",
    "l-capital"
   ],
   "enviado": false
