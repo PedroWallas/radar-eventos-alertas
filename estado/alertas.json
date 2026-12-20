@@ -1,41 +1,5 @@
 [
  {
-  "id": "leticia spiller reencontra xuxa confirma presenca em turne e se emociona",
-  "titulo": "Letícia Spiller reencontra Xuxa, confirma presença em turnê e se emociona",
-  "fonte": "NaTelinha",
-  "fonteUrl": "https://natelinha.uol.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeVcyYVAxOURWU2JBaVpNRzlFampqYk9iMlBRY0czakI3MU9DdV94eHlBNkhTUnhlWnlfUTU2X213eW5sQzZJdWxDTUxFeWh6SUlISjc0VGZtNkJwdmY1cXRST2NxVzJ4SnRNSDVRazZSLWV6eTczanNOVWs0MFpGMEtERk9yZEk5OXgzN1k0TWZLRzRQSVYwLTdHMkNCVUJqMWIwM1VJZWg5TndfTkJuckpSOG1rRmFyck4tek9BaDI2RHpUOFBqVjVYTdIB0AFBVV95cUxPSDZPeFc1WXZQNGpfSWFLbFpfUEVuV083V19DcHdaNGFpblUwbFZVTmNmUS1EVkRsOFdlSFA0d2Rtbjk0U00tdjRkZThobGwtYlJQa2diUDctVlRYWUNXZWgwekxES253UDJMU1AyY0RrNFVKY2szR3NLaGFuR2RFMkluajB3MlFtVVRidm43Q1AwZUtlS1VHSEtMZFgyNC1QdUsxd01FSTZRR3pYcW5Tb1otVXlRLVljb01nSERSWEljb055a2hnUFoxUXBCZ2F1?oc=5",
-  "publicado": "2026-12-05T21:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-05T21:12:11.878044+00:00",
-  "artista": "Xuxa",
-  "tags": [
-   "pop-br",
-   "f-anuncio"
-  ],
-  "enviado": true
- },
- {
-  "id": "rock na concha faz edicao especial de natal em campinas",
-  "titulo": "Rock na Concha faz edição especial de Natal em Campinas",
-  "fonte": "Rato de Show",
-  "fonteUrl": "https://www.ratodeshow.com.br",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWmVyX0Mta0pPS1N2ZmFsVDBUcFhaVDJjSTFhcTNaXzRNWVZEMVp6OWV3eUxIemFMeG5mSXZYaTJaVUFYUUMzSzVFNHVuVW85VlJfQmR3el9UWDlKRWI1Y1hGSVEzemsyYTVfbUFDTGhXRWRDWERTVDhvWkczODVTQWNibXV6WGtCS01nUVZR?oc=5",
-  "publicado": "2026-12-05T14:38:01+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Avenida Paulista evento 2027",
-  "detectadoEm": "2026-12-05T21:31:12.053443+00:00",
-  "tags": [
-   "rock",
-   "natal",
-   "l-interior"
-  ],
-  "enviado": true
- },
- {
   "id": "ccxp divulga data do festival em 2027",
   "titulo": "CCXP divulga data do festival em 2027",
   "fonte": "Gshow",
@@ -28189,6 +28153,41 @@
    "f-anuncio",
    "f-venda",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "bad bunny djavan e mais os melhores shows de 2026 em sp",
+  "titulo": "Bad Bunny, Djavan e mais: os melhores shows de 2026 em SP",
+  "fonte": "VEJA SÃO PAULO",
+  "fonteUrl": "https://vejasp.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQm9QV0hSVjdUSEUxY1I3NUYtckZIU2p3QktybEI0LU04SGpWX2ZlaWdOckcwbmxGemI3ZkNpTEFfMW5SdWw4ZzVpYjVmdWJqejJhNjdYLXM5aUt1ZFJIeUZzS2VmemJKaWpWdVVZYzBlamJ5X21RNXhfZkVPQnp0cTNIUzFTaUR5ZHlTSQ?oc=5",
+  "publicado": "2026-12-20T21:00:38+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Nubank Parque",
+  "detectadoEm": "2026-12-20T21:11:12.310018+00:00",
+  "tags": [
+   "pop-inter",
+   "pop-br",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "barbara borges vai a show de xuxa apos ficar fora da turne",
+  "titulo": "Bárbara Borges vai a show de Xuxa após ficar fora da turnê",
+  "fonte": "O Tempo",
+  "fonteUrl": "https://www.otempo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMktIRFNaZGRWc0p5Z0pvUjZJNzY3VThPLWgxRERBSVl2UGozX2RZN2pzbGdOR2RBRGI5TWZBY0djYlJZbDVJUTVNNmlmN01XSGVFQlJXTjdvaGNKc01rUjFGcURFT3JEenl6WkQ5TEpuVmJza2xBbzBpUEdncXRmRlEzVGZ1TjFqZ0V0RVJqX0lLNjF1YkZPRDZISDBva3hoVy0zT3VCZ3F4dUExb1Rz?oc=5",
+  "publicado": "2026-12-20T20:26:54+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-20T21:12:15.845493+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br"
   ],
   "enviado": false
  }
