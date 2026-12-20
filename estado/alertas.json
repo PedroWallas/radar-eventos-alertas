@@ -1,25 +1,5 @@
 [
  {
-  "id": "prefeito dr gilberto e frei santos anunciam show catolico com thiago brado em ur",
-  "titulo": "Prefeito Dr. Gilberto e Frei Santos anunciam show católico com Thiago Brado em Uruçuí",
-  "fonte": "Cidadesnanet.com",
-  "fonteUrl": "https://cidadesnanet.com",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQlZMTjlJZWloLUxONXU1TmFyY2d1UnN0WW9yRmVxVnI4MU1ucUJaTmhPMDlNcDFfcGVZa1ZzNkFsYVpxc25mVUJ5UE5wU3pYaEdNRWNueC1iOG1rbHlBRmFHdFZkOXNYVnVNRmV2VUFtd19hal9uNEYwYm1tQXhQSUg0ZDdXeGRWbWZBamo0UDhYa1ZoN0RGYkY4WkI4RDF5dFdhYy1yWnIwQUx4Z1Q2dzM2akZ6eHJGYlNqNTIyb2JKdw?oc=5",
-  "publicado": "2026-12-05T11:48:06+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "show Santos 2027",
-  "detectadoEm": "2026-12-05T14:11:21.049612+00:00",
-  "anuncio": true,
-  "tags": [
-   "religioso",
-   "f-anuncio",
-   "l-santos",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "samba festival gastronomico teatro hip hop e estreia nos cinemas veja a agenda c",
   "titulo": "Samba, festival gastronômico, teatro, hip-hop e estreia nos cinemas: veja a agenda cultural do centro-oeste de SP",
   "fonte": "G1",
@@ -28203,6 +28183,24 @@
   "artista": "Luan Santana",
   "tags": [
    "sertanejo"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo tem conflito de show com classico no brasileirao 2027",
+  "titulo": "São Paulo tem conflito de show com clássico no Brasileirão 2027",
+  "fonte": "ABCD Jornal",
+  "fonteUrl": "https://abcdjornal.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1AwZTdEM09NTkZYOTdZa0FMN1hnNl9NMmV3dmVXZWNMMVMxOWYwdWI3d3o1NzJmS3ZKY1E1bDFDN3FRRlFvMkRicjIwV29WaW5EQlBIekoybFRRTFcwYnlUNFFLc2pIa1NtbldLbjQxU0xyLUF2TTRNcWpaT0NtYkV0eXY2SGxaS2xXOFJ0eUVDXy1NWFNZVngzcUlFYi1LS0IyZ2l2UmhjeXVnVW80cE9PZG1pbDdD0gG-AUFVX3lxTFBtZ1o5RG5vY3hFVFVtN3VTaDBDR0xlVnFLZEs3eFVMSjJsYkJLWWJYbFpYcm5LcnJQNzJpaXhISm11dDlrNDhmTi03MW8ybG9FV0syNUx2cjdpNVFCampQRVE5SWluclRCejQ1X3lzYWtYdFdrcS1ieGs2TG9mbFlpdEp2VmJQTk0zRzFMby1sODZqTF8wVXZTVHhPYXNmQjFuN1R5czI0ZGtEVHgyWk5XY3h5SWlYbWhnREdfeXc?oc=5",
+  "publicado": "2026-12-20T10:02:04+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "calendário de eventos São Paulo 2027",
+  "detectadoEm": "2026-12-20T10:42:24.564007+00:00",
+  "tags": [
+   "futebol",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
