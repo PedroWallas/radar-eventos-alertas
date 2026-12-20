@@ -1,22 +1,5 @@
 [
  {
-  "id": "mc livinho apresenta a turne fazer falta em belo horizonte no dia 11 de dezembro",
-  "titulo": "MC Livinho apresenta a turnê “Fazer Falta” em Belo Horizonte no dia 11 de dezembro",
-  "fonte": "BH 24 Horas",
-  "fonteUrl": "https://bh24horas.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOHFQYmxPLURrblFZUTFrQTlSN2Z3MXhfZFJSWVc4Slg5SkpVeS1qWEY5MEVTSG0xQk0yOVktV0FOaGJ3d0ZNNnVmVE9ONzVaRWpheDhYbTZEdHJfdHFIcGFCNlg2ZHZKX1ZCSkk1aWNvNTIycF9rZVBsNzdySGNYSVMwc0VYbXpIV2NsdDh1T1ZJLVo0TlUtaF84T1cwSDJIaGYxSE9CbHJuMmJlV0F5dGpQUDFWS2FWRDI2Q0E1cDRqWWZCTURPZg?oc=5",
-  "publicado": "2026-12-05T11:56:32+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Livinho\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-05T12:01:43.547297+00:00",
-  "artista": "Livinho",
-  "tags": [
-   "funk"
-  ],
-  "enviado": true
- },
- {
   "id": "sandy junior anunciam residencia historica em estadio esgotam seis shows em uma ",
   "titulo": "Sandy & Junior anunciam residência histórica em estádio, esgotam seis shows em uma hora e ganham datas extras",
   "fonte": "Terra",
@@ -28209,6 +28192,24 @@
   "artista": "Jão",
   "tags": [
    "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "nao querem a barbara borges la ex paquita pede para participar de show da xuxa n",
+  "titulo": "'Não querem a Bárbara Borges lá': ex-paquita pede para participar de show da Xuxa no Maracanã, recebe negativa e ganha ingresso para assistir. 'Não precisava passar por isso'",
+  "fonte": "Terra",
+  "fonteUrl": "https://www.terra.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNY3BXLTJGX0dMUzZRY2ZLcUFRRkUyTFJDWi1QVjExbEVvQko5UlVTR2xUcko5eG5XYjVDZ1BLT2dCN1NOSFo3Tmt2REhSNWsxWVZlTi1rTVd5Y2t3NkVXbzIxM3RZVENPUTl2ZWdHT3hCNmZvSVVQMG0wUGcweElURS1ueUZqbF9TZVg5WjlvWHRtSTBxSjA1RGNBa0daejJCeWZRc25Bb3owMGF6SlhYZ283TnBPek1hRlJ2VFRfYjN0NlZIQjA1c2dTMTBZOXRvTVRnSTRld3QyTHpJTk05eVFKVFVWT093N0RJaG85V0w4SW1qdUVwdG1wUXo3TWNfWnc5SmlMOHZQTjFlZm5WZTY1RVhNUUhodWdIYlRKX1VYN1dNMG81U0M3djJEa0ZJalhOSDlDcHFNTzdiTnA4eXBCbEZ0dFQwY2ViOUxSQ2F3eDg5SkNsUW1rZ2lUUUYwZXJvR1RR?oc=5",
+  "publicado": "2026-12-20T07:18:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-20T07:53:39.137121+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda"
   ],
   "enviado": false
  }
