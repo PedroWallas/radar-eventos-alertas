@@ -1,22 +1,5 @@
 [
  {
-  "id": "luan santana canta hoje no couto pereira com a turne registro historico",
-  "titulo": "Luan Santana canta hoje no Couto Pereira com a turnê Registro Histórico",
-  "fonte": "Folha de Curitiba",
-  "fonteUrl": "https://folhadecuritiba.com.br",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQREl2MmQtc3NYeUd4MXhyNDVpb0FFVkZJQmRoalN0dHJpdDg2UERzSUJ2Y1ZYZDM2NGtBME83ZnB0Vzl1d2l1eW9LQ0liMi1hems0bll1RzFpZVJBREd5N3YwY09jSTVRNUNnTmMweDI1RWJDanFOZ2I1dzBIQnppTHJCbmI4LWQxVWMxT3hJSldrUQ?oc=5",
-  "publicado": "2026-12-05T16:38:59+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-05T17:02:44.279815+00:00",
-  "artista": "Luan Santana",
-  "tags": [
-   "sertanejo"
-  ],
-  "enviado": true
- },
- {
   "id": "feira em sao paulo conecta sellers a fornecedores de produtos asiaticos",
   "titulo": "Feira em São Paulo conecta sellers a fornecedores de produtos asiáticos",
   "fonte": "Mercado&Consumo",
@@ -28190,6 +28173,23 @@
   "tags": [
    "pop-br",
    "f-balanco"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "justica trava plano de casa de shows para ate 1 3 mil por risco ambiental em pra",
+  "titulo": "Justiça trava plano de casa de shows para até 1,3 mil por risco ambiental em praia de São Sebastião",
+  "fonte": "Estadão",
+  "fonteUrl": "https://www.estadao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT19KSkJIRW9uSEk0eGp6Um5QRDNFaEl5UnV4OGFOcTBQX1pNZUZxcGZZZzlQU3RidnZaZ0tTaVJnOXgyOUpVV0FWb0pzcFlzQkRFUm1aZ1lIX2FIVFl1MTBkYVc1a2I4cXdWRjNXZGtFZU5ZOGxaeFNDcEVoQThDQmFvMFA1bGsxWTBNZFR6Rk9XOXNhbU9xd05Bb1lIM3dyR3JYQi1nMkkyR2xkRnB2c2V6Y3FzTkg1MXVfWGZ2S09BU2J0S19kam14ZFB3aVM3alHSAdcBQVVfeXFMTTE2UDFvSmVUZDU5M0RDUUxMc2NrUHduY3lTLUk1UXBpNE1EelN2Q2RoNGkxQWlMREZNRmQtWGYtWnpkZEpqN1BNUWtVdjNHZnlsRWJVUFdldzBvcThyRGs3MC1pQVpMRjlUOFRraHhYNXNfX1R6WlhBT2ZPLW1QSUVObS10X0pPNUowSFRsdDRXbkhzMXlqTU1OTHFWelFxbk54bHZyakdHcTJuc2VZNkx0WVRkeFNwY0d2ZWxyTkxIcm9QbGpUZnZEbkNRTmRnMWVqc3k4ME0?oc=5",
+  "publicado": "2026-12-19T16:37:06+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agências de viagem evento São Paulo",
+  "detectadoEm": "2026-12-20T14:51:37.039800+00:00",
+  "tags": [
+   "casa-show",
+   "show-outros"
   ],
   "enviado": false
  }
