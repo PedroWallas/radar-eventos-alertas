@@ -1,24 +1,5 @@
 [
  {
-  "id": "djavan retorna a sao paulo com turne de 50 anos de carreira no pacaembu",
-  "titulo": "Djavan retorna a São Paulo com turnê de 50 anos de carreira no Pacaembu",
-  "fonte": "Fato Paulista",
-  "fonteUrl": "https://fatopaulista.com.br",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRlRMUkNaWkpORHJnS0dpdUttY0lwSUMtd1FGYnhScGFxXzVGdUU1aEZoQkZTZUlSN3JnaVVMZkhOQzB2ZnRfbGRMOWJZVnktZXdScmdZX1V0aUtRd29HbVFGbF9vaW5qS1Z1Ni1wWktFTm9FeWVROEZTSW9VWl80bW9pNXlud2l2QmVGM1NJVEV1Zw?oc=5",
-  "publicado": "2026-12-05T19:13:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Djavan\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-05T19:32:49.516393+00:00",
-  "artista": "Djavan",
-  "tags": [
-   "pop-br",
-   "rh",
-   "l-pacaembu"
-  ],
-  "enviado": true
- },
- {
   "id": "gop tun festival anuncia edicao de 2027 no pacaembu",
   "titulo": "Gop Tun Festival anuncia edição de 2027 no Pacaembu",
   "fonte": "Canal Tadeu Ramos",
@@ -28191,6 +28172,24 @@
    "f-venda",
    "f-esgotado",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa se despede do maracana com show da turne o ultimo voo da nave",
+  "titulo": "Xuxa se despede do Maracanã com show da turnê “O Último Voo da Nave”",
+  "fonte": "tmc.com.br",
+  "fonteUrl": "https://tmc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMTJqOTdaUXgzTjlRQWpEbTFkcjhlREh1aFFXcmtVTFVtSG5mRkxDeUFMT3RYM2lvVGVUM01VQkpKd0lwMXo4MWNxLTdsRzZ0TF9wYlctUzJFWFRJOGk3N3d3RmFYSmtLNk4zMXl2ZTlqQVdsV3pkbWRhdmpTOUhPSDF3M3l0X081MUJRUHJEUndXVEZSbTM4Y3N2WnJaRy1TWVRj?oc=5",
+  "publicado": "2026-12-20T16:44:37+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-20T17:04:26.764487+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "aeroporto"
   ],
   "enviado": false
  }
