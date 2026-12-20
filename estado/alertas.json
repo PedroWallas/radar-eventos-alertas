@@ -1,23 +1,5 @@
 [
  {
-  "id": "sandy e junior estendem residencia de nada e por acaso com seis datas extras sai",
-  "titulo": "Sandy e Junior estendem residência de “Nada É Por Acaso” com seis datas extras; saiba mais",
-  "fonte": "Omelete",
-  "fonteUrl": "https://www.omelete.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ0RnX3puLTQtSVRsbEF0RU9fYWVLSDNnU3VFQkpuQlhZTlpha3g2UldydzRvNDMzSjdjNTllOUljbHNqOVJaRHpDR0FxTEQ0Vm9fVFhMYjRsb1ZaMTJKclVxT29jN3k2ZXJuNk9zMm1Mdl8wbG5tYmFfajc4MlVlaVJpUDJEQ0VvNTNvY3RQbEF5WWs1ZzE5cHFJVG14dFhZY1E?oc=5",
-  "publicado": "2026-12-05T15:14:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-05T19:32:26.835614+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br",
-   "f-extra"
-  ],
-  "enviado": true
- },
- {
   "id": "djavan retorna a sao paulo com turne de 50 anos de carreira no pacaembu",
   "titulo": "Djavan retorna a São Paulo com turnê de 50 anos de carreira no Pacaembu",
   "fonte": "Fato Paulista",
@@ -28189,6 +28171,26 @@
    "pop-inter",
    "f-anuncio",
    "f-esgotado"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sandy e junior ingressos para seis shows em sao paulo estao esgotados",
+  "titulo": "Sandy e Junior: ingressos para seis shows em São Paulo estão esgotados",
+  "fonte": "GZH",
+  "fonteUrl": "https://gauchazh.clicrbs.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObDhCWDFvcnE5SExiaG1HbW5iQ2U3a0NOYUtKUW15NzhXZmI2QXBVcnNnRy1PNkFBZUxWZGJHR0N2blNSd1U2dmRIalBGV1FSRlpxRWtVandFbHJWV1hscXpJb056bHFuRHViVGxGYU9UaG5KczFEZ09Ia0RTOTZ3cTloZVpJSkVpVGpHU0FYWnV6LVR3bzNIVnFZX3d2VGpxNjNpNHp0M2xEb3ZxUzVqODdRV3JwSWZyYVRocmN6NjRpU25Yc3hLVlZKTUlOMmRtWWV0VU9Dd1k3aW12THRLQnlPQzZxRGtiUjdFQmJmU2kwU0Y5UXZyWi1qLWJGS29QWlE?oc=5",
+  "publicado": "2026-12-20T15:33:52+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival música eletrônica São Paulo 2027",
+  "detectadoEm": "2026-12-20T16:52:45.768640+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-br",
+   "f-venda",
+   "f-esgotado",
+   "l-capital"
   ],
   "enviado": false
  }
