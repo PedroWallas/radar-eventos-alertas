@@ -1,25 +1,5 @@
 [
  {
-  "id": "sandy junior anunciam seis novos shows apos ingressos esgotados confira",
-  "titulo": "Sandy & Junior anunciam seis novos shows após ingressos esgotados; confira",
-  "fonte": "Jornal Extra Alagoas",
-  "fonteUrl": "https://ojornalextra.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWUVZQzNTalBtTmNZVDc5aDZTYW1lcnAtZ01BNlRqVjZscndaWWdQRjdGM3pDaE5kVW5ac1lGc0dtTWF4VHB5aXcxc01EQ1ZYd1RwZEU5U0JPcmJQN0pJLWVJQ2J6U053cExBaXZfcHYwRW0wM2ZhX0ZsMVpsZkFqbDktMFB6VDhON2JLVnFvQUlOMmM4T2p3MDllZ1ZiUVNZTnpZbHNFV0stdTVCdFVZZFVtWHBOZzVTZ3pna1BsWm5sTC1IVHhEbVFBYw?oc=5",
-  "publicado": "2026-12-05T13:20:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-05T16:12:38.897554+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br",
-   "f-anuncio",
-   "f-venda",
-   "f-esgotado"
-  ],
-  "enviado": true
- },
- {
   "id": "06 e 07 mar 2027 10o congresso mulheres na aviacao da aviadoras sera realizado e",
   "titulo": "06 e 07 MAR 2027 – 10º Congresso Mulheres na Aviação da Aviadoras será realizado em São Paulo.",
   "fonte": "AeroJota",
@@ -28194,6 +28174,25 @@
   "artista": "Luan Santana",
   "tags": [
    "sertanejo"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "natal e ano novo de sbc tem de paralamas do sucesso a show da luna e kpop",
+  "titulo": "Natal e Ano Novo de SBC têm de Paralamas do Sucesso a show da Luna e KPOP",
+  "fonte": "ABC Repórter",
+  "fonteUrl": "https://abcreporter.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQUpOWDJUcHU1Uk05b2VvOWRZZVBwbnVtckFreERVNmtaWDBacmFYUXEzUUdaY1VidUxKcjgxeF9kMUFZVkRsYl85VjFtcTVfTG1abzZBZElfckRmQTltRGREMlJHcG5aclJXdlNHYndCMi1wc0lkUDFtdUt6Q05fRHljR2J0RnBXTW84TFlldjVqNGRUSDRJTXFxMkVFTmpvZkVnOGExNWw4ZlZqblNhSjZR?oc=5",
+  "publicado": "2026-12-18T23:11:33+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santo André 2027",
+  "detectadoEm": "2026-12-20T14:12:43.267476+00:00",
+  "tags": [
+   "rock",
+   "kpop",
+   "reveillon",
+   "natal"
   ],
   "enviado": false
  }
