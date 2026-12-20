@@ -1,42 +1,5 @@
 [
  {
-  "id": "the town anuncia novas modalidades de ingresso publico podera escolher entre pis",
-  "titulo": "The Town anuncia novas modalidades de ingresso: público poderá escolher entre Pista, Área VIP e Pista Premium",
-  "fonte": "concertsinbrazil.com",
-  "fonteUrl": "https://concertsinbrazil.com",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS1YyMTFja0xtZUN5YXBZajdVX3pJX19kbk1hZU1wLTF6UTRqVk8xbno1bjl6Ynd6S2pSUjl6T0s1NWFSYnpQaDlKcl84eGVvQVZHMGdsVFNzT3NDQmNLM0V2NjNPaVU3UnlvQm45RGN3eFlXNkt0RlUxVmFNWEZsckpEc2hHSGtRX0hWakxqa3lNM3FHMlhtOVhNX1kwd2pfOWo3NkFsR1hSVjA0OTlOLWZPTDNFWXBEUTUwU3BjUkR1dTIzWl9QUl82Ujg0U3JqU2NBQ1BRQjNUS3JxclhZV0Vn?oc=5",
-  "publicado": "2026-12-04T13:26:47+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "anunciado festival São Paulo line-up",
-  "detectadoEm": "2026-12-05T15:40:49.152488+00:00",
-  "anuncio": true,
-  "linkReal": "https://concertsinbrazil.com/2026/12/04/the-town-anuncia-novas-modalidades-de-ingresso-publico-podera-escolher-entre-pista-area-vip-e-pista-premium/",
-  "tags": [
-   "the-town",
-   "f-anuncio",
-   "f-venda"
-  ],
-  "enviado": true
- },
- {
-  "id": "quem e isaac slade que vai abrir o show de ed sheeran em sao paulo apos polemica",
-  "titulo": "Quem é Isaac Slade, que vai abrir o show de Ed Sheeran em São Paulo após polêmicas",
-  "fonte": "Estadão",
-  "fonteUrl": "https://www.estadao.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWWRfUU1hWjBpaVhLaW1SN0tZc3otMWR6bG1qdWpYNURGQ1NjQ3Z4ZDNjZDE5Z21FOFFnRWNhTnB1RnZmV1V6SDNHellJbXIybG5ncXBGUnBRenlMc0lGY1BtR3dRRkJZNmxYTHMybEItNktRV2dmcE1NcWZOM3lxdHVXMmhNQzBLVVUxYTNjeUFpTi1qNnRHRXFiZVZic1V2Tmk1Um5icEp1dnVQcF9QZzA1TDlsM24tOGI3WUJnTW5Pd9IBxwFBVV95cUxQaE00Y1hYLTJVZXRTWVpmaFdhdS1WOEdHaEJ6ZWtZblFkMFVlWG9BUmVXM0VyMExFNENsaVktMS1GNzQ0cmhEbW12SzlieTdkWHV1dmxTWkQtTHUxb3NkbWJuamhlSWRVMllxVnZvZ3RqbnNsd0s0czBTRjc3VGhRcUJUSklFeHRXMml4ZFZYUGg2c0JuTlg5aG9kVnM5ZWcxc01HTGpaMl85RUNqUVhmLUZhX2Q4R0RUN0tDYllyeUstZ1pfQzNr?oc=5",
-  "publicado": "2026-12-05T13:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-12-05T16:11:12.145830+00:00",
-  "tags": [
-   "pop-inter",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "sandy junior anunciam seis novos shows apos ingressos esgotados confira",
   "titulo": "Sandy & Junior anunciam seis novos shows após ingressos esgotados; confira",
   "fonte": "Jornal Extra Alagoas",
@@ -28195,6 +28158,42 @@
   "tags": [
    "futebol",
    "f-cancel"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "com maracana esgotado xuxa quer recriar o natal de quem cresceu com ela",
+  "titulo": "Com Maracanã esgotado, Xuxa quer recriar o Natal de quem cresceu com ela",
+  "fonte": "UOL",
+  "fonteUrl": "https://www.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeS1QNFRLemljSy1wbGdSTHVrTHVvME5DamM5bTFYQ2FCNFhhTTJFcWRCSVU0ZW5UZjhLVXBnZDVHZC04cm5VRU5BVE1uYzczdnhmNjdtajFBb2NGWldNOENMUGxTR1dzZjJTYVdOWDg2VWI1czJ3dWhuS2RqVmlFUFNCbmtodjRmMmdyazBwWVRyZm85aXV4dnlwRENZXzVaLXl2ZjlPNUNMR3RfRE5nUVh6U3ktdklxb2k3LURSQmFaY1N5?oc=5",
+  "publicado": "2026-12-20T12:44:44+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-20T13:43:24.294318+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "natal",
+   "f-esgotado"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "luan santana levara a portugal a estrutura completa da turne registro historico",
+  "titulo": "Luan Santana levará a Portugal a estrutura completa da turnê “Registro Histórico”",
+  "fonte": "BH 24 Horas",
+  "fonteUrl": "https://bh24horas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYVVwTlVMXzNSMUM2c21DSFY4YjlhYTlIbWhzdS1SWkhjSDZEZ0kxRFpuZldDb2dabUliNjQ5cFpEekl1OGp4Ty10aHhUbFMzMXVvdF9NUWJZeFdXUWdkdmU2Yjc4V3lYaDhsRUhnWVBHdWFkWmlQYmpWVzZsZWl1N1VsYjRjbDV6WTg3NGd1ZWhQdmhpYllqRzcyVkwxWHA3a2NjYmd5aURKYnZJWktvTTFwcWNvZw?oc=5",
+  "publicado": "2026-12-20T13:22:31+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-20T13:44:45.002763+00:00",
+  "artista": "Luan Santana",
+  "tags": [
+   "sertanejo"
   ],
   "enviado": false
  }
