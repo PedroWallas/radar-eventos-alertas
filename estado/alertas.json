@@ -1,23 +1,5 @@
 [
  {
-  "id": "musicais em sp os melhores espetaculos em cartaz em dezembro com ingressos a par",
-  "titulo": "Musicais em SP: os melhores espetáculos em cartaz em dezembro, com ingressos a partir de R$ 25!",
-  "fonte": "São Paulo Secreto",
-  "fonteUrl": "https://saopaulosecreto.com",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoWmI0M1MtU21mZ2F2VWtPYkgwUmxuaFluTUpMTl9qUGYwRU1rdU1BLWR6ZVRWZWJFR1NPbG44djhseUQtWjdTT2tBZlFEdGVUV25aSHBWalVreHlEbWIw?oc=5",
-  "publicado": "2026-12-03T19:03:33+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "musical estreia São Paulo 2027",
-  "detectadoEm": "2026-12-05T10:11:21.436048+00:00",
-  "tags": [
-   "teatro",
-   "f-venda",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "quais serao os shows do reveillon da paulista 2027 veja artistas e horarios prev",
   "titulo": "Quais serão os shows do Réveillon da Paulista 2027? Veja artistas e horários previstos",
   "fonte": "BNews SP",
@@ -28214,6 +28196,23 @@
   "detectadoEm": "2026-12-19T23:21:23.410150+00:00",
   "tags": [
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "athletico enfrenta o santos no primeiro jogo do brasileirao de 2027",
+  "titulo": "Athletico enfrenta o Santos no primeiro jogo do Brasileirão de 2027",
+  "fonte": "Bem Paraná",
+  "fonteUrl": "https://www.bemparana.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNHdnT254M3N5MW1TNlNtcE1YWkRXZlNvclpWZzNsOWlDZkZIeXlXWmswaGZNbGFTdnNEWTBrOXA1VTBpWnVGXzlmUUQyVkFZZEZtTmkwMWhyUDd4MlczN056ZDdkdkVadGMtT1FaaFlOUzc0djRuS3Jkclo2VVhzNlNodjNDbjQ4MmlpVmVhaDJ3cnRpcHhHamV2MGgwUDVqYmpvMXNRcVJ0QdIBrwFBVV95cUxPTGNDTE9Bb0VBM1JTWjM3VmdyNTE0cWxzRW1Rd1dhaUJseDZZTl8taFZfbEtwZTdvVmhsY19fN0owejdwdUNES2xyeWFndTFPMnZvRmVnNW1xWXlPaC1hclpXdmhNdTFPMEVVTmttWVpGdkhMZXBhX2FvLThoc3V4dFZEeXhUbFAwQTNuempOVkxSV1Q0bFJYUGoyT1FvV0tVeEdGdG44Y2d0TEdON0cw?oc=5",
+  "publicado": "2026-12-19T22:53:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-20T00:02:28.077472+00:00",
+  "tags": [
+   "futebol",
+   "l-santos"
   ],
   "enviado": false
  }
