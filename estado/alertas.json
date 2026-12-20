@@ -1,22 +1,5 @@
 [
  {
-  "id": "vought a origem revela data e trailer na ccxp26",
-  "titulo": "Vought: A Origem revela data e trailer na CCXP26",
-  "fonte": "Cabana do Leitor",
-  "fonteUrl": "https://cabanadoleitor.com.br",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWJzd0NtUnhSYVd2WnlIYk40NjI5M3VLWlpta1l6bTZwZjRwSkwyeUpkUUFKVURYRHMyTUR3TzRVNjkwZ0NEdGxtR3BOanZ2eVJkSzFwT0tvTXVNMkJ1cFpfM0w0T2tUQmtsWlJHUDNOZTZzRExzemRBeWotVzhiMDhoUHg?oc=5",
-  "publicado": "2026-12-05T23:08:07+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "maratona São Paulo 2027",
-  "detectadoEm": "2026-12-05T23:31:06.934070+00:00",
-  "linkReal": "https://cabanadoleitor.com.br/vought-a-origem-revela-data-e-trailer-na-ccxp26/",
-  "tags": [
-   "outros"
-  ],
-  "enviado": true
- },
- {
   "id": "ccxp26 amora serie de juliana rojas sobre relacoes entre mulheres ganha data de ",
   "titulo": "CCXP26 | Amora, série de Juliana Rojas sobre relações entre mulheres, ganha data de estreia no Canal Brasil",
   "fonte": "jwave.com.br",
@@ -28186,6 +28169,25 @@
    "pop-br",
    "teatro",
    "aeroporto"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "thrice anuncia dois shows no brasil para julho de 2027",
+  "titulo": "Thrice anuncia dois shows no Brasil para julho de 2027",
+  "fonte": "Igor Miranda",
+  "fonteUrl": "https://igormiranda.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZHJpSDJwNEJnUHlPaXhHeDF2Uk1peU9TQkdpQ3BmNk5qZklJTi1MR1pKWTFadG5aSk1ENEJZdkZYQkV0MzgyR1NWRHRPNHBGRmViY1FpSS1HZS15Z1pPX012eU1Jc0c2a2t1aGVlWlNBdU5NWUl4YlVRTGtRbWdzWEctYUxiZ2tKSVBoY2FHQlk3aTJD?oc=5",
+  "publicado": "2026-12-20T23:39:45+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-20T23:50:33.286718+00:00",
+  "anuncio": true,
+  "linkReal": "https://igormiranda.com.br/2026/12/thrice-anuncia-dois-shows-no-brasil-para-julho-de-2027/",
+  "tags": [
+   "f-anuncio",
+   "show-outros"
   ],
   "enviado": false
  }
