@@ -1,24 +1,5 @@
 [
  {
-  "id": "starship de we built this city anuncia o primeiro show no brasil",
-  "titulo": "Starship, de \"We Built This City\", anuncia o primeiro show no Brasil",
-  "fonte": "Conexão POP",
-  "fonteUrl": "https://conexaopop.com.br",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOXZZc29lSGpMTzVzaGM0Y0QyeHk3aXhVOXFSb1NtMjEweElzZzFKQ1JtcjREb0Y3SURRTkhWRE01V0kxRnEzYjlPV3d5bGxub1dvb1B1R1lVM0xfYnBBa0dzRWQ5ODZBNU9Jc0JaQWJGZ3NwV1ZFMFRSaWlNcGQ5b1g3bEJVSHh3c3F5ZFpyejlPMU9NQkE?oc=5",
-  "publicado": "2026-12-05T19:56:47+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🌎 Show no Brasil (confira a cidade)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-05T20:40:41.313011+00:00",
-  "anuncio": true,
-  "linkReal": "https://conexaopop.com.br/starship-de-we-built-this-city-anuncia-o-primeiro-show-no-brasil/",
-  "tags": [
-   "f-anuncio",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "leticia spiller reencontra xuxa confirma presenca em turne e se emociona",
   "titulo": "Letícia Spiller reencontra Xuxa, confirma presença em turnê e se emociona",
   "fonte": "NaTelinha",
@@ -28188,6 +28169,26 @@
    "pop-br",
    "natal",
    "f-esgotado"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "suho lider do exo anuncia show inedito no brasil em 2026 data ingressos local e ",
+  "titulo": "SUHO, líder do EXO, anuncia show inédito no Brasil em 2026; data, ingressos local e mais",
+  "fonte": "Terra",
+  "fonteUrl": "https://www.terra.com.br",
+  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdENwYk81SnI5V2ZFZFd6M3VodkR5T190dm1SdDd4R2Q4cVNWTV94VXRvUDlyUE1Qa0R6MFBYcGxCOTVXRVphcWV4c1V5b25FTW9OMmphcXc5TlM1cjVGT2tISkxycjNRYlBvZWtva2JtbXpTdmg2MXBtS2pSQURVRnJEZmwwY3Q4LTVHVTI3bFdVb3ZHQkpfS21QNTRabUl3VWtzREtPd0pCVzI3THNfdWNvUTNHOTFWSG8tS1V5cXhKUEN4Y211VzNxdUYyOFFrd0dXN1ROZGZOMlU4TW55M2pubVlXVmsycG1xaDZ4c1B4NGRxUzY2WW5feFFDaWQ0?oc=5",
+  "publicado": "2026-12-20T15:12:31+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-20T19:50:45.164926+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.terra.com.br/diversao/musica/suho-lider-do-exo-anuncia-show-inedito-no-brasil-em-2026-data-ingressos-local-e-mais,fbb02e65fe63733d2e0433f66eb5b67chxv43gy2.html",
+  "tags": [
+   "f-anuncio",
+   "f-venda",
+   "show-outros"
   ],
   "enviado": false
  }
