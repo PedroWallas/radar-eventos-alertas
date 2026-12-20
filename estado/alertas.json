@@ -1,43 +1,5 @@
 [
  {
-  "id": "apos esgotar seis shows sandy e junior anunciam mais seis apresentacoes em sao p",
-  "titulo": "Após esgotar seis shows, Sandy e Junior anunciam mais seis apresentações em São Paulo",
-  "fonte": "Por Dentro de Tudo",
-  "fonteUrl": "https://pordentrodetudo.com.br",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSEN3MGlPemFGNm1oZERDNy1FSTJNV21zLVc5VDhPUWhkZE9yeHZjdEJSWXJ4TkNfWEZvMXJuVEprZlREUGt0YTQ1RkhDUUFXVXVFNXVQVXMtYzREb2Z1c3EwTi1icG04bk1CWlEtMThVODVUUDJaNUVrV1djWVoyOGIxN2F6TTRxcHdHVEVIYWpjdHhiMWM1OV9Cd2kwZ2tlVjhFY01aNGN2ZTNmeHhxZVBOZTYxTVE?oc=5",
-  "publicado": "2026-12-05T16:30:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-05T20:22:35.331660+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br",
-   "f-anuncio",
-   "f-esgotado",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
-  "id": "panini anuncia netflix os simpsons e indiana jones na ccxp",
-  "titulo": "Panini anuncia Netflix, Os Simpsons e Indiana Jones na CCXP",
-  "fonte": "Cabana do Leitor",
-  "fonteUrl": "https://cabanadoleitor.com.br",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12X24zQ2ZPZmxPc0JRTUVaVU1KT05icFdHdGdOSnJjQXJsSDZaNGo5UGdRb1l3SGZrN2ZnSERsdFpnd3Z5MGRUT1BUamNFSEpqN25ybkZEUnZ3cHlLX0VEN1A4M1FOZG90aC13cm13?oc=5",
-  "publicado": "2026-12-05T19:44:39+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "CCXP 2027",
-  "detectadoEm": "2026-12-05T20:31:12.953113+00:00",
-  "linkReal": "https://cabanadoleitor.com.br/panini-ccxp26-netflix-simpsons/",
-  "tags": [
-   "geek",
-   "f-anuncio"
-  ],
-  "enviado": true
- },
- {
   "id": "starship de we built this city anuncia o primeiro show no brasil",
   "titulo": "Starship, de \"We Built This City\", anuncia o primeiro show no Brasil",
   "fonte": "Conexão POP",
@@ -28188,6 +28150,44 @@
   "detectadoEm": "2026-12-20T18:20:42.405863+00:00",
   "tags": [
    "religioso"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "confirmado shakira faz 3 shows no brasil em 6 dias veja datas locais e precos",
+  "titulo": "Confirmado! Shakira faz 3 shows no Brasil em 6 dias: veja datas, locais e preços",
+  "fonte": "UOL",
+  "fonteUrl": "https://tangerina.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNdlE0QVJfNEstTWZWT2FmTG1IcnNfeHQ1UVROamhJMkFaT2JKVnBGTE5McjBzSUxwX2hyenVHRHRfYlROR0VDVU5pVDl1QmFMcVU5UlhmWVJtN19CN3dZNVNKUTRBYW9IbFp1UV9CV2JUNHRTZ3hHeW1WaHBYUDVrd0RZdldYMmxiT1drMFdlS1BsYjZkdkRzS1FlSUFWYlpQSW5KM1ZJYTNqQ0hndmc4RFNfVkdpLUYyQlp1cFZ3VzVmTkJwMG9UWUgzbHNMQXJfTUROeTBqM2g3Mk1lNjFFX1J4WUxkQjBuam9tclBYVHJOOEJfay1DY1JpWkRxeExpYnFmRDcwTWd4Zw?oc=5",
+  "publicado": "2026-12-19T14:00:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-20T18:41:49.760453+00:00",
+  "anuncio": true,
+  "linkReal": "https://tangerina.uol.com.br/musica/confirmado-shakira-faz-3-shows-no-brasil-em-6-dias-veja-datas-locais-e-precos/",
+  "tags": [
+   "pop-inter",
+   "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa leva show esgotado ao maracana e recria natal da infancia",
+  "titulo": "Xuxa leva show esgotado ao Maracanã e recria Natal da infância",
+  "fonte": "Mix Vale",
+  "fonteUrl": "https://www.mixvale.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0dXTkNnOUtaT2pmQ0otcWJocGVzSVFFbUxrVmEyTk44dXNhdkYxbDVRYW1SRmtYU3I4cnBhLWxYdjFXd1BNdWM4RTFheXBsWV9LQThDRk1qMkdvdk1nVjRBVmhEM0gtOFF6T2RGTk52NV9GZFZSWjQzMTlXZXpYSEhNRElYd3pZZVB3RE94WDdWRnlqOGtBTUhQLTY2X0tOS0xn?oc=5",
+  "publicado": "2026-12-20T18:04:50+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-20T18:43:15.731773+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "natal",
+   "f-esgotado"
   ],
   "enviado": false
  }
