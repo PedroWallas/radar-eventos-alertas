@@ -1,26 +1,5 @@
 [
  {
-  "id": "video dupla anuncia mais seis shows em sao paulo apos ingressos esgotarem em cer",
-  "titulo": "VÍDEO: Dupla anuncia mais seis shows em São Paulo após ingressos esgotarem em cerca de uma hora",
-  "fonte": "Por Dentro de Tudo",
-  "fonteUrl": "https://pordentrodetudo.com.br",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWDFoV3VkVGdldndmVTk4UzcxaFRpZk8yS0dUOVZBd3ZvNEUzTDdraTFTRjhwSTQ0VWdRY3BCOHhUNGxZRlJzM09UV2xrb0hId3ZOV3Jra3AtQkJpU05VbW1panlPNHRSUVBTZDdHUXhLU25YMXI5OXh3TlVUeFhYVlNEb3gtLXI2M3k2R3doVDBiZ0dUT2dlSUpJbUF0MzBIUy15RGVsRW8xaEFIVF96d0JWQTMxRlBxVG5OdDFyNnVobG12?oc=5",
-  "publicado": "2026-12-05T12:59:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-05T13:10:41.182773+00:00",
-  "anuncio": true,
-  "tags": [
-   "f-anuncio",
-   "f-venda",
-   "f-esgotado",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "avenida paulista celebra 135 anos com programacao cultural gratuita cinema shows",
   "titulo": "Avenida Paulista celebra 135 anos com programação cultural gratuita, cinema, shows e atrações natalinas",
   "fonte": "jwave.com.br",
@@ -28212,6 +28191,24 @@
    "motor",
    "f-venda",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "show do u2 tira o primeiro majestoso do brasileirao 2027 do morumbis o sao paulo",
+  "titulo": "SHOW DO U2 TIRA O PRIMEIRO MAJESTOSO DO BRASILEIRÃO 2027 DO MORUMBIS! 🔴⚪⚫ O São Paulo terá de buscar uma nova casa para receber o Corinthians no primeiro clássico entre as equipes pelo Campeonato Brasileiro de 2027. Apesar de ter",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SWUpGRy0xUVd2VEprWnhBV29nOEMydlVFQnBCSHBFT3EtWXVoUzAwckdwUzM4bVBFUDNFdHZ4dUhJLU1IS2JpR0pyYlRzZzA1cVE?oc=5",
+  "publicado": "2026-12-20T09:27:47+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-20T09:40:48.398808+00:00",
+  "tags": [
+   "rock",
+   "futebol",
+   "l-morumbis"
   ],
   "enviado": false
  }
