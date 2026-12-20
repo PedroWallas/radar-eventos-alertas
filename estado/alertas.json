@@ -1,22 +1,5 @@
 [
  {
-  "id": "primavera sound sao paulo tem ativacoes de 15 marcas de pista secreta a after da",
-  "titulo": "Primavera Sound São Paulo tem ativações de 15 marcas, de pista secreta a after da Deezer",
-  "fonte": "Rato de Show",
-  "fonteUrl": "https://www.ratodeshow.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMjBVS0I4eDlaNGdoUHpUOU45UlIzRnE5bXpQWFdBQklxV2w0Ul9JWG5sZ3FubFV3djF4MzUzczB4VENMak9NZkJXOElkWXp3R1F5RF9aWGZ1VUZOVUVKa2N5Qlp4MXlFLWN0ckF1SDlVekVCV25ISTBNZHVpVTU0ZDJGRVFMdW5ETHVWajBJaFhZNGdza2VNUjU5R29oNTZPQWZ1YTd4Tk9qNDFzVDcwXzFMcEtKRVhV?oc=5",
-  "publicado": "2026-12-05T14:53:51+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Primavera Sound São Paulo 2027",
-  "detectadoEm": "2026-12-05T15:21:34.980182+00:00",
-  "tags": [
-   "primavera",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "the town anuncia novas modalidades de ingresso publico podera escolher entre pis",
   "titulo": "The Town anuncia novas modalidades de ingresso: público poderá escolher entre Pista, Área VIP e Pista Premium",
   "fonte": "concertsinbrazil.com",
@@ -28195,6 +28178,23 @@
   "tags": [
    "futebol",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "palmeiras tera 2 jogos adiados por supercopa e recopa",
+  "titulo": "Palmeiras terá 2 jogos adiados por Supercopa e Recopa",
+  "fonte": "Tribuna de Jundiaí",
+  "fonteUrl": "https://tribunadejundiai.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ2M3VTZNdjhZUi1PdzhKX01UVXRBak44UTNoZlAwQXN3M281QTRKZGIzeGZ4Q3VvdXVLQ2xTaHhSTEpHWVhuelNjTWRwRzJ6bGpfVUhOcWVDX1JfY2ZMQi1RRV9pbS1Eay02Mzc4MjVkSkpJTFZRLXFLVlhnRUxVX2s1T3pRaGhpcmNNenF5dFNvanFidHZPTzh0VFNKU2IyTWc?oc=5",
+  "publicado": "2026-12-20T10:51:16+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Jundiaí 2027",
+  "detectadoEm": "2026-12-20T12:33:05.351145+00:00",
+  "tags": [
+   "futebol",
+   "f-cancel"
   ],
   "enviado": false
  }
