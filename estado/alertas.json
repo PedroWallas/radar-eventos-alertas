@@ -1,23 +1,5 @@
 [
  {
-  "id": "ed sheeran faz show hoje em sp relembre as polemicas da turne",
-  "titulo": "Ed Sheeran faz show hoje em SP; relembre as polêmicas da turnê",
-  "fonte": "UOL",
-  "fonteUrl": "https://www.uol.com.br",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdmxUSENkb2MwbTVENVNwQVk5Y1VVQXZMSUNKZHJDSXItVkFNSHlucnNNUUNFN0NqXzdBbGZXd1JFNkNaSnVpemt6elptWTVNWndpUzU3Z18wRDFGUXRtVzdyLTlJTkVqQ1RkdENqalpxRV9KSnRMMl9KYnB4aVp6UWp6TEY3bFZfelNpUkhfRHNzVy1IZnRHTW9LRHBIdzdWSW9sSEtFOW9DRHJGTHBlQVltR2Y3NGs?oc=5",
-  "publicado": "2026-12-05T10:53:05+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Ed Sheeran\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-05T12:01:37.100318+00:00",
-  "artista": "Ed Sheeran",
-  "tags": [
-   "pop-inter",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "mc livinho apresenta a turne fazer falta em belo horizonte no dia 11 de dezembro",
   "titulo": "MC Livinho apresenta a turnê “Fazer Falta” em Belo Horizonte no dia 11 de dezembro",
   "fonte": "BH 24 Horas",
@@ -28210,6 +28192,23 @@
    "pop-br",
    "f-venda",
    "f-esgotado"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "isabel teixeira fala sobre amizade com jao e participacao em turne encontro de e",
+  "titulo": "Isabel Teixeira fala sobre amizade com Jão e participação em turnê: 'Encontro de escorpianos'",
+  "fonte": "Gshow",
+  "fonteUrl": "https://gshow.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeXAyazVPYTdTT0ZranNZcEdxd2hiOTNqQnJmQklzaDJ2czNkRG1pVnZnMFdpTE1MZmJoVlJzZTE1a0VzYkxrcU1yQ3RCNndyZGIxZEVfb1A5bmpVTFRQVzItbGJBZFlaRENsaVZULWpiQ3piVmJYMlFtUEJBZ0h1VGszYW1ZVGxhZFhIeF9kdDJHM0NLZ2MwS09uVXhYQzhRd0RPVjFXVzA5VWs5aDFOc19obnAxMm5hdGx1bDdqbndMVWlQYnRKZmllVWM0OFJ2THlvTDUxQlROdmp0QXlzYzJfenU3THhzSlUzStIB-wFBVV95cUxNQTVTRlNCR1IzZ1NSZUcyQ1Nocnd0R3JJZEZwd1R2bTJEY0paU1l0aW1uLVZRVnlNdFpNV2NHVlJwbl9XSkctSGRZbmVGb0NKV1ZKenQ3YU9JNkZOT1ZmazJ2a2hSdTZYZFlCeEY1NjNBTUJrdElJRjVEQXFCM3Y5UXNMSXdoV0VWazUtbkRvOEgwSklrcGtkODhuN1YxMm5hZFNDYmJRU0RpaEsydTVsNHlLT0RmUTF2aXJsMzRzcHN6S3Vqd3M2U2xjS2x2bm5BblFoekZ0Ymt1QkdhRFZYLTY2emJxYl93NjVNa2dtMWdkbjZGR3dXanNlbw?oc=5",
+  "publicado": "2026-12-20T04:56:59+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Jão\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-20T07:04:03.766863+00:00",
+  "artista": "Jão",
+  "tags": [
+   "pop-br"
   ],
   "enviado": false
  }
