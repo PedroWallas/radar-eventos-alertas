@@ -1,22 +1,5 @@
 [
  {
-  "id": "sandy e junior dobram shows em sp depois de boicote da direita flopar",
-  "titulo": "Sandy e Junior dobram shows em SP depois de boicote da direita flopar",
-  "fonte": "Jornal de Brasília",
-  "fonteUrl": "https://jornaldebrasilia.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdTU1YWF2VVQ4OGJRdk5aOXBmQjQtNXFEbFN4ak9vcEFfZjA1TEx3M3M2Q295TThoOEpVQm1jUVY3T3NsME5ZdGpJMFRGc1V3U0NtMXA4eEZnX3VpNHI1M2V0UlhybEZIN1pQQXdCWVFGOUtpY0ZKVUF0bEtQQTFkLThQazZROXZ1bG9yVmtWbGQtaldmdDhROGctSFVKdURXQmhUMXVVcnVYbDNCS2pXX3dwYWNDbGZPQXNvSE90TmJmbEQ0TE04QmJB?oc=5",
-  "publicado": "2026-12-05T12:09:46+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-12-05T12:51:01.801359+00:00",
-  "tags": [
-   "pop-br",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "video dupla anuncia mais seis shows em sao paulo apos ingressos esgotarem em cer",
   "titulo": "VÍDEO: Dupla anuncia mais seis shows em São Paulo após ingressos esgotarem em cerca de uma hora",
   "fonte": "Por Dentro de Tudo",
@@ -28210,6 +28193,25 @@
   "tags": [
    "pop-br",
    "f-esgotado"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "formula e em sao paulo veja ingressos para a corrida de drugovich e fittipaldi",
+  "titulo": "Fórmula E em São Paulo: veja ingressos para a corrida de Drugovich e Fittipaldi",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRTljSFk3UDRROURmUG9XcVNqQmpEOUpvb013dW9ocmprTUw5Wjd5RUF4MzAteTRMZGsxTHliX0VfSllxU3VNSHI2RVpUbFNqdVdZN2s1b3hLTFlzSUJod2NqdWJnREVYckw1TF9OUTZ4bjgyWUp1NVcwMlR1a0syZGs1QkVGNlZMTXNyLTFBSUZNTTJPYWZkOXpzS1plS0N2UUdYdmRR?oc=5",
+  "publicado": "2026-12-20T08:52:50+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Fórmula E São Paulo 2027",
+  "detectadoEm": "2026-12-20T09:21:24.465045+00:00",
+  "anuncio": true,
+  "tags": [
+   "motor",
+   "f-venda",
+   "l-capital"
   ],
   "enviado": false
  }
