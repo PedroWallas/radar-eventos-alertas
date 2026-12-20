@@ -1,22 +1,5 @@
 [
  {
-  "id": "feira em sao paulo conecta sellers a fornecedores de produtos asiaticos",
-  "titulo": "Feira em São Paulo conecta sellers a fornecedores de produtos asiáticos",
-  "fonte": "Mercado&Consumo",
-  "fonteUrl": "https://mercadoeconsumo.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX2NrcVVtbi1mWFQ3cVh5MUNOTjE0ZWFEZmgtVHY2cHZUMGo4dHZvLUFtZk9fZm5wa1JBSE1tRmF3TnpiYklFWElJYU9RWXJ5c3ZZWndGcFFWeThTSmZObkw1Ql9lN1NITUM3dUJXSDZhWXZva3FqY3RyVDFVZlI4Z0xTdWRpQjBia2h2Y1Jnb2hVeFpnTjJwTlhDV0dpVWx0Ung1bGxVaVBEZ0lWUC1reXFpdXBJTjNLaDdONWZyOTbSAcYBQVVfeXFMTU1QSUZiRWJCUDZjVEJ0eWVkUUhwT1Q5ZzEyRksyLTJtYk8zcGdXcHJIeWwwMld4ZmttNUsyWmN5WTZGSnoxQk80bEROamdQSEE3eERETElIeUFYRmNtUXVORWFjLU1xQ0xvNkpmLXBjVkVEa2xsOUJTUkdjbFk1OVNEZGFPQkJrVGtyX3pXeWZJNEVBbk5OTEVGQXFHeUNDTkI5XzdzN1lrZ1NNVlA0aTk1QUU5RGNDWDRrdFMwUGhXdkF4cWpn?oc=5",
-  "publicado": "2026-12-05T16:00:53+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Prefeitura de São Paulo show internacional gratuito",
-  "detectadoEm": "2026-12-05T17:20:39.609669+00:00",
-  "tags": [
-   "l-capital",
-   "outros"
-  ],
-  "enviado": true
- },
- {
   "id": "tunel de acesso ao estoril fica alagado com a chuva e e interditado em taubate s",
   "titulo": "Túnel de acesso ao Estoril fica alagado com a chuva e é interditado em Taubaté, SP",
   "fonte": "G1",
@@ -28189,6 +28172,23 @@
   "detectadoEm": "2026-12-20T14:51:37.039800+00:00",
   "tags": [
    "casa-show",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "palmeiras pode nao atuar em casa por shows em 7 jogos",
+  "titulo": "Palmeiras pode não atuar em casa por shows em 7 jogos",
+  "fonte": "Tribuna de Jundiaí",
+  "fonteUrl": "https://tribunadejundiai.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOai00R1l5TnBRWVg2XzBTdUNSUlJPd1NyN1Q5dkdsMVNpNEdlM0RIRGZNQk5TN3VVTGF6bVdMOEd4R28wclEyampFVnlySVUxX0dmU1ZIN1ZoVTczZjJJWk1IZmhuWkl5RTEzMHduSHp3YWhjZmU2M2tFRTRuOTAwZUYySjVMend5RWpzOXIzMUE0UXc2R0lBSm42dGZJR0Z4QVE?oc=5",
+  "publicado": "2026-12-20T15:15:37+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Nubank Parque",
+  "detectadoEm": "2026-12-20T15:21:24.126632+00:00",
+  "tags": [
+   "futebol",
    "show-outros"
   ],
   "enviado": false
