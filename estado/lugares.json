@@ -2303,6 +2303,11 @@
 "lat":-23.55766,
 "lng":-46.68641
 },
+"corrientes 348 jardins|sao paulo":{
+"b":"Cerqueira César",
+"lat":-23.56438,
+"lng":-46.67007
+},
 "crea sp|sao paulo":{
 "b":"Consolação",
 "lat":-23.55278,
@@ -4865,6 +4870,10 @@
 "lat":-23.59017,
 "lng":-46.6821
 },
+"local a confirmar|sao paulo":{
+"v":2,
+"x":"2026-12-20"
+},
 "local a ser definido|sao paulo":{
 "v":2,
 "x":"2026-12-08"
@@ -5431,6 +5440,11 @@
 "b":"Chácara Santo Antônio",
 "lat":-23.62397,
 "lng":-46.69724
+},
+"oracle|sao paulo":{
+"b":"Granja Julieta",
+"lat":-23.63199,
+"lng":-46.71413
 },
 "ordem advogados brasil|sao paulo":{
 "b":"Vila Mariana",
@@ -8263,6 +8277,11 @@
 "b":"",
 "lat":-23.10181,
 "lng":-47.00974
+},
+"wework paulista|sao paulo":{
+"b":"Morro dos Ingleses",
+"lat":-23.56293,
+"lng":-46.65443
 },
 "wework sala comercial coworking|sao paulo":{
 "b":"Morro dos Ingleses",
