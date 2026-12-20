@@ -1,22 +1,5 @@
 [
  {
-  "id": "famosos curtem primeira noite de primavera sound em sao paulo",
-  "titulo": "Famosos curtem primeira noite de Primavera Sound em São Paulo",
-  "fonte": "Gshow",
-  "fonteUrl": "https://gshow.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcllZVUFXRUZKdndNUi1COHNoZmVMaDJhOThzNjVLOGVyXy1JVjNKQXlqaVJzSk9hV2ZtcFNmOFpuZmpoZFdtZkJDMDZxYkxCTFFYVHJDdFlrYjVqdldqMWtGT09TVTl3Ry1Sb0FIZkNuVjBZMkstTnVnLU1nNjVBdmNYRVNNa3I3TW53MmVTeThXUWVWS1VDY2NMTHluaWh0bVFwYmp0aURtT1dPRGfSAbwBQVVfeXFMUFFxRUo4MVJFb1NCMkZGckloUDR6MlptN1FtY05kdE02OHVrUDhEWFVyTk1MUVEyZ2pFZ3ZiTmRTOFI5UEpWMEtjbk5PcDlkVXRaM0dJcmFXQmRveTZlckd1UUFTaTRYcDBrUUVmUWlDMlFaMUpCbXRsXzhhRVhFTW1QRktfbTVyUWdxY1QwODFwWEtDWjAyeDcwWF90MWpvNTlyYzZBYmx6NkxUVXFndW5tYXpoU0ZkQjVzT3I?oc=5",
-  "publicado": "2026-12-05T21:50:18+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-12-05T22:00:44.206516+00:00",
-  "tags": [
-   "primavera",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "dc versus marvel volta em nova edicao da panini na ccxp",
   "titulo": "DC Versus Marvel volta em nova edição da Panini na CCXP",
   "fonte": "Cabana do Leitor",
@@ -28189,6 +28172,24 @@
   "tags": [
    "sertanejo",
    "f-balanco"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "natacha horana e anunciada musa da portela e vai desfilar no rio e em sao paulo ",
+  "titulo": "Natacha Horana é anunciada musa da Portela e vai desfilar no Rio e em São Paulo no Carnaval 2027",
+  "fonte": "Gshow",
+  "fonteUrl": "https://gshow.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRjVaZmZDZFFnYUtUY1c3UVRTOFkxX1JRNWRWUTQ4aFVnSVNzS20zTEZnWE9pZHZDaEpHWTVEYi12OE5yUlJpclpEY0swb1N1TFhQMGU2YjFBTk9VMlNaT3Y4Vi1aaXlkS09CeWNCeHFiN045S1Z1clhvVTB2NFVrODktcDgwdHBTMERZbXNLaWhtNEJrMHgyQnlHaHBoaE1FZVQ0NFJhd2RPc0tWVG1mZk45VWtzV1JKbDVyOE1lZE1hbHpjczlBbmFyRkZMQldRb3JhcDh0T000ZDNlQmRGZ0F30gHwAUFVX3lxTE1udWV5RTNoM25XSzdsdnoxTU9Yem1UeFdvYnpBb01tdXI0dHNycldBSVRvMXdJVzhaMkU5V0lYXzhVNm9lV0NPM2p2TzdDUC1iZXJ2eVVGM1dOSzg3V0pEUDIweGFKQ2VfM3FxUldybHpOS0RIU253bXNhdHY0dGdqRzlmcXFuOW9BR2s1T09DSTlkZDBINXlsWUNFMS1rWmVKSS04c1hNTlZ3VDAwZGlXc1BEMUZSelUzZndpME5jOHFwaFV5bVhCMVkyS1NPZ3dsc2NsN185NUpzMFRDWm0xSWxZaUFBS2RDSUdZbno0eg?oc=5",
+  "publicado": "2026-12-20T22:22:10+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "Carnaval 2027 interior de São Paulo",
+  "detectadoEm": "2026-12-20T22:33:08.317854+00:00",
+  "tags": [
+   "carnaval",
+   "f-anuncio",
+   "l-capital"
   ],
   "enviado": false
  }
