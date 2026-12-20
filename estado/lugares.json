@@ -1599,6 +1599,11 @@
 "lat":-23.5938,
 "lng":-46.68612
 },
+"ccsp|sao paulo":{
+"b":"Paraíso",
+"lat":-23.57064,
+"lng":-46.6402
+},
 "cdi centro de difusao internacional usp|sao paulo":{
 "b":"Butantã",
 "lat":-23.55672,
@@ -4874,6 +4879,10 @@
 "v":2,
 "x":"2026-12-20"
 },
+"local a ser anunciado|sao paulo":{
+"v":2,
+"x":"2026-12-20"
+},
 "local a ser definido|sao paulo":{
 "v":2,
 "x":"2026-12-08"
@@ -5890,6 +5899,10 @@
 "b":"Casa Verde",
 "lat":-23.50987,
 "lng":-46.66357
+},
+"programearth|sao paulo":{
+"v":2,
+"x":"2026-12-20"
 },
 "puc campinas campus ii|campinas":{
 "v":2,
