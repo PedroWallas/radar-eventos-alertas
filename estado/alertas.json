@@ -1,46 +1,5 @@
 [
  {
-  "id": "samba festival gastronomico teatro hip hop e estreia nos cinemas veja a agenda c",
-  "titulo": "Samba, festival gastronômico, teatro, hip-hop e estreia nos cinemas: veja a agenda cultural do centro-oeste de SP",
-  "fonte": "G1",
-  "fonteUrl": "https://g1.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUzVOME5hWDlYbmJVdTNqSWl5WnhvTTdrSjBtRjlPbUlYenJQSHFObU5wUzhsc19uMzRwU2tXZ20xMUFJcEpMUTQzXzN5ejZEREZSRmYxaFRRRXliQ1IxR2RVY2NvVG83dGdPY19ITkNhc3MzZWQ2bWJVMGxOcjk3anRzYmhoNk91NDBsbEU5TVczQTM2eEsxMVJfU05mMTMxZUYya1Z5TW9WMjV6SHfSAbwBQVVfeXFMTzBfUUV0Z2lYT3Zqdl9kLUhZSUw5Y2pMZS04ZXI5ZjdlWkpacmNSNlJNNHo5NXNscmZDNnNCV3UwbV8tNEdIVUpnLTB4MWR2emtwaVlhYVFPdWdmT29jRTA3NXc0bWF0aV9sLWlDUldDZEJpTkdHLVh6cF9HMzZScFlULTRsRTdhZW9QcTNtTm1FaW9iQkE3UHNUQ1l1RkdfSl92dFNPMllySWhXV3hjZ2dTXzRFY2trNlNOWHE?oc=5",
-  "publicado": "2026-12-03T16:18:46+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-12-05T15:00:41.036812+00:00",
-  "tags": [
-   "samba",
-   "rap",
-   "teatro",
-   "cinema",
-   "festival-comida",
-   "restaurantes",
-   "f-guia",
-   "festival-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
-  "id": "rollheiser completa 100 jogos pelo santos e fecha temporada com gol na vila",
-  "titulo": "Rollheiser completa 100 jogos pelo Santos e fecha temporada com gol na Vila",
-  "fonte": "Jornal da Orla",
-  "fonteUrl": "https://jornaldaorla.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMENvbHo1T1F4dW9oMnRtUF9yVEJBWWRpT0l3dDlldEdUNE5JZW0yc3hHREZ3Rl9KbWJzVzZGOG9ZcEYweUtRUjdBVkFRWnZjZy1Pd3l0ZU9oTzhyUlJLVm9jZFFKLVprY09haXhPeVZZenlxSldpR0hURUVTR2xFUGpwdUdTU3VYNnlsS0E3UV85TXNTVEtOUWgzTGM0S183S25QM2pLUUlZM2hlRkZVbFQ4aw?oc=5",
-  "publicado": "2026-12-03T17:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Santos 2027",
-  "detectadoEm": "2026-12-05T15:01:24.336850+00:00",
-  "tags": [
-   "l-santos",
-   "esporte-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "primavera sound sao paulo tem ativacoes de 15 marcas de pista secreta a after da",
   "titulo": "Primavera Sound São Paulo tem ativações de 15 marcas, de pista secreta a after da Deezer",
   "fonte": "Rato de Show",
@@ -28200,6 +28159,41 @@
   "tags": [
    "futebol",
    "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "shows de shakira no brasil seguem confirmados diz produtora",
+  "titulo": "Shows de Shakira no Brasil seguem confirmados, diz produtora",
+  "fonte": "Tribuna Online",
+  "fonteUrl": "https://tribunaonline.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQajRCbkpGaHJKZE5VV29RNUtuTVFBZF9aaUtZOHRScTdDVWhNQldocXpLR2NZZVJ4S0VyMFdVZUVaSVBHRzduTkQ4YWItUXhwazFFbzZ1MEJrRnNYdzV4MkxWM2JPUkJENV9paGdpOGpTZUxEeWkzMEZuVTg2T18zMGNHS2RlOWZlYkRDc25EdTBId0dHZElFMEpvOA?oc=5",
+  "publicado": "2026-12-19T13:19:54+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia turnê Brasil",
+  "detectadoEm": "2026-12-20T12:00:50.107196+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-inter",
+   "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo reencontra algoz de 2026 na estreia do brasileirao 2027 veja jogos",
+  "titulo": "São Paulo reencontra algoz de 2026 na estreia do Brasileirão 2027; veja jogos",
+  "fonte": "LANCE!",
+  "fonteUrl": "https://www.lance.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenJUYUtGVmdka3NYLXY1cjVmZ3F5dl9Lc2xjSzNIZ1M0dGcwekNRd0J3VEttdjRVQVR2U2VSb25KRWNOMENEd3dCVDB0TFNoSXhvM2tObWxFaUI4OHNlVGhGR2czRUsxQ2VndUFqblBQMnZVRkF4MGJIa3M0R1MyR2p4WTFVZHRTR09aYTJjbXBwWjZXckRmbWVxNzJ2VlJDcWY4ZEhUSlNJb1ItQk9Ra2ZkM0trZEk?oc=5",
+  "publicado": "2026-12-20T11:55:16+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show MorumBIS 2027",
+  "detectadoEm": "2026-12-20T12:01:59.274179+00:00",
+  "tags": [
+   "futebol",
    "l-capital"
   ],
   "enviado": false
