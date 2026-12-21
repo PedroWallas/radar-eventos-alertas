@@ -1,42 +1,5 @@
 [
  {
-  "id": "monte mor confirma datas da festa do peao 2026 e anuncia shows jornal mais expre",
-  "titulo": "Monte Mor confirma datas da Festa do Peão 2026 e anuncia shows - Jornal Mais Expressão",
-  "fonte": "Jornal Mais Expressão - Indaiatuba",
-  "fonteUrl": "https://maisexpressao.com.br",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYzFUa00yS2hHUTljY3lRLTdIMTR2bDFiZnYyZDJCRFhmV1dCdVNBWXJZQVdVcHpBRmZEdG5mSkxjNnN2UmtLZlpza1JxUEt1NmhrWkFJRFoyZ3J3a3JpVnFkY3RQSVdLWUpENHN1al94eXBJakNHV0VTVEFRUUg2TVJoZ2FkN0llVWlFNnNza09jd3JrcVRjYkhpUll6UFdZcTNkbVJUVFVvVXdYbkZN?oc=5",
-  "publicado": "2026-12-05T17:05:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "📍 Evento no interior e litoral",
-  "busca": "festa do peão 2027 shows anuncia",
-  "detectadoEm": "2026-12-06T17:41:02.157895+00:00",
-  "anuncio": true,
-  "tags": [
-   "agro",
-   "f-anuncio",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
-  "id": "fight music show 9 tem vitoria dupla de popo em guarulhos",
-  "titulo": "Fight Music Show 9 tem vitória dupla de Popó em Guarulhos",
-  "fonte": "Portal ABC do ABC",
-  "fonteUrl": "https://abcdoabc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfYWtKZDNhTGlpdm9SOExzRU9weTAtcjQycEJuTUJfdm1pb2FmdkNPQjlQU3BBRDk3M3ZmSU1kelVCdnJpcHFEdkZNYkhvM2RxbmQtWFRxZE5kRmoyTG85MEZaTWg3dVlVU1Rfd2dMaVVGeV9qNmUyLW51TnE?oc=5",
-  "publicado": "2026-12-06T16:19:15+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Fight Music Show São Paulo",
-  "detectadoEm": "2026-12-06T17:51:00.544611+00:00",
-  "tags": [
-   "luta",
-   "l-grandesp",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "coldplay anuncia serie de shows no brasil em 2027 datas e locais ainda serao div",
   "titulo": "Coldplay anuncia série de shows no Brasil em 2027; datas e locais ainda serão divulgados",
   "fonte": "Impactto News",
@@ -28185,6 +28148,40 @@
   "anuncio": true,
   "tags": [
    "f-venda",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "shows do u2 devem tirar majestoso do morumbis em 2027",
+  "titulo": "Shows do U2 devem tirar Majestoso do Morumbis em 2027",
+  "fonte": "Arquibancada Tricolor",
+  "fonteUrl": "https://www.arqtricolor.com",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU3FrajZFNWx2cUpHS1l1UldBSnlNaDlsZ1ZrUlBIajQ2bGpoX0E5dG5IWmlfRmgzUTN4LTlxajFoMHhDQ0lEcnFXTVhKOWctRFBoUjBOekkxVWcxVGFEVFBxaUxJNVZQendMMHNkc201S1dGRzRSRjA5czVxUHIxTkgzbmEwOUZncXc?oc=5",
+  "publicado": "2026-12-21T15:12:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "final campeonato São Paulo 2027 ingressos",
+  "detectadoEm": "2026-12-21T15:22:16.796392+00:00",
+  "tags": [
+   "rock",
+   "l-morumbis"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "debate jogo aberto sao paulo tem que vender bobadilla veja",
+  "titulo": "DEBATE JOGO ABERTO: SÃO PAULO TEM QUE VENDER BOBADILLA? VEJA!",
+  "fonte": "band.com.br",
+  "fonteUrl": "https://www.band.com.br",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd2ZyWXBkdE5udF9mbXlkWllNdjhtU2VJd1J0dmc4NlNfbGo3VzljVS1NN00tMWxmQUtKWHdBREtoSHBFaGhiRFNLOXJhQzRxM2ZOdzhyLVhfZDExeEU1aTFDZmFvLWRCVVZad0hxNXZONXRPS3V3YmRrR2NWQjVjSEhyXzh5SUljQWl1aU00eWNoZUdRbURtQTBPdEltZTA?oc=5",
+  "publicado": "2026-12-21T14:59:12+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Copa do Mundo Feminina 2027 São Paulo",
+  "detectadoEm": "2026-12-21T15:22:19.577291+00:00",
+  "tags": [
+   "l-capital",
    "outros"
   ],
   "enviado": false
