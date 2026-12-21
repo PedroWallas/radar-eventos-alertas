@@ -1,46 +1,5 @@
 [
  {
-  "id": "ed sheeran em sp show de um homem so tem hits em loop e muito co",
-  "titulo": "Ed Sheeran em SP: show de um homem só tem hits em loop e muito co",
-  "fonte": "Billboard Brasil",
-  "fonteUrl": "https://billboard.com.br",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tdHdlSi0zYVJkOG9pSmhIWjZISl9DV3JHQkpROHViaVV3ZkVieVN2WEZwdDJLY0hFNDBfTU52V3VpUG9pN3hha0JhWUY1dEpPME52ZURQMWtpeWZWbExJTG5qZmpUMzF1c2NIT05UdVU?oc=5",
-  "publicado": "2026-12-06T05:42:41+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-12-06T06:21:03.248006+00:00",
-  "tags": [
-   "pop-inter",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
-  "id": "agenda:capital-inicial-2027-06-05-3550308",
-  "titulo": "Capital Inicial · 05/06/2027 · Nubank Parque, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/capital-inicial",
-  "publicado": "2026-12-06T08:42:27+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Evento novo na agenda",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-06T08:53:24.525868+00:00",
-  "evento": {
-   "nome": "Capital Inicial",
-   "inicio": "2027-06-05",
-   "fim": "2027-06-05",
-   "local": "Nubank Parque",
-   "tipo": ""
-  },
-  "tags": [
-   "rock",
-   "parques",
-   "l-allianz"
-  ],
-  "enviado": true
- },
- {
   "id": "ccxp26 panini anuncia skinbreaker the darkness big game e novos quadrinhos indep",
   "titulo": "CCXP26 | Panini anuncia Skinbreaker, The Darkness, Big Game e novos quadrinhos independentes para 2027",
   "fonte": "jwave.com.br",
@@ -28186,6 +28145,45 @@
    "f-venda",
    "f-extra",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "aeroportos de sp enfrentam lotacao cancelamentos e overbooking",
+  "titulo": "Aeroportos de SP enfrentam lotação, cancelamentos e overbooking",
+  "fonte": "iG Turismo",
+  "fonteUrl": "https://turismo.ig.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOG9BVVl1NUZjS0ZUSHBIUjQ4eEhpT092UXZxY0ZmSENuWWFDQzBzZEYxYl9XaHZJeV8tQnNiUXduVmk0em1ORTFxR2ZuLThKamdwWXBHcXhDSU1LMWJwMXlnajZxS18wSXM0eEdQZ0htcVc4Y0FVazQxRUdlcmo2OGFlcU9HVS1vQnJxMlJudml4Z2ExVDRWOVEyZ3VrazE5WGtUM1lHQkF3WGF3V09rdlNqS2FjSHh2aUZycUM3RnZ1dmVa0gHKAUFVX3lxTE8tNzdOcER3WnRiS2NEaUgtQW5rZFd2V2tGMzdsNnFRSTk5b2N1ZFo0a0k3V0twOENCd21lT0ZDcHdjU1FENml0dXVqTndqZHVuejhxNG1pc3hVcVV6Zl8zdTJvdDJoZGlrc0RvSW1GQV9OQno1dUdwb21rMDhlTmhYS0xiUjZKUFprekhZZ3NOZjVtc0dYaUs2aFpvNXktSnNxcC1iTTgwc2dmRWdZM0JsT1N0NEVXdExWbmJTbC1UX0V3SWlBcEEyYnc?oc=5",
+  "publicado": "2026-12-19T14:50:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "agências de viagem evento São Paulo",
+  "detectadoEm": "2026-12-21T12:32:47.993240+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://turismo.ig.com.br/colunas/vitor-vianna/2026-12-19/aeroportos-de-sp-enfrentam-lotacao--cancelamentos-e-overbooking.html",
+  "tags": [
+   "aeroporto",
+   "f-cancel",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "cratera interdita tres faixas da marginal tiete na zona norte de sp",
+  "titulo": "Cratera interdita três faixas da Marginal Tietê na Zona Norte de SP",
+  "fonte": "Diário de São Paulo",
+  "fonteUrl": "https://spdiario.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY0JDRjVFaUxwMl9RaGhsd0tKcGRpSThrbWVlUTBxR243YXlIUDlfcG1vRW96VGhaYV9lMXlNMW85dHRBVkhhcHJnMko3N21reGRaZmZmR3ZKaDBjVmpmWkhHWmRhTUxNTEFEUGhWNE1udWVpa190QTcyQldtS0J0YW50ZzN0djFDNnZ3MWJiUm5HVklWcm9vSG1ERXcyYmRDNnJOdm1RTEl6bHZtTUl5M25YUkVvdjRMeTktV9IBwgFBVV95cUxQRjBReUNES1VRenplcXpkdmNuOWNxVnNhZXBvUldsNkJhbGd4ZzNoSEJvQjZ5MG1NN3EwLUl3Z3RfbmtFREpNRXFId0NlclJ2OUMwWHg1MXRyVnR2Sko1ZlpiRDhTNEZYd25Nd296RjBZMEl0Ti0xQ3NBZmxrdFJJWlQycXE5RGRER3lvN29CSVB3SnpTRlViZUFlUUJTUGlDcF8yMC1zVDNGY1VZTTQ4UzYtMWRTb1BlWm9hQm40dWsxdw?oc=5",
+  "publicado": "2026-12-21T11:35:35+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "Réveillon Avenida Paulista 2027",
+  "detectadoEm": "2026-12-21T12:33:22.351921+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "transito",
+   "interdicao",
+   "l-norte"
   ],
   "enviado": false
  }
