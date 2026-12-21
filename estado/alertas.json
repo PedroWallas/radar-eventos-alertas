@@ -1,23 +1,5 @@
 [
  {
-  "id": "wesley safadao celebra 10 anos de sua estreia no jaguariuna rodeo festival",
-  "titulo": "Wesley Safadão celebra 10 anos de sua estreia no Jaguariúna Rodeo Festival",
-  "fonte": "Gshow",
-  "fonteUrl": "https://gshow.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUkVrc1VGNEMta1V6V2tDeGRFTzdfZzQ2eldqaVlLdTVyRGQzbVFCNHJac3AzcjlPNHEyUnlWam9UdjJHMUw2T3lhWE1NdTlnNmRzWk5yWUJ1LXhfOUo1bXhiSkRRT3RYa2JXNTRRenYwYjN3azF5cm9CTklSTXlQSmdhVUhuSFQ0TVcxMXVzaGt6bDcweHZKcG9odHFNQXdvbmktemVWYzZMNDIzSlMxajdVcmFfalphNWFVVlZWdFRiMlhoVHI0amNlUFdkMkVpN2dJTUFn0gHkAUFVX3lxTFAzTzV2WDJnWkpFWkF5YUdIaFUyaGxORThXNXVzVTdOQmRDSk1lSnZILVFiNGQxampmYXNneFB4SE1IUmFyYnpnSFVWZW1jX3RuZlBSV1h5WWFjTF8waEJGekVzRDQ5dVZ1RG1HdFpZd3lQZkoyRDNhX0V5ZE9SbFVCYVhvU0RBVE85TDBfcjM5UnlLYkgwYm42bU8wOXkzRzdVQTc5dm5NeTJJaG4yOThZOE8zdTNwdGpfRXVNUVR5b0tHemNtUzRSdGRkLXlqMGhxSV91dHdxRDFRRjJNYjRRWEI0OA?oc=5",
-  "publicado": "2026-12-05T13:30:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival sertanejo São Paulo 2027",
-  "detectadoEm": "2026-12-07T01:21:48.830889+00:00",
-  "tags": [
-   "nordeste",
-   "l-interior",
-   "festival-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "ccxp encerra edicao historica celebra sucesso do ccxp marvel day e confirma data",
   "titulo": "CCXP encerra edição histórica, celebra sucesso do CCXP Marvel Day e confirma data e convidado para 2027",
   "fonte": "Estação Nerd",
@@ -28191,5 +28173,25 @@
   ],
   "repetida": true,
   "enviado": false
+ },
+ {
+  "id": "jcnet 2o reveillon de lencois paulista tera show gratuito do katinguele",
+  "titulo": "JCNET: 2º Réveillon de Lençóis Paulista terá show gratuito do Katinguelê",
+  "fonte": "sampi.net.br",
+  "fonteUrl": "https://sampi.net.br",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb3hERjlIR3dFaVFLSUd6ZnJ3aUpJRk41X0hSR3B3eGEtZ0xFU3Vvckl4X1ZoRktERmRFRmVORlJac3cySjNZbWwtaDlHd1p0YmRkR2U3Q1RNWTNUV2s5VG94ajBFNXc0V2Rsc2RGYUJLZEpBTkNVZldzMVJacWxZZnE2bW5PckJrNVREVTNTR2JLLUN5cFEyaWVib2ZENlBhUXVKenJfcmVOaWdkVEk2RFRGem1BbzVFZjFtYy1VT004dw?oc=5",
+  "publicado": "2026-12-21T19:15:16+00:00",
+  "prioridade": "CRITICO",
+  "rotulo": "🚨 MEGASHOW / PAULISTA",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-21T19:20:42.235097+00:00",
+  "linkReal": "https://jornaloeco.com.br/cidade/reveillon-de-lencois-tera-show-gratuito-do-katinguele/",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "reveillon",
+   "f-anuncio"
+  ],
+  "enviado": true
  }
 ]
