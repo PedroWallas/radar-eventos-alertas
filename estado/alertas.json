@@ -1,24 +1,5 @@
 [
  {
-  "id": "show de ed sheeran em sao paulo sp abre agenda neste sabado 5 apos crise com atr",
-  "titulo": "Show de Ed Sheeran em São Paulo (SP) abre agenda neste sábado (5) após crise com atrações na turnê",
-  "fonte": "Mix Vale",
-  "fonteUrl": "https://www.mixvale.com.br",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYmlTSzYteVV5cEhnY3JuMkEybmFid0ZMUlRidmJxLVdZcThicDd6ZmZ4dW1LRXhJSkFhYkFkd2k5ZG01dEJ0V2FNUTFzOGNVUVhBVllhaXBVR0g4bVdfNURYYTJDMHdXbVNWbFhaNDBDOHBqR201SVRjR1Jtbzcwa1MzRTF0N194eHFuVDltUHJBVkxMMWo1UVpGTHBoemVYNUdBLWdxeUpCVkhCLTJ6WVQ0d0VfNTdPaUZJMzkzNW9qR21yS05QT1FfcmVEd9IB0wFBVV95cUxObUh5XzNJMUUxRkhUWmNoUjltQUdvejBkSWQ1WVctTzJoM3JiTExYVDNnc1FxSmV3dHlYdWM5SjBGdll6T3pPcmpKVktjWGxmV1VGLS1BTHNDVkYzbGJpN0RnUHZBTDVLd0trN29hMERHR0VVdUljYy1PQi1FQlAwQktveGVGZzktVmNxdjU1SkROdVY3aEQ1WjVmYUNwYTktWWFDQzhIamc0UXZqXzJ1NVdvN2l1V1Z6RFduc2JSSm1lMmxVcTNJU01XcWdXTEkxa3Nn?oc=5",
-  "publicado": "2026-12-05T20:27:52+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Ed Sheeran\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-06T02:11:42.470778+00:00",
-  "artista": "Ed Sheeran",
-  "tags": [
-   "pop-inter",
-   "f-atracoes",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "panini expande universos e anuncia nova fase dos vingadores na ccxp26",
   "titulo": "Panini expande universos e anuncia nova fase dos Vingadores na CCXP26",
   "fonte": "CCXP",
@@ -28186,6 +28167,25 @@
    "futebol",
    "l-grandesp",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "rodizio de veiculos em sao paulo esta suspenso a partir desta segunda feira veja",
+  "titulo": "Rodízio de veículos em São Paulo está suspenso a partir desta segunda-feira; veja quando volta em 2027",
+  "fonte": "Portal de Camaquã",
+  "fonteUrl": "https://www.portaldecamaqua.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRjNTaWp3NWJIem1DODI1c0ZOb2xGMlltZm0tTG16R0RmcWJJNl9NV0ttZU5WcnozeEpudFVZd0lHYmVCcGZnVEJuRW5vbEJtOFpra09UV0lhS0VLQy0yWGhFcnJmcnRLa0VHT0pBWTU1Q3hVZ2Zhd1A1Z2tsOWo4NU1RTHAwN2h1X2NuSjZSb1gtVFpSdDByeFJPb1VUTnJRX0ZOQXR4RHhzeENab1FTLVZnZU9BMU9qdU9qVlI2OGdfTWVfN040NVczY0dMY3R5bGNuRUFTeFFod1Y5VWxqYnk3eTk5MV8xMXE0MFJn?oc=5",
+  "publicado": "2026-12-21T10:25:03+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2026-12-21T10:41:48.824780+00:00",
+  "tags": [
+   "automoveis",
+   "transito",
+   "f-cancel",
+   "l-capital"
   ],
   "enviado": false
  }
