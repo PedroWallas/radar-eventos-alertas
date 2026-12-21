@@ -1,93 +1,5 @@
 [
  {
-  "id": "andrea bocelli escolhe fortaleza para abrir turne brasileira que celebra 30 anos",
-  "titulo": "Andrea Bocelli escolhe Fortaleza para abrir turnê brasileira que celebra 30 anos de Romanza",
-  "fonte": "Conexão 085",
-  "fonteUrl": "https://conexao085.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYnAyT2UySmVRanRXT3ZYMGpKd2hJQUI4czZERktzUUQ2dnU1R2RFOWNOcERwX3hwYUNqaFFnUV94RnpUWDcyajI0dHdYYjVoQVZRTEtFVEVobGdqNEJZWjdJVm00RFZtZVNDdjhlZERxM2FhQUVsWUlkcWdpRGxxWDVua0hZa1g2UXE3QUxKcnZLcFEyUkxrVnB1dlludFgwRjY2MWRkLVU2TTRyRGVkNVNGODEzTXJmTWc?oc=5",
-  "publicado": "2026-12-06T14:03:05+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Andrea Bocelli\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-06T14:42:34.251340+00:00",
-  "artista": "Andrea Bocelli",
-  "tags": [
-   "classica"
-  ],
-  "enviado": true
- },
- {
-  "id": "ccxp27 confirma datas de 2027 e anuncia quadrinista tom taylor como primeiro con",
-  "titulo": "CCXP27 confirma datas de 2027 e anuncia quadrinista Tom Taylor como primeiro convidado",
-  "fonte": "jwave.com.br",
-  "fonteUrl": "https://www.jwave.com.br",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84U2lPT25GeVVsM1JmVHF6STk4WnpVUGVEOFg4eXkyeVVlbmY3YlVHTlh4NkwwSV8zVWJLT1RLSnpubkJjU0ZtYzFhWjY1Vkk2SElydlNZeTJSMHIwQzJ1MU8zeXFtcWEyd20zOEEzSjh4clBFMDRvMXVrUQ?oc=5",
-  "publicado": "2026-12-06T15:43:03+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "CCXP 2027 datas",
-  "detectadoEm": "2026-12-06T15:51:36.531402+00:00",
-  "tags": [
-   "f-anuncio",
-   "outros"
-  ],
-  "enviado": true
- },
- {
-  "id": "fka twigs encerra turne pela america do sul no primavera sound com destaque para",
-  "titulo": "FKA twigs encerra turnê pela América do Sul no Primavera Sound com destaque para artistas do ballroom brasileiro",
-  "fonte": "Conexão POP",
-  "fonteUrl": "https://conexaopop.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQUd2ak9JVk1qQUdiYURPdkItVlNoWGNxZ3I0bFhIUFlQY0JuRVM5eDNKcGZBbnlYdzl5SUlmeG9FTkgyd2k5bDVtYnFyODk1NU1mTHdFeXZ4SW5NeVljNmN3Q3ZwNVY2OVJEenlvQTVYRUNrZjZLVlRlOEUwUFVNMEp4TDNrYVBPb0xvZUhsTU8zUWNGZG1MTHNrVnZmWU1XY25NbnpWTUhOVkkxblhvdzRnYnBINGxVTUhzOTMtMXZhdVVaYjJxSHRpNk9acTVKSkVSekxremw?oc=5",
-  "publicado": "2026-12-06T15:40:11+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-06T16:00:42.328077+00:00",
-  "anuncio": true,
-  "tags": [
-   "primavera",
-   "f-balanco",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
-  "id": "the strokes no primavera sound sp o maior show da banda no brasil",
-  "titulo": "The Strokes no Primavera Sound SP: o maior show da banda no Brasil",
-  "fonte": "Moodgate",
-  "fonteUrl": "https://moodgate.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTmsteGFRTXBwN1VZZkY5YnRfZ0NyY090ZlE5UXJCQVVLN2JHV3NkekdLUUtBSnl1RVhiOUE5dmtNcWEzWjhIcmdsa3NjRFFtOHFFR0xNTFppcGZ1UmE3c1lvUWNGWWhIYjU4RUV0c0pLQi1Sa3RiejZYYVo2cnlITWYxUVNzYTE2UGVz?oc=5",
-  "publicado": "2026-12-06T15:38:57+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anunciado festival São Paulo line-up",
-  "detectadoEm": "2026-12-06T16:40:55.397138+00:00",
-  "tags": [
-   "primavera",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
-  "id": "feira sem gluten de sao paulo realiza edicao especial de natal",
-  "titulo": "Feira Sem Glúten de São Paulo realiza edição especial de Natal",
-  "fonte": "Band",
-  "fonteUrl": "https://www.band.com.br",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzVTcHJ2T0JKT09YeVhVbFNUSFYzOHNZX2VwT3J4UjVJdnRzblFNbllEajZVNzRQSU1OMmIwNlltRHo2TzB6c1lQWkd2M2hjXzNtNjZsbmt2RzR5Z1RNSVVFcUhmTWJ3NWVpZG91R3VKM21YQlN4dHFtZVlXTFc4YW05cjNwbVV2ZEl4dUdqb2s4bngyaHZkWHU5OUtOTjg?oc=5",
-  "publicado": "2026-12-06T11:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-12-06T17:11:20.327548+00:00",
-  "tags": [
-   "natal",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "mesmo com boicote sandy junior anunciam novos shows apos ingressos esgotarem",
   "titulo": "Mesmo com boicote, Sandy & Junior anunciam novos shows após ingressos esgotarem",
   "fonte": "TV Pop",
@@ -28190,6 +28102,92 @@
   "detectadoEm": "2026-12-21T14:23:16.077471+00:00",
   "tags": [
    "congresso"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "fonte:ticketmaster.com.br/event/flavio-venturini-e-beto-guedes-tokio-marine-hall",
+  "titulo": "Tokio Marine Hall: Flavio venturini e beto guedes tokio marine hall",
+  "fonte": "Tokio Marine Hall",
+  "link": "https://www.ticketmaster.com.br/event/flavio-venturini-e-beto-guedes-tokio-marine-hall",
+  "publicado": "2026-12-21T14:45:32.148913+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "fonte oficial: tokiomarine",
+  "detectadoEm": "2026-12-21T14:45:32.148913+00:00",
+  "enviado": false
+ },
+ {
+  "id": "festival interlagos 2027 datas do evento foram definidas para maio",
+  "titulo": "Festival Interlagos 2027: datas do evento foram definidas para maio",
+  "fonte": "MOTOO",
+  "fonteUrl": "https://www.motoo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSklRYVVqQV9lNWctUEFwNWJWaldNdEVJYzh2dXhfSkVuZUZfZVR2Z1o5QjZjbEgxNEVTVzlVbWRERV9PZUh0NlZrUmJxa1FHa0VwR2RDWDN6T0xUdzFoSFBYaE81MkpwSlBPT0hwRHVQTjkyNEg0MUNKSlJhU1k2LXFZY3JfQ0NHRDh1Mzg5T2lWN0syM3FN?oc=5",
+  "publicado": "2026-12-21T14:05:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival Interlagos 2027",
+  "detectadoEm": "2026-12-21T14:41:35.403934+00:00",
+  "tags": [
+   "festival-musica",
+   "l-interlagos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sandy e junior anunciam seis novas datas de shows da dupla em sao paulo",
+  "titulo": "Sandy e Junior anunciam seis novas datas de shows da dupla em São Paulo",
+  "fonte": "Stylo FM",
+  "fonteUrl": "https://stylofm.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY01iNWJWX0FEclJDVWhPUm0wVGZUeGJoV2dFSDN2VmVxSDFpTlp0STA0M1JXcU56anVSNlVpZU5YR21OenVYMHVWb3hyQ3hjYlA5emxZeklrN1ctMDhSenRtamdWem9SUEtGMlN0T09QYWRocERUQzFFRmRKNnh4MVYxY09OSzVQZURJTkEwamhqXzY5S2EwUnNDSWNxUXdfS0huaTI4NHBCSHp0R3B2OFROTFMxZTA?oc=5",
+  "publicado": "2026-12-21T11:21:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-21T14:44:30.033557+00:00",
+  "artista": "Sandy e Junior",
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "f-extra",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "luan santana encerra turne registro historico no brasil com mais de 40 mil fas e",
+  "titulo": "Luan Santana encerra turnê “Registro Histórico” no Brasil com mais de 40 mil fãs em São Paulo",
+  "fonte": "Tua Rádio",
+  "fonteUrl": "https://www.tuaradio.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcVpNcFhLQURicklBN3VsZWlPODJWNG9URXFfdFI3Z2NHVTl0eFlJbDRNVTI3OFQ2cEl5WFFCVFVZb0hIOXdHVWwwN0F1TXBCZkdpNlpYNEEzR3JkRnY5TWhKeEgtTDdaUGUyTUNPamNNOWN6MXM3di1rUHppTVA4Yk1vUzZHYjlCMFNRYV9GbW5tNEpLWHdTeHQtdVVSeXBhaDFxTG5HLXhhX3dPTkVYbDh6aUpRN0I3emtKMWhtSnZObjJoLWFmSG1MWnE5blV2YWRBUkkyUThZNkVzTlB5b2JCcHdES1NLWlE?oc=5",
+  "publicado": "2026-12-21T03:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-21T14:45:08.131018+00:00",
+  "artista": "Luan Santana",
+  "tags": [
+   "sertanejo",
+   "f-balanco",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "luan santana realiza penultimo show da turne registro historico no pacaembu em s",
+  "titulo": "Luan Santana realiza penúltimo show da turnê “Registro Histórico” no Pacaembu, em São Paulo",
+  "fonte": "BH 24 Horas",
+  "fonteUrl": "https://bh24horas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeDkwTjFRSzVQZmNGT2Yxb3k1dVk2YTYzMDRmRnZxbWtqczN6WVVVMGsyTHBhVG1zYlFHdWRYOGtyM0Z3VW1pbEhXZ05JRnJrb2M2RXMzU0RrejF1N3lVYXZJZjRLc3N4UExYaVpZZmxXU3pLVEJyZXJtWXlzakRVZUd2TW5PUmlWMld2TDN3WTdhb0FFbjNQNTQtVVpvS1BZcTZOOFl3Tk9oelA1bzRLN2lrLWdERFphR1dZczdIaGp2QQ?oc=5",
+  "publicado": "2026-12-21T14:05:30+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-21T14:45:08.131326+00:00",
+  "artista": "Luan Santana",
+  "tags": [
+   "sertanejo",
+   "l-pacaembu"
   ],
   "enviado": false
  }
