@@ -1,23 +1,5 @@
 [
  {
-  "id": "sim sao paulo encerra edicao de 2026 e articula associacao de casas de shows",
-  "titulo": "SIM São Paulo encerra edição de 2026 e articula associação de casas de shows",
-  "fonte": "Brasil Inovador",
-  "fonteUrl": "https://brasilinovador.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUDdOcnF5Y0hRa1FUd1BPRXpURGlkNlVfb0FYeGlsNUY4TWpqay1hYzR0dVFJcy0zYVR6QTNfRThZaG9pRGZjZ2kzV0Q2dURIUUJzUXF2eGNXYWg0QUlXUTZBbUEtWnBpUWxPdm1qOWNRWWtiN3hvckFzQUdFZGRBRFJBRUhlM0FQZWpvb1BCcDdGQVFyeVI4VHoya0oweHlSbHA5S3p0UDZNWUk?oc=5",
-  "publicado": "2026-12-06T04:35:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Fórmula E São Paulo 2027",
-  "detectadoEm": "2026-12-06T05:21:22.381342+00:00",
-  "tags": [
-   "f-balanco",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "ed sheeran em sp show de um homem so tem hits em loop e muito co",
   "titulo": "Ed Sheeran em SP: show de um homem só tem hits em loop e muito co",
   "fonte": "Billboard Brasil",
@@ -28182,6 +28164,28 @@
   "tags": [
    "pop-br",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "alanis morissette abre vendas de ingressos para data extra de espetaculo em sao ",
+  "titulo": "Alanis Morissette abre vendas de ingressos para data extra de espetáculo em São Paulo",
+  "fonte": "Estação Nerd",
+  "fonteUrl": "https://estacaonerd.com",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVmxEZ1lzSW9fNkFPSER1MWZEcXJpUExHbG1JS01lWDFUb3N6M01zTTZHOXdzTWRPMDFhZDdPVDItUnE5OWR2amFubFBzT0NZenk5NFBKaGozYkhQU3VUbE5vUDRSZ3JkTmFHWlJCWU9aTkNNZHFXU3hqZTl5c3JHX19pVVNrMnZHdkwzT3NwR0hiREZKSnQ2N2JSQTJrb2lHQkN4V3oxTWVGVUIweDRz?oc=5",
+  "publicado": "2026-12-21T12:10:20+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-21T12:21:34.458497+00:00",
+  "tipoAlerta": "mudanca-data",
+  "anuncio": true,
+  "linkReal": "https://estacaonerd.com/alanis-morissette-abre-vendas-de-ingressos-para-data-extra-de-espetaculo-em-sao-paulo/",
+  "tags": [
+   "teatro",
+   "f-venda",
+   "f-extra",
+   "l-capital"
   ],
   "enviado": false
  }
