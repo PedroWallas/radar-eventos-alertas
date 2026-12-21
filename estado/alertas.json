@@ -1,23 +1,5 @@
 [
  {
-  "id": "sleeping with sirens show unico em sao paulo no dia 13 de dezembro",
-  "titulo": "Sleeping With Sirens : show único em São Paulo no dia 13 de dezembro",
-  "fonte": "Cultura em Peso",
-  "fonteUrl": "https://culturaempeso.com",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcHJFWjJwWU91OS14ZkJOdWNzbzRjY1pYeXN4Q1B5SDRJR0l1LWdpMU1zUnVFSk5FVzlaYVd2ZDJRRmJUUFkyMWs1M3phdDV0WGJhRm5Wb0RtVWFQd29FSng0MTRicE1sWUdldkdqTEh2dU03dTFsbS1vZ0psMUtaQTJDcmtSVGIxNlhRbjNBdVAzYWN2TTliNQ?oc=5",
-  "publicado": "2026-12-07T13:15:55+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-12-07T13:30:44.756948+00:00",
-  "anuncio": true,
-  "tags": [
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "ccxp26 globo anuncia novidades de avenida brasil 2 filme sobre marta e copa do m",
   "titulo": "CCXP26: Globo anuncia novidades de Avenida Brasil 2, filme sobre Marta e Copa do Mundo Feminina 2027",
   "fonte": "agitomax",
@@ -28195,5 +28177,26 @@
   ],
   "enviado": false,
   "naFila": true
+ },
+ {
+  "id": "parque no vale do paraiba a 3h de sao paulo prepara ano novo para 20 mil pessoas",
+  "titulo": "Parque no Vale do Paraíba, a 3h de São Paulo, prepara Ano Novo para 20 mil pessoas com shows gratuitos e espetáculo de fogos de baixo ruído para receber 2027",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPTmozM0twR1NyQm1jUHBYWE9RSmNKanJLYjY2TVJPS3JJalNtVC1WenNPMG9fdjFfZWdEZzhPNmMtby1MMk9XRFRON1h3OU9zM2UwcFRVVnZ0dUpFYm5ya253ZWZwR3dvUWxkWG1yLUppbTFLbG90WVNLLS1HdFBsU1ltM3ltS2cyU1FEN1hZTDVLWmc1VHpvNmQyM1owZ18xQVhIRlA4ekw5TUJLNWtjdGZPTW9nOWFfaXg1SFNTel9SanVfT25QTGJETFJyVTFsMmxuTnQxZUhodnMwZDFLMVA5RnZHcGxZOTVUSVkwbU9nR1Z2cUMwT1hUZUpuNGNZQ0R6OWx5VWFMLTVyeDJ6di11eFg1b0ZoRkFF?oc=5",
+  "publicado": "2026-12-21T23:06:43+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Festival de Inverno Campos do Jordão 2027",
+  "detectadoEm": "2026-12-21T23:33:22.908601+00:00",
+  "tags": [
+   "show-gratis",
+   "teatro",
+   "parques",
+   "gratuito",
+   "reveillon",
+   "l-capital"
+  ],
+  "enviado": false
  }
 ]
