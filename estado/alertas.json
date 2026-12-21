@@ -1,26 +1,5 @@
 [
  {
-  "id": "o instituto nacional de meteorologia inmet emitiu neste domingo 6 um alerta lara",
-  "titulo": "🌧️ O Instituto Nacional de Meteorologia (Inmet) emitiu, neste domingo (6), um alerta laranja de perigo para tempestades em 578 municípios do estado de São Paulo, incluindo a capital e todas as cidades da Região Metropolitana.\n\nO aviso é válido até as 23h59 deste domingo e prevê chuva de até 60 milímetros por hora, ventos que podem chegar a 100 km/h e possibilidade de queda de granizo.\n\nSegundo o Inmet, há risco de corte de energia elétrica, queda de árvores e alagamentos. O alerta ocorre em um dia de grande movimentação na capital, que recebe a segunda fase da Fuvest, o último dia da CCXP e o festival Primavera Sound.\n\nA instabilidade deve continuar na segunda-feira (7). A previsão é de chuva intercalada com períodos de sol, temperaturas entre 18°C e 25°C e novas pancadas acompanhadas de raios e rajadas de vento que podem superar 50 km/h.\n\nFonte: g1\n\n📷 Canva\n\n#AlertaDeTempestade #ChuvaEmSP #DefesaCivil\n#G7News",
-  "fonte": "Facebook",
-  "fonteUrl": "https://www.facebook.com",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVlo4MzM3R2dfdy1CUWhVSHVBYU5BaXBPU3RrN24tLTNSNnZFaUpkQW5aZ2U3a214ZjBDbWFuRzJtUHRsYlVDcEJwZzIxT29QZ1RtZG9DTTFXQzhkNW84bGVWQXJfX3FmSkxPbHdrb0FvVnFtUEQ5dlI0aU5qOHlYbl82ZDZSczFINTNoMjBWX2d2Nm0xZHlzWU1GNzJNMFBRY042RXE3anNnM3RsbFpPU05JU3prZndJNU5nYU5hMnFYZ1VYMTdBZnBfeUo1Zm5oM2pFOGJJYw?oc=5",
-  "publicado": "2026-12-06T14:45:56+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-12-07T08:40:52.193585+00:00",
-  "tags": [
-   "primavera",
-   "geek",
-   "prova",
-   "chuva",
-   "calor-frio",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "ventos fortes assustam moradores de taboao da serra embu das artes e regiao nest",
   "titulo": "Ventos fortes assustam moradores de Taboão da Serra, Embu das Artes e região nesta segunda-feira",
   "fonte": "Jornal SP Repórter News",
@@ -28187,6 +28166,25 @@
    "pop-br",
    "f-venda",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "big thief confirma primeiro show no brasil para maio de 2027 no c6 fest",
+  "titulo": "Big Thief confirma primeiro show no Brasil para maio de 2027 no C6 Fest",
+  "fonte": "Teoria Cultural",
+  "fonteUrl": "https://www.teoriacultural.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdVV4T1JNdndsT2F0N1dRVUVDcE01d0lFUmZRYWtkcHpPaHNDZmNRTlNxRVBocnlsdE5Qb0ZuQ2lNRHhpanJSdUMxTXRCVE85UmRQN1FmVzFMeGhMeDEwRUZsT0IwMGVpdkl0REpnVldzOWZYQkk0N05MVmJfUDhBVWlMc1UwWXMxb0NEbk00ZW5IMFN4YnozMzJITl9ZV2phMEdtQkRhZl9IYkdrWkFF?oc=5",
+  "publicado": "2026-12-21T20:17:32+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-21T20:20:53.333444+00:00",
+  "anuncio": true,
+  "tags": [
+   "festival-musica",
+   "f-anuncio",
+   "show-outros"
   ],
   "enviado": false
  }
