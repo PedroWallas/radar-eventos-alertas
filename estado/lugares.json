@@ -5474,6 +5474,11 @@
 "lat":-23.55826,
 "lng":-46.66595
 },
+"onovolab|sao carlos":{
+"b":"Núcleo Residencial Sílvio Vilari",
+"lat":-22.02496,
+"lng":-47.89373
+},
 "openbar club|sao paulo":{
 "b":"Vila Madalena",
 "lat":-23.55814,
@@ -7374,6 +7379,11 @@
 "b":"Pimentas",
 "lat":-23.45558,
 "lng":-46.42101
+},
+"tardezinha dos paredoes|sao paulo":{
+"b":"Vila Maria",
+"lat":-23.52414,
+"lng":-46.59461
 },
 "teatro apcd|sao paulo":{
 "b":"Carandiru",
