@@ -1,24 +1,5 @@
 [
  {
-  "id": "em 6 dias sao paulo acumulou 10 do esperado de chuvas para dezembro",
-  "titulo": "Em 6 dias, São Paulo acumulou 10% do esperado de chuvas para dezembro",
-  "fonte": "Metrópoles",
-  "fonteUrl": "https://www.metropoles.com",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNGxKc005NEFNRXVWYVpXcWs0X2R2WWdPbGRsc0JKOTBPY3VHdWtReF8xV0dlM05ibjhiaUpHQ1BlQTF1aWdpQ1pHdWMtN1hkdC1pQ19UalZjbGhoZWI5S2tybEphaWp1WnFsWXZYcHlpYlAwQzBmZGJkMGRhRkNjTmZ1bUZiTlJQeU1nSE5yYWZKeHhoZVJXcWQ4V1IzWGViSkt4YVdiOA?oc=5",
-  "publicado": "2026-12-07T01:13:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-12-07T01:20:55.875415+00:00",
-  "tipoAlerta": "ruptura",
-  "linkReal": "https://www.metropoles.com/sao-paulo/em-6-dias-sao-paulo-acumulou-10-do-esperado-de-chuvas-para-dezembro",
-  "tags": [
-   "chuva",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "wesley safadao celebra 10 anos de sua estreia no jaguariuna rodeo festival",
   "titulo": "Wesley Safadão celebra 10 anos de sua estreia no Jaguariúna Rodeo Festival",
   "fonte": "Gshow",
@@ -28188,6 +28169,27 @@
   "tags": [
    "sertanejo"
   ],
+  "enviado": false
+ },
+ {
+  "id": "barometro ubrafe spturis aponta impacto economico recorde de r 14 7 bilhoes dos ",
+  "titulo": "Barômetro UBRAFE/SPTuris aponta impacto econômico recorde de R$ 14,7 bilhões dos eventos B2B em São Paulo em 2026",
+  "fonte": "castilhosp.com.br",
+  "fonteUrl": "https://castilhosp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPclZuN01vY1FCaS1FX1FxajU2cDdRQkNhbDltQ1JPUGJKSjVRVE03UEVib0twakg0OEU1cDAybC1HYVc2NlJxeF81aVNSb1oyMERJYzlUamtvWU1LbFZHam9DaEJUbWRMTmFEcFJ1b0ZKMWVBZVRIaFVZU0xSMnFzQ0RJaHllNW53NHVNZjYxNnRTaFFsMzVabVQxU2tCdXYwYlF1SGZPY3lWUHZjU2ZLVHFnNHdydURjRXNNdC1JWUpOOGRGQW44ZTRQQklfVEVFNWdpeA?oc=5",
+  "publicado": "2026-12-21T18:48:46+00:00",
+  "prioridade": "COMERCIAL+",
+  "rotulo": "🏨 Hotelaria em SP: ocupação e demanda",
+  "busca": "feira de hotelaria São Paulo",
+  "detectadoEm": "2026-12-21T19:11:20.708657+00:00",
+  "tags": [
+   "corporativo",
+   "setor-eventos",
+   "turismo-sp",
+   "f-balanco",
+   "l-capital"
+  ],
+  "repetida": true,
   "enviado": false
  }
 ]
