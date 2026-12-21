@@ -1,14 +1,5 @@
 {
  "chaves": [
-  "reveillon da paulista tera shows de joelma alcione pericles e jao gs noticias",
-  "saude distribuira 25 mil doses da vacina contra mpox a partir de sexta gs noticias",
-  "camara eleva verba de gabinete para quase r 200 mil e libera airbnb e assentos vip em voos",
-  "slayer em sp como foi o show e o setlist",
-  "cantora alanis morissette confirma nova apresentacao em sao paulo em novembro",
-  "sp registrou na quarta feira o 3o maior volume de chuva em um dia de dezembro na historia",
-  "creative squad volta ao ep games para participar da segunda edicao do evento em campinas",
-  "sessao da camara de rio preto tem confusao durante votacao de 14 projetos",
-  "trecho da br 153 em rio preto concentra um terco dos acidentes em quase 140 km",
   "toyota corolla deck a picape hibrida que chega em 2027 para entrar na briga de um dos segmentos mais disputados do brasil",
   "cephas abre 2 mil vagas em 4 cursos de qualificacao gratuitos e ead",
   "conheca maresias terra de gabriel medina e estreante na elite mundial de surfe em 2027",
@@ -4999,10 +4990,19 @@
   "verao comeca com calor de 36c e alertas de chuva no brasil",
   "sofitel novo hotel de luxo em ipanema vira aposta do btg pactual para atrair clientes de alta renda",
   "novo treinador do flamengo anuncia quatro auxiliares para nova comissao tecnica a partir de 2027",
-  "reveillon 2027 estacionamento sera proibido em trechos de 29 vias de copacabana e do leme confira"
+  "reveillon 2027 estacionamento sera proibido em trechos de 29 vias de copacabana e do leme confira",
+  "verao e el nino regiao de prudente tem previsao de ate 30 de chuva acima da media segundo especialista",
+  "45 municipios do parana ficam fora de repasse extra do fundeb em 2027",
+  "praca ouro preto e entregue a populacao do jardim ismenia",
+  "verao comeca nesta segunda 21 e semana do natal pode ter 36c no vale e no litoral norte",
+  "ignacio vazquez ficha argentina e 2027 campo analitico",
+  "festejo de sao sebastiao 2027 movimenta urucui com dez dias de fe cultura e show nacional de thiago brado",
+  "amuzu revela sondagem do cruzeiro para a proxima temporada",
+  "feliz sbc reune milhares de pessoas no paco e tem shows ate 1o de janeiro",
+  "rodizio em sp esta suspenso veja quando volta"
  ],
  "iniciado": true,
- "ultimaExecucao": "2026-12-21T10:52:05.961606+00:00",
+ "ultimaExecucao": "2026-12-21T11:04:06.426087+00:00",
  "agendaAte": "2026-12-18T16:03:44+00:00",
  "cidadeAte": "2026-12-21T10:13:45",
  "avisados": {
@@ -5336,5 +5336,5 @@
   }
  },
  "avisadosSemeado": true,
- "resumoEm": "2026-12-20T17:00:00-03:00"
+ "resumoEm": "2026-12-21T08:00:00-03:00"
 }

@@ -1,22 +1,5 @@
 [
  {
-  "id": "panini expande universos e anuncia nova fase dos vingadores na ccxp26",
-  "titulo": "Panini expande universos e anuncia nova fase dos Vingadores na CCXP26",
-  "fonte": "CCXP",
-  "fonteUrl": "https://ccxp.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83elY2dHB4ejBIZk1MdDd5Nlg2aVJmeF9OV0JpcEFwTEo5N195bG10WXZJUm56Z1VyYkM5dUk5aXM5aGwwOTktdmJaelVNWllFTXJwbg?oc=5",
-  "publicado": "2026-12-06T01:30:21+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-12-06T02:20:59.004224+00:00",
-  "tags": [
-   "f-anuncio",
-   "outros"
-  ],
-  "enviado": true
- },
- {
   "id": "aniversario de mongagua tera show gratuito de danilo davi neste domingo 6",
   "titulo": "Aniversário de Mongaguá terá show gratuito de Danilo & Davi neste domingo (6)",
   "fonte": "BS9",
@@ -28186,6 +28169,22 @@
    "transito",
    "f-cancel",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "festejo de sao sebastiao 2027 movimenta urucui com dez dias de fe cultura e show",
+  "titulo": "Festejo de São Sebastião 2027 movimenta Uruçuí com dez dias de fé, cultura e show nacional de Thiago Brado",
+  "fonte": "Cidadesnanet.com",
+  "fonteUrl": "https://cidadesnanet.com",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV2h1T0gyOWdLN09jWHcyYkhIS0hDZW5aM3gxd0Y5MTNDeWdCalc0Q211ZXlRV2s0MkhPWUczZUc2VWRXSEdXUmxBcjBtTU9ERTJRSldqTnRMbEZ0NGtCaE5oQmFIX042c1BTeGh6LS1HbGh4MmJZT01HQkZ6d0hTVU5ybzdXZ3ZReGtSSTZRUmZ3LWRZaF9XaDJJa1g2SnQ4VW1YY2tfanlsUHdJdUR0UHJ6NnhRdnR1RnFERThMV2podm1pQndoYXVRV3pqZ2EyN0Zfc3hUVVhNanhBLVZVR1BvSEp0RFk?oc=5",
+  "publicado": "2026-12-20T13:42:44+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José dos Campos 2027",
+  "detectadoEm": "2026-12-21T11:02:46.365889+00:00",
+  "tags": [
+   "show-outros"
   ],
   "enviado": false
  }
