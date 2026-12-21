@@ -1,40 +1,5 @@
 [
  {
-  "id": "registro historico de luan santana reune mais de 45 mil pessoas em penultimo sho",
-  "titulo": "“Registro Histórico” de Luan Santana reúne mais de 45 mil pessoas em penúltimo show da turnê",
-  "fonte": "Toca Cultural",
-  "fonteUrl": "https://www.tocacultural.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVF9zQjl6OTQ2S3JxOHhvQnpjclFWaGxKZkNpLTA2QzZLdkc0cHdQNl9NQVFDc1JZWWwzOEtMajJiWEx3OVZkQ2hhSDVaUERKWXVCT19ocHhSaFlLS2VMeUg0Wnd1VEdYQ3lRakxkYkYzSXU0aHVqcmJSZTd0SnkwX01nRFJZT3JycGFQaWYyTE4zdUhLeHVsNXZLQWVyTnVTd09tQldtaDlmVFUyVnduRXJrNVMtWDNoamxxVzc1c2VNeTkzcDVoZjBoQ1M4dC1sN1ZUa0syelRPTm5OUkhxcg?oc=5",
-  "publicado": "2026-12-06T21:32:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-06T22:12:53.656333+00:00",
-  "artista": "Luan Santana",
-  "tags": [
-   "sertanejo",
-   "f-balanco"
-  ],
-  "enviado": true
- },
- {
-  "id": "ccxp nao descarta venda e mercado diz diretor apos edicao com 300 mil pessoas",
-  "titulo": "CCXP não descarta venda: \"É mercado\", diz diretor após edição com 300 mil pessoas",
-  "fonte": "Exame",
-  "fonteUrl": "https://exame.com",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQTFGN1V3R0ZqaS1MMjh3M0w1MnBmaGczU0lLVFdUUDVuSEZLbExjdy0yQjBsdnl0S2xBb3dXcTZ5dV94eC10dFhHcjNNcDVBSklLNkx6Q1RxT0xmOUNWMXlhcmU1cC1ReVBtcW5kYXJTdVFXMHZXeURkbl81MjlvYXZQNHZ0bnMxQ3preW9FOU1wSllqVFB2NDRYamtpb3JWamc?oc=5",
-  "publicado": "2026-12-06T22:15:06+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-12-06T22:21:00.210886+00:00",
-  "linkReal": "https://exame.com/pop/ccxp-nao-descarta-venda-e-mercado-diz-diretor-apos-edicao-com-300-mil-pessoas/",
-  "tags": [
-   "geek"
-  ],
-  "enviado": true
- },
- {
   "id": "dispatch tera segunda temporada e decisoes dos jogadores vao influenciar a histo",
   "titulo": "\"Dispatch\" terá segunda temporada e decisões dos jogadores vão influenciar a história",
   "fonte": "BNews SP",
@@ -28184,6 +28149,41 @@
   "tags": [
    "teatro",
    "natal"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao sebastiao disponibiliza carnes do iptu 2027 nesta segunda feira",
+  "titulo": "São Sebastião disponibiliza carnês do IPTU 2027 nesta segunda-feira",
+  "fonte": "www.band.com.br",
+  "fonteUrl": "https://www.band.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWmw4WjI2eXpPbWFRU2JjOTh1U01qUzlodUVqLWpvd2dWU3NDbGwwME95clpsR3llVGszLTdZVGFpWXBuYUUzTXd4LWNBS2RkZUFBSGswRUpVYzBDUEZRNHdHazl6NTNRRFRCUWkwYU91XzViUmVDbHdBNVREYjFHN0VXZHpYcERxMjYzVnVOcU5SSmZodEVCNXlxY012RHN4bDctQ3o5YmplQ3RrbE1MU1lkYTh1TXM4c0Jv?oc=5",
+  "publicado": "2026-12-21T16:09:41+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Fórmula E São Paulo 2027",
+  "detectadoEm": "2026-12-21T17:02:38.296993+00:00",
+  "tags": [
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "calendario de eventos 2027 em sao paulo carnaval rodeios festivais e grandes sho",
+  "titulo": "Calendário de eventos 2027 em São Paulo: Carnaval, rodeios, festivais e grandes shows",
+  "fonte": "Agitossp",
+  "fonteUrl": "https://www.agitossp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeXFlb0lHSGxJNjc1cUdrcVNtYUN3SzdTemg3b3VaMjJwT3RoNkwtT2Q4WjF6NXQtenFtRWlLMElqN0JBQmVkeG90T1NqUTZDbS16RUZJTkRCZDVRLWRqSl8yQmptR2hfd3NFSEZYbUhta25aSWlmMjVUNjVWOGdEZnF5UHZtOUJhSlBRTmZzNDVUajdmUnV0NmJ2Y0w1ZS12c1Exc0JIamJBZUc0NWtuUw?oc=5",
+  "publicado": "2026-12-21T16:58:18+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Carnaval São Paulo 2027 blocos",
+  "detectadoEm": "2026-12-21T17:03:20.399378+00:00",
+  "tags": [
+   "carnaval",
+   "show-outros",
+   "festival-outros",
+   "l-capital"
   ],
   "enviado": false
  }
