@@ -1,22 +1,5 @@
 [
  {
-  "id": "ccxp26 panini anuncia skinbreaker the darkness big game e novos quadrinhos indep",
-  "titulo": "CCXP26 | Panini anuncia Skinbreaker, The Darkness, Big Game e novos quadrinhos independentes para 2027",
-  "fonte": "jwave.com.br",
-  "fonteUrl": "https://www.jwave.com.br",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUi1aTzBGR25oaVJ6YU9OT1RzNm1ZbGhFX3Z2Z3l0dW1JeFdJdUF5TksyOXpUMk03Zk9ONmwtRDhFc1JXcE5SVXZIcjNJczdlcHlMZHoyM2VvNEJRMmtLNXU5MDJXdVRQNVk2UEw2cWhNc0RHZGZHazZLTHpPbFRsMnNjblJIZzNHbE5QUUxFcnhyY3IyMTJmVV9sWlhzcGdtU2tUVmVLd25Wd0xrZ0dGT0lDdjl2ZmVpRGY3aEt6WUZHdHU5dVNvZDNqZEg?oc=5",
-  "publicado": "2026-12-06T08:48:49+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "Brasil Game Show 2027",
-  "detectadoEm": "2026-12-06T09:01:17.634341+00:00",
-  "tags": [
-   "geek",
-   "f-anuncio"
-  ],
-  "enviado": true
- },
- {
   "id": "yung lean faz show unico no brasil neste domingo em interlagos",
   "titulo": "Yung Lean faz show único no Brasil neste domingo, em Interlagos",
   "fonte": "Espaço do Povo",
@@ -28184,6 +28167,23 @@
    "transito",
    "interdicao",
    "l-norte"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "antena 1 brasil estreia nesta segunda feira sorocaba e jundiai contam com novida",
+  "titulo": "Antena 1 Brasil estreia nesta segunda-feira; Sorocaba e Jundiaí contam com novidades na faixa estendida do FM",
+  "fonte": "Tudo Rádio",
+  "fonteUrl": "https://tudoradio.com",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORy1lWWRrWWVQc0VvQm42dHpFQy1KNDVGTG93UHFSb3F1RE12dWR2NGQyRWdEUEtxd09JV3cza2YyU2hYUGtqUzlSclM2VzV3U0lxSnVodDdEOEhkWVhEZlMweDRRcGg1Qm5YbEdDWFAxSW5fVTczYW9mQVdjamM3Nk5oMllQUTdNekJ5Ung2ZV9kc2VtcHhVYnNmQnM0YkE5aFowclpCX2VZRm14ZlRXMUdObDRQbFJyNHdCaHZZdjM1NWtoSmwyOE0yS2trazVmNGJWRzYyQnpMYTZucWkwMXI5bw?oc=5",
+  "publicado": "2026-12-21T09:11:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Sorocaba 2027",
+  "detectadoEm": "2026-12-21T12:43:00.788534+00:00",
+  "tags": [
+   "l-interior",
+   "outros"
   ],
   "enviado": false
  }
