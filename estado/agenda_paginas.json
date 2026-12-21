@@ -5019,6 +5019,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:IICONCIZOO-814454":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:III-cima-801721":{
 "e":[],
 "em":"2026-12-03"
@@ -5211,6 +5215,10 @@
 "e3:a-ansiedade-e-seus-impactos-na-vida-814877":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:a-arte-do-escalda-pes-818563":{
+"e":[],
+"em":"2026-12-21"
 },
 "e3:a-atuacao-do-dalic-e-a-importancia-do-avamec-e-lattes-na-trajetoria-academica-805997":{
 "e":[],
@@ -6437,6 +6445,10 @@
 "e":[],
 "em":"2026-12-18"
 },
+"e3:amigo-secreto-818561":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:amigo-secreto-ano-novo-816200":{
 "e":[],
 "em":"2026-12-07"
@@ -6895,6 +6907,10 @@
 "e3:aniversario-818528":{
 "e":[],
 "em":"2026-12-20"
+},
+"e3:aniversario-818600":{
+"e":[],
+"em":"2026-12-21"
 },
 "e3:aniversario-alice-2-anos-812399":{
 "e":[],
@@ -10188,6 +10204,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:casamentos-818560":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:catequese-2027-805580":{
 "e":[
 {
@@ -10304,6 +10324,10 @@
 "e3:ceia-de-natal-817584":{
 "e":[],
 "em":"2026-12-14"
+},
+"e3:ceia-de-natal-na-aldeia-pena-branca-818568":{
+"e":[],
+"em":"2026-12-21"
 },
 "e3:ceia-virada-de-ano-817843":{
 "e":[],
@@ -11412,6 +11436,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:clube-de-leitura-acenda-a-luz-818566":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:clube-de-leitura-em-logoterapia-810979":{
 "e":[],
 "em":"2026-12-03"
@@ -12373,6 +12401,21 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:confradamari-818577":{
+"e":[
+{
+"cidade":"São Paulo",
+"fim":"2026-12-22",
+"inicio":"2026-12-21",
+"local":"R. Coelho Lisboa, 430",
+"nome":"Confra da Mari 2026",
+"tipo":"Curso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/confradamari-818577/"
+}
+],
+"em":"2026-12-21"
+},
 "e3:confrafec-2026-811612":{
 "e":[],
 "em":"2026-12-03"
@@ -13051,6 +13094,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:congresso-de-ciencias-farmaceuticas-e-inovacao-em-saude-818573":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:congresso-de-coluna-815933":{
 "e":[],
 "em":"2026-12-05"
@@ -13496,6 +13543,10 @@
 "e3:convite-casamento-816190":{
 "e":[],
 "em":"2026-12-06"
+},
+"e3:convite-colacao-grau-818595":{
+"e":[],
+"em":"2026-12-21"
 },
 "e3:convite-de-defesa-de-tcc-814694":{
 "e":[],
@@ -16700,6 +16751,10 @@
 "e":[],
 "em":"2026-12-09"
 },
+"e3:emergencias-para-consultorios-medicos-818596":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:emersao-812431":{
 "e":[],
 "em":"2026-12-03"
@@ -17421,6 +17476,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:entre-elas-818579":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:entre-elas-deus-e-propositos-811090":{
 "e":[],
 "em":"2026-12-03"
@@ -17950,6 +18009,10 @@
 "e3:evento-para-modelo-de-formularios-813828":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:evento-principal-30-anos-do-signwriting-no-brasil-main-event-30-years-of-signwriting-in-brazil-818591":{
+"e":[],
+"em":"2026-12-21"
 },
 "e3:evento-test-e-770270":{
 "e":[],
@@ -19588,6 +19651,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:formatura-geovanna-818592":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:formatura-halvaro-joel-805064":{
 "e":[],
 "em":"2026-12-03"
@@ -20413,6 +20480,21 @@
 "e3:holy-fest-2027-818009":{
 "e":[],
 "em":"2026-12-16"
+},
+"e3:holy-fest-2027-we-belong-franca-818588":{
+"e":[
+{
+"cidade":"Franca",
+"fim":"2027-02-10",
+"inicio":"2027-02-05",
+"local":"Franca",
+"nome":"Holy fest 2027 - We belong (Franca)",
+"tipo":"Curso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/holy-fest-2027-we-belong-franca-818588/"
+}
+],
+"em":"2026-12-21"
 },
 "e3:homenaje-a-la-vida-y-obra-del-exclame-bogota-jaime-castro-816098":{
 "e":[],
@@ -21855,6 +21937,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:ii-encontro-nordestino-de-xadrez-feminino-edicao-ifpb-818574":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:ii-encuentro-latinoamericano-territorios-como-dialogos-de-saberes-797208":{
 "e":[],
 "em":"2026-12-03"
@@ -23159,6 +23245,10 @@
 "e":[],
 "em":"2026-12-16"
 },
+"e3:inscricao-para-comidas-818586":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:inscricao-para-o-lanttef-convida-palestra-rev-dr-augustine-pamplany-812676":{
 "e":[],
 "em":"2026-12-03"
@@ -23217,6 +23307,10 @@
 "e3:inscricoes-reforco-ideal-816380":{
 "e":[],
 "em":"2026-12-08"
+},
+"e3:instalacao-e-posse-ir-cliver-abner-818587":{
+"e":[],
+"em":"2026-12-21"
 },
 "e3:instalacao-e-posse-ir-matheus-magalhaes-817923":{
 "e":[],
@@ -24303,6 +24397,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:jubacem-818597":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:jueves-de-observacion-812886":{
 "e":[],
 "em":"2026-12-03"
@@ -24388,6 +24486,10 @@
 "e3:karolin-813646":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:kato56-818562":{
+"e":[],
+"em":"2026-12-21"
 },
 "e3:kerigma-retiro-de-silencio-743431":{
 "e":[],
@@ -25278,6 +25380,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:maximus-avante-1-edicao-812729":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:maya-1-aninho-811745":{
 "e":[],
 "em":"2026-12-03"
@@ -25666,6 +25772,10 @@
 "e3:minha-escola-tem-historia-814551":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:minha-formatura-818580":{
+"e":[],
+"em":"2026-12-21"
 },
 "e3:minha-nova-versao-r-b-e-817984":{
 "e":[],
@@ -26501,6 +26611,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:neon-caos-818583":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:neon-reveillon-808974":{
 "e":[],
 "em":"2026-12-03"
@@ -26954,6 +27068,10 @@
 "e3:o-papel-da-auxiliar-da-educacao-infantil-muito-alem-de-cuidar-812252":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:o-papel-do-municipio-na-protecao-integral-e-na-garantia-dos-direitos-de-criancas-e-adolescentes-818581":{
+"e":[],
+"em":"2026-12-21"
 },
 "e3:o-pastel-da-serra-806618":{
 "e":[],
@@ -27660,6 +27778,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:overcamp-guarulhos-818589":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:ozbekiston-yosh-diplomatiya-markazi-rahbarlari-bilan-uchashuv-807595":{
 "e":[],
 "em":"2026-12-03"
@@ -27839,6 +27961,10 @@
 "e3:palestra-gestao-do-estresse-e-prevencao-de-riscos-psicossociais-no-ambiente-comercial-807086":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:palestra-gestao-processo-industrial-818585":{
+"e":[],
+"em":"2026-12-21"
 },
 "e3:palestra-hands-of-justice-comunicacao-preventiva-807309":{
 "e":[],
@@ -28122,6 +28248,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:pei-alem-do-obvio-da-crianca-ao-plano-818576":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:peim-816322":{
 "e":[],
 "em":"2026-12-08"
@@ -28319,6 +28449,10 @@
 "e":[],
 "em":"2026-12-09"
 },
+"e3:pilates-no-parque-818571":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:pilot-oxford-conference-732420":{
 "e":[
 {
@@ -28460,6 +28594,10 @@
 "e3:por-uma-causa-811303":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:porco-818578":{
+"e":[],
+"em":"2026-12-21"
 },
 "e3:porfiria-academy-conhecimento-que-transforma-817290":{
 "e":[],
@@ -29524,6 +29662,10 @@
 "e":[],
 "em":"2026-12-12"
 },
+"e3:reciclagem-de-porteiro-818599":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:recital-de-final-de-ano-2026-802404":{
 "e":[],
 "em":"2026-12-03"
@@ -30055,6 +30197,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:retiro-polo-embratel-2026-818569":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:retiro-reconectados-2027-816795":{
 "e":[],
 "em":"2026-12-09"
@@ -30341,6 +30487,10 @@
 "e3:revista-nexus-interdisciplinares-v1n4-2-816118":{
 "e":[],
 "em":"2026-12-06"
+},
+"e3:rezo-aya-vida-818570":{
+"e":[],
+"em":"2026-12-21"
 },
 "e3:rh-amigo-oculto-816417":{
 "e":[],
@@ -32278,6 +32428,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:soltura-uniformizada-por-hesrai-maria-818601":{
+"e":[],
+"em":"2026-12-21"
+},
 "e3:som-cena-813391":{
 "e":[],
 "em":"2026-12-03"
@@ -34178,6 +34332,10 @@
 "e3:universo-ateneu-a2917069-e077-4ab9-98d8-837748d73192-812353":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:universo-geek-bj-818594":{
+"e":[],
+"em":"2026-12-21"
 },
 "e3:universo-theia-815353":{
 "e":[],
@@ -36203,6 +36361,10 @@
 "e3:xv-da-sthela-810907":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:xv-da-yasmim-818572":{
+"e":[],
+"em":"2026-12-21"
 },
 "e3:xv-jornada-de-cuidados-paliativos-do-hospital-do-cancer-e-i-jornada-de-cuidados-paliativos-814338":{
 "e":[],

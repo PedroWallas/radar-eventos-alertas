@@ -3525,6 +3525,11 @@
 "lat":-23.51873,
 "lng":-46.67669
 },
+"franca|franca":{
+"b":"",
+"lat":-20.53818,
+"lng":-47.40098
+},
 "freak house|sao paulo":{
 "b":"Vila Dom Pedro I",
 "lat":-23.5898,
@@ -6058,6 +6063,11 @@
 "b":"Morro dos Ingleses",
 "lat":-23.57014,
 "lng":-46.64415
+},
+"r coelho lisboa 430|sao paulo":{
+"b":"Vila Azevedo",
+"lat":-23.54801,
+"lng":-46.57206
 },
 "r comendador j de matos 429|sao paulo":{
 "v":2,
