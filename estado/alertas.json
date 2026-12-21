@@ -1,42 +1,5 @@
 [
  {
-  "id": "chuva e ventania deixam 302 mil sem luz em sp veja video",
-  "titulo": "Chuva e ventania deixam 302 mil sem luz em SP Veja vídeo",
-  "fonte": "Metrópoles",
-  "fonteUrl": "https://www.metropoles.com",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa1FYREx6cVhveU0yQzF3WUxMdkVWdmYycVpSb05BTHhYM1dnWUVkLXhxSURMQ2NQOEx6SFZSVV9rWjE2T1d1OGZQblpad0pmV3hGWFF1MGFyeEVYUE5XeTE1cGtQWV8ta1R2WGRHOG9lQzQxLW5EVGxMWllrTmc5ZXhCMXVRTUE1aTVaM3JTY3JSbk0zMU5FbE9RaEJxR1hkUWt4cw?oc=5",
-  "publicado": "2026-12-07T09:27:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "apagão falta de energia São Paulo",
-  "detectadoEm": "2026-12-07T10:30:55.197526+00:00",
-  "tipoAlerta": "ruptura",
-  "tags": [
-   "chuva",
-   "energia",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
-  "id": "em turne de 50 anos de carreira djavan transforma show em noite de amor e emocao",
-  "titulo": "Em turnê de 50 anos de carreira, Djavan transforma show em noite de amor e emoção em Maceió",
-  "fonte": "Já é Notícia",
-  "fonteUrl": "https://www.jaenoticia.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa3V1ZUNBUWNVamNHRXJ6bFdYVExKX3VqRlFub2xEckpaOGdGVHpLdVdXakJfVmJMMG9GMW0xc3BzcERTVjBDTEJrb09ObGpRSElwQXFXVXpBNk1KMS0wSmxIT0tUNDEwaUNfMGVJZDVuajlQLVNWa3lrY09WcHh1UG9EQ1F6WlBjelduY1ZFUlU2Y0NZRkRLLXlhbFBGSTJRU2hXX1BZX1VqRkYtTHVLTnNaSzVNOGVUMTJrMmdYRmlUSDdFYl84NjZIYl9PRG1LSm1vYTNORXNHZE1sRkpkdA?oc=5",
-  "publicado": "2026-12-06T18:03:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Djavan\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-07T10:42:53.205583+00:00",
-  "artista": "Djavan",
-  "tags": [
-   "pop-br",
-   "rh"
-  ],
-  "enviado": true
- },
- {
   "id": "crunchyroll anuncia novidades na ccxp brasil incluindo a 4a temporada de spy x f",
   "titulo": "Crunchyroll anuncia novidades na CCXP Brasil, incluindo a 4ª temporada de SPY x FAMILY",
   "fonte": "animeflix.com.br",
@@ -28187,6 +28150,45 @@
    "rh",
    "l-interior",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ajustes finais sao paulo faz ultima reforma no morumbi para maratona de jogos e ",
+  "titulo": "AJUSTES FINAIS: São Paulo faz última reforma no Morumbi para maratona de jogos e shows em 2027",
+  "fonte": "Avante Meu Tricolor",
+  "fonteUrl": "https://avantemeutricolor.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUktPMmEtNUpMN2FJbVREc1RhVG9zVTJUQmVFaXEwWjBJRVlNQXlLNzJrWGlXQzVZX29iT3lJbmlHa2FnZFpCZDJheDdZNENWX1FUbTVuU0puZHphUEpad0Y2NWcyTzZpNl9zbmtrNU9ncjZ5bXZlR0FnajRlNW5Ta2kxZWZnQVd4bkJmeUNRZTd5c1VieHhhaXBCenNTOXVYWlZVWlBuZFc3N2FmVkd6bDRtRzZ2QWVELXdrSjlVQ3hMMXA3SW5SbEloSFN6Vkd3ZFdELVZ4Zw?oc=5",
+  "publicado": "2026-12-21T20:42:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "maratona São Paulo 2027",
+  "detectadoEm": "2026-12-21T21:11:27.797207+00:00",
+  "tags": [
+   "corrida",
+   "obras",
+   "l-sul",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "com ingressos esgotados em sp priscilla leva turne do album eco ao rio em 2027",
+  "titulo": "Com ingressos esgotados em SP, PRISCILLA leva turnê do álbum 'ECO' ao Rio em 2027",
+  "fonte": "O GLOBO",
+  "fonteUrl": "https://oglobo.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVmliYnRtMDhCT2tIa19OSVR3UHVEX0tnejRYbkM5UWt4QjFQVWotREFDYUZablhET3dxUk43eWdwT0QzV3BpMXlUYzZTbnVUWF94T3ZidU12TXV4aWpQVVFnTzhCVS1VVjRqeDg4UHBTU0NMTzVyNnB3ZnU1MHlCdzJvalFFeWlNU052enQxdi1CdWNhdkJMWnRVM0dXMkU1OE9XaGZUWDFVSW9oZi1mMW1KVXJVdThURkhhQU9kSzlhdVBvRVZyemEyVGE1ZUVsZXdVbFhjYjlrSGfSAeoBQVVfeXFMTTFOVmUzdnNpeTl3LTFOV1ZVem5aWUVYanRPd2N4a21pWUxzNVY5N2lNRzJLc0ZTMy1IdFprN2lBUTNpTlNEeUFwLVpiZlNGMlBmU19WTm0wVEhCcG11bERmbVdrd0VEQkYxWDhDa3YzYnFxcmJuX1JBN19BQ1ZjUUg1blY0anlMN2pBZ0JheFNvb29yenVMaGFIdFV6UGV5UndZVHVyby0tTm1oOVd5WWVOLU9ILVZPX3hrTzZXdUxzSC1HV0ZHQzhlVmtnX1lJNHRwODNScUhNbS1DNnNRNmhNYkFTMG1CekFR?oc=5",
+  "publicado": "2026-12-21T20:50:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival música eletrônica São Paulo 2027",
+  "detectadoEm": "2026-12-21T21:12:47.996857+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "f-esgotado",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
