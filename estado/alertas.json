@@ -1,60 +1,5 @@
 [
  {
-  "id": "ventos fortes assustam moradores de taboao da serra embu das artes e regiao nest",
-  "titulo": "Ventos fortes assustam moradores de Taboão da Serra, Embu das Artes e região nesta segunda-feira",
-  "fonte": "Jornal SP Repórter News",
-  "fonteUrl": "https://www.jornalspreporter.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSlBGZEhMUXJLUmVCWjlub0FSb19lbVEzMjhNcE40QmRUeWpEejE3SGE3bzY0MjJJMHFIVDRPTFRra2xMMUREYVY1eGE3RWpIWUFMTTAzOFFwdnVyVGc5Z21lMEJaenJ4TDdvaVlJWUVfQTd1NGtuU1YzRUtlOVlka0ltU0ZsYkJNMmswQUlqak5sMUNBWWZDWW1PbWNSTE9ZcEswOUIwbS1XTjA0M3loRmw2eUdLWG15TWRFcGF3dk5MMzUwaElZb21FRmVackxJaTBFSlYyQkJMMEZuOGc?oc=5",
-  "publicado": "2026-12-07T09:08:19+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "apagão falta de energia São Paulo",
-  "detectadoEm": "2026-12-07T09:20:55.634253+00:00",
-  "tags": [
-   "l-grandesp",
-   "outros"
-  ],
-  "enviado": true
- },
- {
-  "id": "ventania deixa regioes de sp e aeroporto de congonhas sem energia",
-  "titulo": "Ventania deixa regiões de SP e aeroporto de Congonhas sem energia",
-  "fonte": "Metrópoles",
-  "fonteUrl": "https://www.metropoles.com",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa1FYREx6cVhveU0yQzF3WUxMdkVWdmYycVpSb05BTHhYM1dnWUVkLXhxSURMQ2NQOEx6SFZSVV9rWjE2T1d1OGZQblpad0pmV3hGWFF1MGFyeEVYUE5XeTE1cGtQWV8ta1R2WGRHOG9lQzQxLW5EVGxMWllrTmc5ZXhCMXVRTUE1aTVaM3JTY3JSbk0zMU5FbE9RaEJxR1hkUWt4cw?oc=5",
-  "publicado": "2026-12-07T09:27:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "apagão falta de energia São Paulo",
-  "detectadoEm": "2026-12-07T09:30:59.711124+00:00",
-  "tipoAlerta": "ruptura",
-  "linkReal": "https://www.metropoles.com/sao-paulo/ventania-deixa-regioes-de-sp-e-aeroporto-de-congonhas-sem-energia",
-  "tags": [
-   "aeroporto",
-   "chuva",
-   "energia",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
-  "id": "sao paulo segue em alerta para tempestades nesta segunda feira veja regioes afet",
-  "titulo": "São Paulo segue em alerta para tempestades nesta segunda-feira; veja regiões afetadas",
-  "fonte": "Perfil Brasil",
-  "fonteUrl": "https://brasil.perfil.com",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1FsNU1XUXh0eGd0T1VNX0xVZGc0X1R6MGpuemlqa1VXOFZQd1hMSHhybHFwVE41dHphVWIyWHh4YlYzSUtwQUxRc2paSkd0ZEFGZkZhY0MwQ3BaVWZEVWFULTdlMUtNMmQwQjVHTkVnX05paWpfMlJ0TjBzZTk1LWRoV24xT1NWQTRnbW50X3hPZFNOSFRONk0yUW82N3RmZEpXbkUxYk9lMDg?oc=5",
-  "publicado": "2026-12-07T10:02:32+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-12-07T10:20:54.175187+00:00",
-  "tags": [
-   "chuva",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "chuva e ventania deixam 302 mil sem luz em sp veja video",
   "titulo": "Chuva e ventania deixam 302 mil sem luz em SP Veja vídeo",
   "fonte": "Metrópoles",
@@ -28184,6 +28129,63 @@
   "tags": [
    "festival-musica",
    "f-anuncio",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "buscas por the town 2027 disparam apos venda de ingressos e confirmacao de bon j",
+  "titulo": "Buscas por The Town 2027 disparam após venda de ingressos e confirmação de Bon Jovi",
+  "fonte": "CNN Brasil",
+  "fonteUrl": "https://www.cnnbrasil.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZDlmcklIUGFPR2ZIWGQtSkJxVTZkT3JOTXNKSnZkcVJLQzJyVjQ1ZHpNQjd6UnVjbm51V19Sd0NHZ1hDdDdkLXdaOXE3OFYtVFlNNktOclhBM1V3bzVkYTNtaUExMkFCMDFycjVJOTRiNEpHSE02SGxzaS1qMGRPU0l6ZnBDbUh3MEJ3X0x5ZC14empxV0toLTgxeTdQemxyUmNTMkdhTGc2Ylc3TEg3X1Z1Y0hYc1REWkE3Q3BfZjZFZw?oc=5",
+  "publicado": "2026-12-21T20:48:30+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-21T21:01:14.115931+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.cnnbrasil.com.br/pop/musica/buscas-por-the-town-2027-disparam-apos-venda-de-ingressos-e-confirmacao-de-bon-jovi/",
+  "tags": [
+   "rock",
+   "the-town",
+   "f-venda"
+  ],
+  "repetida": true,
+  "enviado": false
+ },
+ {
+  "id": "roberto medina detalha novidades do the town 2027 e comenta venda recorde",
+  "titulo": "Roberto Medina detalha novidades do The Town 2027 e comenta venda recorde",
+  "fonte": "Rato de Show",
+  "fonteUrl": "https://www.ratodeshow.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbFRXNXAteFJxbGdsZHZLcGlHRDgwN2gtU2djOVNkQVFZbmlzVFBmci1lMXpuMEZMSHdoSWdLa01MOHR4b0lJSXlHeE02T1prbGRhZ0FhVHJFS1k5T08zdm1HaS16dURGZTNNb0JoUUZKZGh0aXJVX1FBdUhhb1F4aXJvMmY2MmNQUHF2MVVrR3M2NVdMSGZIWS04QXRpQ211SFNfVjhB?oc=5",
+  "publicado": "2026-12-21T20:46:49+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-21T21:01:28.486269+00:00",
+  "linkReal": "https://ratodeshow.com.br/roberto-medina-detalha-novidades-do-the-town-2027-e-comenta-venda-recorde",
+  "tags": [
+   "the-town",
+   "f-balanco"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "matogrosso mathias celebram 50 anos de carreira com show em sao jose dos campos",
+  "titulo": "Matogrosso & Mathias celebram 50 anos de carreira com show em São José dos Campos",
+  "fonte": "MEON",
+  "fonteUrl": "https://www.meon.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSFlPQl80NW9uS0ZaM2d5Nnc2anZad3hCbmZsdzJTY3RKbVlWTEhHVmhZMWFWSTh2Y3FmYkZ1Z2c3eWFYSy01ZDlqOEZWZF81cC1uWUw1WGdsc01Db016YTJjTVhVbFZvd2FMbTEtaGoxcVZ6TUE4WWRYRC0wa1N5UHJseDc1QmJaVTZPMkFqY2M2WmVWZ2NVMUwxcXVWNkZSbllHd1lkc1hSaEpHZVlNRjZqYnFsbXBwckJudERWYnRjdmUxM0E?oc=5",
+  "publicado": "2026-12-21T20:30:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José dos Campos 2027",
+  "detectadoEm": "2026-12-21T21:02:57.937958+00:00",
+  "tags": [
+   "rh",
+   "l-interior",
    "show-outros"
   ],
   "enviado": false
