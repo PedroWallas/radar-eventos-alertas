@@ -1,40 +1,5 @@
 [
  {
-  "id": "paulistao a1 juventus fez jogo treino contra o sao bernardo na rua javari neste ",
-  "titulo": "Paulistão A1: Juventus fez jogo treino contra o São Bernardo na Rua Javari neste domingo",
-  "fonte": "Futebol Interior",
-  "fonteUrl": "https://www.futebolinterior.com.br",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VVUlkcFRJWWEydW94NG5FS0pTTmZGUVRDSWFyVk1NTHViU2gtX0xCcVpLVUFwSkpyWkJnMlhnNDltZEQ1ZktWdjhzeFUyQ0J2X3c4OWFmem85clh1LWlLNjJhSUIzcGU1WlQ3UFMwaUxRX09PSjlKdG5QMHVqUQ?oc=5",
-  "publicado": "2026-12-07T00:40:58+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show São Bernardo do Campo 2027",
-  "detectadoEm": "2026-12-07T01:11:28.638630+00:00",
-  "tags": [
-   "futebol",
-   "l-grandesp"
-  ],
-  "enviado": true
- },
- {
-  "id": "ccxp26 crunchyroll anuncia novidades de animes e exibe 1o episodio de kagurabach",
-  "titulo": "CCXP26: Crunchyroll anuncia novidades de animes e exibe 1º episódio de ‘Kagurabachi’",
-  "fonte": "Rádio Itatiaia",
-  "fonteUrl": "https://www.itatiaia.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZjFMMTVCVTUtVEoxUURtTl82WVEzNEJ4YmdhNFA0X1YyOEhFanZvWUZFNVdRZ0pqc0tOaE9MRjVUaUtYcnVhWkp2VkFCRFJIM0lqdU9HNE40SHhhdExkcWJkbGdFcGxEZ09idDlnaS0wTGtSY3NLSzBGTG8zQnhfZVRpT2ROaEdBbjRZaXV1QjRwRl9xckFtWHZUWGVBSlBOR3RGZmtoMXZHd0EwcG92R00tRGpodzVDVmhnZkxNblI3SEE?oc=5",
-  "publicado": "2026-12-07T01:04:34+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-07T01:20:41.896275+00:00",
-  "linkReal": "https://www.itatiaia.com.br/entretenimento/ccxp26-crunchyroll-anuncia-novidades-de-animes-e-exibe-1o-episodio-de-kagurabachi/",
-  "tags": [
-   "geek",
-   "f-anuncio"
-  ],
-  "enviado": true
- },
- {
   "id": "em 6 dias sao paulo acumulou 10 do esperado de chuvas para dezembro",
   "titulo": "Em 6 dias, São Paulo acumulou 10% do esperado de chuvas para dezembro",
   "fonte": "Metrópoles",
@@ -28188,6 +28153,40 @@
    "f-anuncio",
    "f-venda",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa conclui turne no maracana com apelo pela reducao do consumo de animais",
+  "titulo": "Xuxa conclui turnê no Maracanã com apelo pela redução do consumo de animais",
+  "fonte": "BH 24 Horas",
+  "fonteUrl": "https://bh24horas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYUQzcUNTekpzelVkUlpyTGVtNHl6QndmcmQyWmxpbEJGbnZwXzBkY2hYME80QS1QWUxyVFE4aXF5b05rOXdZWjdZcmRMM0tudGlwdkxIXzZQU2EzcC1zRFVmc2ZYSTZ5MDdTUWR2QU5zRW1zS25lUmxiY0ZEUFY1YTZqV2Q3dHFMcFBoSEU5QjdnbnA5Y1RqUV82UTRvTUFnYTFINlBYWDB2ck1mRk5kemFTYkRxS1k?oc=5",
+  "publicado": "2026-12-21T18:41:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-21T18:53:31.921660+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ahoradavenenosa acompanha bastidores da turne historica de luan santana shorts",
+  "titulo": "#AHoraDaVenenosa acompanha bastidores da turnê histórica de Luan Santana #Shorts",
+  "fonte": "R7",
+  "fonteUrl": "https://record.r7.com",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLWRYclA1aW91SHhTdmNsaEFTUkVySHhUTXNCbW9Ra0NQRlBORWJ3NTZJZHFHS0tTNkEzWjRubDJ4OUg2T1NwUWs2V1VhWW9DWHQ1cjBqUVBEcUhNbkZkVmU4bjJ0WEhqUTE2ajNBNVNKYlhYUjNWM1pwUVZObTg1RVo3eGM4MDF3SGpfVXdLeXNsWl9VUk83Tlp6cWk2cGJWSjdEd2t3VE5RTVNWNU4tRGU5bEo3X0p1Q3V0OWp6WDN1QQ?oc=5",
+  "publicado": "2026-12-21T18:02:02+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-21T18:54:57.324519+00:00",
+  "artista": "Luan Santana",
+  "tags": [
+   "sertanejo"
   ],
   "enviado": false
  }
