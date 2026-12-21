@@ -1,22 +1,5 @@
 [
  {
-  "id": "cantor da dupla matheus e kauan e atingido por garrafa em show no interior de sp",
-  "titulo": "Cantor da dupla Matheus e Kauan é atingido por garrafa em show no interior de SP",
-  "fonte": "Dia a Dia Notícia",
-  "fonteUrl": "https://diaadianoticia.com.br",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSFVfdHNDeUpkU01vcGlCODVKX1FGV3FENzMzc1VvVmhIckw2UnRuREpnRnd2RmVDaHNRRjNfZmdIZ3E3WjNIaHZqcEx4TW1NVk9JSW1MZWpKNnUzVVV5QkpsMWw5SGI0VmdTbjdESHVxOHhPdlhMb2FUcjNCZUdWX2VnT3dfemFRejlhUk5TbTN4bGNfZld0czRWQlI3dlQ2d1I1Y2tSSlhBb2dja3JjWQ?oc=5",
-  "publicado": "2026-12-06T22:44:37+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Carnaval 2027 interior de São Paulo",
-  "detectadoEm": "2026-12-06T23:31:39.303250+00:00",
-  "tags": [
-   "sertanejo",
-   "l-interior"
-  ],
-  "enviado": true
- },
- {
   "id": "paulistao a1 juventus fez jogo treino contra o sao bernardo na rua javari neste ",
   "titulo": "Paulistão A1: Juventus fez jogo treino contra o São Bernardo na Rua Javari neste domingo",
   "fonte": "Futebol Interior",
@@ -28185,6 +28168,26 @@
   "tags": [
    "feira",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "jelusick anuncia 4 shows no brasil para marco de 2027 ingressos ja estao a venda",
+  "titulo": "JELUSICK anuncia 4 shows no Brasil para março de 2027; Ingressos já estão à venda",
+  "fonte": "Wikimetal",
+  "fonteUrl": "https://www.wikimetal.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2o5d1RxdjlkTXVVOUtkUzJQX0E2ZzZZbDctdHRMUnNjcHE3LXE2eUc0ZWRIWVZvMktLc3Y5U1c4cFd0NDkzWEF2UzU2eDNoRlV2WE1RenBxb1hobDR1cy0tUU1uTUdsdWlvWjRGTVc2eVVrdm9VdFZNZEdSeUxCVW5vamZ0aWJGVWRXajE2RFVBSmxRRko5UNIBngFBVV95cUxNb0xXc2xqalJlaUI0Z2lvSm5OeU9BbDR4b2p5Z1IwbUh6U0RrN2VieXRMRERqc1R5QkU2dTgyN1hpbndwNlBNcTZXY2JNbFR2aFpuVXEzbGZyXzFNb3FnMl9zeHZQWlRYYUxYVmI0TVJvY2wzcDNHNWUxRHJ4OUZzdUZaMmZWT0JCbVNKcFVDV0JwNHJsUExTaG1lWUlsUQ?oc=5",
+  "publicado": "2026-12-21T18:36:27+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-21T18:40:48.429933+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.wikimetal.com.br/jelusick-anuncia-4-shows-brasil-marco-de-2027-ingressos-a-venda/",
+  "tags": [
+   "f-anuncio",
+   "f-venda",
+   "show-outros"
   ],
   "enviado": false
  }
