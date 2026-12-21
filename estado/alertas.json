@@ -1,39 +1,5 @@
 [
  {
-  "id": "isabeli fontana vai com filhos ao festival primavera sound em sao paulo",
-  "titulo": "Isabeli Fontana vai com filhos ao festival Primavera Sound, em São Paulo",
-  "fonte": "Globo",
-  "fonteUrl": "https://revistaquem.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbVZBakVfdXc3M0xSY3RLc0lJRE5zTXhpY29SQkhOXzBZUnhZY0pvSG52eUpSR0dsY0tBVTJWdkk2cDM0eThSWExkMEtoTXo3NmlqRVhCM2dzcnI2akdQbG5RT3NEZ3loekZiWFJoZHZPaEl4T0FuRkdHUjJxYzBLcjJ6Vnk1Qmd4TkR3VDJlYnRtdWppVWtweEJBT2trX1FKWWw5UVJkZXVpYmlWYUNfMzU0Tk1Edk82VGFvQ1R0LXpMakZ6eS01M0VqN01jd9IBzgFBVV95cUxPbVZBakVfdXc3M0xSY3RLc0lJRE5zTXhpY29SQkhOXzBZUnhZY0pvSG52eUpSR0dsY0tBVTJWdkk2cDM0eThSWExkMEtoTXo3NmlqRVhCM2dzcnI2akdQbG5RT3NEZ3loekZiWFJoZHZPaEl4T0FuRkdHUjJxYzBLcjJ6Vnk1Qmd4TkR3VDJlYnRtdWppVWtweEJBT2trX1FKWWw5UVJkZXVpYmlWYUNfMzU0Tk1Edk82VGFvQ1R0LXpMakZ6eS01M0VqN01jdw?oc=5",
-  "publicado": "2026-12-07T02:57:40+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Primavera Sound São Paulo 2027",
-  "detectadoEm": "2026-12-07T05:41:32.942409+00:00",
-  "tags": [
-   "primavera",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
-  "id": "ccxp26 veja quem passou pelo festival em sp portal in",
-  "titulo": "CCXP26: veja quem passou pelo festival em SP - Portal IN",
-  "fonte": "Portal IN - Pompeu Vasconcelos",
-  "fonteUrl": "https://www.portalin.com.br",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR2MwYWZicjV0WXI5dVFENHJHMmt2ZS1uOFVUcDFVYXdkZ3dKMEJHN1k4VEJWWXZoSUNpUy1Nckl1cF9jYmI3VEpyRXYyXzJWYVZyVElyNFNWcFVrWElNdXVvM2J6cndxcTNpUjZrc29rVHhjOVBXUkNpR3RVd2pjMndKWGRkbmdHRmlvcTgwZDJFbXBXUFhzRmlsMThIRnFvbHB3WHhRSQ?oc=5",
-  "publicado": "2026-12-07T00:15:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-12-07T06:51:13.326773+00:00",
-  "tags": [
-   "festival-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "ingressos para semifinal ferroviaria x bragantino a venda",
   "titulo": "Ingressos para semifinal Ferroviária x Bragantino à venda",
   "fonte": "Araraquara Agora",
@@ -28184,6 +28150,42 @@
   "artista": "Xuxa",
   "tags": [
    "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chuva no transito de sao paulo reduz velocidade em 14 8",
+  "titulo": "Chuva no trânsito de São Paulo reduz velocidade em 14,8%",
+  "fonte": "Mobilidade Sampa",
+  "fonteUrl": "https://mobilidadesampa.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVjAyU0FtdGFtTFVwNnZ0aUo0YmhDclFnSlRGZHVRY2NrUlFObGNXTW9KRHNBc2I1ajFUQWpYcDJDR1hkUWZOR2h6Tk10YnRteHNQT1luMy1BbFlRNzVpakM4eS10MFY0SzFjcl9zQjRZSERIdzFwc0dMTGEwUzRSWF9uNHh2YjllR0Y0?oc=5",
+  "publicado": "2026-12-21T19:44:27+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-21T19:51:30.338983+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "transito",
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "campos do jordao mira congressos e viagens de empresas para atrair turistas fora",
+  "titulo": "Campos do Jordão mira congressos e viagens de empresas para atrair turistas fora do inverno em 2027",
+  "fonte": "NetCampos",
+  "fonteUrl": "https://www.netcampos.com",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcFZ5b2k1dXdOY3l5UTRVSXZRb2tVbkV0TW5lQzhQak02NWN6UEVNSG51NFpRemlTZk1EV0JELXFQc19LMW1SZmlJSUZ6VmhaUVJOTk5XTU5YT0xrdW54V3BPR3E3QkJFdDhqdmJrenl1THNjTVE1azNVLUVFVm9SM0NCVmYxblg0X1hOMTBWTUJnVDhXU0VJamoxUFFqb3RubmNPZ2luU0NWRnNFbENBVEZnVENZX2w0bHpyRWo2MXVaZXBHak5WSkxuQWI5ZGN0NW5RS3k2NUt4QXBtZ2ZGNg?oc=5",
+  "publicado": "2026-12-21T19:38:49+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2026-12-21T19:51:56.328527+00:00",
+  "tags": [
+   "turismo-sp",
+   "l-interior"
   ],
   "enviado": false
  }
