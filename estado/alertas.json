@@ -1,43 +1,5 @@
 [
  {
-  "id": "yung lean faz show unico no brasil neste domingo em interlagos",
-  "titulo": "Yung Lean faz show único no Brasil neste domingo, em Interlagos",
-  "fonte": "Espaço do Povo",
-  "fonteUrl": "https://espacodopovo.com.br",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUFZBUjVLaVlrOGk3RWFlWlh1aXJiYmF0TXZVa19sYWZxdkhkSGZ1NUt4ZFdXYWJWS2ZDcmREN3NhTWlVeW90elVXU2RVTDB2Ujl6ajRMd1Y4SGJqaUs3ZU0ybUo2OUhqTmMwNTBDM3diQzNtNjVldW5VY2MyYXdhQw?oc=5",
-  "publicado": "2026-12-06T10:13:09+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-12-06T10:20:49.047322+00:00",
-  "anuncio": true,
-  "tags": [
-   "l-interlagos",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
-  "id": "com ingressos esgotados jensen ackles leva multidao a ccxp",
-  "titulo": "Com ingressos esgotados, Jensen Ackles leva multidão à CCXP",
-  "fonte": "SBT News",
-  "fonteUrl": "https://sbtnews.sbt.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa1BEc1M5a1laSTY5bDBjLUFWUDF2OFE0NDV5SHliLUVDeFRUYW9GWFdoVlNFLUFZTkFjMzJTUWVSZS13RTZ0dHpsSzRaanhzV3dJTHp1dHRVekM0Ykw2Zk51VE9EcUtrV3REbjM3Z09tV1NPTnZDdThWNWx1QjJURHFka2dmRG5wM2syVktjWDNaU2U4UmN1R1lkTGJUQ2V6U0E?oc=5",
-  "publicado": "2026-12-06T01:41:00+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "CCXP 2027",
-  "detectadoEm": "2026-12-06T10:41:12.681763+00:00",
-  "anuncio": true,
-  "linkReal": "https://sbtnews.sbt.com.br/noticia/brasil/com-ingressos-esgotados-jensen-ackles-leva-multidao-a-ccxp",
-  "tags": [
-   "geek",
-   "f-venda",
-   "f-esgotado"
-  ],
-  "enviado": true
- },
- {
   "id": "beto carrero world recebe o churrasco on fire com show de fernando e sorocaba e ",
   "titulo": "Beto Carrero World recebe o Churrasco On Fire com show de Fernando e Sorocaba e open churras",
   "fonte": "www.guairanews.com",
@@ -28184,6 +28146,42 @@
   "tags": [
    "l-interior",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "marlene mattos rompe silencio sobre suposto pedido de ingressos para show de xux",
+  "titulo": "Marlene Mattos rompe silêncio sobre suposto pedido de ingressos para show de Xuxa",
+  "fonte": "Alô Alô Bahia",
+  "fonteUrl": "https://aloalobahia.com",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYTN2SVVZRUx6dzVDSW83RU1CQ1N2dlhXVnJIcUY1VHBXSExveElWWWZHTW4wd3VzUTcyUVItdXplY0tWV096NExtcHlZOUNGMEZIS0dQT1NkQUlaYTVpY1pmbkQwUC0zVy16ckRjWGdWRENEbGFnODlCQVlwdFRodjBIcFUzdENHQWh2TFpkWGtPenJZbGFvZVFrOE5iV0FJNlRqbEo2VEJhdlh4NnF5MEJBZzlueWVkLTRNYlEydEp4OU95?oc=5",
+  "publicado": "2026-12-21T12:29:33+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-21T13:04:04.881801+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "luan santana encerra turne com recorde historico de publico",
+  "titulo": "Luan Santana encerra turnê com recorde histórico de público",
+  "fonte": "n3news.com.br",
+  "fonteUrl": "https://www.n3news.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaTNvRmF6emNFSGd1cDNWZXd1aGZhd1ZLNWlRTEVoUFNOeTRodVMxTW44MnJvVUQ0V3drOHpaSVA3OFhGbnlkNEE3aHg5UUg1MGxKZG9ESG1qSkVVNExIek5xTzNBTXFzTVprOTZES0d0YWtuSDBKT0NubWl1aXlCLVptdENwcWZU?oc=5",
+  "publicado": "2026-12-21T12:03:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-21T13:05:28.237723+00:00",
+  "artista": "Luan Santana",
+  "tags": [
+   "sertanejo",
+   "f-balanco"
   ],
   "enviado": false
  }
