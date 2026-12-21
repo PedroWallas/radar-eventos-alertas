@@ -75,6 +75,11 @@
 "lat":-23.46709,
 "lng":-46.66932
 },
+"a igreja de jesus cristo dos santos dos ultimos dias|sao vicente":{
+"b":"Boa Vista",
+"lat":-23.96271,
+"lng":-46.37931
+},
 "a igreja de jesus cristo dos santos dos ultimos dias|taboao da serra":{
 "v":2,
 "x":"2026-12-16"
@@ -2271,6 +2276,11 @@
 "lat":-23.59962,
 "lng":-46.47681
 },
+"concentracao bloco balaco baco|sao paulo":{
+"b":"Vila Olímpia",
+"lat":-23.58353,
+"lng":-46.67488
+},
 "condo huby|sao paulo":{
 "b":"Vila Olímpia",
 "lat":-23.60186,
@@ -2562,6 +2572,11 @@
 "b":"",
 "lat":-24.52258,
 "lng":-48.10935
+},
+"em breve|sao paulo":{
+"b":"",
+"lat":-23.55065,
+"lng":-46.63338
 },
 "emei noemia ippolito|sao paulo":{
 "b":"Bairro Siciliano",
