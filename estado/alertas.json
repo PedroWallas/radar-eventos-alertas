@@ -1,23 +1,5 @@
 [
  {
-  "id": "djavan volta a sao paulo com show de 50 anos de carreira no pacaembu",
-  "titulo": "Djavan volta a São Paulo com show de 50 anos de carreira no Pacaembu",
-  "fonte": "VEJA SÃO PAULO",
-  "fonteUrl": "https://vejasp.abril.com.br",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQREp2aWdIeEV3SVk2RnotWmthaG1YcmJTZHd3THpMZjVzZDJvbnlfY2xIY2dhS19OdGh0OHc0Y2c1WjNMMmFxOUN3eTRFVUJDS2xab2JXcmo3UXNmbmtCMlBjczhVOHdpWkFQWnktWVVURERiR3U0aWpfRUlvYlk2X0ZBd1lxQQ?oc=5",
-  "publicado": "2026-12-05T19:00:32+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Mercado Livre Arena Pacaembu",
-  "detectadoEm": "2026-12-06T19:41:03.935126+00:00",
-  "tags": [
-   "pop-br",
-   "rh",
-   "l-pacaembu"
-  ],
-  "enviado": true
- },
- {
   "id": "quem sao os dez parlamentares que sao cobrados pela uniao em r 311 milhoes em di",
   "titulo": "Quem são os dez parlamentares que são cobrados pela União em R$ 311 milhões em dívidas e estarão no Congresso em 2027",
   "fonte": "Gazeta de São Paulo",
@@ -28182,6 +28164,24 @@
    "f-guia",
    "l-grandesp",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "luan santana encerra turne com homenagem emocionante a familia",
+  "titulo": "Luan Santana encerra turnê com homenagem emocionante à família",
+  "fonte": "R7 Entretenimento",
+  "fonteUrl": "https://entretenimento.r7.com",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVDJRcjRMUm9WNVluODRqRTB3ZlIxMDJZYTMta1Z1d1plNE43Vm8wYWtkT2NaY1FHc2UtbmxKSmtXZGVObDRGemFlRGdJQzl6VUMtRWR4bHJPSWpYX1pUZzd3eHZNc0p0N0psbkMtR2oweXJKQjBOd2Q1SGg3cTY0N1NSZGttZXNLQkZ1UUd4WUgyS0Y5UnlVOXhSSk4yRjNBeXYzQVV6bnpTeHZ6WHZiZkVpdm15OWRBUU82RUtGWnhKd1BDSE13NQ?oc=5",
+  "publicado": "2026-12-21T15:47:49+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-21T16:24:33.597123+00:00",
+  "artista": "Luan Santana",
+  "tags": [
+   "sertanejo",
+   "f-balanco"
   ],
   "enviado": false
  }
