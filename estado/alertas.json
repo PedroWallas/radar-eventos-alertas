@@ -1,42 +1,5 @@
 [
  {
-  "id": "jake gyllenhaal anuncia estreia de matador de aluguel 2 na ccxp26",
-  "titulo": "Jake Gyllenhaal anuncia estreia de Matador de Aluguel 2 na CCXP26",
-  "fonte": "Poltrona Vip",
-  "fonteUrl": "https://poltronavip.com",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTnZFbnJDNzFkZUtVTXp5dG81ZDRucThRb1N5aGxEcGNpSlVpZ2hEUnNMdjc5aENsZDVWOWtsTzdTWHVJLVBlLVpwa1U1XzhFWVdJQ1EyTVU0RGxtX0Vrei1odFBYUVRrb2ZlWUw3eHFmZmktc1FOcXd5WkdRcXUya210RHZBMk94dE5hbFgycGF5OHM?oc=5",
-  "publicado": "2026-12-06T12:37:05+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "anuncia show no Brasil 2027",
-  "detectadoEm": "2026-12-06T19:20:43.034394+00:00",
-  "tags": [
-   "f-anuncio",
-   "outros"
-  ],
-  "enviado": true
- },
- {
-  "id": "chuva em sao paulo veja como reduzir riscos em casa e no transito",
-  "titulo": "Chuva em São Paulo: veja como reduzir riscos em casa e no trânsito",
-  "fonte": "Jornal Diário do Povo",
-  "fonteUrl": "https://diario.dopovo.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWEhWTU10RklkQTV2N0hxaWpTTzZXdllEbnRHM3RDdGxzUVBieVprdFlDRDhQa25WZDlSemdLMExaY09FVTRmN0NnOXBreExZem1YZFZNNEplczZhWXlpWi1FRnduREo2YVM0YkdBZU1LSHowOUYyR2M0TGo4Yld6NlBycXRVdlY1NDZtM0JoOGtqOUtpOTlCNnllU2tCMnoySEIyRHhTaUwwQQ?oc=5",
-  "publicado": "2026-12-06T15:35:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-12-06T19:30:55.372404+00:00",
-  "tipoAlerta": "ruptura",
-  "linkReal": "https://diario.dopovo.com.br/2026/12/06/chuva-em-sao-paulo-veja-como-reduzir-riscos-em-casa-e-no-transito/",
-  "tags": [
-   "transito",
-   "chuva",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "djavan volta a sao paulo com show de 50 anos de carreira no pacaembu",
   "titulo": "Djavan volta a São Paulo com show de 50 anos de carreira no Pacaembu",
   "fonte": "VEJA SÃO PAULO",
@@ -28181,6 +28144,44 @@
   "tags": [
    "futebol",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "mili confirma show em sao paulo para 18 de junho de 2027",
+  "titulo": "Mili confirma show em São Paulo para 18 de junho de 2027",
+  "fonte": "Critical Hits",
+  "fonteUrl": "https://criticalhits.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2N6X3VZQkd5RWp5b3lLVHVRTkgyMnp4WEZPMzJ3Qm9YQ1lvVnh6YnR4NXlhTUZQanFVWEJtQjE2OFNEREQyQjBaVTJYaVhzaERDNkFxRzFFSzNOWDNtYzhTa0tFR21Gb19FSHdTOGVDNzZITEU0cFJ2ZXJndWItdVBMVGdpNGxPbGNlWHNJbWlDRHY1QzFN?oc=5",
+  "publicado": "2026-12-21T15:52:44+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-21T16:00:55.173576+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "juliana linhares abre a programacao de shows de 2027 no sesc santo andre",
+  "titulo": "Juliana Linhares abre a programação de shows de 2027 no Sesc Santo André",
+  "fonte": "Pretessências",
+  "fonteUrl": "https://www.pretessencias.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVA3cW81YkwwWFZZYmVuclRLbk9rVnc5NmRwUTFIS3pQTU4wRktMc2Q5QzB0cWRySHdFcVN2R0ptb2dEMUh3RUxCenR6aGRsY29lU0dhWHNCZnZxVFVVRFI0TlVOWTV4TlpOZEoxODFJb0VnQ3dmZGc1Y0RjeTVHN2pOV3NqSEUzS0FBWFAtX2dyYU0zUEVWYW5oR3NhYUxyZ1RvMDQwLTVxLVdDYW5tb2lxNA?oc=5",
+  "publicado": "2026-12-21T15:56:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santo André 2027",
+  "detectadoEm": "2026-12-21T16:03:07.382455+00:00",
+  "tags": [
+   "sesc",
+   "f-guia",
+   "l-grandesp",
+   "show-outros"
   ],
   "enviado": false
  }
