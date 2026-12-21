@@ -1,23 +1,5 @@
 [
  {
-  "id": "camisa de venus abre turne comemorativa dos 75 anos de marcelo nova com show em ",
-  "titulo": "Camisa de Vênus abre turnê comemorativa dos 75 anos de Marcelo Nova com show em Santos",
-  "fonte": "BS9",
-  "fonteUrl": "https://www.bs9.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMHJDclNlZTUzcWtLWHVsRktCb1dQUURHX3NJbVU0X0w1c3FSRGRqWk5rbmtyOHg4RzlCWFJ0eGU5VkJocEdSbjA1dm9GOElfQ0JEQWNqa0RNdWVvdG5OdkhGdHhlcndSQWRXOTQ1dkxaWXlYbE9BNUJpQUFEVHU3d29SRFBhc1hkQm1hWEVXTVBDYzZzZ2tNREJXbGpUX2V6cDBMcU10RnRZTmlOZkJ4UDhPOW4xdTdHNHZBcXJfa0JjM29PcDRaWnVpNnJiRi16NkE?oc=5",
-  "publicado": "2026-12-07T12:03:06+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Santos 2027",
-  "detectadoEm": "2026-12-07T12:51:29.565403+00:00",
-  "anuncio": true,
-  "tags": [
-   "l-santos",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "sleeping with sirens show unico em sao paulo no dia 13 de dezembro",
   "titulo": "Sleeping With Sirens : show único em São Paulo no dia 13 de dezembro",
   "fonte": "Cultura em Peso",
@@ -28194,5 +28176,24 @@
    "pop-br"
   ],
   "enviado": false
+ },
+ {
+  "id": "hotelaria do interior de sp supera litoral no natal com 77 de ocupacao prevista",
+  "titulo": "Hotelaria do Interior de SP supera litoral no Natal com 77% de ocupação prevista",
+  "fonte": "Atibaia.com.br",
+  "fonteUrl": "https://www.atibaia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUnU2OERVOWhJUWdvWjdNQkY2MlpRTXpnby1Mam9SRWs0WFlqWGp1UG5UTi1ZVk1OZExHZ1lNM1VBazFZOXpVWFVnU29yazNvRENUbUlLVG9SQ2w2MUpselA0WG1YbTNvYkxJVURhbFZReTZlQmVBMngyOURxTEw0UlY1YmRCZFZUdHVFQnhzWXhEbUIzS01YcjBTcFphajkxTmNGMkt1TzdfTWpUTkdma0lodEE?oc=5",
+  "publicado": "2026-12-21T21:30:00+00:00",
+  "prioridade": "COMERCIAL+",
+  "rotulo": "🏨 Hotelaria em SP: ocupação e demanda",
+  "busca": "Réveillon litoral paulista shows",
+  "detectadoEm": "2026-12-21T21:51:47.513768+00:00",
+  "tags": [
+   "natal",
+   "ocupacao",
+   "l-interior"
+  ],
+  "enviado": false,
+  "naFila": true
  }
 ]
