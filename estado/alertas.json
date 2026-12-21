@@ -1,42 +1,5 @@
 [
  {
-  "id": "aniversario de mongagua tera show gratuito de danilo davi neste domingo 6",
-  "titulo": "Aniversário de Mongaguá terá show gratuito de Danilo & Davi neste domingo (6)",
-  "fonte": "BS9",
-  "fonteUrl": "https://www.bs9.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbVJfQlN4SVNHTExjcWRXU25Bb2kwdXg0d195TDZEdUZiNnJLamVFbTJsNHRzTmttTjExdmxpTkw3SF91WGFyelFYam5pbk5Md0RQQWZlcDc5bE1nbDVFaDVMNzZaVXNFY2ZKZHBxYVVfb0FjeXlwc2lpR0gyM0R1ajF5Qjdxc0NjTVpmaFBNeV9ZMWdVTHhOVVFfWEhqc1lIZmNXQmlabVB1MTZhTG13UXBZZi1HZmtFY3BhOA?oc=5",
-  "publicado": "2026-12-04T13:47:19+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-12-06T02:40:44.051428+00:00",
-  "tags": [
-   "show-gratis",
-   "gratuito",
-   "f-anuncio"
-  ],
-  "enviado": true
- },
- {
-  "id": "primavera sound sao paulo 2026 como foram os shows do festival",
-  "titulo": "Primavera Sound São Paulo 2026: como foram os shows do festival",
-  "fonte": "Billboard Brasil",
-  "fonteUrl": "https://billboard.com.br",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JQjlEaGtWUkZDRjlQYXBEcVhtYXZ0MkRRODlJV213Wll4VmtYZzY0V0tRa3ZJZDN0cERSdWdyazdyM3oxTTZvZEFTeVRjbHM3aTFZaFozTTBNUHVpaHM3UWk4eXRtbTNTLW9iZExrb2JKVGlNZEE?oc=5",
-  "publicado": "2026-12-06T00:32:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "k-pop show São Paulo 2027",
-  "detectadoEm": "2026-12-06T02:51:44.942084+00:00",
-  "tags": [
-   "primavera",
-   "festival-musica",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "cptm comeca venda de ingressos para expresso turistico para janeiro",
   "titulo": "CPTM começa venda de ingressos para Expresso Turístico para janeiro",
   "fonte": "Jornal Cotia Agora",
@@ -28185,6 +28148,42 @@
   "detectadoEm": "2026-12-21T11:02:46.365889+00:00",
   "tags": [
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "marlene mattos esclarece se pediu ingressos para ver show de xuxa no rio",
+  "titulo": "Marlene Mattos esclarece se pediu ingressos para ver show de Xuxa no Rio",
+  "fonte": "Globo",
+  "fonteUrl": "https://revistaquem.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcEhrVkJ5aW5UTHhoQmg1U3FuWlR0dklRNXV6Vmw2OWFCalkwOVFpMnVkbEYwcHR1cF9mMm95amVRZmlSNW0zQ3Y5Z2VrZ0Z5OVVZblNyajdfQk1UamZnQXQ2UjhCZXBlQ2F1RkZKNW44SUxlQU1SMlZ2WHItQy1mZlQ0My1GT0pPOTcxY091bU5pa1NqXzlhTHp6MGRBXy1ldk9WVFdKbmtiX19FUkdsWS1jQjh1MTI5RTFrcVZ3ZjlNaGlfTkhad01WR2JpTzFzZXlaNE12UThNZmVJdW5F0gHuAUFVX3lxTE5fLXNUVjVza2lJcFhzeHVOWkZsSWdKMzlyUl9ZRXlZb2hVdUJWVTFVRm9JZ0xOZzBoYkxPNjVHMWs5a2VUTTZyNXdvQTJxaTNDODRNNlJCazRidWVkbUZ4U3hJUEFpUnI0RXJEWDhaYmVGSFgwN2tYV1JCR01WaldrSEdvb0hBT3Q1WlNOSkR6YWlraUV4SXRKYmh2N3MtMjhVRUVRSGxVZXpJY2tTQjc3ajdTOWNXUFBJZmM5dldXN3VCSU53bFhyNi1pVWhpWGtUdjhlWUs4LUFQdkkzQ0xIdXoxNkttdzNwTnF1MlE?oc=5",
+  "publicado": "2026-12-21T10:43:37+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-21T11:23:43.628714+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "marlene mattos nega ter pedido ingressos para show de despedida de xuxa no marac",
+  "titulo": "Marlene Mattos nega ter pedido ingressos para show de despedida de Xuxa no Maracanã",
+  "fonte": "Portal POP Mais",
+  "fonteUrl": "https://portalpopmais.com.br",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0ZDFCeTJuUS1vTDlBb0Jvb0ZVMEZwY2pMNndVUzBGdkNaaThBVzB2MGVvRHppUWN0Q0NHVDBHY2ZHQ2Y2cVdlc0k0NXlDcGs0MDBrNGM1MDhwNUNuRjVJcjlUSGdiVjhVc3FxTzJfSlBxNWI0WHJZMg?oc=5",
+  "publicado": "2026-12-21T10:40:12+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-21T11:23:43.630072+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda"
   ],
   "enviado": false
  }
