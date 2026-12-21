@@ -1,7 +1,5 @@
 {
  "chaves": [
-  "mandic campinas tem nota 4 em medicina no enamed 2026",
-  "verao show em sao sebastiao amplia estrutura para 2027",
   "servidor em cena encerra 2026 no teatro bento quirino",
   "roupa nova emociona publico em show gratuito em hortolandia",
   "g1 em 1 minuto para calendario de matricula 2027 e vagas temporarias na marinha",
@@ -4999,10 +4997,12 @@
   "sao paulo fecha 1a contratacao para 2027",
   "shows de sertanejo rock e musica gaucha sao confirmados em balneario arroio do silva",
   "concursos pe atualizado vagas previstas para 2027",
-  "concurso parintins am edital publicado com 301 vagas"
+  "concurso parintins am edital publicado com 301 vagas",
+  "porsche tera tres equipes com o novo carro da formula e em 2027",
+  "concurso receita federal 2026 inscricoes abertas ate 4 de fevereiro"
  ],
  "iniciado": true,
- "ultimaExecucao": "2026-12-21T22:53:19.859956+00:00",
+ "ultimaExecucao": "2026-12-21T22:59:43.873902+00:00",
  "agendaAte": "2026-12-18T16:03:44+00:00",
  "cidadeAte": "2026-12-21T22:04:31",
  "avisados": {
