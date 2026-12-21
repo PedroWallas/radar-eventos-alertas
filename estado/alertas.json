@@ -1,39 +1,5 @@
 [
  {
-  "id": "crunchyroll anuncia novidades na ccxp brasil incluindo a 4a temporada de spy x f",
-  "titulo": "Crunchyroll anuncia novidades na CCXP Brasil, incluindo a 4ª temporada de SPY x FAMILY",
-  "fonte": "animeflix.com.br",
-  "fonteUrl": "https://animeflix.com.br",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS1NtT1hUZlJXa2pYQ3d6eHJfcDdRWWtlbDVOQldrZE4zR3hKNFpkZ182MHY4bkFOQ0JqRU9sU0pBUl9WekkzV09qdkdBNzFudmRPZzdJYWtHYXRaUHBwMUMyQ0NpWjNMbFZVVzI3ZFVtQThzRnBkZFdBLWN2aVYyQnJTU2RpOXFyTF9Nc3lEajJuRDFoc3FqNW1TVFVBM3NvaUxHcVNZb1F3QjhOUm8xLQ?oc=5",
-  "publicado": "2026-12-07T11:54:21+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "anuncia show no Brasil 2027",
-  "detectadoEm": "2026-12-07T12:00:45.642533+00:00",
-  "tags": [
-   "geek",
-   "f-anuncio"
-  ],
-  "enviado": true
- },
- {
-  "id": "fuvest tem segundo dia de provas nesta segunda feira 7 em ribeirao preto sp",
-  "titulo": "Fuvest tem segundo dia de provas nesta segunda-feira (7) em Ribeirão Preto, SP",
-  "fonte": "G1",
-  "fonteUrl": "https://g1.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPU0duM2lRZDV5QWkzbGNXZ05YX29ldHlTTjVHZTUycVQtaV8zWWU5b1NKNzl3cHJEamJ6NUpHRXhZT0dMWE5uM3FJQTYxLVlMWkllbktvb29idzZVejF2VFpIYk5OYm1kT2RrdERXM29BWXVQS19FT0NYZV9BVlRUZGF6dUlFNXFWXzJIX2ZqU29hTkQ1WVpDOXZSS045cEtuVTBuU2VMdThZbUNlWkN0czhuVGhPbm5BSDVZWmRhMlJ3cGliLWhDblFndnRSV19wVzZpcFNIYy1mMmhiNWhRUnRxdWhtTkpFODJscjhxRDJucnlfZEw00gGGAkFVX3lxTFBJZFFldFI1RUFQQ0JMSHZBVmpkSnFWS0RDUWhWczFWSzk1OWE1VzlNVllSTE95TXFvbjlROFplUVdwNTdYdDJUcHE0UDg4d0lHb3lRN0k5TTMtcGdkaWJwUkMzc1dTd1g0YnlMQW9vQWZoSDRJYkU3QmFnVVJFbDJoay1UNUx4OE5acFhFek9kVWJjSlN4ak9XaU5uZVl0RjEtTG4zU0gwcnVkZnBPeFJfcHBuVU1Nb3BxNk0tQ3YwUnI1RE1ldnViRGxqbGNfaXM3OC03Rnl2LVRxcnBIOHdnTGtya2R5azJzTGxRWWgwQ1o3blhFNVNweTE5b1ZvVTZVSnhKWVE?oc=5",
-  "publicado": "2026-12-07T11:34:23+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Ribeirão Preto 2027",
-  "detectadoEm": "2026-12-07T12:51:23.375883+00:00",
-  "tags": [
-   "prova",
-   "l-interior"
-  ],
-  "enviado": true
- },
- {
   "id": "camisa de venus abre turne comemorativa dos 75 anos de marcelo nova com show em ",
   "titulo": "Camisa de Vênus abre turnê comemorativa dos 75 anos de Marcelo Nova com show em Santos",
   "fonte": "BS9",
@@ -28189,6 +28155,43 @@
    "f-esgotado",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "copa feminina 2027 ingressos para arena corinthians se esgotam",
+  "titulo": "Copa Feminina 2027: Ingressos para Arena Corinthians se esgotam",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://www.abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HNGJmRXQ3NC1TbGdjUjZlNTlIUExmVC1RaTVJTHZCNlVrZDNKS3lMaTdKdnBiVF8xZnJPMUg3OXRPd0c0Wk5hVmdnNW5ld0RqRHpRUV84Sjdnb1VjNjdKejRhOU4yTFRYTDU4bXp5c1MtRXhNOXc?oc=5",
+  "publicado": "2026-12-21T21:08:06+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Neo Química Arena 2027",
+  "detectadoEm": "2026-12-21T21:21:23.613328+00:00",
+  "anuncio": true,
+  "tags": [
+   "futebol",
+   "copa-feminina",
+   "f-venda",
+   "f-esgotado"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "turne da xuxa gera 8 5 milhoes de interacoes nas redes",
+  "titulo": "Turnê da Xuxa gera 8,5 milhões de interações nas redes",
+  "fonte": "O GLOBO",
+  "fonteUrl": "https://oglobo.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUVA4Z2JHWTR5eUx3U01ZSUxYdm1jRVJCVE4tWEE5cmZKQ1dhRTg5QTkxTVZma0VLcG5vVTRvYXFhWjhKM0xXdkcxMG9vVGlMVmthVUlzTS00bENSbjB5MGN0RTR0NEFlNzBqNzc1am9NRUF0QlRad2NvbE1OQmlDbkljczFzaWZsaks4TGVXc0FBQjVHVWFEVE5DeXdxX0NqZnQ2cVdHbzBNVlV1T0Rac0NkdUxFeG_SAcYBQVVfeXFMT0ZrdTd0dDFtZzlPS0djWjBlUHFPWk9qY2NsYVFTN0JMN3QzbS1jb1U3Sl8zckYyUjFoc3dQOHN6MHYzTkJpLWkzS0lLYzE1cTBHRUNRNWljamR2RVdfZ1A2Y0xPSWpHMGxXbGJrLXpSZjExdkhVbXNWcjFzNUZWMnpPZTFqU0oxOWNEdUZMLVp3Qi1UNWE2OU5VMGQwUGQtaTY4Y19vcC0tb3dkVkZSRlJWVHd4OXhtYUJoOXZQNFgtVWFkVmxn?oc=5",
+  "publicado": "2026-12-21T21:08:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-21T21:23:16.881449+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br"
   ],
   "enviado": false
  }
