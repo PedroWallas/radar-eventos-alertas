@@ -1,23 +1,5 @@
 [
  {
-  "id": "uma correnteza de apenas 30 centimetros pode arrastar um carro e defesa civil de",
-  "titulo": "Uma correnteza de apenas 30 centímetros pode arrastar um carro e Defesa Civil de SP reforça orientações para proteger a população durante as chuvas",
-  "fonte": "Gazeta de São Paulo",
-  "fonteUrl": "https://www.gazetasp.com.br",
-  "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUU5uajV3dlphakZJTGFsZm5iNEJ3bWZSUGlMX2owUjlZUnYxdkpjQTF0SGd6WlVFYmdULXpqdkc0djdJUHpkR0lkd25yd0ZsQ3J1WEpsSDZ5c3U2SmY5ZnJpdDcyOGVsSkNWVVZ4eXMtdG82TlFodTlkTzJTUkxmbXd0R1JxbHQ0ZlhNbnJGTFY5YTR5elJqVlE2OUNkNmdDc0lzRm43cDBHSkI1dFJoTDdzcU5aaHl4TXJob3dfdFl6dG9ySURMaEZZdTFVaVUtalJWMGRYSXhMUHBhZGtwakFUbEhHVnF5am1QYTFhWGxBUG5jNVJOdXlTMkItb1IwNm03WXNWUGFMUzZ4b2ZFbQ?oc=5",
-  "publicado": "2026-12-06T01:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-12-06T02:00:54.970791+00:00",
-  "tipoAlerta": "ruptura",
-  "tags": [
-   "chuva",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "rainha de bateria da terceiro milenio aposta em look diferentao para minidesfile",
   "titulo": "Rainha de bateria da Terceiro Milênio aposta em look diferentão para minidesfile, em São Paulo",
   "fonte": "Gshow",
@@ -28185,6 +28167,24 @@
   "artista": "Luan Santana",
   "tags": [
    "sertanejo"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa em brasilia ingressos chegam a r 1 495 saiba quando comeca a venda",
+  "titulo": "Xuxa em Brasília: ingressos chegam a R$ 1.495; saiba quando começa a venda",
+  "fonte": "Trambicast",
+  "fonteUrl": "https://www.trambicast.com.br",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0lkWWZWTGdNNWdqcGdhUFc1ZFNWQWJvaVBtSzN0OHJlREg2OTBVT0xKSnE4NXVYY1dBeXNxM1c5M1pHamkwNm42WUFSZmNIc0ZIYk9HMGxlN2s0UGpZVnBFX3I4Z1FqcDhYMzR3MjhuSTlTZ3ZzRGZuZXFLUlJpWi1abw?oc=5",
+  "publicado": "2026-12-21T04:23:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-21T04:42:23.252533+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda"
   ],
   "enviado": false
  }
