@@ -1,23 +1,5 @@
 [
  {
-  "id": "quais sao os sideshows do lollapalooza brasil 2027 e quanto custam os ingressos",
-  "titulo": "Quais são os sideshows do Lollapalooza Brasil 2027 e quanto custam os ingressos?",
-  "fonte": "Capricho",
-  "fonteUrl": "https://capricho.abril.com.br",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWG9yTjFPamlxNXl4b0JNWDNielZYZm9ubUdxSW10MHQ5WnVRWlcyWW5hZ0Ixb3lpX3d0ZWstdkJwX2F0TXlaSG02eFB1Z21NYmUyUVJZRm9oeVUyeURHdmo2MzFrWFZpTlk0QkhtbTk1WWJVcUtJbW1ZVHJwWjdlOVhZUHVvMTVhaGt4M0tEbURCc0cyLUQ1M0NCckZrVUVUbnZwZ0ZjN3JFMnNUOEpGRURveDVFbDl5bzN0OVRjZWNwWnNneUhZ?oc=5",
-  "publicado": "2026-12-07T15:14:00+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "anunciado festival São Paulo line-up",
-  "detectadoEm": "2026-12-07T15:20:51.127709+00:00",
-  "anuncio": true,
-  "tags": [
-   "lolla",
-   "f-venda"
-  ],
-  "enviado": true
- },
- {
   "id": "apagao no aeroporto de congonhas provoca atrasos em voos gol oferece remarcacao ",
   "titulo": "Apagão no Aeroporto de Congonhas provoca atrasos em voos; Gol oferece remarcação gratuita",
   "fonte": "G1",
@@ -28201,6 +28183,24 @@
   "tags": [
    "futebol",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "marlene mattos nega ter pedido ingresso para o show de xuxa nunca entrou em cont",
+  "titulo": "Marlene Mattos nega ter pedido ingresso para o show de Xuxa: ‘nunca entrou em contato com a produção’",
+  "fonte": "Blog Antenado",
+  "fonteUrl": "https://blogantenado.com",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0teFpDWmo0bnRIUnFqV0c2cElqWFdSZ25fbk9IaklQRjVVZ01lS053MUhtSnV0UUNpSzJMOG9sMU52WFQ5M0hjMFY3eHBJSUxJTmNKcUtoUmZiVnc5cU1qRy1kRXdKWHRPbzU4VHRHMlViTVRWWXduaS15cw?oc=5",
+  "publicado": "2026-12-22T10:09:24+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-22T10:43:40.661451+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda"
   ],
   "enviado": false
  }
