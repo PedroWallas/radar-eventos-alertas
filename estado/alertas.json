@@ -1,42 +1,5 @@
 [
  {
-  "id": "fas escolhem musicas no show de ed sheeran em sp veja quais",
-  "titulo": "Fãs escolhem músicas no show de Ed Sheeran em SP; veja quais",
-  "fonte": "Band",
-  "fonteUrl": "https://www.band.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTmtuNGpwS1VZVFUzbVRVbHI0OS1Ydkx1clVlV2NCYmpzS3l4Skg1WTdSYm1hdjBnN0ZQRFdOcnBjUWgzZkY0R2g5eWgxeDZNSi1MV1F0bUhyaVZzRUVjZ0VqdnJ1OFJ0SjYzdlhuVnFjUzZHVnNFenFkdWpXTHVXNmQ2RFlMWF9TVG9KdUNuQTZzcEVCemd6M3JIRUQ4TlBWYkxBTDhQUVg?oc=5",
-  "publicado": "2026-12-06T20:43:47+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-12-07T20:41:03.516873+00:00",
-  "tags": [
-   "pop-inter",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
-  "id": "bruno e marrone anunciam show que celebra 40 anos da dupla em sao paulo",
-  "titulo": "Bruno e Marrone anunciam show que celebra 40 anos da dupla em São Paulo",
-  "fonte": "Guia Folha",
-  "fonteUrl": "https://guia.folha.uol.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb1ZPbW5Ld3lueDIzYXFNdnRQN1R2VkU3ME9lV2FJeXpxbXpwSThmN0txOHdTV2c0blBkcVVWeGdPVE41MEpveldJZ0czRkFhN3FYUXRQT3JHR09ERl9oTlVHOHFiWGRPYVU5Z0pXRG1IZ2lZekwwN1Fpd0hrd1VEbkRXTlVPcUNIOGdhT0k2enZRLUVXUVRscnBESUh0WjZZdk9PcVczS1BFbmZvdERha1FlTEVBbUJmOVZFZEt3?oc=5",
-  "publicado": "2026-12-07T20:40:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "musical estreia São Paulo 2027",
-  "detectadoEm": "2026-12-07T21:21:24.861040+00:00",
-  "anuncio": true,
-  "linkReal": "https://www.reporterpb.com.br/noticia-extra/2026/12/07/bruno-e-marrone-anunciam-show-que-celebra-40-anos-da-dupla-em-sao-paulo/148260.html",
-  "tags": [
-   "sertanejo",
-   "f-anuncio",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "vanessa da mata lota 2a praia na abertura do festival da primavera de morro de s",
   "titulo": "Vanessa da Mata lota 2ª Praia na abertura do Festival da Primavera de Morro de SP",
   "fonte": "MundoBA",
@@ -28160,6 +28123,45 @@
    "reveillon",
    "l-santos",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "zonas sul e leste de sao paulo entram em estado de atencao para alagamentos",
+  "titulo": "Zonas sul e leste de São Paulo entram em estado de atenção para alagamentos",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSTFtbzlraXZvTHlDRmQ1OWZoRWg4OWV1blpjOTAtai1IZTFiM05yaXB4dVZnUnlYMFBlNFNEa0RzOWpvSS1QdlhqRmRxd2t6TldWNC01NVdhenMwaS1CNDJNRmYxd1czSERlQXR0eDhxYzF2aS1yVHk3TlB0aVZnY2daMWNEcS0wYm44UWR6d2RRSFpPVDVuZjNOUUgtdUU2a2piakZNaktIdEN1WG9mWUNR?oc=5",
+  "publicado": "2026-12-22T18:53:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-22T19:40:59.509985+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/zonas-sul-e-leste-de-sao-paulo-entram-em-estado-de-atencao-para-alagamentos",
+  "tags": [
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "peruibe recebe festival gastronomico com shows e entrada gratuita",
+  "titulo": "Peruíbe recebe festival gastronômico com shows e entrada gratuita",
+  "fonte": "Santa Portal",
+  "fonteUrl": "https://santaportal.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMU1wTU9nLVVkV2JteTlDY2lNVGkydTNTblpOZFFXdDNRNjNZOVhEV2hYMHhQRjA2bFlzWVJPRkpjZ2ZSODl4UXI1UDZEdVpNNWJNaWxTM2N6bm9wMXZwRjNUZjFqU09mblU2OTRPSVlhTjNvYkpRYVhfMVNuMl9fSnRPNl9fSG9hV3ZrREc2MHRpYUNSaThmOHJXQW1mRjhrQWp0TThRZ18?oc=5",
+  "publicado": "2026-12-22T19:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival gastronômico São Paulo 2027",
+  "detectadoEm": "2026-12-22T19:42:39.962876+00:00",
+  "tags": [
+   "show-gratis",
+   "festival-musica",
+   "gratuito",
+   "festival-comida",
+   "restaurantes"
   ],
   "enviado": false
  }
