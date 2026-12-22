@@ -1,23 +1,5 @@
 [
  {
-  "id": "protesto contra qualidade da agua da sabesp termina com detencoes em agenda de t",
-  "titulo": "Protesto contra qualidade da água da Sabesp termina com detenções em agenda de Tarcísio",
-  "fonte": "www.plantaobrasil.net",
-  "fonteUrl": "https://www.plantaobrasil.net",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR1FLZWZXMnNyeDZqeUR1Q1dNenpUbEZYZnc2Vkw4MVFrWXBuQzkwNmQtX1JvN1dMamRTbGpadjY4aF9oNnk2bExzR1ppSEpLN21MQS01WEROVGFNM0I5NGlqYmRfZkVXZGg4XzctbU5RLWJxbk92WWd4MzlSc3VlV0JRZU9xYm93QjNNUTBpV1ZGTnp2dzNGNFhPcC1hcVU3b1RxclE1Z3oxLXpZUGYwSVlZbmZqa2ZCQXBtanc1aUJnY1NkR0FRbERRMVNqdw?oc=5",
-  "publicado": "2026-12-07T13:14:31+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "show São José dos Campos 2027",
-  "detectadoEm": "2026-12-07T13:41:24.738461+00:00",
-  "tipoAlerta": "ruptura",
-  "tags": [
-   "protesto",
-   "agua"
-  ],
-  "enviado": true
- },
- {
   "id": "falta de energia em congonhas faz aeroporto operar com geradores",
   "titulo": "Falta de energia em Congonhas faz aeroporto operar com geradores",
   "fonte": "Folha Vitória",
@@ -28193,6 +28175,25 @@
   "tags": [
    "futebol",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "luan santana reune mais de 90 mil pessoas no pacaembu na despedida da turne regi",
+  "titulo": "Luan Santana reúne mais de 90 mil pessoas no Pacaembu na despedida da turnê “Registro Histórico”",
+  "fonte": "Cenapop",
+  "fonteUrl": "https://cenapop.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZVNWeXpBaUFxX2lEYUl3WlBqekROSm9Xc0FkNlpNV3VvdDRwWFRmZVh3WVQ2VFpkb0Nqbm5Xak1KS3ZyMjZwS2Jpb0kzdUhva2ZuaV8tT0tNa3hDZjNZTmFab1pxdUhNQTF5MzlsdFZZY0dpTzBSNGZYMmM0c1RhM1MwLU1QNVFkSTBaMzZrbmVFbmlYa1hCNXZfRWx0NG5KMGYwUUxidE1TUDdacVhMQ3M3VU9PYmlwd2R4SzNGNlB6cDVkOFJYd3FVLWtMdHhKWEJKWXgyeVcxSDI00gHiAUFVX3lxTFB0Z3JxQzFnRHlLRjhEUk5PVVZta0hsR2RiVkJLckZWYU12VXNmZy1hazdQdkZ6VTk1SlpsdENybG5UOGowX3YzN3I5bkQxcUJXelIybE1TY3Zzbjl0Um9ETy1nOVhGN0ZQbG1OVDBjSUNoTHN0b0E5QUY0NE9mamNCUTV3d3NoZnp4YzdPZXlMUkU3UXdKRHM3LWxCdzItWUhWQlNzQ3d6WEVhWWV5Vy1SVy1nYTE1WkJKek9PS0hrQl90Y0tRUWNicW5JX2dJcGJqclFxUkEwdDE0M3NhVUJLelE?oc=5",
+  "publicado": "2026-12-21T20:44:42+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-22T00:44:54.974334+00:00",
+  "artista": "Luan Santana",
+  "tags": [
+   "sertanejo",
+   "f-balanco",
+   "l-pacaembu"
   ],
   "enviado": false
  }
