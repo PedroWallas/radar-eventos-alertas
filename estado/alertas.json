@@ -1,42 +1,5 @@
 [
  {
-  "id": "sandy junior esgotam residencia e anunciam seis shows extras ao morumbis",
-  "titulo": "Sandy & Junior esgotam residência e anunciam seis shows extras ao MorumBIS",
-  "fonte": "Rádio Independente",
-  "fonteUrl": "https://www.independente.com.br",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHg2SFhQUG51NnhSYURHdGtQWFZSZ2ZXamxOZEpGN3FrYjFHRWZtbEVjRmZkV3pSOWhjemZERVUtbTljM2xBRTJIdjNIVUF2WlpCNkRRVXdtU1pqLUdiNnJ0WXF2eUk2LThaV0d1STBsakJKbmQwY0RDczExNDFLMTR4dkFUNFpTS0FXSlc3V3M2Q2J4OXFSWHhHdF9CeHhicWFxeTY4eXdnbDV5QmFXMA?oc=5",
-  "publicado": "2026-12-07T16:29:40+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-07T16:32:28.680095+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br",
-   "f-anuncio",
-   "f-esgotado",
-   "l-morumbis"
-  ],
-  "enviado": true
- },
- {
-  "id": "novo bmw x3 sera produzido no brasil marca anuncia investimento em sc",
-  "titulo": "Novo BMW X3 será produzido no Brasil: marca anuncia investimento em SC",
-  "fonte": "www.autoshow.com.br",
-  "fonteUrl": "https://www.autoshow.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUjRvRWlZYndQeFVKN3RTU0VfVEE5Tk9qcThVWVZMNERzSjRnbm95X3haSjhxZjhTbks0MlNiYndqQVE4WW9acXRMa1RVUjJ3SGczaFR2NE16Qk5tbWdJNzJkQW8wVW1PRl80NjZYeTliNGxFLXRXV0k1Z3lxZzJNSjZkVHN2d0tPZUtjMF9XWThmMVpJUDh4cmVTeGpuRGtjN09seFpaMEhucmhocFl4UGI1dnhfWWxpZmZya2ZGaw?oc=5",
-  "publicado": "2026-12-07T16:47:28+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🌎 Show no Brasil (confira a cidade)",
-  "busca": "anuncia show no Brasil 2027",
-  "detectadoEm": "2026-12-07T16:50:44.222954+00:00",
-  "tags": [
-   "financas",
-   "f-anuncio"
-  ],
-  "enviado": true
- },
- {
   "id": "agenda:ordinary-days-2026-11-09-3550308",
   "titulo": "Ordinary Days · 09/11, 15/12/2026 · Teatro Ruth Escobar, São Paulo",
   "fonte": "Ticketmaster",
@@ -28190,5 +28153,41 @@
   ],
   "enviado": false,
   "naFila": true
+ },
+ {
+  "id": "lulu santos anuncia show voltando pra casa em sp e no rj",
+  "titulo": "Lulu Santos anuncia show Voltando pra Casa em SP e no RJ",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://www.abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGTDZnZzVvSWZ3Ni1IdFFrOHdZX21lQU4zNHFpZXR5TURKanJoX3FhaUxsSmYxXzh0QzJGdWhFZXktWGYwY09DeVhTejJEcjdVakhWMktzZm9ZQWQwRjVyR1RCaVEzZ29PMXVhSGMyZklHclR2QkhvSFRnV01EZw?oc=5",
+  "publicado": "2026-12-22T14:18:44+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-22T14:30:48.016828+00:00",
+  "anuncio": true,
+  "linkReal": "https://abcdoabc.com.br/lulu-santos-anuncia-show-voltando-casa-sp-rj/",
+  "tags": [
+   "f-anuncio",
+   "l-santos",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "nazareth faz show em vitoria da conquista em agosto de 2027",
+  "titulo": "Nazareth faz show em Vitória da Conquista em agosto de 2027",
+  "fonte": "Blog do Caique Santos",
+  "fonteUrl": "https://blogdocaiquesantos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUnBraGpfbG12eXFHREUwTDBFTU0yYmdLTjBybHRCNXBmZG9LQ1p4bHBoYkFkWllTYUhXSEFLYzM4Zjk4T2loQm9NQ3RIOTFKZWhLRnB6OC1NY1E3QU5KSF9iWXJqZmJkN2gtU1p0cWRSSm9OV1VDZEtJa3ZLd00?oc=5",
+  "publicado": "2026-12-22T13:51:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-22T14:32:41.069370+00:00",
+  "tags": [
+   "show-outros"
+  ],
+  "enviado": false
  }
 ]
