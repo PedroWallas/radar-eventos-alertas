@@ -1,28 +1,5 @@
 [
  {
-  "id": "lollapalooza anuncia line up com charli xcx travis scott the killers e david gue",
-  "titulo": "Lollapalooza anuncia line-up com Charli XCX, Travis Scott, The Killers e David Guetta",
-  "fonte": "G1",
-  "fonteUrl": "https://g1.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQV0l5ZjM3c3A1OTNUNjhqSlN0aGZFV2JLbDNzd25BeF9ZVGhOdnNBN2k5bnAyR2NFdVpXSVhBVjB0WHRkdExpNHhYSENrcDQzNkJ1YWE0N3M0Y0drcjRiZFRmcHdHSlRjMlJhZk9rQk9KUElQV0hfQXN4ZDlFSXBNQUZvT3pCWGR5Qm9UM2E2QmdjUFd5dDQ2M1B6U2Ywc1JKV2JfblNXcFVBQ2Y1QV8yd2RiNFMtaVA1MWdnSDV1VnE2RDM1ZGRGWThZZ3gweWQ1alkyMWpYVlg3VFdMdVRUNtIB7wFBVV95cUxNSEE2Q3Q3dlh1M2lCM2lfV0dpR0VmWWZQU1pjSno1QmgxSXludlZSTUdFN3ZfOGd0NFdZdnRVUl9OYV9YRGJ5TnhNWmdJeHphcHdjellfOV9KUllBWGt6WFdhOVZFNEV3SEMwd1RteXF3d1VtQzRSZjQwUnNXUklGY0VHSUhsQ3Z5UWRFb2tqTW54Mm1SQ2ZzN21wdE10NXlYMWpHOER1S3ctY1V5WEc0N3ZEUDFLY1JKcWgybno2SHNUNW5wRlN5YmFQZUNiZlpIVkQ0c3A0YWRPbm9FQzF2UjNiVkFkRlAydlFtLTkycw?oc=5",
-  "publicado": "2026-12-07T15:53:35+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-07T17:30:44.441572+00:00",
-  "anuncio": true,
-  "linkReal": "https://canaltech.com.br/entretenimento/lollapalooza-2027-anuncia-travis-scott-charli-xcx-e-the-killers-veja-line-up/",
-  "tags": [
-   "rap",
-   "eletronica",
-   "lolla",
-   "festival-musica",
-   "f-anuncio",
-   "f-atracoes"
-  ],
-  "enviado": true
- },
- {
   "id": "falta de energia suspende aulas e obriga acougues a descartar carnes em sp",
   "titulo": "Falta de energia suspende aulas e obriga açougues a descartar carnes em SP",
   "fonte": "www.band.com.br",
@@ -28165,6 +28142,24 @@
   "busca": "stand-up comedy São Paulo 2027",
   "detectadoEm": "2026-12-22T15:32:24.040131+00:00",
   "tags": [
+   "l-capital",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo teve o 3o ingresso mais barato no ano entre os gigantes do brasil veja",
+  "titulo": "São Paulo teve o 3º ingresso mais barato no ano entre os gigantes do Brasil: veja a lista",
+  "fonte": "Avante Meu Tricolor",
+  "fonteUrl": "https://avantemeutricolor.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYzNsbi1XUHRlYzVRRnVxNW5KWDFIbUNaVW51Y1NsdnhmVkRncEhWbTNmaVRjZ1cwVzVuRGxrb09Vd1hPVEdPdnFUTE9kYzh5aGxSS2tKMjYxVW41ZE1CM1FBTW4tMVVNWV9JcnM1V3NCcFA3VmxCNnZyb1lVZGhFdEM0d3B5NG1ONGhrTHlpRURTT2c5WkVHVXVOVk9rUFFjaDk1RUxhYVduc0NBRXJ6UFFaeDV4RktYQU51ODJPZkVQblFLdFFlblppcC04QTNi?oc=5",
+  "publicado": "2026-12-22T14:52:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-22T15:42:39.409147+00:00",
+  "tags": [
+   "f-venda",
    "l-capital",
    "outros"
   ],
