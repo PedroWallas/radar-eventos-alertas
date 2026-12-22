@@ -1,10 +1,5 @@
 {
  "chaves": [
-  "santos tem salarios e 13 atrasados enquanto negocia permanencia de estrelas",
-  "vasco define prioridades na janela e mapeia novos nomes confira",
-  "santos pega o everton na pre libertadores athletico aguarda rival",
-  "show de gols da terceira rodada da fase de grupos da libertadores",
-  "do brega ao samba recife anuncia carnaval dos encontros com mais de 3 mil apresentacoes em 2027",
   "lula escolhe alencar santana para liderar governo na camara em 2027",
   "luiz inacio lula da silva critica emendas parlamentares em sao bernardo do campo",
   "presidente critica orcamento de r 68 7 bilhoes para emendas parlamentares em 2027",
@@ -4999,10 +4994,15 @@
   "dana white critica provocacoes e elogia josh hokit",
   "evo brazil 2027 lanca jersey exclusiva e numerada para celebrar estreia no pais",
   "noticias do gremio hoje 21 12 everton ribeiro comenta interesse e bruno rodrigues chega",
-  "vira cg soma r 280 mi em um ano e capital projeta r 400 mi para 2027"
+  "vira cg soma r 280 mi em um ano e capital projeta r 400 mi para 2027",
+  "yuri alberto se despede do corinthians apos acordo para encerrar vinculo em janeiro",
+  "rio artes 2027 maior encontro da economia criativa do rio abre vendas com ingressos promocionais",
+  "pre carnaval do tiqueque qualistage",
+  "xuxa em vitoria post misterioso de produtora da pistas sobre possivel show",
+  "green your city lab heineken recicla 87 dos residuos"
  ],
  "iniciado": true,
- "ultimaExecucao": "2026-12-22T04:43:24.469836+00:00",
+ "ultimaExecucao": "2026-12-22T04:55:33.599320+00:00",
  "agendaAte": "2026-12-18T16:03:44+00:00",
  "cidadeAte": "2026-12-22T04:09:01",
  "avisados": {
