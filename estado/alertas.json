@@ -1,32 +1,5 @@
 [
  {
-  "id": "agenda:ordinary-days-2026-11-09-3550308",
-  "titulo": "Ordinary Days · 09/11, 15/12/2026 · Teatro Ruth Escobar, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/ordinary-days-teatro-ruth-escobar",
-  "publicado": "2026-12-07T16:52:21+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Evento novo na agenda",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-07T17:01:59.561269+00:00",
-  "evento": {
-   "nome": "Ordinary Days",
-   "inicio": "2026-11-09",
-   "fim": "2026-12-15",
-   "dias": [
-    "2026-11-09",
-    "2026-12-15"
-   ],
-   "local": "Teatro Ruth Escobar",
-   "tipo": ""
-  },
-  "tags": [
-   "teatro",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "agenda:de-dali-a-salvador-2026-11-18-3550308",
   "titulo": "De Dalí a Salvador · 18/11/2026 a 16/12/2026 · Teatro Ruth Escobar, São Paulo",
   "fonte": "Ticketmaster",
@@ -28187,6 +28160,23 @@
   "detectadoEm": "2026-12-22T14:32:41.069370+00:00",
   "tags": [
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sandy sera convidada especial de laura pausini em show em sao paulo",
+  "titulo": "Sandy será convidada especial de Laura Pausini em show em São Paulo",
+  "fonte": "Caderno Pop",
+  "fonteUrl": "https://cadernopop.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYXVqakQ5OUpJMUhIQURVeUt1Sy1sS1JLSDF1TGNyT1l4ZTl5QmVqQlJIWXJ4NVNTdm05TmFvbG9zVVFBRHNYdWVNWFh6c2hDSU1FSUlUUjNaTXZKX2JPN0RweDIzNnJ3TTlzWlhmenBJWVhkVXVRRjdBcWQ2TG1vdkw2enM2blNRZTJ4eVNudjBfZjFTS0tXV29R?oc=5",
+  "publicado": "2026-12-22T14:14:30+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival música eletrônica São Paulo 2027",
+  "detectadoEm": "2026-12-22T14:42:56.117563+00:00",
+  "tags": [
+   "pop-inter",
+   "l-capital"
   ],
   "enviado": false
  }
