@@ -1,23 +1,5 @@
 [
  {
-  "id": "liniker inicia turne de despedida do album caju em sao paulo veja fotos",
-  "titulo": "Liniker inicia turnê de despedida do álbum \"Caju\" em São Paulo; veja fotos",
-  "fonte": "CNN Brasil",
-  "fonteUrl": "https://www.cnnbrasil.com.br",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVUtnc1FnWkVmdU9zbWR5ejdmNWx5c254THh6U0ktaEIxZ0g3bjRWVmxmTV9UOHNOMHQ0VHNlYzdsSEFZUi1wUnVyT0ZJNWpUcVNoMnFxWURHSnlnMGgyd1NvUmJWN2ZGTTBoaFFBVjFOSksxMEluQjRla3d1NktYVmNYeW1ndlIweHdtMWtBNHJ4a2ttRUNDTnE5MHUzTGx0d3RYamtRWjVfSWlwWXcyVHZ3?oc=5",
-  "publicado": "2026-12-07T12:28:53+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-12-07T14:51:02.044525+00:00",
-  "anuncio": true,
-  "tags": [
-   "pop-br",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "sideshows lollapalooza 2027 lola young geese e mais em sp",
   "titulo": "Sideshows Lollapalooza 2027: Lola Young, Geese e mais em SP",
   "fonte": "Moodgate",
@@ -28200,6 +28182,24 @@
    "tributo",
    "natal",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "show da virada encerra natal em braganca paulista com pagode e vai vai",
+  "titulo": "Show da Virada encerra Natal em Bragança Paulista com pagode e Vai-Vai",
+  "fonte": "Atibaia.com.br",
+  "fonteUrl": "https://www.atibaia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1Azd1ViamNFdWNCcWJwMmNJandwMGpnUE9nd0QxQmlUNEVLMHhFQm5OaHFFTElHRDFfd3hyNHlpdVZuS1NKV1FLMW96Zk5jOUtjSm5qNGwyZnNWUG9MYUdjTHNvSG5zMHRuT1ZHZnNIOHpmYmY1WnhyVUhsR2FrRDRDTHZuUURPaElYSUpkRTRIWGs4aVlpWkVma2tjZGEtbzVoN1Z2MTA?oc=5",
+  "publicado": "2026-12-21T18:30:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Réveillon litoral paulista shows",
+  "detectadoEm": "2026-12-22T03:43:04.770135+00:00",
+  "tags": [
+   "samba",
+   "natal",
+   "f-balanco"
   ],
   "enviado": false
  }
