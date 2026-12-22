@@ -1,22 +1,5 @@
 [
  {
-  "id": "proximo jogo do sao paulo tricolor estreia no paulistao contra o mirassol",
-  "titulo": "Próximo jogo do São Paulo: Tricolor estreia no Paulistão contra o Mirassol",
-  "fonte": "SPFC.net",
-  "fonteUrl": "https://spfc.net",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQmVoT25BZWJIdlVCQjNjMWQ3Rm1Dd1RQSldIbkwwdjVyNmltdENNOFA1Sm5JM0xxNFFKNkhxMzVPVEl1OWpydTd1Ui1wMy1ZYkdxLW9SYm5TQ081Q3VXQVE4aGJKM3NLQW9KMmk5aGxqRXotellNYmg0S3BOOWNTUklxNkU2SjROZVdxeDd2bVJrdlZqdXE5ZnJCNUFnV281V0hvdw?oc=5",
-  "publicado": "2026-12-07T18:58:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show MorumBIS 2027",
-  "detectadoEm": "2026-12-07T19:51:03.535153+00:00",
-  "tags": [
-   "futebol",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "venda geral para show de lionel richie na sala sao paulo abre as 12h veja detalh",
   "titulo": "Venda geral para show de Lionel Richie na Sala São Paulo abre às 12h; veja detalhes",
   "fonte": "Estadão",
@@ -28148,6 +28131,26 @@
    "futebol",
    "rh",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "slowdive fara show unico em sao paulo em marco de 2027",
+  "titulo": "Slowdive fará show único em São Paulo em março de 2027",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://www.abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpYXctX01Ma0JrNkpYMkExcU5fX2pVUGpMd1otdGxLd2Y0V3BSRExMSG5mWFhDR09EeGJJNURiMjBkTlpXYzVJZW5EX1paMjFpSXdEeHhRd2RXd21VVnk1RUV6SnhMWWYyVmlWbEM4OXNSejBlWlpZQ1NCclBqNHc?oc=5",
+  "publicado": "2026-12-22T18:43:48+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-22T18:50:51.123432+00:00",
+  "anuncio": true,
+  "linkReal": "https://billboard.com.br/slowdive-show-unico-sao-paulo-2027/",
+  "tags": [
+   "f-anuncio",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
