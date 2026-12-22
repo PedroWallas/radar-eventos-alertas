@@ -1,42 +1,5 @@
 [
  {
-  "id": "g7news sam marshall danger nesta segunda feira 7 o bairro morumbi em piracicaba ",
-  "titulo": "G7News. Sam Marshall · Danger. Nesta segunda-feira (7), o bairro Morumbi, em Piracicaba, no interior de São Paulo, enfrenta uma situação crítica devido às inundações. Diversas residências estão tomadas pela água, moradores permanecem ilhados e o nível da enchente continua subindo.\n\nImagens registradas no local mostram a dimensão dos alagamentos. Enquanto alguns moradores tentam retirar móveis e pertences de dentro das residências para minimizar os prejuízos, voluntários se mobilizam para auxiliar no resgate de pessoas atingidas pela inundação.\n\nAté o momento, não há informações sobre o número de famílias afetadas, possíveis feridos ou previsão para o recuo das águas.\n\nCréditos: Drone Le Petit / Fabiano Le Petit (ig) | | @myhoodbr\n\n#Piracicaba #Enchente #Alagamento #InteriorDeSP #ChuvasSP",
-  "fonte": "Facebook",
-  "fonteUrl": "https://www.facebook.com",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOEtaQkRwN2U1S0U1R2JyU2EwZTVaSE9TbjBaajN3STlfamZCUy1JdFAyVmxwM2lqZm9raEhWdjZCNXUxeTd3MVZ5RWdsWFZYeVphUlY2Wlcxc1hWYVBITzVESzFOT1lDVFVLd0pzSTlKbGZxbFFTajZKRzZLZGZ3R2xHYzJkQm5heEZZTXRuSGFGaDIwNTJBM0xLVGJEV2wwaU1vNVYxT1p4Y0RXRl9hb2hDekFjN054ODJoOTlFM3RSOHBua3V4cnRjbXJtR2MxLXpVOFFqbE5wemhiOEE?oc=5",
-  "publicado": "2026-12-07T00:05:51+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-12-08T00:11:01.832089+00:00",
-  "tags": [
-   "chuva",
-   "l-sul",
-   "l-interior"
-  ],
-  "enviado": true
- },
- {
-  "id": "we are human festival dedicado ao cinema na era da inteligencia artificial chega",
-  "titulo": "We Are Human Festival, dedicado ao cinema na era da inteligência artificial, chega a São Paulo",
-  "fonte": "TELA VIVA News",
-  "fonteUrl": "https://telaviva.com.br",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdHcyZk1vYng0WWhZSzBCV0pRdkZQdFVTdjB2Tnd2X2ZQRlJFQURrVXotRmVwOTFCTXdQMWFGeEJnUno3ay1TT3JHTHRobHpwdjhicHhsSU5LYlJMUzhPWldnTU01QnZ3SDBSay1mVVRCTzA0WXhjblVfNk1yQk81bU5PUnk3VW9ONWFyUnBZS1hQUi1EdHRERXhYOE9RSDVXd2VIZWdETThTVnpCc3ZHNVZ3VFJSUDNlck5JQnpnX1Y2S0FSUWdR?oc=5",
-  "publicado": "2026-12-07T21:28:24+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "calendário de eventos São Paulo 2027",
-  "detectadoEm": "2026-12-08T00:21:26.186969+00:00",
-  "tags": [
-   "tecnologia",
-   "cinema",
-   "festival-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "lollapalooza 2027 anuncia cinco shows paralelos em sp",
   "titulo": "Lollapalooza 2027 anuncia cinco shows paralelos em SP",
   "fonte": "Trambicast",
@@ -28146,6 +28109,44 @@
   "tags": [
    "futebol",
    "l-sul"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "pco anuncia reveillon vermelho com ingressos a r 400 picanha e espumante em sao ",
+  "titulo": "PCO anuncia ‘Réveillon Vermelho’ com ingressos a R$ 400, picanha e espumante em São Paulo",
+  "fonte": "MundoBA",
+  "fonteUrl": "https://mundoba.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU1hqSUZZbG9LT1NLM0tzcWxiQTZmWlFBTTdDSGZvUUxBeFpvU0Q1MHEweGxVbEpmbjc0WEZiZUdSYldScXBnWGY2VWFBV2d3YjBiOTY0SnJUWC01bV9EWjF3LTJwT0p6ZmFLbzVNa0dhY1ZObTQyN2pmczNxTUF3WXFUMzFyQTUzZGpuZEdERVI0SjdweWdia1lMNWloazM3MWhfcWxsNlBlWFJUU2k5T1ZSdjBzMGp5Mmc?oc=5",
+  "publicado": "2026-12-22T19:34:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-22T21:30:48.363134+00:00",
+  "anuncio": true,
+  "linkReal": "https://mundoba.com.br/politica/pco-anuncia-reveillon-vermelho-com-ingressos-a-r-400-picanha-e-espumante-em-sao-paulo/",
+  "tags": [
+   "reveillon",
+   "f-anuncio",
+   "f-venda",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "anyma faz show grandioso den em sp com esculturas digitais e techno melodico",
+  "titulo": "Anyma faz show grandioso ‘Æden’ em SP com esculturas digitais e techno melódico",
+  "fonte": "Portal Lineup",
+  "fonteUrl": "https://portallineup.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNml5V3dlbm0zUmhBV3didlBLNzlucmd5RXc0TzdESE8yQy1XbHZmX2lzV2h5MUF0ZjdMdjNEa2dkTThQazdETUtJTVFmSV90Yi0xX0xkTWF6N3p4dDJISWhwam9uMUdIam1BUDhpMVh6a0FWdTh1S0pwWGNSaUxTT3lXQVVzRnVtOGhQdjhlYjlNS0NKZ2lYREQ4SFlXR2hUX2ptbnhiVF9aZDdMUnZreFYzM21xN3laemZXRFh2Rmc?oc=5",
+  "publicado": "2026-12-22T20:57:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show Nubank Parque",
+  "detectadoEm": "2026-12-22T21:31:48.755443+00:00",
+  "tags": [
+   "eletronica",
+   "l-capital"
   ],
   "enviado": false
  }
