@@ -1,22 +1,5 @@
 [
  {
-  "id": "expansao de feiras industriais em sao paulo impulsiona demanda por transporte es",
-  "titulo": "Expansão de feiras industriais em São Paulo impulsiona demanda por transporte especializado de maquinários…",
-  "fonte": "Sala da Notícia",
-  "fonteUrl": "https://portal.saladanoticia.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOc1plekJWTkRUa25mR1FVbkd5NWJ0MHJ6NGZ1ZlRuekFIZGtYT0RQTlhSV3RCY0ZYUFUzalk5MzgzdURFMThGenF3aE5ZX3FULVBucUJKU1FwUDhGS2QzN3E5TjJZb0JPQlhSTWZOX2w4d200bnNZRTlZb20yX2p1WXBrQUVSSldDTWdhZlFyTXhrN3NkLTN4c3JjQ2RjVzVVYXZ6VWQ4TW1oOWZjblRUVm51SUluQlFJVFJXNEU4MDNKUjhqZ05YRjZlRzY5QWtTQXZzaFNYT2RYbHlCZXhHSGoyM2tYMk90b09MWUZ1WGFTbW0ydXBZ?oc=5",
-  "publicado": "2026-12-07T18:39:40+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "feira São Paulo Expo 2027",
-  "detectadoEm": "2026-12-08T06:01:03.499698+00:00",
-  "tags": [
-   "industria",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "obras na rio santos provocam alteracoes no transito ate sexta feira",
   "titulo": "Obras na Rio-Santos provocam alterações no trânsito até sexta-feira",
   "fonte": "Rede MRio",
@@ -28146,6 +28129,26 @@
    "sertanejo",
    "agro",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "falta de energia afeta abastecimento de agua na grande sp diz sabesp",
+  "titulo": "Falta de energia afeta abastecimento de água na Grande SP, diz Sabesp",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcGVweW85OTJESk1mcnBRNGEtcjBZN01leDlJNmM1VHdFZ29KRVlPWlFZZTZVbjg2ZjI2ckJpaUt4RlZoX2dvNTdqWjl4QWRpM1Y4NDZTcFNCa3Foc3RiT1ZmcW9acHhTRXYzdXJqdDZNUl9WVG9yc2dZcHhGdWdlYkkzR0RDTDgzUnZhUFBRWVRnNnliNEJ2UXFDVGVEZXFfOEd4ZTk5ZGk?oc=5",
+  "publicado": "2026-12-22T22:58:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-22T23:31:12.355576+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/falta-de-energia-afeta-abastecimento-de-agua-na-grande-sp-diz-sabesp",
+  "tags": [
+   "energia",
+   "agua",
+   "l-grandesp"
   ],
   "enviado": false
  }
