@@ -1,23 +1,5 @@
 [
  {
-  "id": "natal tem paradas shows e milhoes de luzes na regiao de campinas",
-  "titulo": "Natal tem paradas, shows e milhões de luzes na região de Campinas",
-  "fonte": "Portal ABC do ABC",
-  "fonteUrl": "https://www.abcdoabc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1seGxKcGJneGVsdTZ5SFlZVDdabUpCN3ozVndPOTQ5UWFoMFNKT1VSbHFUdnJ2QS1Fa2E1TmxCVEM2S09TeGZmcF80M2JxVjU2dFI2YW8tZXVLN1RTdjFQNERvdDg1b1VYVkE4UzRTaW5kWXM?oc=5",
-  "publicado": "2026-12-07T15:20:15+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Campinas 2027",
-  "detectadoEm": "2026-12-07T15:26:25.150368+00:00",
-  "tags": [
-   "natal",
-   "l-interior",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "lollapalooza brasil 2027 anuncia cinco sideshows em sao paulo",
   "titulo": "Lollapalooza Brasil 2027 anuncia cinco sideshows em São Paulo",
   "fonte": "Terra",
@@ -28192,6 +28174,24 @@
   "tags": [
    "motor",
    "obras"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa no es veja precos dos ingressos para show no kleber andrade",
+  "titulo": "Xuxa no ES: veja preços dos ingressos para show no Kleber Andrade",
+  "fonte": "Sim Notícias",
+  "fonteUrl": "https://simnoticias.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYVBWV0FOeWxMLTduODhyTGhsS19NaHhHS1ZsMHZwVG1aWGVldnNkMWpvd0E2ejk5M2pIMmY5djRnS2I1Y3dqOTRfdGRHQXZ3VlBNT2dZYVpUSDNuMXFUSTBSVTEwenl4TEhDaDUyblJ3OUpEYkxIQTdrd3FRNEs1X29KeEpCQ05LcGpiM205YlhQa0t3UXd0UEg0OEZlOV83ZEJxLXpRSUJwN0U?oc=5",
+  "publicado": "2026-12-22T11:38:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-22T12:23:17.189056+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda"
   ],
   "enviado": false
  }
