@@ -1,39 +1,5 @@
 [
  {
-  "id": "feira agrishow 2027 data 26 a 30 de abril de 2027",
-  "titulo": "Feira: “Agrishow 2027” Data: 26 a 30 de abril de 2027",
-  "fonte": "Revista Attalea Agronegócios",
-  "fonteUrl": "https://revistadeagronegocios.com.br",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTVVGYVJxbnl3V1E5bkU1Q2xtT2lqaVA4REQySEdsQlVObHdfQ19jMFI0aWx1dk5lN2NMRUVKaV9Bd05HdmJjelBJM0xqUTNZMk5KTGlRUGhYN3ozaDI2YWRxTmpHTy1ONmFDM0FianRrTWVHWm9kenRlY1d1YkFzWnBTYi1DZi1Cem5xRGh3QTk?oc=5",
-  "publicado": "2026-12-07T17:40:12+00:00",
-  "prioridade": "COMERCIAL",
-  "rotulo": "💼 Feira / congresso em SP",
-  "busca": "Agrishow 2027",
-  "detectadoEm": "2026-12-07T17:51:10.917754+00:00",
-  "tags": [
-   "agro"
-  ],
-  "enviado": true
- },
- {
-  "id": "youth of today retorna ao brasil com formacao classica para show unico",
-  "titulo": "Youth of Today retorna ao Brasil com formação clássica para show único",
-  "fonte": "89 A Rádio Rock",
-  "fonteUrl": "https://www.radiorock.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSjI5YUVPWXpPS0FfYTR4dnlUVlgtZWFhQUxRQkU1bEtuWHlScE9ocUJtNHM5ZTFqdEFaM3U0eUVhcUJkUFppT1F6VkF4RmozN0w0RVZxYWFWWVBSaTdmemZtSXJhV1JpcTJqN1c3djVTdlFuRm5hQVVKRHNXeDJkME9R?oc=5",
-  "publicado": "2026-12-07T18:10:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🌎 Show no Brasil (confira a cidade)",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-12-07T18:20:46.177941+00:00",
-  "anuncio": true,
-  "tags": [
-   "f-anuncio",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "chuvas em sp em capivari foram registrados 104 milimetros de chuva nas ultimas 2",
   "titulo": "CHUVAS EM SP | Em Capivari, foram registrados 104 milímetros de chuva nas últimas 24 horas. Imagens feitas pelo helicóptero Águia, da Polícia Militar, mostram dezenas de imóveis submersos.⁣ ⁣ Saiba mais informações sobre o temporal em estadao.co",
   "fonte": "Instagram",
@@ -28163,6 +28129,41 @@
   "tags": [
    "sertanejo",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "getea sao paulo recria a capital em jogo gratis para navegador",
+  "titulo": "Gêteá São Paulo recria a capital em jogo grátis para navegador",
+  "fonte": "Critical Hits",
+  "fonteUrl": "https://criticalhits.com.br",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcWNhMFUzMGFpbHpQTS1pdmd5VXptSEcwcUd3Vjh4bENfUS1GWXJvenNYUFE5ejNEZjlpbjdYRGpxV2ItTU5RUFJVM3pKZkNjYkc0SkZXRE9va1g1djVHZW13c1JZRFlHa0VEb2RjaFdUN3lXY01oWWNjMjFwaHJDa0lmN012enBhNng2WXBWTVltR2FwaDYyQUJPLWtzUQ?oc=5",
+  "publicado": "2026-12-22T16:12:53+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-22T16:30:40.971086+00:00",
+  "tags": [
+   "gratuito",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "so track boa festival 2027 stb at tba sao paulo ra",
+  "titulo": "SÓ TRACK BOA FESTIVAL 2027 | STB at TBA, Sao Paulo ⟋ RA",
+  "fonte": "Resident Advisor",
+  "fonteUrl": "https://ra.co",
+  "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1Pb2xlUk5UaGFSYTl4MG5aTE9aZzRNajJYbDFzc3R5ZDRLeDViRG4xYUtwdnBpMnZXM0U1cHRDcnlfUQ?oc=5",
+  "publicado": "2026-12-20T18:56:38+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-22T16:31:57.178163+00:00",
+  "tags": [
+   "eletronica",
+   "festival-outros",
+   "l-capital"
   ],
   "enviado": false
  }
