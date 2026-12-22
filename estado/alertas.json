@@ -1,24 +1,5 @@
 [
  {
-  "id": "falta de energia em congonhas faz aeroporto operar com geradores",
-  "titulo": "Falta de energia em Congonhas faz aeroporto operar com geradores",
-  "fonte": "Folha Vitória",
-  "fonteUrl": "https://www.folhavitoria.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNms5eFpwcjU2bUw4YlBRSHRRdHNuclBGQUM2b0p4VUVYOG9KdHVXZ1N1cTVBRlBxVUI3bF9DUHdEdmZsSVc3dEQzVDU1eUkweW04T2VOY0NTNFZXMXRqci1Jb0s1VGNYUXdGdjBZQVp5UG8xNUNIeU1KX0M4SXIzX3dOdENTRWJWZ2VkdjZ1UlA3ak9seXZySFhoVi1oQXZIeUU3MWlKQldXcVE?oc=5",
-  "publicado": "2026-12-07T14:03:03+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "greve aeroporto Guarulhos Congonhas",
-  "detectadoEm": "2026-12-07T14:10:59.337202+00:00",
-  "tipoAlerta": "ruptura",
-  "linkReal": "https://www.metropoles.com/sao-paulo/aeroporto-de-congonhas-opera-com-geradores-apos-falta-de-energia-em-sp",
-  "tags": [
-   "aeroporto",
-   "energia"
-  ],
-  "enviado": true
- },
- {
   "id": "tony tornado lincoln tornado e nelson triunfo fazem dois shows gratuitos na paul",
   "titulo": "Tony Tornado, Lincoln Tornado e Nelson Triunfo fazem dois shows gratuitos na Paulista e em Itaquera",
   "fonte": "Terra",
@@ -28194,6 +28175,24 @@
    "sertanejo",
    "f-balanco",
    "l-pacaembu"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "palmeiras e sao paulo podem disputar classicos longe de casa por conta de shows",
+  "titulo": "Palmeiras e São Paulo podem disputar clássicos longe de casa por conta de shows",
+  "fonte": "Terra",
+  "fonteUrl": "https://www.terra.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMHdvYnFnYWRFYUxpV3VlZm5BdVd3OGQ0UF9nZmtVelRuVlo3LXFHczloM0Q2N2p4VFk2eVVUQUs1NXBqY3pQNGhQeGlWejlFaUE3YjV2THZIUzhCZnhPX0hueXpnUkRmTGxIRVBSallCZHA3d003X1BWQ1ZwQnk3aHlhTkZEeVd0YkhsNE0tV1FfRVVPTjRDTE9BaWFwNmgxNHVMTEN6SHRjTE85TDFPbkZscjA4U2FhM2dOTXNzRWZ4alQ0YWhvSlNwT1hQTjdfMkJRTnVIbDRHS0puRVpmcWlXNDBrNG1mVkhZWVBPMGZVMWVxc3hYZzhQS0pkdw?oc=5",
+  "publicado": "2026-12-22T00:48:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "calendário de eventos São Paulo 2027",
+  "detectadoEm": "2026-12-22T01:02:52.160965+00:00",
+  "tags": [
+   "futebol",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
