@@ -1,22 +1,5 @@
 [
  {
-  "id": "agenda:roupa-nova-ribeirao-preto-2026-12-12-3543402",
-  "titulo": "Roupa Nova | Ribeirão Preto · 12/12/2026 · Multiplan Hall Ribeirão Shopping, Ribeirão Preto",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/roupa-nova-ribeirao-preto",
-  "publicado": "2026-12-07T16:52:21+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Evento novo na agenda",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-07T17:01:59.578377+00:00",
-  "tags": [
-   "pop-br",
-   "abertura-loja",
-   "l-interior"
-  ],
-  "enviado": true
- },
- {
   "id": "agenda:new-years-eve-2026-shsp-soho-house-2026-12-31-3550308",
   "titulo": "New Years Eve 2026 SHSP | Soho House · 31/12/2026 · Soho House São Paulo, São Paulo",
   "fonte": "Ticketmaster",
@@ -28173,6 +28156,24 @@
   "tags": [
    "f-anuncio",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "de ferias da formula 1 gabriel bortoleto acelera em interlagos",
+  "titulo": "De férias da Fórmula 1, Gabriel Bortoleto acelera em Interlagos",
+  "fonte": "Mix Vale",
+  "fonteUrl": "https://www.mixvale.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONUpDZm5jYVJVQ1Y0ZjNuY3pqZGQ3M0d6RHBvS2cxR2l6UDN2Mk1ma2RaTWNlNm9BNUZZNkxySXU3aHhvQjRzcUZpQ0kyNHNNSWh6ZGlqM0pnenJmSjYwNlAwaTdXTGFidnd2U3I4QW85ODBGZ0E2ZTROdGtXRTI4enV6RGZ6b1lBY2xmNGVtUkE5ZGdrX3poM2ZCTGNlSHhCTXBR?oc=5",
+  "publicado": "2026-12-22T14:49:48+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Stock Car Interlagos 2027",
+  "detectadoEm": "2026-12-22T15:03:39.277238+00:00",
+  "tags": [
+   "f1",
+   "feriado",
+   "l-interlagos"
   ],
   "enviado": false
  }
