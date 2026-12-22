@@ -1,38 +1,5 @@
 [
  {
-  "id": "joao fonseca fala em dores no joelho esquerdo e desiste de jogo contra alcaraz e",
-  "titulo": "João Fonseca fala em dores no joelho esquerdo e desiste de jogo contra Alcaraz em São Paulo",
-  "fonte": "Folha de S.Paulo",
-  "fonteUrl": "https://www1.folha.uol.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQkdTeFVodEFjQVEyajg4eGU4emtvWEVLUWpuUEgzZTlhSGowaGRsMHFBOGFmN1dWY0gwQ0pXWGt2WWV0bUJYb2k5Q2s0SldZdHo0aTRCcElSZldiVUstT3RQWFdldTBES2o1cU1EcUJkVFVaWTFwMEw4MUFpVzV2bHNZLWZuOTJNZTJlRV9Hd0xvRWRUUWx3UE1zN1dBRmJpTXdtUmhndk9TcElyZ0tPUUItLUdRRUhqVmFJOWZCR0dKMlVUVmw3ZGUwRGU4YU44UHllbDlTMXJQU0k?oc=5",
-  "publicado": "2026-12-07T14:33:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "tênis torneio São Paulo 2027",
-  "detectadoEm": "2026-12-07T14:41:19.294343+00:00",
-  "tags": [
-   "l-capital",
-   "outros"
-  ],
-  "enviado": true
- },
- {
-  "id": "apos deixar jogo exibicao joao fonseca garante que estara na australia",
-  "titulo": "Após deixar jogo exibição, João Fonseca garante que estará na Austrália",
-  "fonte": "Olimpíada Todo Dia",
-  "fonteUrl": "https://www.olimpiadatododia.com.br",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNE52Q25PcXc3UWlKU3E1MnRRSTdNLVFPY0o3OWZJbXg2Wm9vSmhkYXdoNWdkMXY1NzFJV1kxOWNJNTg3eWR0Z0RzN2NQNHk0M3QtcFdfWXhEcUZnWk5sQ2Y0QndyTVZfTlJsRTNuU2Q0a3lhbEZWWnNfbWxZU05vUGNEQkc2VTlUeGM5bEo4cWx6a2hJLUpv?oc=5",
-  "publicado": "2026-12-07T14:17:04+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "tênis torneio São Paulo 2027",
-  "detectadoEm": "2026-12-07T14:41:19.294579+00:00",
-  "tags": [
-   "outros"
-  ],
-  "enviado": true
- },
- {
   "id": "liniker inicia turne de despedida do album caju em sao paulo veja fotos",
   "titulo": "Liniker inicia turnê de despedida do álbum \"Caju\" em São Paulo; veja fotos",
   "fonte": "CNN Brasil",
@@ -28192,6 +28159,47 @@
    "gratuito",
    "reveillon",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "neo quimica arena esgota ingressos da copa de 2027",
+  "titulo": "Neo Química Arena esgota ingressos da Copa de 2027",
+  "fonte": "Folha de Valinhos",
+  "fonteUrl": "https://www.folhadevalinhos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVENyaDZoVko3MUttUWEtU2w4LTNkaFBnY2k0MFd2VU41NThfek93YjBIRjJnY040TG9iZlNBdkx4Z1JaUThrUzZtcktGbXYyRnM5WHV3Q0I5M0lUWFcwOXpNSGh5YjY4dVFqTENZei1JV2c3blAzczcyN0o1amsxVy1uR0pzaHhRbUt3TnBIckU2dnpNV2dkeC1QQQ?oc=5",
+  "publicado": "2026-12-21T20:20:21+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "show Neo Química Arena 2027",
+  "detectadoEm": "2026-12-22T02:21:27.114582+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "f-esgotado",
+   "l-neoquimica",
+   "outros"
+  ],
+  "enviado": false,
+  "naFila": true
+ },
+ {
+  "id": "a bela e os tenores abre venda de ingressos para tributo a andrea bocelli em nat",
+  "titulo": "A Bela e os Tenores abre venda de ingressos para tributo a Andrea Bocelli em Natal",
+  "fonte": "Portal N10",
+  "fonteUrl": "https://portaln10.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY3h5NVFDNWs0ZkNJYmwzNno3cnV0YTNudEpWZHdqUE85QVpNSDdoa0xtRlZjTVhmbjNOei1yRGpsMHJKcFowNlI0Wlc4ZVhNaW96cE56N1VuWlh4YzZMY2pTTXJuM0ZkTnJsYWtrNjRHb3E5dmdMZW9jTUNYQXNFSXU3a1JFbmhlQUNiTWsxTHJjbmhsSmxwVDh3?oc=5",
+  "publicado": "2026-12-22T02:01:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Andrea Bocelli\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-22T02:24:19.995611+00:00",
+  "artista": "Andrea Bocelli",
+  "tags": [
+   "classica",
+   "tributo",
+   "natal",
+   "f-venda"
   ],
   "enviado": false
  }
