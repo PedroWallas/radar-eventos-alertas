@@ -737,7 +737,7 @@ def da_agenda(vistos, novos, recentes, alertas):
         reg = {"id": ("agenda:" + x["id"])[:120], "titulo": titulo[:260], "fonte": x.get("fonteNome") or "Agenda", "link": x.get("url"), "publicado": x["em"], "prioridade": "FONTE" if avisa else "REGISTRO",
                "rotulo": "🆕 Evento novo na agenda" if avisa else "Registro (sem aviso)", "busca": "agenda do estado", "detectadoEm": datetime.now(timezone.utc).isoformat()}
         if x.get("m") in ("3550308", "3548500"):  # capital e Santos, onde a Apê tem unidade: vira card
-            reg["evento"] = {k: v for k, v in {"nome": x["nome"], "inicio": x["inicio"], "fim": x["fim"], "dias": x.get("dias"), "local": x.get("local") or "", "tipo": x.get("tipo") or "", "participantes": x.get("publico")}.items() if v is not None}
+            reg["evento"] = {k: v for k, v in {"nome": x["nome"], "inicio": x["inicio"], "fim": x["fim"], "dias": x.get("dias"), "local": x.get("local") or "", "tipo": x.get("tipo") or "", "participantes": x.get("publico"), "hora": x.get("hora")}.items() if v is not None}
         avisos += avisa
         (novos if avisa else alertas).append(reg if avisa else dict(reg, enviado=False))
         recentes.append(assunto(x["nome"]))
