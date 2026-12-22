@@ -1,24 +1,5 @@
 [
  {
-  "id": "joao rock confirma nova edicao para 31 de julho de 2027",
-  "titulo": "João Rock confirma nova edição para 31 de julho de 2027",
-  "fonte": "www.sodapop.com.br",
-  "fonteUrl": "https://www.sodapop.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNVI4Nk5faEJYcjN0eHhkWFEwNkJFSkxWWHdsSzI4Q1lBMnFMSDBYN29BTExEcVBDaUR2ay1ZOUJiRWo5c1NhZ1R1dnZvWjhSaDZDS2RROEI3QnBNNllaRnlfc2NSUUpoSW0xRW9sYTRyQW5RYXpuUTgyLWdOOEJMdXR3dWVNNms4UVkw?oc=5",
-  "publicado": "2026-12-07T22:25:21+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "confirma show São Paulo 2027",
-  "detectadoEm": "2026-12-07T22:30:49.775108+00:00",
-  "linkReal": "https://www.rockbizz.com.br/joao-rock-confirma-nova-edicao-para-julho-de-2027/",
-  "tags": [
-   "rock",
-   "festival-musica",
-   "f-anuncio"
-  ],
-  "enviado": true
- },
- {
   "id": "ate 3 79 metros em 24 horas graficos mostram como nivel de rios subiu antes de e",
   "titulo": "Até 3,79 metros em 24 horas: gráficos mostram como nível de rios subiu antes de enchentes no interior de SP",
   "fonte": "G1",
@@ -28156,6 +28137,23 @@
   "tipoAlerta": "ruptura",
   "tags": [
    "energia"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sp deposita mais de r 610 milhoes em icms na conta dos municipios paulistas nest",
+  "titulo": "SP deposita mais de R$ 610 milhões em ICMS na conta dos municípios paulistas nesta terça-feira (22)",
+  "fonte": "vamos adiante",
+  "fonteUrl": "https://vamosadiante.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLWFqRWZJTWlrcUl0clpJX2xnUFd5WnVvN0pHVGQ1Tk5kQjh5b0VpNkxrNVZSMTliMXNwUzZhanNZa1I0VXphRVN0a0k3Vm1LQkJjOTlsX0Z1eHo0WktFWkpUaEFMRzRaY3NNbU8tMVR3aVEyVHd0R1NyRTFCZXB3dU9xN2ZGcERhS2pZbWs4NDM4bUFYVlFLd0NWbUMtY3Y5UDE0djRXNlJDeFNBN0Y0QTdFZ21jUmdQa29Mb2VDd0hEd3c3WnR5cVE2czh4X2hNR0l3bTdaVQ?oc=5",
+  "publicado": "2026-12-22T14:16:20+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "evento de turismo São Paulo 2027",
+  "detectadoEm": "2026-12-22T20:11:38.530785+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
