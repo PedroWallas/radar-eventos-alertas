@@ -1,25 +1,5 @@
 [
  {
-  "id": "victor leo confirmam ultima apresentacao da turne essencia na suhai music hall",
-  "titulo": "Victor & Leo confirmam última apresentação da turnê \"Essência\" na Suhai Music Hall",
-  "fonte": "Sertanejo Hits Brasil",
-  "fonteUrl": "https://www.sertanejohitsbrasil.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2NiLW50RE1XZUZOWWZySUNab2dxc2x5V3NLWjVBeGRYUE9ZbXpwUlJTMzRZLWthSGcyTWxNcDQwQVluSjB2eXhQbXJjM0hOdW1ZVlktTE5IeTJRSFR4anVXOGNUNDVzUFczbTlPdVZQd19kQ1FrQlByTlpSQ0tYNmk3emRMYWhUOE55THMxc0V2d0R3cDhrLVU2MFU4YUx6UHoxZUFVRjhIZnpqb25IWWhaMk43ZW40MmpBaw?oc=5",
-  "publicado": "2026-12-07T18:50:46+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "show Suhai Music Hall",
-  "detectadoEm": "2026-12-07T19:01:14.047940+00:00",
-  "anuncio": true,
-  "linkReal": "https://www.sertanejohitsbrasil.com.br/l/victor-leo-confirmam-ultima-apresentacao-da-turne-essencia-na-suhai-music-hall/",
-  "tags": [
-   "sertanejo",
-   "f-anuncio",
-   "l-suhai"
-  ],
-  "enviado": true
- },
- {
   "id": "paulistao f ingressos gratuitos para semifinal contra sao paulo na arena crefisa",
   "titulo": "Paulistão F: ingressos gratuitos para semifinal contra São Paulo na Arena Crefisa Barueri",
   "fonte": "Palmeiras",
@@ -28159,5 +28139,22 @@
   ],
   "enviado": false,
   "naFila": true
+ },
+ {
+  "id": "imminence e soilwork se apresentam em sao paulo em side show oficial do bangers ",
+  "titulo": "Imminence e Soilwork se apresentam em São Paulo em side show oficial do Bangers Open Air 2027",
+  "fonte": "Rato de Show",
+  "fonteUrl": "https://www.ratodeshow.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVzBxSlpPWGhTU2NGUkFTakdpUmF4MzhvSDhWcjV4dlo1UHVWVnBhT3Y1LVZ2WGMyYlVSS3J3Y3BLRkFGSHRQMHM1WlFsN1hoMkN4dEQxeDlRUV9YOWpYVWpkSXZkU0w0OFVnMVFMQ1N1UUtUcVNveTBmcWhwblBHdzJCdURhdEl4WlpOMVhyeFBKZUpxX2VJUXRhUklCM240MFVLMFFRbHVOcTViaG1Ud1VBbDJQSVhjSXd2NWN4NDg?oc=5",
+  "publicado": "2026-12-22T13:27:30+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Festival do Japão 2027",
+  "detectadoEm": "2026-12-22T17:44:48.322621+00:00",
+  "tags": [
+   "rock",
+   "l-capital"
+  ],
+  "enviado": false
  }
 ]
