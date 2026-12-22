@@ -1,43 +1,5 @@
 [
  {
-  "id": "joao fonseca sente dor no joelho e cancela jogo contra alcaraz em sao paulo",
-  "titulo": "João Fonseca sente dor no joelho e cancela jogo contra Alcaraz em São Paulo",
-  "fonte": "MT HOJE",
-  "fonteUrl": "https://www.mthoje.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0FoQUFvMXlUWlJhUC1PRG5YODZ1UVM5bWpRbHJXOVZvSlBnU2xFVGMxdENqem1STHpyM3JQMUZVUHpoNVJPVVl5U2pfX1MyalFSTmtHdHZzbUJGMjAwenV6RmU5dUYxNWdhUklJbDlDcDhRSGdQb3FjS0t6U0tQZWF2M0hwckRNaEdUc2F2bi1BNHNTcll1RkEtNU9OeWp2VjRDU3pRWnRuOXd1YktDS2ZoSnE4VlI0?oc=5",
-  "publicado": "2026-12-07T18:40:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "tênis torneio São Paulo 2027",
-  "detectadoEm": "2026-12-07T18:51:19.812362+00:00",
-  "tipoAlerta": "mudanca-data",
-  "tags": [
-   "f-cancel",
-   "l-capital",
-   "outros"
-  ],
-  "enviado": true
- },
- {
-  "id": "apos retorno com publico de 85 mil primavera sound confirma edicao para 2027",
-  "titulo": "Após retorno com público de 85 mil, Primavera Sound confirma edição para 2027",
-  "fonte": "Exame",
-  "fonteUrl": "https://exame.com",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVzNBOExRNGxsVFlJRmZtVTlDNVdra0tzemd6MFNBbm45QkFnOW03NEktOHR6U2JBdWs5dXBLbFBmMHNzWlFTSXVHclBWLU1iZFNnNTNCTTh3NWxyeEtVYjRza1ktZjQ0NXFBTVNITkc5RFBOZWJWeUF2d1NiWm1yZE9CVktvU2pISFdQV180NDJzcmZFbnJrZWt0TTNzZ2dN?oc=5",
-  "publicado": "2026-12-07T18:51:50+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "confirma show São Paulo 2027",
-  "detectadoEm": "2026-12-07T19:00:49.678854+00:00",
-  "linkReal": "https://exame.com/pop/apos-retorno-com-publico-de-85-mil-primavera-sound-confirma-edicao-para-2027/",
-  "tags": [
-   "primavera",
-   "f-anuncio",
-   "f-balanco"
-  ],
-  "enviado": true
- },
- {
   "id": "victor leo confirmam ultima apresentacao da turne essencia na suhai music hall",
   "titulo": "Victor & Leo confirmam última apresentação da turnê \"Essência\" na Suhai Music Hall",
   "fonte": "Sertanejo Hits Brasil",
@@ -28159,5 +28121,43 @@
    "f-venda"
   ],
   "enviado": false
+ },
+ {
+  "id": "hoteis de sao paulo projetam alta na ocupacao durante as ferias de janeiro de 20",
+  "titulo": "Hotéis de São Paulo projetam alta na ocupação durante as férias de janeiro de 2027",
+  "fonte": "Mercado e Eventos",
+  "fonteUrl": "https://www.mercadoeeventos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbWp4a2NFcFFkaUFaRGRsWm9tTlhZWXlwcUJUUzJWOUFoXzY3NkFrTEdHLUpXdnpENkVoUHpiYUhqM3dRUjFkT09kY0ZfQ2F1cXYxUHBVQ2M5OHF6dUlKQW00UUJ5Um1mVEw0eDlwZWVIQWZfblJvekNTSUVXMGgtTFI1cWYySUh6YVNhNDBURzcxakhIeVdmOXdHMUhsRFh4cmtwWDYyc3Rxcl85SFF5U0hER2RwbkpMa0pFMDhyWERNSXAxT1JjYjNxMlNVc0UxVFlJ?oc=5",
+  "publicado": "2026-12-22T17:00:00+00:00",
+  "prioridade": "COMERCIAL+",
+  "rotulo": "🏨 Hotelaria em SP: ocupação e demanda",
+  "busca": "feira de hotelaria São Paulo",
+  "detectadoEm": "2026-12-22T17:41:05.943913+00:00",
+  "linkReal": "https://www.mercadoeeventos.com.br/noticias/hotelaria/hoteis-de-sao-paulo-projetam-alta-na-ocupacao-durante-as-ferias-de-janeiro-de-2027/",
+  "tags": [
+   "feriado",
+   "ocupacao",
+   "l-capital"
+  ],
+  "enviado": false,
+  "naFila": true
+ },
+ {
+  "id": "sp ocupacao hoteleira deve chegar a 57 28 em janeiro de 2027",
+  "titulo": "SP: ocupação hoteleira deve chegar a 57,28% em janeiro de 2027",
+  "fonte": "www.guairanews.com",
+  "fonteUrl": "https://www.guairanews.com",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaTFGaXktbEN4cmptRHp4YTI5dVpxNDJTR2ZPdWRZdVowSFV3Nk1ZeGZTb1hocTdudloxTVNnRU04dG0wNE9LRnJncFZoVXJtcnktRUpOR1dOZXE5N196eGZJaUJtNTJnUHZYZ01OWWZTMndrNlhsN3pzLXJYdE80NnU2TFRwcHRPTldwdzNn?oc=5",
+  "publicado": "2026-12-22T15:43:36+00:00",
+  "prioridade": "COMERCIAL+",
+  "rotulo": "🏨 Hotelaria em SP: ocupação e demanda",
+  "busca": "ABIH São Paulo evento",
+  "detectadoEm": "2026-12-22T17:41:24.704817+00:00",
+  "tags": [
+   "ocupacao",
+   "l-capital"
+  ],
+  "enviado": false,
+  "naFila": true
  }
 ]
