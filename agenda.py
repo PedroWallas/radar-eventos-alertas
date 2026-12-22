@@ -294,7 +294,7 @@ def main():
             novos.append(e)  # só fonte pequena tinha; agora saiu em bilheteria ou calendário e pode avisar
     final = list({e["id"]: e for e in final}.values())
     nomes = {fid: nome for fid, nome, _ in FONTES}
-    campos = ("id", "nome", "inicio", "fim", "dias", "local", "cidade", "m", "publico", "url", "tipo", "fontes")
+    campos = ("id", "nome", "inicio", "fim", "dias", "local", "cidade", "m", "publico", "url", "tipo", "fontes", "hora")
     fila = carregar(NOVOS, []) + [{**{k: e[k] for k in campos if e.get(k)}, "fonteNome": nomes.get(next((f for f in e["fontes"] if f not in SILENCIOSAS), e["fonte"]), "Agenda"), "em": agora, **({} if velha["eventos"] else {"carga": 1})} for e in novos if grande(e)]
     salvar(NOVOS, fila[-400:])
     salvar(AGENDA, {"geradoEm": agora, "fontes": rel, "eventos": sorted(final, key=lambda e: (e["inicio"], e["id"]))}, linhas=True)

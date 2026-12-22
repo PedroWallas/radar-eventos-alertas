@@ -28,12 +28,13 @@ assert mesma("Andrea Bocelli anuncia quatro shows no Brasil em 2027", "Andrea Bo
 with tempfile.TemporaryDirectory() as d:
     m.AGENDA_NOVOS = os.path.join(d, "n.json")
     base = {"fim": "2027-03-18", "inicio": "2027-03-18", "local": "Suhai Music Hall", "cidade": "São Paulo", "m": "3550308", "url": "https://x.test", "fontes": ["ticketmaster"], "publico": 12000}
-    json.dump([{**base, "id": "a", "nome": "BABYMONSTER", "em": "2026-12-03T01:00", "carga": 1}, {**base, "id": "b", "nome": "A Perfect Circle", "em": "2026-12-03T04:00"},
+    json.dump([{**base, "id": "a", "nome": "BABYMONSTER", "em": "2026-12-03T01:00", "carga": 1, "hora": "20:00"}, {**base, "id": "b", "nome": "A Perfect Circle", "em": "2026-12-03T04:00"},
                {**base, "id": "c", "nome": "Andrea Bocelli", "em": "2026-12-03T04:00"}, {**base, "id": "d", "nome": "Rodeio", "m": "3505500", "cidade": "Barretos", "em": "2026-12-03T04:00"}], open(m.AGENDA_NOVOS, "w"))
     vistos, novos, al, rec = {}, [], [], [m.assunto("Andrea Bocelli anuncia quatro shows no Brasil em 2027")]
     m.da_agenda(vistos, novos, rec, al)
     assert [x["id"] for x in novos] == ["agenda:b", "agenda:d"] and [x["id"] for x in al] == ["agenda:a", "agenda:c"], (novos, al)
     assert al[0]["evento"]["inicio"] == "2027-03-18" and "evento" not in novos[1]
+    assert al[0]["evento"]["hora"] == "20:00" and "hora" not in al[1]["evento"]  # hora da bilheteria vai para o card do Faro
     assert "18/03/2027 · Suhai Music Hall, São Paulo" in novos[0]["titulo"]
     m.da_agenda(vistos, novos, rec, al)
     assert len(novos) == 2  # não repete
