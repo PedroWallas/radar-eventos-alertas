@@ -1,42 +1,5 @@
 [
  {
-  "id": "tove lo anuncia show em maio de 2027 em sao paulo",
-  "titulo": "Tove Lo anuncia show em maio de 2027 em São Paulo",
-  "fonte": "Billboard Brasil",
-  "fonteUrl": "https://billboard.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLT3V1N2lPazlZNFpDRC1nSEtNX3VTOEc4TEh2VEpkMkFfR2lybUpBOFlDdm4tWFFGbmVwanNOcDBEYjZrSlU3QTRoVW1fUW9JdEtmazBMYUZEQkJVTHotTE9YTQ?oc=5",
-  "publicado": "2026-12-07T21:36:12+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-07T21:40:43.258814+00:00",
-  "anuncio": true,
-  "linkReal": "https://billboard.com.br/tove-lo-sao-paulo-show-2027/",
-  "tags": [
-   "f-anuncio",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
-  "id": "stock car caio collet disputara final em interlagos pela fittipaldi motorsport c",
-  "titulo": "Stock Car: Caio Collet disputará final em Interlagos pela Fittipaldi - Motorsport.com",
-  "fonte": "Motorsport.com - Fórmula 1, NASCAR, MotoGP, Fórmula Indy",
-  "fonteUrl": "https://motorsport.uol.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcWl6S3FGNlR3T3FLSGRCTjhpRVI5el9jRzJpNmthNmU2cnM1ZjBXWjFwaVFvcnhQSFVoSGliSUw4eG1URGlZLS1Sd0c5OU1PandHRU01dW1DLUtpOHF6cW1lVTFtQ0JoQlM2UW5td0hPSzNPRXNVZEh2WE95UWlxT2RmQnRmYktTNXFETTVIZWRDZ2IybHdHT1BleE9NRlFJMGVnYURnMm8zUUJBNENLS2M3VFplV0RyVExyUUFNOGV3dEU?oc=5",
-  "publicado": "2026-12-07T21:09:43+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Stock Car Interlagos 2027",
-  "detectadoEm": "2026-12-07T21:41:27.833913+00:00",
-  "tags": [
-   "motor",
-   "l-interlagos"
-  ],
-  "enviado": true
- },
- {
   "id": "joao rock confirma nova edicao para 31 de julho de 2027",
   "titulo": "João Rock confirma nova edição para 31 de julho de 2027",
   "fonte": "www.sodapop.com.br",
@@ -27524,8 +27487,7 @@
    "festival-musica",
    "f-anuncio"
   ],
-  "enviado": false,
-  "naFila": true
+  "enviado": true
  },
  {
   "id": "centro de convencoes de orlando tera salao de 9 mil m2",
@@ -27541,8 +27503,7 @@
   "tags": [
    "setor-eventos"
   ],
-  "enviado": false,
-  "naFila": true
+  "enviado": true
  },
  {
   "id": "lulu santos anuncia show voltando pra casa em sp e no rj",
@@ -27844,8 +27805,7 @@
    "ocupacao",
    "l-capital"
   ],
-  "enviado": false,
-  "naFila": true
+  "enviado": true
  },
  {
   "id": "sp ocupacao hoteleira deve chegar a 57 28 em janeiro de 2027",
@@ -27862,8 +27822,7 @@
    "ocupacao",
    "l-capital"
   ],
-  "enviado": false,
-  "naFila": true
+  "enviado": true
  },
  {
   "id": "imminence e soilwork se apresentam em sao paulo em side show oficial do bangers ",
@@ -28163,6 +28122,40 @@
    "f-anuncio",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "comunicado dessa terca feira 22 aponta avanco de areas de instabilidade pela cap",
+  "titulo": "☔️Comunicado dessa terça-feira (22) aponta avanço de áreas de instabilidade pela Capital e Região do ABC, Ribeirão Pires atingindo também municípios vizinhos. A Defesa Civil emitiu um alerta para a ocorrência de chuva isolada que está se espalhando",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xSi1yQm80YUEzRjNsM2ZpejhkX0xiOExVZy03UE8wZ2dFYXVYSTZUay1JclhWWDBFLXlPU29mOF9CYnBHSHg3dmhNa0x5TTA4SnRjMjFB?oc=5",
+  "publicado": "2026-12-22T17:05:59+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-22T20:01:04.006189+00:00",
+  "tags": [
+   "chuva",
+   "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "apagao atingiu os 44 5 mil clientes cadastrados no municipio segundo dados da en",
+  "titulo": "☔️Apagão atingiu os 44,5 mil clientes cadastrados no município, segundo dados da Enel; moradores também relataram falhas no sinal 4G de algumas operadoras. Ribeirão Pires voltou a ficar 100% sem energia elétrica na tarde desta terça-feira (22), após u",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82VGpsa2Nac3d5aUE4dDVkS1JDZHFpSkNNT1ZSclFWSDBFS3JSVjBHNy1ETmI2bE40ZjN0Nnc1bElwNUhsaDc3RmFDM1p1a19RamxoN1BB?oc=5",
+  "publicado": "2026-12-22T19:46:24+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-22T20:01:05.543379+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "energia"
   ],
   "enviado": false
  }
