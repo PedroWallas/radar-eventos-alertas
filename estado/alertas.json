@@ -1,24 +1,5 @@
 [
  {
-  "id": "lollapalooza confirma sideshows de adela e santos bravos em sao paulo",
-  "titulo": "Lollapalooza confirma sideshows de ADÉLA e SANTOS BRAVOS em São Paulo",
-  "fonte": "Recreio",
-  "fonteUrl": "https://recreio.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMjR3dE5CTWFpSEdZbEhnVUp4WS1VSnJxZ1djUGJGMWVmaE9CcDJNNF8wd0VSMG5YTkhoMUdubUppdThvc3JZZ1V3a1NFUm5aajc2RVljQk4zYWNGQzdtTEd5Tm9xNjI4RmNoeVBGRDdRM1dtbEIxX2hfakFrY3VKRUxabFkzaEttRmEwb0U0TzZxWmUtdEJybmZhdlBKai1WUVFfS3hHdU5tcHdZbHJrVnNmZ3ZaZlhxREdBVjYyUQ?oc=5",
-  "publicado": "2026-12-07T16:01:34+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "confirma show São Paulo 2027",
-  "detectadoEm": "2026-12-07T16:10:48.835521+00:00",
-  "anuncio": true,
-  "tags": [
-   "lolla",
-   "f-anuncio",
-   "l-santos"
-  ],
-  "enviado": true
- },
- {
   "id": "natal caminhos dos sonhos show no ouro verde e cancelado devido as condicoes cli",
   "titulo": "Natal Caminhos dos Sonhos: show no Ouro Verde é cancelado devido às condições climáticas",
   "fonte": "Prefeitura de Campinas",
@@ -28188,6 +28169,23 @@
   "tags": [
    "kpop",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ja imaginou dancar aos pes das piramides do egito festival de musica eletronica ",
+  "titulo": "Já imaginou dançar aos pés das Pirâmides do Egito? Festival de música eletrônica retorna em 2027 com mais de 50 artistas",
+  "fonte": "São Paulo Secreto",
+  "fonteUrl": "https://saopaulosecreto.com",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4OXhjUVpFckdHLU80WDRTU1d2Q21xa1lCa00wU0M3eFRKajlYLVhZajBKdExEd1ZxYkpsZk9HZDdhTkRXbFVFSExndUo2QVdsaDg0a2VTNllaVnAzUHk2M2lVd3Bfb1hiSWg4UDRJOVEtWXRuOWVSY3RRNA?oc=5",
+  "publicado": "2026-12-22T13:10:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-22T13:40:55.831624+00:00",
+  "tags": [
+   "eletronica",
+   "festival-musica"
   ],
   "enviado": false
  }
