@@ -1,28 +1,5 @@
 [
  {
-  "id": "agenda:de-dali-a-salvador-2026-11-18-3550308",
-  "titulo": "De Dalí a Salvador · 18/11/2026 a 16/12/2026 · Teatro Ruth Escobar, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/de-dali-a-salvador-teatro-ruth-escobar",
-  "publicado": "2026-12-07T16:52:21+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Evento novo na agenda",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-07T17:01:59.569316+00:00",
-  "evento": {
-   "nome": "De Dalí a Salvador",
-   "inicio": "2026-11-18",
-   "fim": "2026-12-16",
-   "local": "Teatro Ruth Escobar",
-   "tipo": ""
-  },
-  "tags": [
-   "teatro",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "agenda:roupa-nova-ribeirao-preto-2026-12-12-3543402",
   "titulo": "Roupa Nova | Ribeirão Preto · 12/12/2026 · Multiplan Hall Ribeirão Shopping, Ribeirão Preto",
   "fonte": "Ticketmaster",
@@ -28177,6 +28154,25 @@
   "tags": [
    "pop-inter",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "7 grandes shows internacionais ja confirmados no brasil em 2027",
+  "titulo": "7 grandes shows internacionais já confirmados no Brasil em 2027",
+  "fonte": "UOL",
+  "fonteUrl": "https://tangerina.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMHBrUVdHa05ZNmdzZmxua1gtbW9CUGIzR0pRakZXSTFLeDV4VjN5VUh4MFR6WWp5TFVJVGRZeHhpMkdEUUkwZ1ZFam5jdGNGZjBUY1NmVWFQU1pnUk9wWDY5ZFFmb3BiMUNuTjFWb0x1VkxTazRFNDZCaUpKS2VhQ1FRdVJzUk9DWV9NUVVLWTkyRGdLYlZicDU1UHpTWmFWWXc?oc=5",
+  "publicado": "2026-12-22T14:10:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "show MorumBIS 2027",
+  "detectadoEm": "2026-12-22T14:51:17.304421+00:00",
+  "anuncio": true,
+  "linkReal": "https://tangerina.uol.com.br/musica/7-grandes-shows-internacionais-ja-confirmados-no-brasil-em-2027/",
+  "tags": [
+   "f-anuncio",
+   "show-outros"
   ],
   "enviado": false
  }
