@@ -1,39 +1,5 @@
 [
  {
-  "id": "sideshows do lollapalooza brasil 2027 geese vai tocar no cine joia",
-  "titulo": "Sideshows do Lollapalooza Brasil 2027: Geese vai tocar no Cine Joia",
-  "fonte": "VEJA SÃO PAULO",
-  "fonteUrl": "https://vejasp.abril.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVVjQ2dtU2xPWHNjSnRhN1NpQnNxM2VjanFXMmtObDdFbklOcE5ZX0wwekQ4QkNpZWZSNjRKX2Y5Sk4tTVljOWt5ak5Oam84ckxIZUxLejFlMHR6WVR5RXBYUmZNOTZYWm0wc0ZjRXVqVkt5NGFVY0tIZGhFMFhmRlNWNUhBOHhM?oc=5",
-  "publicado": "2026-12-07T16:16:03+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anunciado festival São Paulo line-up",
-  "detectadoEm": "2026-12-07T16:20:50.709573+00:00",
-  "tags": [
-   "lolla"
-  ],
-  "enviado": true
- },
- {
-  "id": "jota pe fara show exclusivo no deezer live 2027 em sp",
-  "titulo": "Jota.pê fará show exclusivo no Deezer Live 2027 em SP",
-  "fonte": "Billboard Brasil",
-  "fonteUrl": "https://billboard.com.br",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BZ0tkS2hHNFhJcVY3SC0ycWM2RnhsV0FjMVRHWURfc3ZXVTRScjVkZXk1c1lYdlJFeDdUMHdUS09YM1NCdEQ5U3YtM2dGbUUxLWtOZS1JaUg3MF9XSGFfRDMzS3FtSGdiT0VRcDliU2hQZ3M?oc=5",
-  "publicado": "2026-12-07T16:20:25+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "confirma show São Paulo 2027",
-  "detectadoEm": "2026-12-07T16:30:56.470420+00:00",
-  "tags": [
-   "f-anuncio",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "sandy junior esgotam residencia e anunciam seis shows extras ao morumbis",
   "titulo": "Sandy & Junior esgotam residência e anunciam seis shows extras ao MorumBIS",
   "fonte": "Rádio Independente",
@@ -28187,5 +28153,42 @@
    "l-capital"
   ],
   "enviado": false
+ },
+ {
+  "id": "atracao confirmada cinco anos depois caetano veloso voltara a se apresentar no p",
+  "titulo": "ATRAÇÃO CONFIRMADA 🎶 Cinco anos depois, Caetano Veloso voltará a se apresentar no palco do Nômade Festival. O cantor se apresenta em 25 de abril, o segundo dia do evento. No mesmo dia de Caetano, se apresentam BaianaSystem, Gilberto Gil e B",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JY3hMUERJOW9vUmJ5aXBpRDRmTzN3eHV0RnMyd2RzTDJ1a3dGdUVnLTZIdXRQYlFjd1YzRFREdjMzdHRSWGUyc0wwdFd3RGIzM3c?oc=5",
+  "publicado": "2026-12-22T14:03:48+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-22T14:10:58.120914+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-br",
+   "festival-musica",
+   "f-anuncio"
+  ],
+  "enviado": false,
+  "naFila": true
+ },
+ {
+  "id": "centro de convencoes de orlando tera salao de 9 mil m2",
+  "titulo": "Centro de convenções de Orlando terá salão de 9 mil m²",
+  "fonte": "Live Marketing News",
+  "fonteUrl": "https://livemarketing.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRkJ2em81TThZSFJBVWRhSmZBSFpMVUxXUmR4dnBMTEhjM1VTMWsxWEFsNG02QUl1TVpuZWNOZGlWLU1YMHZ4cjV5SEZtSkNibHBMM3J4WjFNUTgtd0xoX2VfQTZseHBWa05RYXBPWEFtYkU5Y1IxaFZMZmc0SzctcHRaVzlrdXhZQnB6a0RfMnlSSzU0aHc?oc=5",
+  "publicado": "2026-12-22T13:52:00+00:00",
+  "prioridade": "COMERCIAL",
+  "rotulo": "💼 Feira / congresso em SP",
+  "busca": "Expo Center Norte 2027 feira",
+  "detectadoEm": "2026-12-22T14:11:12.812959+00:00",
+  "tags": [
+   "setor-eventos"
+  ],
+  "enviado": false,
+  "naFila": true
  }
 ]
