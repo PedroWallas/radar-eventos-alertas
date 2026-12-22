@@ -1,24 +1,5 @@
 [
  {
-  "id": "chuvas em sp em capivari foram registrados 104 milimetros de chuva nas ultimas 2",
-  "titulo": "CHUVAS EM SP | Em Capivari, foram registrados 104 milímetros de chuva nas últimas 24 horas. Imagens feitas pelo helicóptero Águia, da Polícia Militar, mostram dezenas de imóveis submersos.⁣ ⁣ Saiba mais informações sobre o temporal em estadao.co",
-  "fonte": "Instagram",
-  "fonteUrl": "https://www.instagram.com",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tS0Z4SFgyZmcwcExWQXFIX1lsTjVYU196SjRyTkJwNENCLVJqanFnQjAzanFGWUxGZ2I0bWN4NUl1N1hyN21KTmpaSW0xRlBPMk9JeHFB?oc=5",
-  "publicado": "2026-12-07T18:16:05+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-12-07T18:20:56.915483+00:00",
-  "tipoAlerta": "ruptura",
-  "tags": [
-   "construcao",
-   "chuva",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "enel restabelece energia para apenas 40 dos imoveis afetados por apagao na grand",
   "titulo": "Enel restabelece energia para apenas 40% dos imóveis afetados por apagão na Grande SP",
   "fonte": "Diário de São Paulo",
@@ -28164,6 +28145,23 @@
    "eletronica",
    "festival-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "previsao do tempo para terca feira 22 em sp formacao de areas de instabilidade",
+  "titulo": "Previsão do tempo para terça-feira (22), em SP: formação de áreas de instabilidade",
+  "fonte": "Notícias em Rede",
+  "fonteUrl": "https://noticiasemrede.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN1Q5YVYwaWNMNzd5YW14SUpXbUJkWHRPZ0tsdlpocHhTbGdZZDZmN01rNHpoSXdqRGNwSVg5WFpZRDJhSmhWVWpoUm85U1ZLQUxfOUc4RHo3Q1dQNThVblNSdW5JQTRPYk45VUpsVV9KQVhBUXdjdmFSd0lpanFETmV2NTktQkYtOVdTdldRMnptLUtkUU5JVHZhVmdBVU00V2xxTjUzMjBzdkFxTUJjLXZIY0RJMXZfY3d4d3RDRQ?oc=5",
+  "publicado": "2026-12-22T02:04:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2026-12-22T16:41:11.099328+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
