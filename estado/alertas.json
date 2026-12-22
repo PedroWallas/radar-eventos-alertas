@@ -1,26 +1,5 @@
 [
  {
-  "id": "rodizio de veiculos em sao paulo e suspenso por greve da cptm",
-  "titulo": "Rodízio de veículos em São Paulo é suspenso por greve da CPTM",
-  "fonte": "portalsilvalima.com.br",
-  "fonteUrl": "https://portalsilvalima.com.br",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS3NvbkJabk14YWRkd1F1T01pVTZMakdwUTlxQmtOU0MtaVJhZzBDTUhYWExSYUVxRU54NWFaRW9oMEhvT1k5VlpUTHZnLW4yOW1UYm9tbkN5QzZQMnZzLW9mQlYwSmp6dEhsOFZDQXV3Zk9NelZhS2owSFlvNFh1Q0g2UTM0X1drNHNjc01SUFlmcy03aFVnWg?oc=5",
-  "publicado": "2026-12-08T01:13:02+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "greve CPTM ônibus São Paulo",
-  "detectadoEm": "2026-12-08T02:41:02.454448+00:00",
-  "tipoAlerta": "ruptura",
-  "tags": [
-   "trem",
-   "transito",
-   "greve",
-   "f-cancel",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "franky rizardo traz a flow a sao paulo veja line up",
   "titulo": "Franky Rizardo traz a FLOW a São Paulo; veja line-up",
   "fonte": "Billboard Brasil",
@@ -28145,5 +28124,26 @@
    "outros"
   ],
   "enviado": false
+ },
+ {
+  "id": "festival interlagos muda a estrategia e anuncia datas de 2027",
+  "titulo": "Festival Interlagos muda a estratégia e anuncia datas de 2027",
+  "fonte": "Motonline",
+  "fonteUrl": "https://motonline.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4RllYeXN6SHJBU2pnZG1hRXlQX19MYTJqX2pqVzFBaTc4V1lYZm9VTGhZN0NxOTFyQkNwUE5peGVtVXdkcnhDNjYwT3BINk9Hc1NVd29EYjUyT0Fnb0dBQ0hWQjIxOVNGWTRYMDBwbVd1NFl1RTVCUmFn?oc=5",
+  "publicado": "2026-12-22T21:56:50+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "festival Interlagos 2027",
+  "detectadoEm": "2026-12-22T22:21:45.038641+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.motonline.com.br/noticia/festival-interlagos-estrategia-datas/",
+  "tags": [
+   "festival-musica",
+   "f-anuncio",
+   "l-interlagos"
+  ],
+  "enviado": false,
+  "naFila": true
  }
 ]
