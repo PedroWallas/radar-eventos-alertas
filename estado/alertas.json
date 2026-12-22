@@ -1,23 +1,5 @@
 [
  {
-  "id": "falta de energia suspende aulas e obriga acougues a descartar carnes em sp",
-  "titulo": "Falta de energia suspende aulas e obriga açougues a descartar carnes em SP",
-  "fonte": "www.band.com.br",
-  "fonteUrl": "https://www.band.com.br",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeUdVTnNGS25GMXM4WFVYQkJkdUc3amRCaWFQdm11cHpRWk5VQUZJX0xaTy13OG5leElUQ19tRFZHZzBlbm9NYTk2a0hNcWhtemFPSWNYZlJ2ZXo4cktvd21JYmlkM19ZUzR5N3hBdmM5T3FJaFRuZEJNMmczOWlVdjFWM0FmVXlqVnlfUkY2NXBxLUVfMmJ3bkZvTk12eC1OVmNKSDlTUWY0SHB0R09R?oc=5",
-  "publicado": "2026-12-07T17:23:56+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "apagão falta de energia São Paulo",
-  "detectadoEm": "2026-12-07T17:31:00.069605+00:00",
-  "tipoAlerta": "ruptura",
-  "tags": [
-   "energia",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "feira agrishow 2027 data 26 a 30 de abril de 2027",
   "titulo": "Feira: “Agrishow 2027” Data: 26 a 30 de abril de 2027",
   "fonte": "Revista Attalea Agronegócios",
@@ -28162,6 +28144,25 @@
    "f-venda",
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chitaozinho xororo e jorge mateus em manaus ingressos comecam a ser vendidos hoj",
+  "titulo": "Chitãozinho & Xororó e Jorge & Mateus em Manaus: ingressos começam a ser vendidos hoje",
+  "fonte": "Portal do Marcos Santos",
+  "fonteUrl": "https://www.portalmarcossantos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHNlVFV0bGZzUFRJQnFEQjJMRmJnZTRNZWpMSC1SR2xRa182STBiSUc4Z1Q3ZXRuX3hzcGVaOHgxT0ZZVENsRF9OOFdiREd6cWhxeWh1TlZMN2h6c3V1Yms4MFJnbWR1Rno1TUN4ckI1UndUbEdKaEhsTWd3Yi1rSERtam8zQm9rODB5a08ybzQ0RERZbFVXWE1SbDNVZUFVOXdoQ3ZR?oc=5",
+  "publicado": "2026-12-22T15:35:45+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-22T16:11:28.391368+00:00",
+  "anuncio": true,
+  "linkReal": "https://noarportal.com.br/vendas-para-chitaozinho-xororo-e-jorge-mateus-comecam-hoje-em-manaus/",
+  "tags": [
+   "sertanejo",
+   "f-venda"
   ],
   "enviado": false
  }
