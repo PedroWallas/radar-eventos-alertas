@@ -1,22 +1,5 @@
 [
  {
-  "id": "pacaembu passara a receber shows da 30e",
-  "titulo": "Pacaembu passará a receber shows da 30e",
-  "fonte": "Igor Miranda",
-  "fonteUrl": "https://igormiranda.com.br",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLUhTQldET1BNYWpoU1VSZmZZLV81NjJGZzFCOTRSYmNKMzlJQUVBa0VwM1VPUTctbllHdUpLY1NLZjV4WXF5aTF0S0JudHJfaDRvY2lJVVRacTN1Y2VoU1QwSlE5Ukh2eG9fTFVTbDYzMklZNnFKeFdGUlZ6YTVRMg?oc=5",
-  "publicado": "2026-12-07T14:58:59+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-12-07T15:10:47.382337+00:00",
-  "tags": [
-   "l-pacaembu",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "quais sao os sideshows do lollapalooza brasil 2027 e quanto custam os ingressos",
   "titulo": "Quais são os sideshows do Lollapalooza Brasil 2027 e quanto custam os ingressos?",
   "fonte": "Capricho",
@@ -28201,6 +28184,23 @@
   "tags": [
    "pop-br",
    "aeroporto"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "confira os jogos do athletic na copa sao paulo de futebol junior em 2027",
+  "titulo": "Confira os jogos do Athletic na Copa São Paulo de Futebol Júnior em 2027",
+  "fonte": "ge",
+  "fonteUrl": "https://ge.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUGVqNEpzSGdOdGR3VlYtcTViTzJyVm96SjVGZTRhQjVpMmh2bDdRc0pYOFJUMlFjZzJSNVZ1SDNKZElvbVBybnFSM0R3SVNuWWUyMTB4ZklJU2pSVklOUEtYSnNSV292dHNVQUJNX3ozVG9zZC1KT0N5N0xzamo0czZvdEZyaGtIQWEyMW5QazlyR2NyOEZ0QVIzWVJJNEE1RG1HYnUzUXEyNU5URmV0Vk5rWDNjMzNQeml5NDhZRDBjUTVNOXdRSjRDSmI5RlRCeWhkOVdod2ZZbXBmZ2Fja1RYR1pvRkNXS21kQ2o3SHJhRjNrejNIQ0FSajRsNnpacmhubXRB0gGUAkFVX3lxTE8zRnNPYUU5YXZMRjc4c3daTjZRZjNhTmxuSTRJNjdrd1NEWTNkWUdrWE5JZkJ0RzJLQnFjX0kxcHhGbEZxblJZSWxQNkF2ZVBMQzQwcldYaDd3TzEzY2lybi1yQ1U2ekJrQUVhNEdXcWxDTmZhLWJnMU9RYThpZ2dEN3haMkt5ZV9nb3VUY2tjODJjN2NIUXRERFZnVGM5Q2ZVd2lXX2xxejFsT00zN1NzY0VWMU9XOFNFbGdzbmlsQkswWmVQNFN5RE0tWGEyVVliT055NXBsSEF2bTdEQ0dNYV8wdmhHUnpJeFNJREM3dU5wbmR3aE9lRml6cHc3aWp5ZmQ2VkhlOHNQTW1hQ2lfQndyMg?oc=5",
+  "publicado": "2026-12-22T09:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José do Rio Preto 2027",
+  "detectadoEm": "2026-12-22T09:32:29.713014+00:00",
+  "tags": [
+   "futebol",
+   "l-capital"
   ],
   "enviado": false
  }
