@@ -1,23 +1,5 @@
 [
  {
-  "id": "maria callas sera homenageada em festival gratuito em sao paulo",
-  "titulo": "Maria Callas será homenageada em festival gratuito em São Paulo",
-  "fonte": "Alpha FM 101.7",
-  "fonteUrl": "https://www.alphafm.com.br",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRk5VUGNEVWpVdWd0MThnLXNtRTVXdW1jVDlOQV9MQUNIeHBoUXptcXRXUE5UdlN0MVJMOUdDRU1Mc3RFMkhNMUlyWjdBVWVKZW5RQWxCTmZ5TlJVaXdldDlaRXRmWDFLQWVUZ3c4djR1V2t1MnJXbmFzX1lxMjdra1VQS3VpNlJ2dXBIT09UM3BwU29RTVFXaG40aEF1Z1E?oc=5",
-  "publicado": "2026-12-07T16:14:42+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival São Paulo 2027",
-  "detectadoEm": "2026-12-08T05:51:35.405421+00:00",
-  "tags": [
-   "gratuito",
-   "festival-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "expansao de feiras industriais em sao paulo impulsiona demanda por transporte es",
   "titulo": "Expansão de feiras industriais em São Paulo impulsiona demanda por transporte especializado de maquinários…",
   "fonte": "Sala da Notícia",
@@ -28145,6 +28127,25 @@
    "pop-br",
    "f-venda",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "luan santana volta ao rodeio de pedro leopoldo ingressos abrem em janeiro",
+  "titulo": "Luan Santana volta ao rodeio de Pedro Leopoldo; ingressos abrem em janeiro",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcG9oblVFd1NqSmFEd1phNzBjelc3N3lsRU82eHFUcG5ka2dBQnFOSVIwN3BwbmZ5OEZraEw2WTE4OUZmTHlIWkVxLWJJTnB5UnRaaWRqR1hjbi1SMWZ4TTFEVFptRlVPWkJTempNM3ZtRHZJZkJMZ1cwT0hqUzhSalZ1b1JDSzBNUWpNd2tsS0VCNlFDVzc4TGxiM3BpdFU?oc=5",
+  "publicado": "2026-12-22T22:35:52+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-22T23:14:49.695466+00:00",
+  "artista": "Luan Santana",
+  "tags": [
+   "sertanejo",
+   "agro",
+   "f-venda"
   ],
   "enviado": false
  }
