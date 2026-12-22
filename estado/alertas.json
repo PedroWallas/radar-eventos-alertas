@@ -1,46 +1,5 @@
 [
  {
-  "id": "ate 3 79 metros em 24 horas graficos mostram como nivel de rios subiu antes de e",
-  "titulo": "Até 3,79 metros em 24 horas: gráficos mostram como nível de rios subiu antes de enchentes no interior de SP",
-  "fonte": "G1",
-  "fonteUrl": "https://g1.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0F1QU9iQ1dvUVFXWjc3UkRjS2ZCS1F3T1lCczZNY2RLdUdlTGRuV3FKei1uaVJIcEdVblloUl9SVGdFTmo0dEctVFFLd3R1dGpEaENBRGJiX0RObGhZRW0tMFVCUWxUcTVwcHlBQmp3RFE5R2dkdjZpdllDUk45OUtoRzhPUzBuYTYwODNuTUZGU3NOUzVzXy13MWRTNTJIZnNFRTN4WnJvaWo3aWEyNlJXcGowU2V0c3JGM3VGX0xxaDloTUtz0gHWAUFVX3lxTFBLY04wRmt3RE5mZkFpZFBuMUprdjdoVFFkM19lNkxVN2Z3ZHo3TU5aZ3dOZE5LOFptWDFwZENLSlNLaHUtVEpfMWRaRzgzSjNUV283V1BlOFhfajJRWGl1czJMMWpRWlItRjF5YUlXOXpra2Y5TWFKcW5zNV9Xa3YtUGZXSGs2ZmhDajhucWpfSVJrSHdkZHFGcGhyUkhjckJkRlY3TFJKSU5ZRXFRRm9TYmY0a3hCckppUEIzNUNPSXQ3ZU1DT2d2aWJuYkg5WDdfV2wySlE?oc=5",
-  "publicado": "2026-12-07T22:30:18+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-12-07T22:50:53.528197+00:00",
-  "tipoAlerta": "ruptura",
-  "linkReal": "https://www.radioviramundo.com/news-ate-379-metros-em-24-horas-graficos-mostram-como-nivel-de-rios-subiu-antes-de-enchentes-no-interior-de-sp",
-  "tags": [
-   "chuva",
-   "l-interior"
-  ],
-  "enviado": true
- },
- {
-  "id": "rock na concha encerra programacao de 2026 com cinco shows gratuitos neste domin",
-  "titulo": "“Rock na Concha” encerra programação de 2026 com cinco shows gratuitos neste domingo; veja as atrações",
-  "fonte": "Campinas.com.br",
-  "fonteUrl": "https://campinas.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSmxBQ0dpSkZTXzBWWHFMTXhZUU1nVUhZUkdOUE1XSFBrVXZLX2szSDllVlo1QnQ4enZQNW5TcVhLSHJUdTNCQ0xYbzlTR3VXcGRYMVJvTUY0Y3pneEN3bFgwQlJVcFJ3NV91cmdqdmlxRW1maERXVDRrOTcyNlBndjh2NWJHMm1maVNmRnBsNUw3bkJZVkdhQlZGbFBuVTNNZkx2a2I0SWhCZ0dIaXFueFFzR2JoOHRkaXZKcTE4RFlHU0ZvZzhvWExMUQ?oc=5",
-  "publicado": "2026-12-07T22:06:54+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Campinas 2027",
-  "detectadoEm": "2026-12-07T22:51:14.920021+00:00",
-  "anuncio": true,
-  "tags": [
-   "rock",
-   "show-gratis",
-   "gratuito",
-   "f-atracoes",
-   "f-guia",
-   "f-balanco"
-  ],
-  "enviado": true
- },
- {
   "id": "exclusivo saiba quais sao os shows do circuito rock 2000 em rio preto",
   "titulo": "Exclusivo: Saiba quais são os shows do Circuito Rock 2000 em Rio Preto",
   "fonte": "Rio Preto Indica",
@@ -28154,6 +28113,42 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "tunel anhangabau e fechado em sp por risco de alagamento veja estragos",
+  "titulo": "Túnel Anhangabaú é fechado em SP por risco de alagamento; veja estragos",
+  "fonte": "Band",
+  "fonteUrl": "https://www.band.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWVczb2cxM2hoZk16U1hPaVNEYXV6eV80MFRlRlY5Wm9MdkVKM0duZV9Jc19mYmRDUHBlNmVWcFA3WTl2SmRQSU1KbnFjR1o4b0pEbG5iaDlkeTA4M2p3Rm9wWm1zV3pyUEQwdXR5YUhiSU1QR1pDcjJFN2p5TzRyczV3QXo2Y1hsb2Y4SmxkRkFfa2pkc01UOXAydkhKa1JOU2dQcjh0WlF1MTJDbUE?oc=5",
+  "publicado": "2026-12-22T20:09:48+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-22T20:21:35.528069+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "chuva",
+   "l-centro"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon em santos tera shows na praia e queima de fogos de 14 minutos",
+  "titulo": "Réveillon em Santos terá shows na praia e queima de fogos de 14 minutos",
+  "fonte": "Boqnews",
+  "fonteUrl": "https://www.boqnews.com",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWRfaldLWXBTQ01NMnVBeE1rTC1LUS1TdWw3ZC1IeEx2NjloTThWaTlfWUx4X20xM1pNNzZjVlY2UGFZZ3JUTWZLUmt3Ykc2aC1jNlVXLTNNYnp2WjZDYU1sYzRPTFFVOXJEZElJZ1NHY1BLMjlyZzM0ZEhRVm0xVEVGN2cwNGRaRWFxOF9tb0pjYVNHY3FJRmZPRDViM0RFb0tlTmlTSQ?oc=5",
+  "publicado": "2026-12-22T19:39:19+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "Réveillon litoral paulista shows",
+  "detectadoEm": "2026-12-22T20:23:02.395352+00:00",
+  "tags": [
+   "reveillon",
+   "l-santos",
+   "show-outros"
   ],
   "enviado": false
  }
