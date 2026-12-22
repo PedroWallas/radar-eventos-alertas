@@ -1,25 +1,5 @@
 [
  {
-  "id": "com ana castela alok ivete sangalo e outros gigantes da musica festival de verao",
-  "titulo": "Com Ana Castela, Alok, Ivete Sangalo e outros gigantes da música, festival de verão celebra 10 anos em Praia Grande com 10 dias de shows",
-  "fonte": "Diário do Litoral",
-  "fonteUrl": "https://www.diariodolitoral.com.br",
-  "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNOTl5cnFjZG9HenljQlQzZC1XYVB5Z1F3WnJCM3hZa2hkMnh3R1dSSmJFRC0zMnUySWtrSGgzRUE1QVBsU0MwWldtYUd3QmdwSEV4M0laTDVLdFpOeE9hQVotNklmVzRqRk95OE9RVmNpSVVQV0ZsRHJ3cXFvTzRhbXBHUlp6VEJ3VHhEeHIzTDhmR3Z5TXN6M0hZMk1LMlV3TkRQN3B2LVhhU2hfRnMtMlNTWnRHUlNRN3Q4RFdRdEllTFhHWmllcHphMHQxU3hhVjcwZU9URjdoNDlXS21NYzNkYjhpaUtjeUhMcEUxVzViLTNNZ1pRVm1LcTRFM2RyQXJGQnFTOWZyd20zS2thOTR3?oc=5",
-  "publicado": "2026-12-07T18:33:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Guarujá Praia Grande show verão",
-  "detectadoEm": "2026-12-07T18:41:54.544369+00:00",
-  "tags": [
-   "pop-br",
-   "sertanejo",
-   "eletronica",
-   "festival-musica",
-   "l-santos"
-  ],
-  "enviado": true
- },
- {
   "id": "joao fonseca sente dor no joelho e cancela jogo contra alcaraz em sao paulo",
   "titulo": "João Fonseca sente dor no joelho e cancela jogo contra Alcaraz em São Paulo",
   "fonte": "MT HOJE",
@@ -28159,6 +28139,24 @@
   "tags": [
    "l-santos",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "rush em curitiba show historico se aproxima e ainda ha ingressos disponiveis vej",
+  "titulo": "Rush em Curitiba: show histórico se aproxima e ainda há ingressos disponíveis; veja preços e setores",
+  "fonte": "Banda B",
+  "fonteUrl": "https://www.bandab.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMkxYMHl4R092NzNlOTFzWXZUNHN3MVd1VW9OLURYVEN1Z0VELUU1OFdpRk9jTmFVeVJkeE5xbUFBQjRua3BxOEd3S1Zkd0xjOEdkclhBZzk1VDItMm1DSDVTSGlzMkd3WFVyYW9JUEtSRlN3bW1KWXVwcEtKaHhDSy13OFYzaUMtSlF6SmVKRmswakxZa0tSN05iNWxhQ1VSbm9UUmdXLUhTTFdLV1VjSFdzR1NFLXVHM2t6Q1lUUWVJSUFSOFE?oc=5",
+  "publicado": "2026-12-22T17:17:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Rush\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-22T17:22:56.746944+00:00",
+  "artista": "Rush",
+  "tags": [
+   "rock",
+   "f-venda"
   ],
   "enviado": false
  }
