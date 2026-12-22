@@ -1,22 +1,5 @@
 [
  {
-  "id": "campos do jordao define empresa que vai operar estacionamento rotativo nesta ter",
-  "titulo": "Campos do Jordão define empresa que vai operar estacionamento rotativo nesta terça-feira (8)",
-  "fonte": "AgoraVale",
-  "fonteUrl": "https://agoravale.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS1BYX0czT3ZDcDZxRFRGWUVVVmFPY1RkOXNsOE83SnI2TUFINFZJdTkxNlBZUGhBdkZaWlhzV1lZS3V4V3ZWVXhWUFZqREFfbmx3dmZrTkUxTWZKREgtbmxzcHZfZFMxM0hZTUFkaHdxVnNWUUJSd3dybEpoV0xQYjNuOWQwLXhod2NaV0VROUhqMnJXRjkxQWUweEJxWkt6U1dlUW9ZVXBKaFNCUi1lS2c3ejF2ay1mMkxlbnNoT0hvWWhUWlZGcTNSbGpuNWY0X0E?oc=5",
-  "publicado": "2026-12-07T19:35:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Campos do Jordão evento 2027",
-  "detectadoEm": "2026-12-07T20:21:38.956594+00:00",
-  "tags": [
-   "l-interior",
-   "outros"
-  ],
-  "enviado": true
- },
- {
   "id": "fas escolhem musicas no show de ed sheeran em sp veja quais",
   "titulo": "Fãs escolhem músicas no show de Ed Sheeran em SP; veja quais",
   "fonte": "Band",
@@ -28159,6 +28142,24 @@
    "energia",
    "f-balanco",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon 2027 em santos vai ter 14 minutos de fogos tendas e shows no gonzaga",
+  "titulo": "Réveillon 2027 em Santos vai ter 14 minutos de fogos, tendas e shows no Gonzaga",
+  "fonte": "Juicy Santos",
+  "fonteUrl": "https://www.juicysantos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFlObWsyTmkyVGxLbzRic002RDU4SUpEU09nLUI2UzBTN2paSjZKeVRyV1Rtc05mSFRxR2F5ZS13cFJ3aU52WVZLSjMtcHMxMG1GelZZNjdfUnVBc01tR1lSekxKWGRhWFowZERqNnNNeVl0bURvZnFYNlVORng1X05UNTNEYVl1M1RyLUZ1UFhteHZJWF9majV0TlpKTGJEeDQ1cmhvRlQ2WnphOENKOElITDYtd09pbU1ZemllMkVIX0E0QlBNMw?oc=5",
+  "publicado": "2026-12-22T19:05:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-22T19:32:39.648689+00:00",
+  "tags": [
+   "reveillon",
+   "l-santos",
+   "show-outros"
   ],
   "enviado": false
  }
