@@ -1,26 +1,5 @@
 [
  {
-  "id": "djavan e confirmado no festival de verao 2027 veja line up completa e como compr",
-  "titulo": "Djavan é confirmado no Festival de Verão 2027; veja line-up completa e como comprar ingressos",
-  "fonte": "Jornal Correio",
-  "fonteUrl": "https://www.correio24horas.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORHRCUVJVZ282MmdrSkRyNjJ3QjU5MWlIMjc2eW1GWXJMcDNQVHNuSDRDcUFOQmtZSjR1Smo4ZU1oU1Flb09Yek9vX1ZROVhqc3lfVjd1MVNidVRyT21kb2JMQ1NqT0R6MWszTm5mUENwcEZ0b3gyTGZnazRDOGMzN2c3aDB0eVpJWUpnY3FiQ3piTFJkZ1VBLU0xSWl4VHFLNzdURTB2ZEd0Qkpka3NMM25NNlhzTkY2bV9abWl4N2N4T0d6Q1lxN21NRTFDVG1GckRTc2tn?oc=5",
-  "publicado": "2026-12-07T18:25:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Djavan\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-07T19:02:46.542342+00:00",
-  "artista": "Djavan",
-  "tags": [
-   "pop-br",
-   "festival-musica",
-   "f-anuncio",
-   "f-venda",
-   "f-atracoes"
-  ],
-  "enviado": true
- },
- {
   "id": "thiaguinho anuncia show de 25 anos de carreira em sao paulo com gravacao de audi",
   "titulo": "Thiaguinho anuncia show de 25 anos de carreira em São Paulo com gravação de audiovisual",
   "fonte": "africanizeoficial.com.br",
@@ -28152,6 +28131,25 @@
   "tags": [
    "l-santos",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "fpf detalha paulistao veja datas e horarios dos jogos do sao paulo",
+  "titulo": "FPF detalha Paulistão: veja datas e horários dos jogos do São Paulo",
+  "fonte": "Rádio Itatiaia",
+  "fonteUrl": "https://www.itatiaia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaVFlcWxleDNfTHhvMW5YalRhaU92Tk5JV3NQRmZwU3JRcE5IZWItVGVJX3Y0SjNfZzkxaFBHcC0xckw0TnlHZFpWenZ5SEZtZmI0YzVMQWY3bzNzVHNQak5Ia0k3bFhVX01HMms1WmtqY1RaUXZ5YWMzN0d1NFBYVTU5YVpPV05BVmNka3ltZWxTVnJ4Z3BGcDJJYWNpWDZvUFpRaUJUT0dlMnpaNWwwWXNJZWlMbzlKX3l2dDBMR3A0dmkxRVdTMzhNSS1rLXNBZmp0VWtIX0Nlb01qazVrODRXU0x6Sy1OWFpDT1Q4MG0?oc=5",
+  "publicado": "2026-12-22T17:28:07+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "tênis torneio São Paulo 2027",
+  "detectadoEm": "2026-12-22T18:02:53.274320+00:00",
+  "linkReal": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/fpf-detalha-paulistao-veja-datas-e-horarios-dos-jogos-do-sao-paulo/",
+  "tags": [
+   "futebol",
+   "f-guia",
+   "l-capital"
   ],
   "enviado": false
  }
