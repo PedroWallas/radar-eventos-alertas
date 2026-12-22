@@ -1,45 +1,5 @@
 [
  {
-  "id": "lollapalooza 2027 anuncia cinco shows paralelos em sp",
-  "titulo": "Lollapalooza 2027 anuncia cinco shows paralelos em SP",
-  "fonte": "Trambicast",
-  "fonteUrl": "https://www.trambicast.com.br",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQanN4dF9BbXpUSERwYlBmOFJQXzZ0VlZ2WWp6YUdWTUF1SE5aVm1DVFMwemVNYzBRNkRuZ3NtUkt0ZENNSXBoVERiZTdBR1QxcGFHUWlWYTk5NUUyOXdLOE1CTkhKaElHY3NfUjhuLTFXcWk5T2NTdVU1NVJZcDcwT0Y1ZXRrTWtjMTFGVzctYw?oc=5",
-  "publicado": "2026-12-08T00:39:00+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "k-pop show São Paulo 2027",
-  "detectadoEm": "2026-12-08T00:41:49.533287+00:00",
-  "anuncio": true,
-  "tags": [
-   "lolla",
-   "f-anuncio",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
-  "id": "balanco do primavera sound 2026 aponta acertos musicais falhas logisticas e conf",
-  "titulo": "Balanço do Primavera Sound 2026 aponta acertos musicais, falhas logísticas e confirma nova edição em São Paulo",
-  "fonte": "Fato Paulista",
-  "fonteUrl": "https://fatopaulista.com.br",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkFHMmNlR3lqcGg4Qk9YUnk0YUlvaDJvY3ZIS01JakNuWjBNZFVnWTNZZ19GbE8wX0JvZnZqVkV1ODN1ZlpUNVFERlVWZjdSUmJtTzFfbGxJc05GMWZtdHM1ZlhZb1QtR2QtbnNEeXFEVU9Raks3SlNCTnFzVFB2SXp5Q0o?oc=5",
-  "publicado": "2026-12-07T23:27:51+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "confirma show São Paulo 2027",
-  "detectadoEm": "2026-12-08T00:50:48.822575+00:00",
-  "linkReal": "https://fatopaulista.com.br/primavera-sound-2026-balanco-festival-sao-paulino/",
-  "tags": [
-   "primavera",
-   "f-anuncio",
-   "f-balanco",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "assista a integra do eptv 2 campinas piracicaba desta segunda feira 7 de dezembr",
   "titulo": "Assista à íntegra do EPTV 2 Campinas/Piracicaba desta segunda-feira, 7 de dezembro de 2026",
   "fonte": "G1",
@@ -28147,6 +28107,43 @@
   "tags": [
    "eletronica",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "apos bloqueio por chuva tunel do anhangabau e liberado em sp",
+  "titulo": "Após bloqueio por chuva, Túnel do Anhangabaú é liberado em SP",
+  "fonte": "Band",
+  "fonteUrl": "https://www.band.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWVczb2cxM2hoZk16U1hPaVNEYXV6eV80MFRlRlY5Wm9MdkVKM0duZV9Jc19mYmRDUHBlNmVWcFA3WTl2SmRQSU1KbnFjR1o4b0pEbG5iaDlkeTA4M2p3Rm9wWm1zV3pyUEQwdXR5YUhiSU1QR1pDcjJFN2p5TzRyczV3QXo2Y1hsb2Y4SmxkRkFfa2pkc01UOXAydkhKa1JOU2dQcjh0WlF1MTJDbUE?oc=5",
+  "publicado": "2026-12-22T20:09:48+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-22T21:51:01.537644+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "interdicao",
+   "chuva",
+   "l-centro"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chuvas fortes causam alagamentos e queda de energia em sao paulo e na grande abc",
+  "titulo": "Chuvas fortes causam alagamentos e queda de energia em São Paulo e na Grande ABC",
+  "fonte": "www.n3news.com.br",
+  "fonteUrl": "https://www.n3news.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORTlCUFFBdzQtVk94U0pNTnRXQjFWQ2g0U1FnaUhzeGdXTkdOOHpEMG1WN0RucTZfOTl2X3REY2lvYzVCR3NrdXpzVGdURkFPSEhBZVVUbEdPMUU0S3JidmxONk1uaGppZjduOXluOGtoVVJHdlNXTUdyVEU4Qm5sVlZEV0FqbTlh?oc=5",
+  "publicado": "2026-12-22T21:32:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-22T21:51:02.890962+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "chuva",
+   "l-grandesp"
   ],
   "enviado": false
  }
