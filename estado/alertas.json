@@ -1,24 +1,5 @@
 [
  {
-  "id": "franky rizardo traz a flow a sao paulo veja line up",
-  "titulo": "Franky Rizardo traz a FLOW a São Paulo; veja line-up",
-  "fonte": "Billboard Brasil",
-  "fonteUrl": "https://billboard.com.br",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhV05VbjBMbUVOQXo4dGo2MFV0VTZlazhKWF9QZ2N1bm0ybDEzZnJLQVJwUk9XaFRlYmlwdl91dU56UkxpYmFjZGlUdDlodlE0bi1tM3A1cHgtSExMMklneXlaZHVfMnlhMkNWTQ?oc=5",
-  "publicado": "2026-12-07T21:12:59+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "anunciado festival São Paulo line-up",
-  "detectadoEm": "2026-12-08T03:20:51.023065+00:00",
-  "anuncio": true,
-  "tags": [
-   "festival-musica",
-   "f-atracoes",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "cancelado na web ed sheeran lota estadio mesmo com chuva gosto que o brasil grit",
   "titulo": "‘Cancelado’ na web, Ed Sheeran lota estádio mesmo com chuva: ‘Gosto que o Brasil grita’",
   "fonte": "R7 Entretenimento",
@@ -28145,5 +28126,26 @@
   ],
   "enviado": false,
   "naFila": true
+ },
+ {
+  "id": "sp registra 34 9c bate recorde de calor do ano e tem temporal com falta de energ",
+  "titulo": "SP registra 34,9°C, bate recorde de calor do ano e tem temporal com falta de energia",
+  "fonte": "Rápido no Ar",
+  "fonteUrl": "https://rapidonoar.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRjBLMHpBRU1GNUF4Z2hZNjAwS2lVNFEtZ0p6VExlOFF6OC1iUmE0akhRMWoxbDhZSkFBNXlROW5Wem4xTUhhR2xWSVBTdFJHck82Qnhkc1dHbXhsX1VBbFQ1VXVWOU5MU1hrN0tEejdzY0VURUZmNEhDZHJaRVAtelp3aXYtOHNaT0dMLVM2Z3VMSkM3bkxVcG9GRy1sNkNReThKNnQ4T3VvVnk50gGyAUFVX3lxTFAzRnFScllsWnFBTmFaUUZabUt4V1Y4bEk0cXprOTloVmFHNVF0RWJYcGZwYU5fbGxkNlo3SmVWNnZobUFQZU1hcHkwc3ExRmwxZnhybXF5NzkzRUM2TVdGdXlramlNWDVxamlBcWo2LW1fUGVNSHRMVmxhSlUtNmo1aWF0Z25fdEF6dFZ4ZUF2X20yUFVfQlFiWUpvMXpHYjZ2eXV6cXZGMU9hRUJjWXpLUEE?oc=5",
+  "publicado": "2026-12-22T20:56:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-22T22:35:37.422383+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "chuva",
+   "calor-frio",
+   "energia",
+   "f-balanco",
+   "l-capital"
+  ],
+  "enviado": false
  }
 ]
