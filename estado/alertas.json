@@ -1,43 +1,5 @@
 [
  {
-  "id": "tony tornado lincoln tornado e nelson triunfo fazem dois shows gratuitos na paul",
-  "titulo": "Tony Tornado, Lincoln Tornado e Nelson Triunfo fazem dois shows gratuitos na Paulista e em Itaquera",
-  "fonte": "Terra",
-  "fonteUrl": "https://www.terra.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMVhhSUtvN0lDNGpaSWM5OF85Mk9hMFdGYXNZZWVyTjNocjJDemhEaDdnTEtsX3A0aER0YUpUOFdkRGplYlphMjR4dnFoSnhsbnhFQkRhQy1EXzFIUWNhZXdLby1EenB2Smg2aVQ5bkZjRU9FOVJRTFd6Y0tMLThPUVZwdHo1M1FsQ0FuOGJwQlFUQkJwTlVOUWhXdm91X0kwYW5zS0FOcVVnU203S3hGN0Y0eWdDZkJucktnN3JZc213YzMyNVVONVBScjVvUDdrdklpQmVsbkthNTI3NkZpRmRjTmhyNEZGSlkzVjVQbVcxaHlhT1ZIQWlldWtDNWJxWkYzd1JlMDQzdw?oc=5",
-  "publicado": "2026-12-07T14:21:00+00:00",
-  "prioridade": "CRITICO",
-  "rotulo": "🚨 MEGASHOW / PAULISTA",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-12-07T14:30:37.290142+00:00",
-  "linkReal": "https://catracalivre.com.br/gira/tony-tornado-lincoln-tornado-e-nelson-triunfo-fazem-dois-shows-gratuitos-na-paulista-e-em-itaquera/",
-  "tags": [
-   "show-gratis",
-   "gratuito",
-   "l-paulista",
-   "l-leste"
-  ],
-  "enviado": true
- },
- {
-  "id": "epico baixista do gorillaz posta video e diz que nunca ira esquecer show do prim",
-  "titulo": "Épico: baixista do Gorillaz posta vídeo e diz que nunca irá esquecer show do Primavera Sound São Paulo",
-  "fonte": "Tenho Mais Discos Que Amigos",
-  "fonteUrl": "https://www.tenhomaisdiscosqueamigos.com",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGVWWWhNcld3YzFWZFI2d1R2TTZJbnJDYmFFTHN0NWhNZXNKQVBRX0tiNjZFY2h1aG9TSVZzbklRZUNRZnJvQzE3N3B5anhwbVBUdXlBc28tRWhQZ2E0aEdhSHV5VUFqV09ubGdHQ0h6X0RjdF95QVF3VDRjMU4tSGxoZGVwcFMwRld2RU1tcEoydWpuU1k1NjFQNA?oc=5",
-  "publicado": "2026-12-07T14:19:40+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-07T14:30:44.732288+00:00",
-  "tags": [
-   "primavera",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "joao fonseca fala em dores no joelho esquerdo e desiste de jogo contra alcaraz e",
   "titulo": "João Fonseca fala em dores no joelho esquerdo e desiste de jogo contra Alcaraz em São Paulo",
   "fonte": "Folha de S.Paulo",
@@ -28193,6 +28155,43 @@
    "futebol",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "verao comeca nesta segunda feira com previsao de mais chuva e calor acima da med",
+  "titulo": "Verão começa nesta segunda-feira com previsão de mais chuva e calor acima da média em Sorocaba e região",
+  "fonte": "SorocabaniceS",
+  "fonteUrl": "https://sorocabanices.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZ3p4Rmd3X25GRl91aEtGSnhKTXZVYnZkeW1FVTE1S2pHUm16amJqZmgzOGpLSHZreWJjeWVhREZGM1dPNHNvYWhjRGl5UGNwU2FhVXpLTEl6VDV3cl92a1FHejJLZUNYV1dSZ0kwbHJGd0JuRWU2anpZclkzSmI0MElVTjE3Q1pCRGNkZnhVRENiX3M1QkNWN2NKbUp0WHNhT3RLblMzT2t1RFJPMkxNMUttUlVxU19CZDZjM1ZEcDA2d2treDRGelp1aEpiYWNIY1RWbEhrenZoc1gtNnRGeVJTeUlpbHlpRF9peHNxOWdRUQ?oc=5",
+  "publicado": "2026-12-21T11:57:48+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Sorocaba 2027",
+  "detectadoEm": "2026-12-22T02:02:52.555837+00:00",
+  "tags": [
+   "chuva",
+   "calor-frio",
+   "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon em piracicaba tera shows gratis e fogos sem barulho no engenho central",
+  "titulo": "Réveillon em Piracicaba terá shows grátis e fogos sem barulho no Engenho Central",
+  "fonte": "Rápido no Ar",
+  "fonteUrl": "https://rapidonoar.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObkdRQnNycDBOR3l6eWlYRS0tTHpXa09QSzBOeTRzTU5aVjhTYXQtcWxBNlJXMGQ0NEp3RGVXWWg5VDdkeHBUZGk3X0hqWlhjN2VMcVhiZ0lSTFo3R2xTamxiY1F6eUNseG9FMkRVeUdIX3FCc1RueU1CVXV0MzdIRVRZNy1vQi00anJyT1lrZjhQTGNZMHB4b3B1c0djSVh6MnI0R2dBTTEwMDjSAbABQVVfeXFMTVhoQ3AxOXd4SG1uSnl3RjJfX1kxc1BJREpkbDhrM2V4d0tWRS1CMzNqRkNxXzhvLUVfTld2QUp3dVNxLTZhOG9MMnV5ZS1sRW42OURTN1ZjQVpQSnFEX1o1ZVRkNk96Z19WdndhOFhNcTlqaW9DX1ltWm83MVdaM0tyZ0hiM0FkanpqcG9FUVVaMjUtT2lhM3RWNkdtUk5ibWVpTmtWU25WN2ZvVEQ1UzM?oc=5",
+  "publicado": "2026-12-22T01:16:13+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "📍 Evento no interior e litoral",
+  "busca": "show Piracicaba 2027",
+  "detectadoEm": "2026-12-22T02:03:14.219341+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "reveillon",
+   "l-interior"
   ],
   "enviado": false
  }
