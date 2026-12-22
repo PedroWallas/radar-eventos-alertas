@@ -1,22 +1,5 @@
 [
  {
-  "id": "sideshows lollapalooza 2027 lola young geese e mais em sp",
-  "titulo": "Sideshows Lollapalooza 2027: Lola Young, Geese e mais em SP",
-  "fonte": "Moodgate",
-  "fonteUrl": "https://moodgate.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JWWlkRVdVVW43Tmc1LXY4eUdSUXgzVEZtNEVuM2ZLVHRvVzQ1bTBXeVBRSzh3Ym1ENHZjSkEybEtYUUlxX2Z3SFVPWXIwYXc3UnVFQXpDMWVRTHR2TV8teXhPS2pCREYwbVNfOGpuQnpwY0l4b3k2ejVR?oc=5",
-  "publicado": "2026-12-07T15:00:56+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-07T15:10:44.139965+00:00",
-  "tags": [
-   "lolla",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "pacaembu passara a receber shows da 30e",
   "titulo": "Pacaembu passará a receber shows da 30e",
   "fonte": "Igor Miranda",
@@ -28200,6 +28183,24 @@
    "samba",
    "natal",
    "f-balanco"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa alca voo em 2026 em turne com nave acionada pela nostalgia da infancia",
+  "titulo": "Xuxa alça voo em 2026, em turnê com nave acionada pela nostalgia da infância",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTzhaTzkyYl9iUXVJNkRnZmszczhPVXRVSHZzYldFMkNvdXM1N0hYb2QxUUp2cm9kcjZwSmJYRWVpSmFuQUNHNEd3QTdDbURuVXVsNkFXTEFCd1k4Y193M09mQlNWOGQ0M0FjaDNxMmRrR1E3SlB2V0dwZ2RCdUNFbmZiVXRZOU9CRGpRd3FNUEliOWlET3VobldCZDZqbWM3OGdtRzBUM1hELUNfbmQ0VlREanI0T0lrR1dYR0htN0R5bHJMY1piVnp4LWR2cV9Mem9pTGMyVWhYYzFyVVljdFRlbEVuZXBIUHfSAfgBQVVfeXFMUDRUYk1EOFNVVlU5cXBlVENtR2JOdTRSSDRrMFM1RWhXaG9PVFNNLU1vcUh6X0d0RHl6N2phcnhSeldhMzVMbHl0bHlUeGFVbldqTUhoalp1ZE04OHBieWJmUnFQTVdGT1NkR0Q3ZWVfTUxiNHRfQk96aHM0azkwWFAzenA3NzhtVUNnSE1XdjNGVUJQa2EtUHZOdzNfSHhPdmgzR0NkYUV6T0RGVXU5cE1aSnNySEZfTGxnYnlIQlZhYXBEVkNtMWMzMjNzQVhLTndRSUN5WWpjM2hTWEpXWEJTOGwyNGl4bU9NV2dzLThJUTR0cWpicjU?oc=5",
+  "publicado": "2026-12-22T07:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-22T07:22:55.711051+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "aeroporto"
   ],
   "enviado": false
  }
