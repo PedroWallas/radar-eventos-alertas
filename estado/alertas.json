@@ -1,23 +1,5 @@
 [
  {
-  "id": "natal caminhos dos sonhos show no ouro verde e cancelado devido as condicoes cli",
-  "titulo": "Natal Caminhos dos Sonhos: show no Ouro Verde é cancelado devido às condições climáticas",
-  "fonte": "Prefeitura de Campinas",
-  "fonteUrl": "https://campinas.sp.gov.br",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM0NxMTRyUXFLdmc0YkFUTUdPbzZzbTF4aWUzeW10X3c4X3FxbEFBUU5EbENPeHlQUlY3OVZPVF9qZDh0VExRelVLLVdUVm1FTE1MUC1FMHVLZ1Bpd0hjUVdIdHNoY3pjRUZwZVMtakFIT1dWdjZock92VWVHeVRqRzVDUkVMY0hGbldWRWQyaUJoR01VbFZqUTcya0dQd0ZqRGxmTHNNWU9uRWNjMGdPR1lDdWhSMHh2bG5vdFZ5czVpbWZhM0w4Ujl3?oc=5",
-  "publicado": "2026-12-07T14:41:28+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival Campinas 2027",
-  "detectadoEm": "2026-12-07T16:11:31.593490+00:00",
-  "tags": [
-   "natal",
-   "f-cancel",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "sideshows do lollapalooza brasil 2027 geese vai tocar no cine joia",
   "titulo": "Sideshows do Lollapalooza Brasil 2027: Geese vai tocar no Cine Joia",
   "fonte": "VEJA SÃO PAULO",
@@ -28186,6 +28168,23 @@
   "tags": [
    "eletronica",
    "festival-musica"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "o maior encontro do samba tera ultimo show em sp em abril",
+  "titulo": "O Maior Encontro do Samba terá último show em SP em abril",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5QjJXbjZtT3d2WHNLbjA5dF83cnNsbUN0bVpVbUQ5c04ydGlzZmFCV01lOVg3dlVsNDdqdkZLb3dkdjY5d3JVclhFNDl5Mm5zR3JkRG9jS0drY1AyZkFoNVd3ME9vN0w0OGk1VDVMY2NlZWk0LV92NVdrOA?oc=5",
+  "publicado": "2026-12-22T13:51:20+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Nubank Parque",
+  "detectadoEm": "2026-12-22T14:02:13.298893+00:00",
+  "tags": [
+   "samba",
+   "l-capital"
   ],
   "enviado": false
  }
