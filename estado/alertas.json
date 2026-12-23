@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:turne-dominguinho-sao-paulo-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Turnê Dominguinho – São Paulo (16/01) · Mercado Livre Arena Pacaembu",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/turne-dominguinho-sao-paulo-2027/",
-  "publicado": "2026-12-08T15:31:48.133446+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:31:48.133446+00:00",
-  "evento": {
-   "nome": "Turnê Dominguinho – São Paulo",
-   "inicio": "2027-01-16",
-   "fim": "2027-01-16",
-   "local": "Mercado Livre Arena Pacaembu",
-   "tipo": "Show",
-   "participantes": 40000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:gravacao-de-dvd-rick-renner-pra-sempre-o-legado-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Gravação de DVD Rick & Renner Pra Sempre O Legado (21/01) · Espaço Unimed",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28136,6 +28116,24 @@
   "detectadoEm": "2026-12-23T13:32:55.439287+00:00",
   "tags": [
    "corrida"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "emporio santa maria promove festa jingle bells no dia 24 e show de ze neto e cri",
+  "titulo": "Empório Santa Maria promove festa Jingle Bells no dia 24 e show de Zé Neto e Cristiano no dia 26 de dezembro; garanta seus ingressos",
+  "fonte": "Toledo News",
+  "fonteUrl": "https://www.toledonews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTS04MWMtZFlrOER3TVRNMzk1TTJYNEF3TTBaZnFMRDc1NkJkTEVNc0g5Z2oxQTdCenBWVzh4YmVSOU9xR3JpdHhQRkJKOWw0VGlzTk5rc3R1NVZ3eERvUXRuUzE5aWtDbGRHMFBGcUl5Zm42WC1uSkpzSWdjc3VGeC1IVXBRSFprWHhrVy1rUzc4X20yVEVZVzJzRUVDYVN0RFNYTzBLc2plVGZERG9ubWRYMmlSVmZfMGNyRXk4WEtJaGo5ZWRnNmRVaGNzaGhBbWFMRnBoN1A3eTg2MmJiQUkwUEczVG9jYkFBS3RaaHp0TUZ4d1VOZm5SQzBNZw?oc=5",
+  "publicado": "2026-12-23T14:14:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Zé Neto e Cristiano\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-23T15:05:20.042872+00:00",
+  "artista": "Zé Neto e Cristiano",
+  "tags": [
+   "sertanejo",
+   "f-venda"
   ],
   "enviado": false
  }
