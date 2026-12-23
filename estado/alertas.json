@@ -1,23 +1,5 @@
 [
  {
-  "id": "amaury jr andrea bocelli volta a sao paulo em 2027 com turne comemorativa",
-  "titulo": "Amaury Jr - Andrea Bocelli volta a São Paulo em 2027 com turnê comemorativa",
-  "fonte": "UOL",
-  "fonteUrl": "https://www.uol.com.br",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcmlpZUtzdTFKLUZsdmFRX1planp6SUxRRmgzR2I3T2lmd2xBT3dXWURmTzhaVnZGVVY1VzFzdXlwM0dSNzZaUF9pVEpnVVhwS0xVa2pIU0tMem0wX2pSdHF4SURXOGNEb01PcUdsT1hCSmd6VTNURExkQmRRNWJMeDhaWHQ0WHQzcV9WQUo0YVBjSzQwWXktUlRhTDJ5RjFYY1FvbXFUZEJZZXNPWkUwejZiNVo3NEdHRVVmSUtTTnZPRnR6?oc=5",
-  "publicado": "2026-12-08T13:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Fórmula E São Paulo 2027",
-  "detectadoEm": "2026-12-08T13:11:20.483743+00:00",
-  "anuncio": true,
-  "tags": [
-   "classica",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "andrea bocelli celebra 30 anos de romanza com show em sao paulo pre venda comeca",
   "titulo": "Andrea Bocelli celebra 30 anos de \"Romanza\" com show em São Paulo; Pré-venda começa hoje!",
   "fonte": "Vagalume",
@@ -28152,6 +28134,26 @@
   "tags": [
    "f-anuncio",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "em sao paulo temporal provoca alagamentos queda de arvores e deixa bairros sem e",
+  "titulo": "Em São Paulo, temporal provoca alagamentos, queda de árvores e deixa bairros sem energia",
+  "fonte": "R7",
+  "fonteUrl": "https://record.r7.com",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVEJqLWt6Y25lTDlCV2RJWEtwR2FaeHlsd1dRMVBPbTJKM1FLZXNLTThwa2NjcUJUNEJkNTlfdndQQklRNVZtZThHSlhQc1dLREpHYWVUa1dhWVhCc05YcUtkVjVFTzJoWWRZQ2hPZE1BUG5ZTk5Uck5OemR3YjdIOWVLc05NS1V0dU9IR0Nfbkp2V2UycDkxR2pZQVNWbHFzZHRldGZZOEhhUldrMkFHSDJBOUYzNnRBQVRPcWFXQ3VVcmVzbUVVSmJqV1hxSEQzVWJwOA?oc=5",
+  "publicado": "2026-12-22T20:43:43+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-23T04:31:29.541274+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://record.r7.com/cidade-alerta/video/em-sao-paulo-temporal-provoca-alagamentos-queda-de-arvores-e-deixa-bairros-sem-energia-22122026/",
+  "tags": [
+   "chuva",
+   "energia",
+   "l-capital"
   ],
   "enviado": false
  }
