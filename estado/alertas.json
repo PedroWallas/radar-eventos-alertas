@@ -1,23 +1,5 @@
 [
  {
-  "id": "antes do liberation festival charlotte wessels se apresenta no carioca club sp n",
-  "titulo": "Antes do Liberation Festival, Charlotte Wessels se apresenta no Carioca Club (SP) nesta sexta (11)",
-  "fonte": "Sonoridade Underground",
-  "fonteUrl": "https://sonoridadeunderground.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT3EwU2hZUTZaNHRvZVhUSUVYeU4tc2d6TGdpUjF4WmwwWE1QNVhkN0kwcTRYN1ZIUHBaek1vN2ZtelotN0ZnMnJSTUYtT0tTRFc5SmpPOFhFXzB5Ti1ISFcxcVpLSzNMZVVsOUV1OVVWZEVmWFdmbWZzbF8wYWV3UUZYQW8tMTM5Q2QzZ3V0VUxpdGNZWFVGNFA5cHo5bWZqbVFGN1ZnQVFvc0tndnZWVVJXRmVkYzY1czZIZTBFMjVvQ2VqV2NUVHQtOXlhREl2MmQxRzN4ZGg2UQ?oc=5",
-  "publicado": "2026-12-08T14:22:09+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Vibra São Paulo 2027",
-  "detectadoEm": "2026-12-08T15:01:15.704702+00:00",
-  "tags": [
-   "show-outros",
-   "festival-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "multimidia feira de e commerce em sao paulo destaca crescente presenca chinesa n",
   "titulo": "(Multimídia) Feira de e-commerce em São Paulo destaca crescente presença chinesa no varejo brasileiro",
   "fonte": "Brasil 247",
@@ -28154,6 +28136,23 @@
   "detectadoEm": "2026-12-23T08:51:22.229040+00:00",
   "tags": [
    "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "luiza brunet defende xuxa por usar maio cavadissimo em turne perfeita",
+  "titulo": "Luiza Brunet defende Xuxa por usar maiô cavadíssimo em turnê: “Perfeita”",
+  "fonte": "Observatório dos Famosos",
+  "fonteUrl": "https://observatoriodosfamosos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQnU4Yld2UlZDS0U5Rmprdkk4MWlGeEt2MkVpMmVkX21ZbXlReTJRRUk2elNMNV9McmZtd1JqRmp6c210YXBFVzVOby0xT3FaNXZCVFFnR19BYUZNY1RmUjRUeGVIR29weXJLc2NVWXg5cnVPRWJiRWxaa29VRjFKdGNpcnF4LXR1ektBeF9IYXhzNWVhTDBXMDdWeFVmVUlUQjlpdUxtbjZ4S1FzS0ZfVGpNNWw3dw?oc=5",
+  "publicado": "2026-12-21T17:56:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-23T10:53:25.281831+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br"
   ],
   "enviado": false
  }
