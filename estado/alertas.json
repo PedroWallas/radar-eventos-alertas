@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feira-da-industria-de-reciclagem-animal-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira da Indústria de Reciclagem Animal* (23/03 a 25/03) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-da-industria-de-reciclagem-animal-2027/",
-  "publicado": "2026-12-08T15:41:58.803779+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:41:58.803779+00:00",
-  "evento": {
-   "nome": "Feira da Indústria de Reciclagem Animal*",
-   "inicio": "2027-03-23",
-   "fim": "2027-03-25",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:vice-versa-turne-de-arnaldo-antunes-e-adriana-calcanhotto-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Vice-Versa Turnê de Arnaldo Antunes e Adriana Calcanhotto (06/03) · Espaço Unimed",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28117,6 +28098,26 @@
    "geek",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "cofundador dos racionais mcs dj kl jay e confirmado no festival muriqui em soroc",
+  "titulo": "Cofundador dos Racionais MC’s, DJ KL Jay é confirmado no Festival Muriqui em Sorocaba",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbzZlOENpTktRNVRjZlJDZVFja3JkeFRFOFoxTDJjQlBYSVRIYkJOS2g4X1Ywd1JXMWxfTjNGUVFJTG1EcWpLNG1mOEV2VXpCTzNnYlNqbll0SlE2MTRvUzQ4cnlMenRyZ1p4SDN1aHJmYzB2QzctQ1FkdGc0bkVWVV9TYUpXdDRZNE5kMGRjUnhKU19YbmtsM3JkWVpoM2ZrWkpITUtTWTN5NWVYNG5jd0VHVy05XzFtdGg3OF95UlZDTUlENFlZUFBuVVNXV25aSnZvOGhnOVlXWFQ1b2xlRWoxONIB8gFBVV95cUxPaGFNLWkyZjY3UF9NZndQWTZFMUo0TzlOZnhhWVNxV1JUNXB0aFh3ZjUyVDJvZU5mNzQ2N3ZYNGxFSG12NTZiWkJaQkg3STBjV0dhV2FERkhwb0tIVmZZTVQwLWxuY2tzUWU4S0hxeXRKOXN1QTVhbzNGWVZFVS0zLXczRmtXWmRLaUxNR0g0QWR2b3ZIVjFaRi1JaWU4blNUNXZkcEN2enl3RUxNRVV5U2tveUxCQmowWnNtVmNZYTFsanM0X3VjOHpaUG5IQmlra194MlMzYldsY2JlTnAzUGpZRmRmd2xSSVJpXzVHNWVydw?oc=5",
+  "publicado": "2026-12-23T17:24:41+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "📍 Evento no interior e litoral",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-23T17:51:13.442267+00:00",
+  "anuncio": true,
+  "tags": [
+   "rap",
+   "f-anuncio",
+   "l-interior",
+   "festival-outros"
   ],
   "enviado": false
  }
