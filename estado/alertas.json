@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:congresso-de-arbitragem-societaria-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso de Arbitragem Societária (04/03) · MZ Arena",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-de-arbitragem-societaria-2027/",
-  "publicado": "2026-12-08T15:41:58.803779+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:41:58.803779+00:00",
-  "evento": {
-   "nome": "Congresso de Arbitragem Societária",
-   "inicio": "2027-03-04",
-   "fim": "2027-03-04",
-   "local": "MZ Arena",
-   "tipo": "Congresso",
-   "participantes": 100
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:feira-educationusa-brasil-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Feira EducationUSA Brasil (23/03) · Renaissance São Paulo Hotel",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28119,6 +28099,27 @@
    "f-venda",
    "l-santos"
   ],
+  "enviado": false
+ },
+ {
+  "id": "a cantora japonesa lisa anuncia primeiro show no brasil na anime friends",
+  "titulo": "A cantora japonesa LiSA anuncia primeiro show no Brasil na Anime Friends",
+  "fonte": "www.sodapop.com.br",
+  "fonteUrl": "https://www.sodapop.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOFUtWGRvNk1YSUZnUTVXdUd4THQwaDdvSVg2blQzZFRwVnI4Y21DQmd3UGY2Z0RRMER1STluNU9GbFlmNV8tMHRGZTliVmJnN3FkVDNHU3F0ajlzM0RCdmpBVzBMR0JFSlNHOENJekZTMGZnY0hNVTBESUJwXzVSeTNYWHJoSW54M3d6NzFtWGZXSzloV1NVYmxfdjB1OUVlWXc?oc=5",
+  "publicado": "2026-12-23T19:11:58+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anuncia show no Brasil 2027",
+  "detectadoEm": "2026-12-23T19:20:48.603214+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.otempo.com.br/opiniao/thiaggo-camilo/2026/12/18/anime-friends-2027-anuncia-primeiro-show-no-brasil-de-lisa-cantora-japonesa-indicada-ao-grammy",
+  "tags": [
+   "geek",
+   "f-anuncio",
+   "show-outros"
+  ],
+  "repetida": true,
   "enviado": false
  }
 ]
