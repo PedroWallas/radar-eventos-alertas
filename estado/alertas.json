@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:gravacao-de-dvd-rick-renner-pra-sempre-o-legado-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Gravação de DVD Rick & Renner Pra Sempre O Legado (21/01) · Espaço Unimed",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/gravacao-de-dvd-rick-renner-pra-sempre-o-legado-2027/",
-  "publicado": "2026-12-08T15:31:48.133446+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:31:48.133446+00:00",
-  "evento": {
-   "nome": "Gravação de DVD Rick & Renner Pra Sempre O Legado",
-   "inicio": "2027-01-21",
-   "fim": "2027-01-21",
-   "local": "Espaço Unimed",
-   "tipo": "Show",
-   "participantes": 5156
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:baco-exu-do-blues-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Baco Exu do Blues (22/01) · Espaço Unimed",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28134,6 +28114,25 @@
   "tags": [
    "sertanejo",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "levantamento mostra nove jogos do palmeiras ameacados por shows no nubank parque",
+  "titulo": "Levantamento mostra nove jogos do Palmeiras ameaçados por shows no Nubank Parque em 2027",
+  "fonte": "Portal do Palestra",
+  "fonteUrl": "https://portaldopalestra.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdThpQnRaM1NvWTFEN19Zdk90Y24xZlJ4Q0p1eThEbVJmZUFUUE9ZMWx0UFZtdlNkVUhpX2FIM3IzaTZzM05lRDBTVTB0OHVRMWJnZU5JU0ZxbnNjUk55dE85dHFmODZSZTBRaU1tNkpZU01SUWhxdGpDc2xtUGtaeWZaMjZqZVgwQllmSmVnU3hSMjVxSWxDd01oN0hfM2dpdWJ6WjBWRDdrZGwtYldldg?oc=5",
+  "publicado": "2026-12-23T15:15:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "calendário de eventos São Paulo 2027",
+  "detectadoEm": "2026-12-23T15:22:12.162081+00:00",
+  "tags": [
+   "futebol",
+   "parques",
+   "l-allianz",
+   "show-outros"
   ],
   "enviado": false
  }
