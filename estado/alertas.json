@@ -1,65 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:rupaul-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): RuPaul (22/01) · Vibra São Paulo",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/rupaul-2027/",
-  "publicado": "2026-12-08T15:31:48.133446+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:31:48.133446+00:00",
-  "evento": {
-   "nome": "RuPaul",
-   "inicio": "2027-01-22",
-   "fim": "2027-01-22",
-   "local": "Vibra São Paulo",
-   "tipo": "Show",
-   "participantes": 7000
-  },
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:congresso-da-nova-advocacia-e-dos-academicos-de-direito-de-sao-paulo-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso da Nova Advocacia e dos Acadêmicos de Direito de São Paulo (23/01) · Teatro Ítalo Brasileiro",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-da-nova-advocacia-e-dos-academicos-de-direito-de-sao-paulo-2027/",
-  "publicado": "2026-12-08T15:31:48.133446+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:31:48.133446+00:00",
-  "evento": {
-   "nome": "Congresso da Nova Advocacia e dos Acadêmicos de Direito de São Paulo",
-   "inicio": "2027-01-23",
-   "fim": "2027-01-23",
-   "local": "Teatro Ítalo Brasileiro",
-   "tipo": "Congresso",
-   "participantes": 500
-  },
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:sns-summit-seguros-negocios-e-inovacao-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): SNS Summit – Seguros, Negócios e Inovação (15/01 a 16/01) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/sns-summit-seguros-negocios-e-inovacao-2027/",
-  "publicado": "2026-12-08T15:31:48.133446+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:31:48.133446+00:00",
-  "evento": {
-   "nome": "SNS Summit – Seguros, Negócios e Inovação",
-   "inicio": "2027-01-15",
-   "fim": "2027-01-16",
-   "local": "Distrito Anhembi",
-   "tipo": "Congresso",
-   "participantes": 2500
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:ensaios-da-anitta-2027-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Ensaios da Anitta 2027 (31/01) · Mercado Livre Arena Pacaembu",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28147,6 +28087,59 @@
   "tags": [
    "pop-br",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "toda a cidade de sao paulo entra em estado de atencao para alagamentos",
+  "titulo": "Toda a cidade de São Paulo entra em estado de atenção para alagamentos",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSTFtbzlraXZvTHlDRmQ1OWZoRWg4OWV1blpjOTAtai1IZTFiM05yaXB4dVZnUnlYMFBlNFNEa0RzOWpvSS1QdlhqRmRxd2t6TldWNC01NVdhenMwaS1CNDJNRmYxd1czSERlQXR0eDhxYzF2aS1yVHk3TlB0aVZnY2daMWNEcS0wYm44UWR6d2RRSFpPVDVuZjNOUUgtdUU2a2piakZNaktIdEN1WG9mWUNR?oc=5",
+  "publicado": "2026-12-22T18:53:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-23T12:51:02.099776+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/zonas-sul-e-leste-de-sao-paulo-entram-em-estado-de-atencao-para-alagamentos",
+  "tags": [
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "falta de agua a sabesp informa que o abastecimento de agua em bairros de ribeira",
+  "titulo": "FALTA DE ÁGUA 💦 A Sabesp informa que o abastecimento de água em bairros de Ribeirão Pires e Rio Grande da Serra foi afetado nesta quarta-feira (23), em consequência da interrupção no fornecimento de energia elétrica provocada pelas fortes chuvas q",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IN0FRQ1ZwYlJ0UHdwMWRabXBkT0thdmhwWk84ZHViTEY3UHU0NFJCQ1VUOGNTWmRVT0NqQ2hCMno2T2xVWGdQZi1YWFNCWlVJZEI4ZnF3?oc=5",
+  "publicado": "2026-12-23T12:43:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-23T12:51:04.948658+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "chuva",
+   "agua"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "aeroporto de congonhas concentra maior oferta de voos do fim de ano nesta quarta",
+  "titulo": "Aeroporto de Congonhas concentra maior oferta de voos do fim de ano nesta quarta-feira (23)",
+  "fonte": "Mercado e Eventos",
+  "fonteUrl": "https://www.mercadoeeventos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUDE3MDliY3dqVGNSbFVmWWM4UkRzSVRFV1JudVJqMC02am03U3BnbXJmSDNtcUZMcHdyNmRNZTJrUUZCeGN3Wm5acHQzOEFVWmRFcU1rMUw5dkU5ZWdxOEpRRmlMWk5YdnEwOWtpUFFDTWM1RlVCV01Ob0ZIVWtpNWItb0pXVDZpSEVfd2NDWlRaOHFPQ0dIc0luYkVkRVV1eWV4N0dQRFJqLXRQckNxTzJJMnFodkdVZnNQeHN1cVk5YVExSUZYZkV0Rm8zUUM3NXQ1a2tZR3hGZw?oc=5",
+  "publicado": "2026-12-23T12:49:46+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de hotelaria São Paulo",
+  "detectadoEm": "2026-12-23T12:51:41.792317+00:00",
+  "tags": [
+   "aeroporto"
   ],
   "enviado": false
  }
