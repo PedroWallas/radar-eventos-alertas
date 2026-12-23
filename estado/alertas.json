@@ -1,45 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feira-educationusa-brasil-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira EducationUSA Brasil (23/03) · Renaissance São Paulo Hotel",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-educationusa-brasil-2027/",
-  "publicado": "2026-12-08T15:41:58.803779+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:41:58.803779+00:00",
-  "evento": {
-   "nome": "Feira EducationUSA Brasil",
-   "inicio": "2027-03-23",
-   "fim": "2027-03-23",
-   "local": "Renaissance São Paulo Hotel",
-   "tipo": "Feira",
-   "participantes": 600
-  },
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:startse-rh-leadership-festival-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): StartSe RH Leadership Festival (10/03 a 11/03) · Pro Magno Centro de Eventos",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/startse-rh-leadership-festival-2027/",
-  "publicado": "2026-12-08T15:41:58.803779+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:41:58.803779+00:00",
-  "evento": {
-   "nome": "StartSe RH Leadership Festival",
-   "inicio": "2027-03-10",
-   "fim": "2027-03-11",
-   "local": "Pro Magno Centro de Eventos",
-   "tipo": "Conferência",
-   "participantes": 6000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:feira-de-seguranca-manutencao-servicos-e-equipamentos-para-condominios-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Feira de Segurança, Manutenção, Serviços e Equipamentos para Condomínios* (09/03 a 10/03) · Centro de Eventos São Luís",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28120,6 +28080,43 @@
    "show-outros"
   ],
   "repetida": true,
+  "enviado": false
+ },
+ {
+  "id": "apos apagao causado por pipa enel confirma que energia foi restabelecida no abc ",
+  "titulo": "APÓS APAGÃO CAUSADO POR PIPA ENEL CONFIRMA QUE ENERGIA FOI RESTABELECIDA NO ABC E REGIÃO",
+  "fonte": "TV São Bernardo",
+  "fonteUrl": "https://tvsaobernardo.com",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWmtpVmpPaG40bnk2U0ZvejdnZVdtT0Jic2xlcU9xYlJYdXhiNXdheUxUWnk5Q1B5WVh0SFVtVU5LOGRxYkRZU3JtVDBvdHY3NmpIaDNsTnVjNkktekJMaDBkREtTV3JQSW4tNGZyTUhOcUJOLW9MMHhGUDgwS3pieFFRNmtkbDlXN1F0M3pOYmF1eVc1ZWdVTUZRaXJJZXlLVGpaYjF6SWRtOEhIX1dueTBQWFpGQQ?oc=5",
+  "publicado": "2026-12-23T19:34:32+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-23T19:41:04.168027+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "energia",
+   "f-anuncio",
+   "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "veja datas e horarios dos jogos de ec taubate e sao jose ec na serie a2 2027",
+  "titulo": "Veja datas e horários dos jogos de EC Taubaté e São José EC na Série A2 2027",
+  "fonte": "CBN São José dos Campos e Vale",
+  "fonteUrl": "https://www.cbnvale.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGw4SlFDeFMwd3J1S25Xa0FGcTEwR3ByRlNUV2VrQ3dBd0wxVC14RUNIcHJQRDhZS3lYeFcyT3c4VXpjWG9waHQxejk1dTBFV3h2REI3MFE1MVFYQmRVMFlPUjFJSDN1V2ozYTFBNXFoblFzajVnXy0xUHJmaER4djc5WTE5UkNFUzZycnpULWRTajVVTE5kZG0yTDhSeDJYMUpSVUY5RQ?oc=5",
+  "publicado": "2026-12-23T19:15:37+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José dos Campos 2027",
+  "detectadoEm": "2026-12-23T19:41:51.745670+00:00",
+  "tags": [
+   "f-guia",
+   "l-interior",
+   "esporte-outros"
+  ],
   "enviado": false
  }
 ]
