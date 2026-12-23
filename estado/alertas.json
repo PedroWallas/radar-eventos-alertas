@@ -1,45 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:baco-exu-do-blues-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Baco Exu do Blues (22/01) · Espaço Unimed",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/baco-exu-do-blues-2027/",
-  "publicado": "2026-12-08T15:31:48.133446+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:31:48.133446+00:00",
-  "evento": {
-   "nome": "Baco Exu do Blues",
-   "inicio": "2027-01-22",
-   "fim": "2027-01-22",
-   "local": "Espaço Unimed",
-   "tipo": "Show",
-   "participantes": 7500
-  },
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:sampagode-gravacao-de-dvd-alexandre-pires-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Sampagode Gravação de DVD Alexandre Pires (27/01) · Espaço Unimed",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/sampagode-gravacao-de-dvd-alexandre-pires-2027/",
-  "publicado": "2026-12-08T15:31:48.133446+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:31:48.133446+00:00",
-  "evento": {
-   "nome": "Sampagode Gravação de DVD Alexandre Pires",
-   "inicio": "2027-01-27",
-   "fim": "2027-01-27",
-   "local": "Espaço Unimed",
-   "tipo": "Show",
-   "participantes": 5156
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:simone-mendes-intimidade-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Simone Mendes Intimidade (29/01) · Espaço Unimed",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28132,6 +28092,42 @@
    "futebol",
    "parques",
    "l-allianz",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ana castela e confirmada no rodeio de pedro leopoldo",
+  "titulo": "Ana Castela é confirmada no rodeio de Pedro Leopoldo",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://www.abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWhzZUpsd1c5VUM5QkZCWlZhTXpFVHQ0bkx3cGR1dzZFU2xBSm5QTUhiMHNxME5zcFZMLWN1T3ZVTmh5cG9VRG13Y3NPd0FPMl9KNkF2WnF2Z19lNDBtcl83OEFGelBZTVRncVFxakJ0cktEdEtYSXhzTDBvMzFYMg?oc=5",
+  "publicado": "2026-12-23T16:04:46+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "📍 Evento no interior e litoral",
+  "busca": "rodeio 2027 interior de São Paulo",
+  "detectadoEm": "2026-12-23T16:21:24.449239+00:00",
+  "linkReal": "https://www.msn.com/pt-br/noticias/noticias/ana-castela-%C3%A9-confirmada-no-rodeio-de-pedro-leopoldo/ar-AA2kcWHq",
+  "tags": [
+   "sertanejo",
+   "agro",
+   "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "verao em praia grande tera camarote com comida bebida liberada e shows extras pa",
+  "titulo": "Verão em Praia Grande terá camarote com comida, bebida liberada e shows extras para quem quer aproveitar as noites de janeiro",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUWpfc1h6MnF2MWdmbml5UUVhdnRyazEwVjdKZzFvZmNjWHVDejJsZnA5SmVyNk5yZmR0dFB4bWdIN0RaMlE1Wk5tSUlZRGZXUi03OWNuRG8wdlpWWk9laFBZNzFmM1BnaHBVcm9tZ3BVQlQ3NUU5TjliS25hb1Nkb1JGRTJ4RTBpbEpvOFlfTS1oWjc3MzVLMVRxN3RYQTdsaDB2eU55VmRkMlZPOUN5Mi1nTWFtOVViMTVURU5qd3V1emVuSE00RGtiSm9nZVJjbG81ZHBlV1B3YzN3R3htbl9mRW9NcVZ0VXc3MHV2R0NoZw?oc=5",
+  "publicado": "2026-12-23T16:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Guarujá Praia Grande show verão",
+  "detectadoEm": "2026-12-23T16:23:03.846524+00:00",
+  "tags": [
+   "l-santos",
    "show-outros"
   ],
   "enviado": false
