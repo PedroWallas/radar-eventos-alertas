@@ -1,24 +1,5 @@
 [
  {
-  "id": "aviao da american airlines e rebocado apos falha em guarulhos",
-  "titulo": "Avião da American Airlines é rebocado após falha em Guarulhos",
-  "fonte": "Poder360",
-  "fonteUrl": "https://www.poder360.com.br",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTmktMGhoSlR1dV9zSk8yM3A2UV9Ga1hFM3RTazFsQ3JZczNXcjRTM0J4aEJydHFzd3p1ZW1PakFfUnE2VC1XRnloR0tBZzdGVno5clNrOFBZcnBKLTJlMTlLeGlEN2NKMW16a2dJQ3Vkck1Yd21aRVd2UTQ0c1pBVmVVWE51eUEwclVfNzhwdlNxZ2tjallmdTE5RFdyMzFub0gyeVF3?oc=5",
-  "publicado": "2026-12-08T06:46:16+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "show Guarulhos 2027",
-  "detectadoEm": "2026-12-08T09:41:27.026866+00:00",
-  "tipoAlerta": "ruptura",
-  "linkReal": "https://www.poder360.com.br/poder-brasil/aviao-da-american-airlines-e-rebocado-apos-falha-em-guarulhos/",
-  "tags": [
-   "l-grandesp",
-   "outros"
-  ],
-  "enviado": true
- },
- {
   "id": "xuxa revela emocao ao ver nave especial para turne",
   "titulo": "Xuxa revela emoção ao ver nave especial para turnê",
   "fonte": "Gshow",
@@ -28148,6 +28129,24 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "fa de xuxa perde quase r 8 mil em golpe ao tentar comprar ingressos para show no",
+  "titulo": "Fã de Xuxa perde quase R$ 8 mil em golpe ao tentar comprar ingressos para show no Maracanã - JETSS ENTRETENIMENTO -",
+  "fonte": "JETSS ENTRETENIMENTO -",
+  "fonteUrl": "https://www.jetss.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTHVaWnAtcWdFSFR0NzZFMmZlcXppNGRFdGUxUnBVVVVCejlIRkNORnZaTGdpQi05cXltaExwRkhDZUxEcmN1cmpuSHhCeVlBSkhhcmN2V1BQcEstUG1pMndCR3JUWF9CbEZzQVZMNnFWNFNJMFZwWm5BOGxScFMxQWhLMU9JQ0t0WnBXLXloNTkxRVdGR2ZpNHhxYmpUQ0dWZXpld1pfeFFIdUNNVmlKV05sRGg5Zw?oc=5",
+  "publicado": "2026-12-21T22:43:45+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-23T00:03:52.655387+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda"
   ],
   "enviado": false
  }
