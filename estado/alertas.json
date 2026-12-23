@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:simposio-de-nutricao-clinica-contemporanea-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Simpósio de Nutrição Clínica Contemporânea (24/02) · Hospital Alemão Oswaldo Cruz",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/simposio-de-nutricao-clinica-contemporanea-2027/",
-  "publicado": "2026-12-08T15:41:58.803779+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:41:58.803779+00:00",
-  "evento": {
-   "nome": "Simpósio de Nutrição Clínica Contemporânea",
-   "inicio": "2027-02-24",
-   "fim": "2027-02-24",
-   "local": "Hospital Alemão Oswaldo Cruz",
-   "tipo": "Simpósio",
-   "participantes": 200
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:mtc-medical-technologies-and-cosmiatry-2027-2027",
   "titulo": "Visite São Paulo (calendário de eventos): MTC – Medical Technologies and Cosmiatry 2027 (25/02 a 27/02) · Auditório AXIA Ibirapuera",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28113,6 +28093,23 @@
   "tags": [
    "teatro",
    "standup",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "clubes terao de negociar com produtora de shows para jogar no pacaembu",
+  "titulo": "Clubes terão de negociar com produtora de shows para jogar no Pacaembu",
+  "fonte": "BossaNews Brasil",
+  "fonteUrl": "https://br.bossanews.com",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb2o3WGY4aVh0eU5DdllXakQxamdoMlB3YVVqOWY1aUFRLWNYLTJqTFozcEtBR2trMVZSOURiaE9LRUJkRUdaRnFMOWk4X1lwaXFuaWw2RDNQbDVtcFM5OUZCaWhlUW9ZcEhmMXNXRV9aY0M5dGhWYU1xaVFBWVVUR0syVEE1NTdvN2dOdWpjNTY4MTNUaG5pTS1nS2g?oc=5",
+  "publicado": "2026-12-23T07:39:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "30e anuncia show",
+  "detectadoEm": "2026-12-23T21:41:34.190444+00:00",
+  "tags": [
+   "l-pacaembu",
    "show-outros"
   ],
   "enviado": false
