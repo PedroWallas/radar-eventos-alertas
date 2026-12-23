@@ -1,25 +1,5 @@
 [
  {
-  "id": "video rio tiete sobe e marginal e tomada pela agua e interditada apos forte chuv",
-  "titulo": "VÍDEO: Rio Tietê sobe e marginal é tomada pela água e interditada após forte chuva em São Paulo",
-  "fonte": "ND Mais",
-  "fonteUrl": "https://ndmais.com.br",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkNRdDVObjJNOFZULXJxMVZzdnk4eXdUTlgzQXRWMUFQSFZycjhlelN6MkVrdjF1VXVwTGdIMjJXQ25rcXRrX0puWlhkOXVCMTZwcDlVblNOR01nTGp4OExadjE3VzNVRGMzOGU4M05nLU4ySWZzNExTMlhvMlBrRlgweGpIdw?oc=5",
-  "publicado": "2026-12-08T09:39:59+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "enchente alagamento São Paulo",
-  "detectadoEm": "2026-12-08T13:10:53.663550+00:00",
-  "tipoAlerta": "ruptura",
-  "tags": [
-   "transito",
-   "interdicao",
-   "chuva",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "amaury jr andrea bocelli volta a sao paulo em 2027 com turne comemorativa",
   "titulo": "Amaury Jr - Andrea Bocelli volta a São Paulo em 2027 com turnê comemorativa",
   "fonte": "UOL",
@@ -28154,6 +28134,24 @@
    "f-venda",
    "l-interior",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "jelusick banda de dino jelusick anuncia turne pelo brasil em marco de 2027",
+  "titulo": "Jelusick: Banda de Dino Jelusick anuncia turnê pelo Brasil em março de 2027",
+  "fonte": "kissfm.com.br",
+  "fonteUrl": "https://kissfm.com.br",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQlB4V3FSRDlxWlBZWElMOTN1d3hmRUdmYXBQNkhQWXhvMTlvdlVSelViTTc1a2pZc095cFQwY3N0VVlrejllcmE3ZDU2X0ZqVHQ2RDdaVDRObXBCOTdvekRoR1JxTE5TRlluc1YwNlYzWl9YaXoyMUJTYkJ3ckg1U1ZDbkExYjNoeWtBLVVDaWxIMUNJb0s4QzI5bjdtdw?oc=5",
+  "publicado": "2026-12-23T04:06:27+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia show no Brasil 2027",
+  "detectadoEm": "2026-12-23T04:10:46.665460+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros"
   ],
   "enviado": false
  }
