@@ -1,43 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feira-de-seguranca-manutencao-servicos-e-equipamentos-para-condominios-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira de Segurança, Manutenção, Serviços e Equipamentos para Condomínios* (09/03 a 10/03) · Centro de Eventos São Luís",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-de-seguranca-manutencao-servicos-e-equipamentos-para-condominios-2027/",
-  "publicado": "2026-12-08T15:41:58.803779+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:41:58.803779+00:00",
-  "evento": {
-   "nome": "Feira de Segurança, Manutenção, Serviços e Equipamentos para Condomínios*",
-   "inicio": "2027-03-09",
-   "fim": "2027-03-10",
-   "local": "Centro de Eventos São Luís",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:total-food-expo-2027-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Total Food Expo 2027* (09/03 a 10/03) · Centro de Eventos São Luís",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/total-food-expo-2027-2027/",
-  "publicado": "2026-12-08T15:41:58.803779+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:41:58.803779+00:00",
-  "evento": {
-   "nome": "Total Food Expo 2027*",
-   "inicio": "2027-03-09",
-   "fim": "2027-03-10",
-   "local": "Centro de Eventos São Luís",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:forum-make-food-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Fórum Make Food* (09/03 a 10/03) · Centro de Eventos São Luís",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28116,6 +28078,44 @@
    "f-guia",
    "l-interior",
    "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "nem tudo fecha no natal em sp de sampa sky a roda rico 4 atracoes abrem no dia 2",
+  "titulo": "Nem tudo fecha no Natal em SP: de Sampa Sky a Roda Rico, 4 atrações abrem no dia 25 de dezembro — com ingressos a partir de R$ 25",
+  "fonte": "São Paulo Secreto",
+  "fonteUrl": "https://saopaulosecreto.com",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRDhoNjk5UEVWZ0JjZmUybFh4aGliNkhXbEdOb1RyR0RLeFppV0JVV0ktWm9JcjI3VVNrc3ZtRHNmMGhjQVg3N0xUMkQtd0JlQ1J6TzFvQUktU2JGeUlTVEFoT2w0N290dXd2RWV6QmFsNjhUN1VjZWNfM1FyZUxQWWYxXzBtdXBfVDZF?oc=5",
+  "publicado": "2026-12-22T19:40:52+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-23T20:02:17.234122+00:00",
+  "anuncio": true,
+  "tags": [
+   "natal",
+   "f-venda",
+   "f-atracoes",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa em cariacica ingressos comecam a ser vendidos hoje veja os precos",
+  "titulo": "Xuxa em Cariacica: ingressos começam a ser vendidos hoje; veja os preços",
+  "fonte": "ES Hoje",
+  "fonteUrl": "https://eshoje.com.br",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YWHloZWRMNW1ZTWVva1Y5dUh5TUM2anh5NWUzYkpQejdrZ19DNUUwSFBaS1ZjamtYYmdBWHdreXNIeUxmYjNyTFFWQmkwXzlxQWFWVmZNWDU4M0dnNVdWc3BEdWYycTR6M3J5ZEF0U3BkVFMyMXEtYWNVWVEzdEU?oc=5",
+  "publicado": "2026-12-23T19:42:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-23T20:03:45.002227+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda"
   ],
   "enviado": false
  }
