@@ -1,24 +1,5 @@
 [
  {
-  "id": "andrea bocelli celebra 30 anos de romanza com show em sao paulo pre venda comeca",
-  "titulo": "Andrea Bocelli celebra 30 anos de \"Romanza\" com show em São Paulo; Pré-venda começa hoje!",
-  "fonte": "Vagalume",
-  "fonteUrl": "https://www.vagalume.com.br",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVlJ4T19KRmYxZGxNZ0hQb2ZxaDhDQWYtaGZYd21nTk1fOXpqQmZXaEowdHdwY3RBUFBhbXl5Q0UwdnJ3MktfVXljX3lmRGVIM1dLWExHUUR1elNUcFVkZmpyakR6R0pQMzFQczg4RkxBOW9NOVJidlZaVktkTklWQ0M0eGlxc3BuY0Y0NmpudV9CenphSXlnZ2NTNWtyemhvOHViNW9FNmFmN1ljS29Va205eDh3UFJodGtmWnk1UGJVcFVMUmI1cTJodDJCdzA?oc=5",
-  "publicado": "2026-12-08T13:12:56+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Andrea Bocelli\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-08T13:22:45.644028+00:00",
-  "artista": "Andrea Bocelli",
-  "tags": [
-   "classica",
-   "f-venda",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "sao paulo sedia edicao de 10 anos do festival revita prates",
   "titulo": "São Paulo sedia edição de 10 anos do Festival Revita Prates",
   "fonte": "Agência Brasil",
@@ -28153,6 +28134,25 @@
   "tags": [
    "chuva",
    "energia",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sui vocalista anuncia show de visual kei a luz de velas em sao paulo",
+  "titulo": "SUI | Vocalista anuncia show de visual kei à luz de velas em São Paulo",
+  "fonte": "www.jwave.com.br",
+  "fonteUrl": "https://www.jwave.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONF85dmtkNmtmMEhqS0NQNHpwZl9sUEd4c1NnR3BqOFFoVmZKa0FkbzNETktOTVdLRHZfTUgtNEVPLVlUdkN4TllfR2VpZU5NNzdVN1J0MzFwY25uZzBLVmgwRDE1LXpwOVp0ZHBHV3ZuX2M4MXdJQ3BkZFZPMjVPcFpOWFlKZWZhSDBMTzAxMUdSLVBpM2lWVHNaeGhHaWFVc08xRw?oc=5",
+  "publicado": "2026-12-23T04:49:40+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-23T05:00:45.022066+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros",
    "l-capital"
   ],
   "enviado": false
