@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:forum-brasileiro-de-moda-circular-2026",
-  "titulo": "Visite São Paulo (calendário de eventos): Fórum Brasileiro de Moda Circular (08/12 a 10/12) · Auditório István Jancsó - Complexo Brasiliana - USP",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/forum-brasileiro-de-moda-circular-2026/",
-  "publicado": "2026-12-08T15:21:43.316217+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:21:43.316217+00:00",
-  "evento": {
-   "nome": "Fórum Brasileiro de Moda Circular",
-   "inicio": "2026-12-08",
-   "fim": "2026-12-10",
-   "local": "Auditório István Jancsó - Complexo Brasiliana - USP",
-   "tipo": "Fórum",
-   "participantes": 220
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:david-phelps-the-speak-of-love-tour-brazil-2026-2027",
   "titulo": "Visite São Paulo (calendário de eventos): David Phelps – The Speak of Love Tour Brazil 2026 (25/01) · Vibra São Paulo",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28152,6 +28132,23 @@
   "tags": [
    "futebol",
    "corrida"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "paula fernandes inicia turne 2027 e lanca 15 clipes",
+  "titulo": "Paula Fernandes inicia turnê 2027 e lança 15 clipes",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://www.abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94VmFhYXZhNlJJN0JpUDV4OHRSSkdIcTRQTDhuMFpEcXh6VTBVWTBtbkp0SEczUVA4azJ0eWRuLXpxQjRNbFVIMWN0SVRvVE9MXzNlZjB2M1lncnJfampxMnl2Y2hpb05oZng3WlFGWW5jM19IalVaMWVR?oc=5",
+  "publicado": "2026-12-23T11:16:50+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Vibra São Paulo 2027",
+  "detectadoEm": "2026-12-23T11:41:45.861297+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-br"
   ],
   "enviado": false
  }
