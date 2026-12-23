@@ -1,22 +1,5 @@
 [
  {
-  "id": "manipulacao de placar de jogo de futebol e alvo de operacao no rj e em sp",
-  "titulo": "Manipulação de placar de jogo de futebol é alvo de operação no RJ e em SP",
-  "fonte": "SBT News",
-  "fonteUrl": "https://sbtnews.sbt.com.br",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVc2MXBWTEt4UlUweUNEb3piUFlIcndKNUs4bnNoVmVxNjhZVEluWU11RDZTRXFCQnVNMzVTQnFhWVd5RXJLc0dHNmF1T29BcWNYNmc4RkFDWml4a0hfeWpKWW93ZzJ2UkZGVURhTVMybVBMSWlEaE1vQTJBamI2Y2lWajV3d1FmVjBUSWtCd19LUThoOUtiSlNiNlFOcTJmRC1EVkFlZThOUWoyM3pGLWozeExSdw?oc=5",
-  "publicado": "2026-12-08T11:34:02+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Copa do Mundo Feminina 2027 São Paulo",
-  "detectadoEm": "2026-12-08T12:21:15.094825+00:00",
-  "tags": [
-   "futebol",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "ceisc uniao corinthians vai a sao paulo enfrentar o osasco nesta terca feira",
   "titulo": "Ceisc União Corinthians vai a São Paulo enfrentar o Osasco nesta terça-feira",
   "fonte": "Expansão",
@@ -28151,6 +28134,23 @@
   "tags": [
    "livros",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa fecha turne no maracana com homenagem a shawn mendes durante versao de ilar",
+  "titulo": "Xuxa fecha turnê no Maracanã com homenagem a Shawn Mendes durante versão de “Ilariê”",
+  "fonte": "BH 24 Horas",
+  "fonteUrl": "https://bh24horas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa2h1UlJoRjZ3N09hLWhLVkZFcW9pTm5uNzhHOFJGcjhSemo1TWs1NDVNaFVSdFJxYW9tLUxjWkp4dDA2UXFUNzE3ejRSYzRjVUYyeXBMVTY3TW5INndhUmJkY3B1czc3ZzY5STIwaDZfQnNUakJ5cWtxbGsxR1VPUWFWU0ZqN0pKM19SOHR3a2VUU3BXTXZwaFRfdDYyamJVQjlPczhWT1hlcXZBZk5FTnFhSHdTSTlZeVNmb3N3SHM?oc=5",
+  "publicado": "2026-12-21T23:25:52+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-23T02:34:13.711314+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br"
   ],
   "enviado": false
  }
