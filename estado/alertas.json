@@ -1,22 +1,5 @@
 [
  {
-  "id": "xuxa revela emocao ao ver nave especial para turne",
-  "titulo": "Xuxa revela emoção ao ver nave especial para turnê",
-  "fonte": "Gshow",
-  "fonteUrl": "https://gshow.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcmtLNDE3TjhLbG95S0R4NFhmdGNEcVZjWGwxdjJjdnR0clN4MTZKMWZtLTNMa0tjZV80cHlZMGhlWk5qMEZRQVhHaVEzNkt0T1ZrZTA5VjlReG16Qmx0WVd5YUF0TWR3Y2hQV21mRl84akx4WFB5YmlWY2tqVWpwdlpqYTNjU2tqSVh0VHJYUTA4dGhwZU9hRXc5Yk5HTkhhdHNTbXhDcnp2eElHNC1VZ2Q0VzNVemtkWlHSAboBQVVfeXFMTXJrSzQxN044S2xveUtEeDRYZnRjRHFWY1hsMXYyY3Z0dHJTeDE2SjFmbS0zTGtLY2VfNHB5WTBoZVpOajBGUUFYR2lRMzZLdE9Wa2UwOVY5UXhtekJsdFlXeWFBdE1kd2NoUFdtZkZfOGpMeFhQeWJpVmNralVqcHZaamEzY1NraklYdFRyWFEwOHRocGVPYUV3OWJOR05IYXRzU214Q3J6dnhJRzQtVWdkNFczVXprZFpR?oc=5",
-  "publicado": "2026-12-08T02:55:04+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-08T10:52:12.640354+00:00",
-  "artista": "Xuxa",
-  "tags": [
-   "pop-br"
-  ],
-  "enviado": true
- },
- {
   "id": "festival de joinville abre inscricoes para cursos de 2027",
   "titulo": "Festival de Joinville abre inscrições para cursos de 2027",
   "fonte": "Portal ABC do ABC",
@@ -28147,6 +28130,26 @@
   "tags": [
    "pop-br",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "trens da linha 8 diamante enfrentam atrasos apos falha de energia na grande sp",
+  "titulo": "Trens da Linha 8-Diamante enfrentam atrasos após falha de energia na Grande SP",
+  "fonte": "Gazeta Brasil",
+  "fonteUrl": "https://gazetabrasil.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTHpJLUpqazZpOVNQUjZIVzFzMHNxc1dmWTJkc2lJODF1M1VWdWVfTV9pems0dVBpcmphcklLd0U5NjFlbDktSU5kREFkclladXY4YlNvdlU2Rzg2SklYR0pKOEUyOU9lMTZ0dEVnbkJtUlZNRTFwd1BmRjlfVnNzcURsZWpsWXB4Qi1MM1FSNmZYWk9OQ1VQTUxnTDNGa0JkUlZfWkF0M2FSck02LXk1dUdHNXp4NGR3Nk1VZU1yN1JjalZybU00aGlTeXRlYnpmc0hVQ3plNnZjZ9IB4gFBVV95cUxQWVdQMVdFa1pNMEZXaUh0RDlZWXlXTzJpZjVsSExjVGtGak5pMjYyZ2M5TEdNbXBJTnB4SVF1MGl4S2pzX1MwV0xub2hEYWc3WHRScUljZUNHZXZaT1dFZjVzMTFRZklHVnA0UFhBd05TekR3dlRKMVREaXhGMzBMTEotU0VTTmdWNDVNLWRjYnZmVU5OWWpEVDg1TUNnRlhES1VwM3MyQi1wV1IxZHpkUDBINmxneUhPYzVsT1Fhb2Z3XzJzRWZZUE80MFk3YWR6SHZ3dGVlcXRnQTQ2V0YwaTN3?oc=5",
+  "publicado": "2026-12-22T21:58:42+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-23T00:21:23.095703+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://gazetabrasil.com.br/brasil/sao-paulo-brasil/2026/12/22/trens-da-linha-8-diamante-enfrentam-atrasos-apos-falha-de-energia-na-grande-sp/",
+  "tags": [
+   "trem",
+   "falha",
+   "l-grandesp"
   ],
   "enviado": false
  }
