@@ -899,6 +899,11 @@
 "lat":-23.63299,
 "lng":-45.42752
 },
+"avenida senador pinheiro machado 240|santos":{
+"b":"Marapé",
+"lat":-23.94702,
+"lng":-46.33738
+},
 "avenida sport club corinthians paulista 1360|osasco":{
 "b":"Jardim das Flòres",
 "lat":-23.5348,
@@ -6637,6 +6642,11 @@
 "sala 64 predio de atividades didaticas unesp ffc|marilia":{
 "v":2,
 "x":"2026-12-11"
+},
+"sala adoniran barbosa missao|sao paulo":{
+"b":"Liberdade",
+"lat":-23.57185,
+"lng":-46.63991
 },
 "sala bm f|piracicaba":{
 "v":2,
