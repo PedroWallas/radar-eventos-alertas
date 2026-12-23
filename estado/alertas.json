@@ -1,22 +1,5 @@
 [
  {
-  "id": "ceisc uniao corinthians vai a sao paulo enfrentar o osasco nesta terca feira",
-  "titulo": "Ceisc União Corinthians vai a São Paulo enfrentar o Osasco nesta terça-feira",
-  "fonte": "Expansão",
-  "fonteUrl": "https://expansao.co",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMnc1VUl1QUd2VEc4S3BsVW02TGNlSTlpS2Z2QlMweUFfR3lTM01UazZZWmxDWGgtUGRobVZDellDSkhPdnZMWHFTMUdQNWVXUF9CVEVQSlJSdkZ3dVZKcFc5MmZOR1p5M1hnTU55ZHVtWkpGenV3TDdDeTA3TU5mWmxtX2xQcC1laV9pQ1ZnQ0JtQW11QjhFbkNxT1dDZw?oc=5",
-  "publicado": "2026-12-08T12:04:29+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Oktoberfest São Paulo",
-  "detectadoEm": "2026-12-08T12:21:40.005140+00:00",
-  "tags": [
-   "futebol",
-   "l-grandesp"
-  ],
-  "enviado": true
- },
- {
   "id": "video rio tiete sobe e marginal e tomada pela agua e interditada apos forte chuv",
   "titulo": "VÍDEO: Rio Tietê sobe e marginal é tomada pela água e interditada após forte chuva em São Paulo",
   "fonte": "ND Mais",
@@ -28151,6 +28134,26 @@
   "artista": "Xuxa",
   "tags": [
    "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "encontro das tribos anuncia ultima edicao em ribeirao preto veja a line ingresso",
+  "titulo": "Encontro das Tribos anuncia última edição em Ribeirão Preto; veja a line, ingressos e data",
+  "fonte": "Portal Rap Dab",
+  "fonteUrl": "https://www.rapdab.com.br",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRVpRY0FsblRDZGNJbXlZeDlUWEdhSm9VN25nLTE2U25vVy1OcHZKMm1TVFY3TEVja0tkc1BnT3NZczA1MlRZajBmaC1kSm9pV2RZNXpHS0ZpZ1lkbUxTbnBNMjZ6c2xoZ1FWZkxtSUxFMnBieHg2eFlFZVFHdkI0dFRNNNIBgwFBVV95cUxNRVpRY0FsblRDZGNJbXlZeDlUWEdhSm9VN25nLTE2U25vVy1OcHZKMm1TVFY3TEVja0tkc1BnT3NZczA1MlRZajBmaC1kSm9pV2RZNXpHS0ZpZ1lkbUxTbnBNMjZ6c2xoZ1FWZkxtSUxFMnBieHg2eFlFZVFHdkI0dFRNNA?oc=5",
+  "publicado": "2026-12-23T02:58:12+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-23T03:50:54.789563+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "f-venda",
+   "l-interior",
+   "outros"
   ],
   "enviado": false
  }
