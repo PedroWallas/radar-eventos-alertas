@@ -4934,6 +4934,10 @@
 "lat":-23.59017,
 "lng":-46.6821
 },
+"local a confirmar no site oficial|sao paulo":{
+"v":2,
+"x":"2026-12-23"
+},
 "local a confirmar|sao paulo":{
 "v":2,
 "x":"2026-12-20"
@@ -5121,6 +5125,10 @@
 "b":"Barra Funda",
 "lat":-23.52677,
 "lng":-46.66212
+},
+"mercado livre arena pacaembu e faap|sao paulo":{
+"v":2,
+"x":"2026-12-23"
 },
 "mercado livre arena pacaembu faap|sao paulo":{
 "b":"Sumaré",
@@ -5529,6 +5537,10 @@
 "lat":-23.62397,
 "lng":-46.69724
 },
+"oracle innovation center|sao paulo":{
+"v":2,
+"x":"2026-12-23"
+},
 "oracle|sao paulo":{
 "b":"Granja Julieta",
 "lat":-23.63199,
@@ -5635,6 +5647,10 @@
 "parque de diversoes gramado|":{
 "v":2,
 "x":"2026-12-10"
+},
+"parque de inovacao tecnologica pit|sao jose dos campos":{
+"v":2,
+"x":"2026-12-23"
 },
 "parque de vaquejada olho d agua|sao paulo":{
 "v":2,
@@ -6029,6 +6045,11 @@
 "b":"Capão Redondo",
 "lat":-23.65679,
 "lng":-46.78915
+},
+"quadra gavioes da fiel|sao paulo":{
+"b":"Bairro da Luz",
+"lat":-23.51978,
+"lng":-46.64574
 },
 "quadra sociedade rosas de ouro|sao paulo":{
 "b":"VIla Prado",
@@ -8326,6 +8347,10 @@
 "lat":-23.52991,
 "lng":-46.57001
 },
+"vila sao francisco zona sul oracle innovation center|sao paulo":{
+"v":2,
+"x":"2026-12-23"
+},
 "villa beach|francisco morato":{
 "b":"Centro",
 "lat":-23.27999,
@@ -8470,6 +8495,11 @@
 "zucker|ribeirao preto sp":{
 "v":2,
 "x":"2026-12-20"
+},
+"zup innovation|sao paulo":{
+"b":"Brooklin Novo",
+"lat":-23.61822,
+"lng":-46.6876
 },
 "zup it innovation|sao paulo":{
 "b":"",
