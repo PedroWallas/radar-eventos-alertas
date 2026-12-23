@@ -1,21 +1,5 @@
 [
  {
-  "id": "festival de joinville abre inscricoes para cursos de 2027",
-  "titulo": "Festival de Joinville abre inscrições para cursos de 2027",
-  "fonte": "Portal ABC do ABC",
-  "fonteUrl": "https://www.abcdoabc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObHl4OUJoWUYyV0YtdlVXY1A4dzdENlQxUUFsYTd3MHJBdVhBQkY5MkFNMmQ3SGx3dV90RmxfR1BQMGFiS05BWXdnd2E2VzZKaURIbkhsVzVCcms4YW5KZzJtSXpYV1c3aHBYTjZQMkFORlp1cGRYQkVLVkRIcDg0Tw?oc=5",
-  "publicado": "2026-12-08T11:25:29+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival Campinas 2027",
-  "detectadoEm": "2026-12-08T12:11:33.247239+00:00",
-  "tags": [
-   "festival-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "hyelin do exid e hyebin do momoland fazem a next christmas em campinas sao paulo",
   "titulo": "Hyelin, do EXID, e Hyebin, do MOMOLAND, fazem a NEXT Christmas em Campinas, São Paulo e Rio nesta semana",
   "fonte": "Rato de Show",
@@ -28150,6 +28134,23 @@
    "trem",
    "falha",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "rush no brasil 2027 explore o palco da turne em 360",
+  "titulo": "Rush no Brasil 2027: explore o palco da turnê em 360°",
+  "fonte": "Música & Mercado",
+  "fonteUrl": "https://musicaemercado.org",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uRmt4NmJtUzZacnZ1MjR4UjFwWnM1WVY2Qy1kanJkZ1RaTGZWVEItUllfT254TElkNGh3ekpCTnZQOVdOMzZFdVNvVkZyWnk3VThRdTV1VzF4R0hydFd6MmtZdmRPRlU0MW85azJTNG1fTkpnU0VsQi1JQQ?oc=5",
+  "publicado": "2026-12-22T18:49:25+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Rush\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-23T00:53:11.567872+00:00",
+  "artista": "Rush",
+  "tags": [
+   "rock"
   ],
   "enviado": false
  }
