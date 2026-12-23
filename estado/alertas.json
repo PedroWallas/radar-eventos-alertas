@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:vice-versa-turne-de-arnaldo-antunes-e-adriana-calcanhotto-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Vice-Versa Turnê de Arnaldo Antunes e Adriana Calcanhotto (06/03) · Espaço Unimed",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/vice-versa-turne-de-arnaldo-antunes-e-adriana-calcanhotto-2027/",
-  "publicado": "2026-12-08T15:41:58.803779+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:41:58.803779+00:00",
-  "evento": {
-   "nome": "Vice-Versa Turnê de Arnaldo Antunes e Adriana Calcanhotto",
-   "inicio": "2027-03-06",
-   "fim": "2027-03-06",
-   "local": "Espaço Unimed",
-   "tipo": "Show",
-   "participantes": 7500
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:congresso-de-arbitragem-societaria-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Congresso de Arbitragem Societária (04/03) · MZ Arena",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28118,6 +28098,26 @@
    "f-anuncio",
    "l-interior",
    "festival-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "de ivete sangalo a jorge mateus praia grande tera dez noites de shows em janeiro",
+  "titulo": "De Ivete Sangalo a Jorge & Mateus, Praia Grande terá dez noites de shows em janeiro com ingressos populares",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTmhRbE4wWFI4cmk4d01mSlhNT0tnY1ZWMVlTQ0hOenNQTEdsaEJTS0NpXzYwbWpSZlNFM1MyOGRlT201VU5hRWdGT0VaYlVITFBDdzc5bkR4UXR1d28tQlRrNmMxZlRLRHRsNU1TRU5Ea0NJM284Ul94TWstSmFXUDR0U3N2Rl96OC1XSU5xTEc1Szh4TjBmRUVUNWJwWlZjclNVeW5ZRVU5WE5WX2NtYm9oV0E3Q1VJOUZVdTF1V3RWNk0?oc=5",
+  "publicado": "2026-12-23T17:30:43+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Ivete Sangalo\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-23T18:23:48.476829+00:00",
+  "artista": "Ivete Sangalo",
+  "tags": [
+   "pop-br",
+   "sertanejo",
+   "f-venda",
+   "l-santos"
   ],
   "enviado": false
  }
