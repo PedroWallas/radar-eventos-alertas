@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:simone-mendes-intimidade-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Simone Mendes Intimidade (29/01) · Espaço Unimed",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/simone-mendes-intimidade-2027/",
-  "publicado": "2026-12-08T15:31:48.133446+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:31:48.133446+00:00",
-  "evento": {
-   "nome": "Simone Mendes Intimidade",
-   "inicio": "2027-01-29",
-   "fim": "2027-01-29",
-   "local": "Espaço Unimed",
-   "tipo": "Show",
-   "participantes": 2215
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:baile-do-bowie-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Baile do Bowie (16/01) · Casa Rockambole",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28129,6 +28109,23 @@
   "tags": [
    "l-santos",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "multiplan hall de ribeirao preto quer mais congressos em 2027",
+  "titulo": "Multiplan Hall de Ribeirão Preto quer mais congressos em 2027",
+  "fonte": "Live Marketing News",
+  "fonteUrl": "https://livemarketing.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbV9TMmtSZ1I1OVdLVUhRNVhqaG5VX1lpZ2dtUXlwaDNzMl93SUtYZnNsa0FlOHoyMWhyM1k5S0I0WFl4TjhOWUNpYUVBbHVNMS1sbkFrV3lURXNvYWVSdDdvVWpVdmlKTXlLSmJBQkhtUkVXdFV6TlB2WU5mT1hhV0d2Skp0cVpUN2cwcg?oc=5",
+  "publicado": "2026-12-23T09:10:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agências de viagem evento São Paulo",
+  "detectadoEm": "2026-12-23T17:02:05.086574+00:00",
+  "tags": [
+   "l-interior",
+   "outros"
   ],
   "enviado": false
  }
