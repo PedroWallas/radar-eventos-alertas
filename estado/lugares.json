@@ -5044,6 +5044,11 @@
 "lat":-23.53195,
 "lng":-46.59651
 },
+"marilia|marilia":{
+"b":"",
+"lat":-22.2172,
+"lng":-49.95001
+},
 "marte hall sao paulo|sao paulo":{
 "b":"Vila Mariana",
 "lat":-23.58021,
@@ -7240,6 +7245,10 @@
 "b":"Glicério",
 "lat":-23.54625,
 "lng":-46.63643
+},
+"sitio estancia esplendor|ibiuna":{
+"v":2,
+"x":"2026-12-23"
 },
 "sitio ouro branco|limeira":{
 "x":"2026-12-03"
