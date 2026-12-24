@@ -1,24 +1,5 @@
 [
  {
-  "id": "you re gone and i gotta stay high tove lo trara a turne estrus para o brasil em ",
-  "titulo": "You're gone and I gotta stay high! 🗣️ Tove Lo trará a turnê \"Estrus\" para o Brasil em 2027! A cantora se apresentará em São Paulo, em 21 de maio, no Komplexo Tempo. Depois, ela segue para Curitiba, com show marcado para 23 de maio, no Festival Coolri",
-  "fonte": "Instagram",
-  "fonteUrl": "https://www.instagram.com",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WMWc3WjVSb1E4c0d4dzRfOTZkbG4waWpWaEwzMGZwSTRfdEYzSHhGVU1LSS0xWHRpNGtUMXFWNGtNX2ctSWJLcENHencxYXJCSGc?oc=5",
-  "publicado": "2026-12-08T16:02:19+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-12-08T16:41:23.689033+00:00",
-  "anuncio": true,
-  "tags": [
-   "festival-musica",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "sandy e junior abrem venda geral para seis shows extras nesta quarta veja datas ",
   "titulo": "Sandy e Junior abrem venda geral para seis shows extras nesta quarta; veja datas e preços",
   "fonte": "Site GLP4",
@@ -28071,6 +28052,27 @@
    "natal",
    "f-guia",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "natal no aeroporto de guarulhos comeca com cancelamentos overbooking e revolta d",
+  "titulo": "Natal no Aeroporto de Guarulhos começa com cancelamentos, overbooking e revolta de passageiros",
+  "fonte": "CNN Brasil",
+  "fonteUrl": "https://www.cnnbrasil.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbm41Zi1UQkVIUjBFNGZfTUotVjFKU1VPNjZ1VDdPNnpKX3ZxNGxiRGNJQ3hJTERzNGo2SVFLMHBjM2ZsbjZOd0Q2NVhydlNuYVRiQlBOSVpUTGRYUzkzWlc3T0JGM0ZPYkNWaUthX1V2Q1ZsVTBfbjZYZnhHeFBhSTYzaFVWTHRTSE1CTnZmamRxak1TUG5TeEVZa3otUDdkbUVOZHRkZ2xsX2xMdkVSWkt1dHNISThXZFdNcjBreTBGWmtxWkw5VVBYekgwQnBLSTh5MHh5dE5lVDQ?oc=5",
+  "publicado": "2026-12-24T18:57:50+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "aeroporto de Guarulhos parceria hotel",
+  "detectadoEm": "2026-12-24T19:42:02.100883+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://simnoticias.com.br/cnn-brasil/natal-no-aeroporto-de-guarulhos-comeca-com-cancelamentos-overbooking-e-revolta-de-passageiros/",
+  "tags": [
+   "natal",
+   "aeroporto",
+   "f-cancel",
+   "l-grandesp"
   ],
   "enviado": false
  }
