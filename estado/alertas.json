@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:sns-summit-seguros-negocios-e-inovacao-2027-01-15-3550308",
-  "titulo": "SNS Summit – Seguros, Negócios e Inovação · 15/01/2027 a 16/01/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/sns-summit-seguros-negocios-e-inovacao-2027/",
-  "publicado": "2026-12-08T17:02:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T17:12:20.970754+00:00",
-  "evento": {
-   "nome": "SNS Summit – Seguros, Negócios e Inovação",
-   "inicio": "2027-01-15",
-   "fim": "2027-01-16",
-   "local": "Distrito Anhembi",
-   "tipo": "Congresso",
-   "participantes": 2500
-  },
-  "enviado": false
- },
- {
   "id": "agenda:rupaul-2027-01-22-3550308",
   "titulo": "RuPaul · 22/01/2027 · Vibra São Paulo, São Paulo",
   "fonte": "Visite São Paulo",
@@ -28070,6 +28050,23 @@
    "chuva",
    "calor-frio",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "caprichoso faz shows para estrangeiros na vespera de natal",
+  "titulo": "Caprichoso faz shows para estrangeiros na véspera de Natal",
+  "fonte": "Portal do Marcos Santos",
+  "fonteUrl": "https://www.portalmarcossantos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2x1M1pPQVJDVlB6NjJabmlBaWxLQjB5ZnZmM3RhZzI2S19zRFdldlhGV2VMUFYzdmdMMl84RURqVm1vYmhIUjBOdjFjVUZRVUJZWkZQOFRUMDlXWXdsVWpmeVNjMTFlaFdZMUVfYmt0Ul9VS0lJMHRCU0NaU2J0ZjB6aHRoSmk0NmFYZ05sUThraUxLLUE?oc=5",
+  "publicado": "2026-12-24T13:20:48+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-24T20:41:02.959919+00:00",
+  "tags": [
+   "natal",
+   "show-outros"
   ],
   "enviado": false
  }
