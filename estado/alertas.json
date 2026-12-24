@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:feira-internacional-de-negocios-mercado-intimo-sensual-wellness-2027-04-02-3550308",
-  "titulo": "Feira Internacional de Negócios Mercado Íntimo, Sensual Wellness · 02/04/2027 a 04/04/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-negocios-mercado-intimo-sensual-wellness-2027/",
-  "publicado": "2026-12-08T17:02:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T17:12:21.013612+00:00",
-  "evento": {
-   "nome": "Feira Internacional de Negócios Mercado Íntimo, Sensual Wellness",
-   "inicio": "2027-04-02",
-   "fim": "2027-04-04",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira",
-   "participantes": 20000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:animal-health-science-2027-04-06-3550308",
   "titulo": "Animal Health Science* · 06/04/2027 a 08/04/2027 · Expo Center Norte, São Paulo",
   "fonte": "Visite São Paulo",
@@ -28061,6 +28041,26 @@
   "detectadoEm": "2026-12-24T22:12:18.464967+00:00",
   "tipoAlerta": "ruptura",
   "linkReal": "https://veja.abril.com.br/brasil/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos/",
+  "tags": [
+   "aeroporto",
+   "f-cancel",
+   "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "cancelamento de voos gera transtornos e longas filas no aeroporto de guarulhos",
+  "titulo": "Cancelamento de voos gera transtornos e longas filas no Aeroporto de Guarulhos",
+  "fonte": "Fato Paulista",
+  "fonteUrl": "https://fatopaulista.com.br",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WM1ZQYzlxdUdUZFFIdFFhakF2X0U4clExaHNENVdSOU1mVVRydmlIdlJfbGpZd0FJYVVpbHAyTjBZa1FhYjBfbW1GTDlmNEF1OE94MU4xWUZiLW1jSEZwVkxXUUNpcGE4aFhTVjZfU0RFUVFH?oc=5",
+  "publicado": "2026-12-24T21:57:55+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "aeroporto de Guarulhos parceria hotel",
+  "detectadoEm": "2026-12-24T23:02:26.274871+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://fatopaulista.com.br/cancelamento-voos-aeroporto-guarulhos/",
   "tags": [
    "aeroporto",
    "f-cancel",
