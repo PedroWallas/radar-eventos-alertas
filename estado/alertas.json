@@ -1,17 +1,5 @@
 [
  {
-  "id": "fonte:ticket360.com.br/evento/34683/ingressos-para-os-paralamas-do-sucesso",
-  "titulo": "Ticket360: Sábado · 1 Maio · 22h Os Paralamas do Sucesso Espaço Unimed São Paulo / SP",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34683/ingressos-para-os-paralamas-do-sucesso",
-  "publicado": "2026-12-08T16:01:30.818444+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: ticket360",
-  "detectadoEm": "2026-12-08T16:01:30.818444+00:00",
-  "enviado": false
- },
- {
   "id": "charlotte wessels show extra no carioca club em sao paulo 11 12",
   "titulo": "Charlotte Wessels : show extra no Carioca Club em São Paulo (11/12)",
   "fonte": "Cultura em Peso",
@@ -28086,5 +28074,24 @@
   ],
   "repetida": true,
   "enviado": false
+ },
+ {
+  "id": "hotelaria de sao paulo deve alcancar 57 de taxa de ocupacao nas ferias de janeir",
+  "titulo": "Hotelaria de São Paulo deve alcançar 57% de taxa de ocupação nas férias de janeiro de 2027",
+  "fonte": "Panrotas",
+  "fonteUrl": "https://www.panrotas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWHQtRUVCa2VwM2MyLVoxU3NZcndwMGl0WVZhZExMTWFyUWxrWFpoOVVkbm91VGlNOVBkSWMwUUtCSlRwdUdrbTNJQ0ZVMG55Q1B2OHp4eVJEbWtBVkFTRlVUdDJiWUxkcWxESmRBc0t0c3RMc3RIWXM5R1EtbXR2ODhpOTFIa3ZHN0prRE9MM0NXdHA2TUhJMmtIS1c5QnA5VldpeVduZXdUSkxwQkVyQ1NXMmhFVGF0OFJlR2J5eGlvX3QzX21GZXZYNDFuS0d1Z2o0dmpxdl9vc3paby1sUGtCYzBtSVhjdGZr?oc=5",
+  "publicado": "2026-12-24T13:04:00+00:00",
+  "prioridade": "COMERCIAL+",
+  "rotulo": "🏨 Hotelaria em SP: ocupação e demanda",
+  "busca": "feira de hotelaria São Paulo",
+  "detectadoEm": "2026-12-24T13:51:03.442152+00:00",
+  "tags": [
+   "feriado",
+   "ocupacao",
+   "l-capital"
+  ],
+  "enviado": false,
+  "naFila": true
  }
 ]
