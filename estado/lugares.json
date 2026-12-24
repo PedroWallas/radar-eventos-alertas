@@ -687,6 +687,11 @@
 "lat":-23.49526,
 "lng":-47.3948
 },
+"av brigadeiro faria lima|sao paulo":{
+"b":"Jardim Europa",
+"lat":-23.57275,
+"lng":-46.68982
+},
 "av campos sales 1173|jose bonifacio":{
 "v":2,
 "x":"2026-12-07"
@@ -4615,6 +4620,10 @@
 "lat":-23.56675,
 "lng":-46.64974
 },
+"instituto pecege|piracicaba":{
+"v":2,
+"x":"2026-12-24"
+},
 "instituto principia|sao paulo":{
 "b":"Morro dos Ingleses",
 "lat":-23.55986,
@@ -4954,6 +4963,10 @@
 "local a confirmar|sao paulo":{
 "v":2,
 "x":"2026-12-20"
+},
+"local a definir|campos do jordao":{
+"v":2,
+"x":"2026-12-24"
 },
 "local a ser anunciado|sao paulo":{
 "v":2,
@@ -6826,6 +6839,11 @@
 "b":"Cidade Vargas",
 "lat":-23.64396,
 "lng":-46.62962
+},
+"sao paulo expo|sao paulo":{
+"b":"Vila Guarani",
+"lat":-23.64507,
+"lng":-46.62954
 },
 "sao paulo sp|sao paulo":{
 "b":"",
