@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:india-fest-2027-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): India Fest 2027 (13/02) · Memorial da América Latina",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/india-fest-2027-2027/",
-  "publicado": "2026-12-08T15:41:58.803779+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T15:41:58.803779+00:00",
-  "evento": {
-   "nome": "India Fest 2027",
-   "inicio": "2027-02-13",
-   "fim": "2027-02-13",
-   "local": "Memorial da América Latina",
-   "tipo": "Festival",
-   "participantes": 9000
-  },
-  "enviado": false
- },
- {
   "id": "aniversario de indaiatuba de 196 anos tera feriado e show do jota quest",
   "titulo": "Aniversário de Indaiatuba, de 196 anos, terá feriado e show do Jota Quest",
   "fonte": "Diário de São Paulo",
@@ -28112,6 +28092,23 @@
    "f-venda",
    "f-atracoes",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sanasa alerta sobre os riscos do descarte incorreto na rede de esgoto",
+  "titulo": "Sanasa alerta sobre os riscos do descarte incorreto na rede de esgoto",
+  "fonte": "Prefeitura de Campinas",
+  "fonteUrl": "https://campinas.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaUJZR25xV0k4VS1BRnIwVHZOV3A1U2twWVVQSWVCLU81X1ltX1JhOXU2bHZ3Y0FNWC00VWsxNGtDeUxKR0l5c3lCb05rNGdaSlBwejNzalk3VjVSM2loSlVvR2JwbHg5eElzbTBId1h4SlhMbTRrODFIMTZ4TUNQcnNrRU12U05lc1hvbGV4ZldqYXZtaHBoUnNfeTcyTGUxaG1ocENyNGdMcUtJWmUyT3V3?oc=5",
+  "publicado": "2026-12-23T12:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios Campinas 2027",
+  "detectadoEm": "2026-12-24T00:42:45.957508+00:00",
+  "tags": [
+   "f-esgotado",
+   "outros"
   ],
   "enviado": false
  }
