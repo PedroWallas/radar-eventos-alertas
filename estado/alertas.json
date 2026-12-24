@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:congresso-internacional-sao-paulo-de-cirurgia-vascular-e-endovascular-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso Internacional São Paulo de Cirurgia Vascular e Endovascular (20/05 a 22/05) · Centro de Convenções Rebouças",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-internacional-sao-paulo-de-cirurgia-vascular-e-endovascular-2027/",
-  "publicado": "2026-12-08T16:01:30.818444+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T16:01:30.818444+00:00",
-  "evento": {
-   "nome": "Congresso Internacional São Paulo de Cirurgia Vascular e Endovascular",
-   "inicio": "2027-05-20",
-   "fim": "2027-05-22",
-   "local": "Centro de Convenções Rebouças",
-   "tipo": "Congresso",
-   "participantes": 800
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:feira-internacional-de-negocios-em-puericultura-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Feira Internacional de Negócios em Puericultura* (06/04 a 08/04) · Distrito Anhembi",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28095,6 +28075,26 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "a prefeitura de sao paulo anunciou nesta quarta feira 23 ter autorizado concessi",
+  "titulo": "A Prefeitura de São Paulo anunciou nesta quarta-feira (23) ter autorizado concessionárias a operar 340 linhas de ônibus sem cobrador aos sábados e toda a frota aos domingos, quando a passagem já é gratuita ao passageiro e integralmente subsidiada pel",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xRU1mNkpGRGVCb3pEb0c4VFdYX2h0SlB0T1NoTU00ZnIzSjdodHBsaTVZWnNSYVBiX2VmQWExQk9hQ1NXYzNrX2huTmZrbnpsM3c?oc=5",
+  "publicado": "2026-12-24T04:20:45+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2026-12-24T09:31:25.974249+00:00",
+  "tags": [
+   "gratuito",
+   "onibus",
+   "prefeitura",
+   "f-anuncio",
+   "l-capital"
   ],
   "enviado": false
  }
