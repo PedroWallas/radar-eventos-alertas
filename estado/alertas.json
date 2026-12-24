@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feira-internacional-de-negocios-mercado-intimo-sensual-wellness-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira Internacional de Negócios Mercado Íntimo, Sensual Wellness (02/04 a 04/04) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-negocios-mercado-intimo-sensual-wellness-2027/",
-  "publicado": "2026-12-08T16:01:30.818444+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T16:01:30.818444+00:00",
-  "evento": {
-   "nome": "Feira Internacional de Negócios Mercado Íntimo, Sensual Wellness",
-   "inicio": "2027-04-02",
-   "fim": "2027-04-04",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira",
-   "participantes": 20000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:ticket360.com.br/evento/34683/ingressos-para-os-paralamas-do-sucesso",
   "titulo": "Ticket360: Sábado · 1 Maio · 22h Os Paralamas do Sucesso Espaço Unimed São Paulo / SP",
   "fonte": "Ticket360",
@@ -28085,6 +28065,26 @@
    "natal",
    "l-santos"
   ],
+  "enviado": false
+ },
+ {
+  "id": "lollapalooza brasil 2027 anuncia four tet tomora em novo sideshow by flying fish",
+  "titulo": "Lollapalooza Brasil 2027 anuncia Four Tet + TOMORA em novo Sideshow by Flying Fish",
+  "fonte": "Rato de Show",
+  "fonteUrl": "https://www.ratodeshow.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdEFqT1lNVndtY1podGRaOURETG1NeFhOQzZNLTREN01YbWk4ZWtWRTNSTnZsaGttQUFUYWI5RVpmX3lSSGVWMF8tb2JoRHZRelVXNzJOdHFVY1dwX1NCNjJLa0d4N2E4RXdCbmNMWkpOVjZFZF9PWlMzMUY4SllEcHdLUUVmSmlYdGQ2clVwQjJ1anA0S0pxbjRva3doTXNPczJUNUdxZEpLRzhEQzZz?oc=5",
+  "publicado": "2026-12-23T08:00:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-24T13:20:44.767282+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.terra.com.br/diversao/musica/lollapalooza/lollapalooza-brasil-2027-anuncia-four-tet-e-tomora-em-novo-sideshow-by-flying-fish,f46f2eae791eb2b6042492a2a4952d88lgoireyu.html",
+  "tags": [
+   "lolla",
+   "f-anuncio"
+  ],
+  "repetida": true,
   "enviado": false
  }
 ]
