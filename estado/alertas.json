@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:finance-executive-summit-2027-trends-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Finance Executive Summit 2027 – Trends (26/10) · WTC Events Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/finance-executive-summit-2027-trends-2027/",
-  "publicado": "2026-12-08T16:21:53.351083+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T16:21:53.351083+00:00",
-  "evento": {
-   "nome": "Finance Executive Summit 2027 – Trends",
-   "inicio": "2027-10-26",
-   "fim": "2027-10-26",
-   "local": "WTC Events Center",
-   "tipo": "Conferência",
-   "participantes": 300
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:forum-nacional-de-legal-operations-e-controladoria-juridica-2027-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Fórum Nacional de Legal Operations e Controladoria Jurídica 2027 (18/10) · Av. Paulista, 967",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28089,6 +28069,25 @@
   "tags": [
    "show-gratis",
    "gratuito",
+   "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "santos no paulistao fpf confirma jogo em sao jose",
+  "titulo": "Santos no Paulistão: FPF confirma jogo em São José",
+  "fonte": "Tribuna de Jundiaí",
+  "fonteUrl": "https://tribunadejundiai.com.br",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMUdyYzR0cVJhUmN1OUZhUmhvVGNNdTFnX3dCb2pFeDhtSmstNE9pYVE3WUg2T1pWYXppd3huNXZaSEw5SmtYdFMzcmZYZ0IzNXhzUFJ0VGFaOHJOQzh5MFlBMm0tNFUybFluOU9uTFZTNWpPV1U3a0RXMzhGLWpXOHVHbkFzODF6UF9JaFZJX3h1N0lQOEljdjdsSlM?oc=5",
+  "publicado": "2026-12-24T16:04:26+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-24T16:10:53.608808+00:00",
+  "anuncio": true,
+  "tags": [
+   "futebol",
+   "f-anuncio",
    "l-santos"
   ],
   "enviado": false
