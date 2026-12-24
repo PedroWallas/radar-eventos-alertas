@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:india-fest-2027-2027-02-13-3550308",
-  "titulo": "India Fest 2027 · 13/02/2027 · Memorial da América Latina, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/india-fest-2027-2027/",
-  "publicado": "2026-12-08T17:02:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T17:12:20.989959+00:00",
-  "evento": {
-   "nome": "India Fest 2027",
-   "inicio": "2027-02-13",
-   "fim": "2027-02-13",
-   "local": "Memorial da América Latina",
-   "tipo": "Festival",
-   "participantes": 9000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:vice-versa-turne-de-arnaldo-antunes-e-adriana-calcanhotto-2027-03-06-3550308",
   "titulo": "Vice-Versa Turnê de Arnaldo Antunes e Adriana Calcanhotto · 06/03/2027 · Espaço Unimed, São Paulo",
   "fonte": "Visite São Paulo",
@@ -28064,6 +28044,23 @@
    "restaurantes",
    "l-centro",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "santos tem 38 jogos no brasileirao 2027 e dois podem mudar por causa da libertad",
+  "titulo": "Santos tem 38 jogos no Brasileirão 2027 e dois podem mudar por causa da Libertadores",
+  "fonte": "www.brasileirao.com.br",
+  "fonteUrl": "https://www.brasileirao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4za2lKdXo2SEpsS2tPV0NfN01yVTVRblJIeGJHWUpJdlIxaldmTEhQaXFtZnl1MFBQU1JwTk1tYk9GS3NxUWNOdTQtSGktd05wR3B4a0NHTWxFOGM0WjJCRl9HY3dNSWFKYjktUmNn?oc=5",
+  "publicado": "2026-12-24T21:32:46+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Copa do Mundo Feminina 2027 São Paulo",
+  "detectadoEm": "2026-12-24T21:41:18.368245+00:00",
+  "tags": [
+   "futebol",
+   "l-santos"
   ],
   "enviado": false
  }
