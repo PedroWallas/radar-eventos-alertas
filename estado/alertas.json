@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:congresso-de-gestao-de-contratos-2027-governanca-compras-e-juridico-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso de Gestão de Contratos 2027 – Governança, Compras e Jurídico (21/09 a 22/09) · Novotel São Paulo Center Norte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-de-gestao-de-contratos-2027-governanca-compras-e-juridico-2027/",
-  "publicado": "2026-12-08T16:21:53.351083+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T16:21:53.351083+00:00",
-  "evento": {
-   "nome": "Congresso de Gestão de Contratos 2027 – Governança, Compras e Jurídico",
-   "inicio": "2027-09-21",
-   "fim": "2027-09-22",
-   "local": "Novotel São Paulo Center Norte",
-   "tipo": "Congresso",
-   "participantes": 200
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:clinicorp-summit-2027-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Clinicorp Summit 2027 (24/09 a 25/09) · Amcham Business Center",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28084,6 +28064,23 @@
   "tags": [
    "kpop",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "onibus municipais de sao bernardo tem tarifa zero nesta quinta e sexta feira 24 ",
+  "titulo": "Ônibus Municipais De São Bernardo Têm Tarifa Zero Nesta Quinta E Sexta-Feira, 24 E 25 De Dezembro.",
+  "fonte": "Sou Mais Pop",
+  "fonteUrl": "https://soumaispop.com.br",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeTRtQTJtN3ZZMnBNbDlDQm90Z3B6QXZCeUVySTB4Qmg0blphN2RaSUx6NkNWUFNsRDc3RmFLcUdBTGpMNHlvOFNPcm1mZldaMXBzLVc0SS1remRCS3UteTgyTlpIeWpkUFQ5dC1ZOGlGMldnTm1BVnBtR2I5MldsUjJmX09pWURkY1dBYTl4OGNfem9Xd2JjVXIweTVSTDJOeldvdHgycGgxVzlrOTBHRk5IRWs4UFdEX2wwNXNaQTd3SVFYemZuLWFEVjFSQlU?oc=5",
+  "publicado": "2026-12-24T16:54:50+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2026-12-24T17:22:30.927023+00:00",
+  "tags": [
+   "onibus",
+   "l-grandesp"
   ],
   "enviado": false
  }
