@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:forum-pcp-2027-planejamento-e-controle-da-producao-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Fórum PCP 2027 – Planejamento e Controle da Produção (05/05 a 06/05) · Hotel Panamby São Paulo",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/forum-pcp-2027-planejamento-e-controle-da-producao-2027/",
-  "publicado": "2026-12-08T16:01:30.818444+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T16:01:30.818444+00:00",
-  "evento": {
-   "nome": "Fórum PCP 2027 – Planejamento e Controle da Produção",
-   "inicio": "2027-05-05",
-   "fim": "2027-05-06",
-   "local": "Hotel Panamby São Paulo",
-   "tipo": "Fórum",
-   "participantes": 200
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:forum-fpa-demand-planning-e-forecasting-2027",
   "titulo": "Visite São Paulo (calendário de eventos): FÓRUM FP&A_ Demand Planning e Forecasting (04/05) · Hotel Panamby São Paulo",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28101,6 +28081,23 @@
   "detectadoEm": "2026-12-24T01:44:41.829342+00:00",
   "tags": [
    "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo tera dez jogos da copa feminina incluindo brasil e disputa pelo bronze",
+  "titulo": "São Paulo terá dez jogos da Copa Feminina, incluindo Brasil e disputa pelo bronze",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONXFfRlhESmFqS0s0YlVRN1RIOWQ1R05MVWphNDJEcVF1NjhmNVZPWnl3b1d4QjJRTXp0S0NKTlFLdFlPZmJ1RkRrSjdjVTA3OGxqOU5zTEFKMHJueVBfUWphZjR4VVdXQWlQeE5WRHpjMUdta0s4SFBBem1TS3IwSFZGTy1mV2ROeDBCRDg2MjRQc0pfZVVQN09KU2RMVmR0OGgtZkRfbHY?oc=5",
+  "publicado": "2026-12-24T01:43:06+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Copa do Mundo Feminina 2027 São Paulo",
+  "detectadoEm": "2026-12-24T02:32:18.341859+00:00",
+  "tags": [
+   "copa-feminina",
+   "l-capital"
   ],
   "enviado": false
  }
