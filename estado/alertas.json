@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:forum-fpa-demand-planning-e-forecasting-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): FÓRUM FP&A_ Demand Planning e Forecasting (04/05) · Hotel Panamby São Paulo",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/forum-fpa-demand-planning-e-forecasting-2027/",
-  "publicado": "2026-12-08T16:01:30.818444+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T16:01:30.818444+00:00",
-  "evento": {
-   "nome": "FÓRUM FP&A_ Demand Planning e Forecasting",
-   "inicio": "2027-05-04",
-   "fim": "2027-05-04",
-   "local": "Hotel Panamby São Paulo",
-   "tipo": "Fórum",
-   "participantes": 200
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:congresso-internacional-sao-paulo-de-cirurgia-vascular-e-endovascular-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Congresso Internacional São Paulo de Cirurgia Vascular e Endovascular (20/05 a 22/05) · Centro de Convenções Rebouças",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28098,6 +28078,23 @@
   "tags": [
    "copa-feminina",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo prioriza tempo de jogo e tete disputara a copinha em 2027",
+  "titulo": "São Paulo prioriza tempo de jogo, e Tete disputará a Copinha em 2027",
+  "fonte": "ge",
+  "fonteUrl": "https://ge.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQam1rcThnUFpGYnRuamZfOWZPY3Vhb2NPRUVYU3RralhZQmVheEVyMkhsVHQ1U3RWWkItQVRiUGZuazdhS1JSUlh5S2ZUekdQbnEwTW1Bd3U3cU9xcnVERjA3UUFpem1WQVc2OWplZE5nelM0bnRkaGNlVmZFQWJrMWNPSUhwRjI3dHh2dF91aEc4UnprbmZjSFhPUmV2dU1vRGlic1oxd0dFZGFhUkdrOFR0Sm1pUHlWdWF4d0poZ2hoQ19kdi1KSG5vMnFWZ2QwRUJZ0gHiAUFVX3lxTFBHZG5DcG9KakNtNWljcE5CWU9CN3EwaXUwdXpDS2d4YklGdnMzMkdxOXl5dGRWLTU3NHVRMEFuTVc3dERScXZhUjlkZ0pnZG81RDRiakVmVFVXeUNpSU5aWXlvVXdkS3dnX3BCX0VBZTlDeUQtYmtIVGhGOWJoeGtKVjBVWmd4VjJsZjdsNF9tUFl6UHdILWNRMmdEaEhlWWdydEVGdU12cnlJTjZOVkdjdkFubXRtY08tM3BUUjRNRlB0Z0F3UGM0Z3dyazNhdkJ6ZjlwU1JXSVhWLXkwTVlxd2c?oc=5",
+  "publicado": "2026-12-24T07:00:01+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "tênis torneio São Paulo 2027",
+  "detectadoEm": "2026-12-24T07:32:30.573794+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
