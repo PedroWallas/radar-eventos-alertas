@@ -1,44 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feira-internacional-de-negocios-em-puericultura-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira Internacional de Negócios em Puericultura* (06/04 a 08/04) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-negocios-em-puericultura-2027/",
-  "publicado": "2026-12-08T16:01:30.818444+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T16:01:30.818444+00:00",
-  "evento": {
-   "nome": "Feira Internacional de Negócios em Puericultura*",
-   "inicio": "2027-04-06",
-   "fim": "2027-04-08",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:animal-health-science-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Animal Health Science* (06/04 a 08/04) · Expo Center Norte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/animal-health-science-2027/",
-  "publicado": "2026-12-08T16:01:30.818444+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T16:01:30.818444+00:00",
-  "evento": {
-   "nome": "Animal Health Science*",
-   "inicio": "2027-04-06",
-   "fim": "2027-04-08",
-   "local": "Expo Center Norte",
-   "tipo": "Feira",
-   "participantes": 15000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:trade-connection-2027-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Trade Connection 2027 (07/04) · PRO MAGNO Centro de Eventos",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28095,6 +28056,40 @@
    "prefeitura",
    "f-anuncio",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "jogo das estrelas sao paulo recebe evento beneficente de fim de ano comandado po",
+  "titulo": "Jogo das Estrelas: São Paulo recebe evento beneficente de fim de ano comandado por Zico",
+  "fonte": "Folha do ABC",
+  "fonteUrl": "https://folhadoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeU5hVVh5R3F6cm5GVTM2OElUenhkVDd0MUh6YmlJVWRHcndGdW1wQjZ3WkZOZExFNG0tVDRhclpxZWxHUXZMSXphYWtXZWZBWlN0OXhpMUNrNUpzQ0ZubUtMYTdXNVJuRVpZdW1WdU9TUWh1RUk5WHRZeTROR3pBRFc4dFA2Qmd0ZEhYd1ktTUQxVGNyMmV0a3RwNlNLdUkweTlIQlFHSkFIRnZveW82Q05XOA?oc=5",
+  "publicado": "2026-12-24T00:37:18+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Arena São Paulo shows Center Norte",
+  "detectadoEm": "2026-12-24T11:02:16.989922+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa abre os bastidores da criacao da nave que marca sua turne de despedida",
+  "titulo": "Xuxa abre os bastidores da criação da nave que marca sua turnê de despedida",
+  "fonte": "agorapb.com.br",
+  "fonteUrl": "https://agorapb.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvU0x1SFpVX2FvS19nM004WDhIWGNsNXYtSl84NGhZYmZqdWhjZEFnNV9EQWhVMTVfTWk3SFpDWHJjLVVMS3c?oc=5",
+  "publicado": "2026-12-24T08:46:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-24T11:04:20.483817+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br"
   ],
   "enviado": false
  }
