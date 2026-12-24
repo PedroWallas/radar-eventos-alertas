@@ -2295,6 +2295,10 @@
 "lat":-23.60186,
 "lng":-46.6952
 },
+"condohuby brooklin sao paulo|sao paulo":{
+"v":2,
+"x":"2026-12-23"
+},
 "condominio edificio city hall|sao paulo":{
 "b":"Vila Olímpia",
 "lat":-23.58195,
@@ -3654,6 +3658,11 @@
 "b":"",
 "lat":-23.54633,
 "lng":-46.64253
+},
+"galpao 24k|franco da rocha":{
+"b":"Parque Montreal",
+"lat":-23.3078,
+"lng":-46.75284
 },
 "galpao elza soares|sao paulo":{
 "b":"Campos Elísios",
@@ -8065,6 +8074,10 @@
 "b":"Vila Madalena",
 "lat":-23.55094,
 "lng":-46.67843
+},
+"unidade cultura vital|itupeva":{
+"v":2,
+"x":"2026-12-23"
 },
 "unifesp|sao paulo":{
 "b":"Vila Clementino",
