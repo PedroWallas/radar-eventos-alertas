@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:pitbul-im-back-2027-01-31-3550308",
-  "titulo": "Pitbul I’m Back · 31/01/2027 · Nubank Parque, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/pitbul-im-back-2027/",
-  "publicado": "2026-12-08T17:02:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T17:12:20.986127+00:00",
-  "evento": {
-   "nome": "Pitbul I’m Back",
-   "inicio": "2027-01-31",
-   "fim": "2027-01-31",
-   "local": "Nubank Parque",
-   "tipo": "Show",
-   "participantes": 47477
-  },
-  "enviado": false
- },
- {
   "id": "agenda:india-fest-2027-2027-02-13-3550308",
   "titulo": "India Fest 2027 · 13/02/2027 · Memorial da América Latina, São Paulo",
   "fonte": "Visite São Paulo",
@@ -28063,6 +28043,27 @@
   "tags": [
    "sertanejo",
    "rh"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "edificio copan recebera complexo cultural de r 87 milhoes com cinema de tecnolog",
+  "titulo": "Edifício Copan receberá complexo cultural de R$ 87 milhões com cinema de tecnologia 8K, exposições, shows e gastronomia em 2027",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVm9sNVFWUDl0dEI4T3huX2ZQZ3YzMHExTDZJU2dnQ1kxaEg1aVYwOXoyUGpUSHQwYnk5ZE5mRGtZUm5XVVpvbW50SF9UNy1KQWd3dDBlNWtqV1pyZVZmUVd2TWNZa2FBVncza25qdUVXdnZmUkJ5T05ZYkxMdWx0bXlsUklDb05VdlFlbGtrMDVZeS1ROERiVkl6RjBLbzlwRFMydUZpMUJkNkh5by1Cc2dBaGFTR3ROanBjdGd4VUpaRWIwN2cyRXNNQ1B0T3JTSUdiS1RjTWVQTGJGY2dKazN3ZTFiejA1UXYxWjlQUldyQQ?oc=5",
+  "publicado": "2026-12-24T21:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Guarulhos 2027",
+  "detectadoEm": "2026-12-24T21:32:19.240646+00:00",
+  "tags": [
+   "tecnologia",
+   "exposicao",
+   "cinema",
+   "restaurantes",
+   "l-centro",
+   "show-outros"
   ],
   "enviado": false
  }
