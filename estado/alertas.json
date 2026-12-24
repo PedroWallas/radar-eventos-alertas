@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:forum-de-estrategias-em-compras-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Fórum de Estratégias em Compras (15/06 a 16/06) · Blue Tree Premium Morumbi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/forum-de-estrategias-em-compras-2027/",
-  "publicado": "2026-12-08T16:11:40.497187+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T16:11:40.497187+00:00",
-  "evento": {
-   "nome": "Fórum de Estratégias em Compras",
-   "inicio": "2027-06-15",
-   "fim": "2027-06-16",
-   "local": "Blue Tree Premium Morumbi",
-   "tipo": "Fórum",
-   "participantes": 200
-  },
-  "enviado": false
- },
- {
   "id": "transporte de onibus em sao paulo pode sofrer um apagao entenda",
   "titulo": "Transporte de ônibus em São Paulo pode sofrer um apagão; entenda",
   "fonte": "VEJA",
@@ -28091,6 +28071,27 @@
    "f-venda",
    "f-guia",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "a queda de um balao na rede aerea da linha 7 rubi entre as estacoes piqueri e pi",
+  "titulo": "A queda de um balão na rede aérea da Linha 7-Rubi, entre as estações Piqueri e Pirituba, em São Paulo (SP), provocou um incêndio na fiação elétrica e interrompeu a circulação de trens na manhã desta quinta-feira (24), véspera de Natal. De acordo com a concessionária TIC Trens, a paralisação ocorre desde as 8h41 no trecho entre as estações Lapa e Jaraguá.\n\nImagens registradas no local mostram os cabos em chamas enquanto uma composição ainda passava pela região. Para atender os passageiros afetados pela interrupção, foram acionados ônibus do Plano de Apoio entre Empresas em Situação de Emergência (Paese).\n\nEquipes de manutenção da TIC Trens atuam na remoção do balão e no restabelecimento do serviço, ainda sem previsão de normalização. A concessionária reforçou que soltar balões é crime, coloca vidas em risco e prejudica milhares de usuários.\n\nCréditos: Portal do Ó | Freguesia do Ó (ig) | Portal do Ó | Freguesia do Ó (fb) | Portal do Ó | Freguesia do Ó (tk) | | myhood",
+  "fonte": "Facebook",
+  "fonteUrl": "https://www.facebook.com",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSzluY0kzUGpBSWtpblNtTUxxc0xnTDFyUjJPNFEzbDQ5RDhFRVFESWFaZWQ2a2p5c055djRTZlp5dHFsZVIzc0hFbjZ3SDZ0MXl2cDloTTBCZ0VPSF8tMnBEVTRlbW5zTHZQS252VG9lWWstb1U4WlJYNEtpODZRMFB1Tk5XNkNveWpYUHVzNmxUcXl0bTVVTG9DcjF1VzYtM3BMX2tKQW5wUVdIZWYwcVhZVC1kNHlrSFNfRG5IQnVOSTl5MGVMeDNEejBQYk1icEVlVHAxSWdTc0l4dTVGMGlLaXlwa2ZscXRTNE5PY3FSQQ?oc=5",
+  "publicado": "2026-12-24T14:41:37+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "greve CPTM ônibus São Paulo",
+  "detectadoEm": "2026-12-24T14:50:58.639434+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "natal",
+   "trem",
+   "onibus",
+   "greve",
+   "l-oeste"
   ],
   "enviado": false
  }
