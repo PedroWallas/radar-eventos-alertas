@@ -1,24 +1,5 @@
 [
  {
-  "id": "apos vendaval e novo apagao nunes volta a mirar enel nao tem condicoes",
-  "titulo": "Após vendaval e novo apagão, Nunes volta a mirar Enel: \"Não tem condições\"",
-  "fonte": "Metrópoles",
-  "fonteUrl": "https://www.metropoles.com",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ1I3aWhzendHdUt1aFhmZkthYnkxZ1U1UUFBczNTX3ZEdDJsLTRBbU5RZUdQWE8xT1NlbkZKdjR0VldJQTZGb0hjd1VEaVgwWWNJV1JpanI2dUN4UHR1WmhfZmtJRWVyaS1SekRReHJNM0dBdHM2SWdTVUNXUFgzdmZrRmx0X00zVjZsOUNZZVpHNUJZbGlnbHRuM3hzczdVZV80d1AzZnlacU0?oc=5",
-  "publicado": "2026-12-08T15:59:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "apagão falta de energia São Paulo",
-  "detectadoEm": "2026-12-08T16:30:57.025785+00:00",
-  "tipoAlerta": "ruptura",
-  "linkReal": "https://www.metropoles.com/sao-paulo/apos-vendaval-e-novo-apagao-nunes-volta-a-mirar-enel-nao-tem-condicoes",
-  "tags": [
-   "chuva",
-   "energia"
-  ],
-  "enviado": true
- },
- {
   "id": "sandy e junior pre venda de ingressos extras para shows no nubank parque esgota ",
   "titulo": "Sandy e Junior: Pré-venda de ingressos extras para shows no Nubank Parque esgota em uma hora",
   "fonte": "Terra",
@@ -28071,6 +28052,27 @@
   "artista": "Xuxa",
   "tags": [
    "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "prefeitura de borba cancela show de r 800 mil no reveillon",
+  "titulo": "Prefeitura de Borba cancela show de R$ 800 mil no réveillon",
+  "fonte": "Portal do Marcos Santos",
+  "fonteUrl": "https://www.portalmarcossantos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbndvSW80QjlIbll0YVU0YlNtM19GTlVoUnFDU0JDY3BZZHg2ZWRaM1VCTkFuMEd2ZkJ5ejNuRm1Ja1NMUHFOQm5EQ3YxVmMtWFF2WFlVWFA3RHJrX3BBbDNQZVZONTR5cXY0cmZtNnFSREpPSTczN3lEMmlOOGg1d09LX3AxNXFTaUVKWUtxcTRGVnc?oc=5",
+  "publicado": "2026-12-24T18:35:38+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-24T19:02:24.417415+00:00",
+  "tipoAlerta": "mudanca-data",
+  "linkReal": "https://portalmazemourao.com.br/amazonas/prefeitura-de-borba-recua-e-cancela-show-com-gasto-de-r-800-mil-no-reveillon/",
+  "tags": [
+   "reveillon",
+   "prefeitura",
+   "f-cancel",
+   "show-outros"
   ],
   "enviado": false
  }
