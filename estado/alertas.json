@@ -1,43 +1,5 @@
 [
  {
-  "id": "aniversario de indaiatuba de 196 anos tera feriado e show do jota quest",
-  "titulo": "Aniversário de Indaiatuba, de 196 anos, terá feriado e show do Jota Quest",
-  "fonte": "Diário de São Paulo",
-  "fonteUrl": "https://spdiario.com.br",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMXdtVlo4dFVha2ptSzJyV2JpWWNVb080ejEwZTNXWS1PczRueTN0V05EZmhGaUNqRU95cEFfWHQxZjJJMHpDNV8tblh2TXJaaG5HQlhOTWxpY1kzM21fdXBMQk5MQ0pCNjZhYzV0a0ZYMEh5X1F2eWR2cm5zSDNUWC1RY3XSAYoBQVVfeXFMUF9DdDRHSkN5VEhTWWhuajFiUTBtWmY1WUk3a0pxc1JySkxyLU8wNG5QbTB0eC1DeDlEVjNLbU4wWGdlaGlVUkxHY1MyTkphZ2ZGZVo0WlViRUMzenAyLUU2LWFISGFQVl9RU2FtMG1fRHQ0U0Q5ZXBJakpkQkc2UTllNm90YVJFVlR3?oc=5",
-  "publicado": "2026-12-08T12:03:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-12-08T15:50:37.887713+00:00",
-  "tags": [
-   "rock",
-   "feriado",
-   "l-interior"
-  ],
-  "enviado": true
- },
- {
-  "id": "fonte:visitesp:iltm-latin-america-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): ILTM Latin America (03/05 a 06/05) · Fundação Bienal de São Paulo",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/iltm-latin-america-2027/",
-  "publicado": "2026-12-08T16:01:30.818444+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T16:01:30.818444+00:00",
-  "evento": {
-   "nome": "ILTM Latin America",
-   "inicio": "2027-05-03",
-   "fim": "2027-05-06",
-   "local": "Fundação Bienal de São Paulo",
-   "tipo": "Exposição",
-   "participantes": 1500
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:salao-casanoivas-2027-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Salão CasaNoivas 2027 (14/05 a 16/05) · Casa Higienópolis",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28109,6 +28071,40 @@
   "tags": [
    "f-esgotado",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "alcione jorge aragao e zeca pagodinho fecham tour com martinho da vila em sp",
+  "titulo": "Alcione, Jorge Aragão e Zeca Pagodinho fecham tour com Martinho da Vila em SP",
+  "fonte": "Portal Lineup",
+  "fonteUrl": "https://portallineup.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ1dJY0dQQ1p4WV9jd1FqYmlZbUphVVd5ZkdrVEdPQW9nZk9pMzZGSWctM0RQUVJhQW5qNVBoT296N1NnM3NPRXhwYkk5Y2xzUFQwSXpsd0hzUmpMa1ZjSUVKX1djNEp2S2ZOMVBFeFBXbWJzaGhqM180aUFPYmc5cTdxNTIxTkF0X2h2c0RlanZMZk5UMm9pSHliSFlIYmpySzhEZEZxY21aVDR5UEh6OGxYVm56a3JFVGQ0QkdB?oc=5",
+  "publicado": "2026-12-23T16:48:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-24T00:51:06.892918+00:00",
+  "tags": [
+   "samba",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "gp de sao paulo alcanca 41 milhoes de espectadores no brasil em ano de recordes ",
+  "titulo": "GP de São Paulo alcança 41 milhões de espectadores no Brasil em ano de recordes da Fórmula 1",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcmJwbWlVU1VtRTZwc196Uk5tQzZ5MXFuMnNYM3U4cGUtS0k0SzZBekU1RDZnV1dtOExTcmRzSEdYWTRET3VNV0h1WUJ2Vm9fM2V4RzZSTlhuLXlmLUduMEtWS0FEV3lRdktPb01ncWtmSzZLSFd3bXhkMjl2OGI2OEdoQk9NMk45LWRieHRHSzVNTGVIMFBobThfczh3STFTZDhJSjRGVXA4VGtGZVlJMURiR0tXOTFp?oc=5",
+  "publicado": "2026-12-24T00:12:38+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Fórmula E São Paulo 2027",
+  "detectadoEm": "2026-12-24T00:52:10.538137+00:00",
+  "tags": [
+   "f1",
+   "l-capital"
   ],
   "enviado": false
  }
