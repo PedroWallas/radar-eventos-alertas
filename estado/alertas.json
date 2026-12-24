@@ -1,23 +1,5 @@
 [
  {
-  "id": "sandy e junior abrem venda geral para seis shows extras nesta quarta veja datas ",
-  "titulo": "Sandy e Junior abrem venda geral para seis shows extras nesta quarta; veja datas e preços",
-  "fonte": "Site GLP4",
-  "fonteUrl": "https://glp4.com",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmdJZWRNd00yTEllZnRRTWpHSEx5NVhTRW5zenktRGFENm01VTZ2UmMxYzVxVTZvcjVoUmhGN1VvWjZ4elhJdkx3Qlc3T2lsY0NlWVNNNUJEemE3dWRNYXZ3Vl92Wk5FaVJTbng0R2s4UURwT1JfV3dzOVdLY0xZdGNadlpKNk9WY1ZLRXRhOVVyeEZQM3FRTThGZ2pCenpBaTM5VHRUbGZPZFpMS3poSi1VQQ?oc=5",
-  "publicado": "2026-12-08T16:29:52+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-08T16:42:35.463723+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br",
-   "f-venda"
-  ],
-  "enviado": true
- },
- {
   "id": "contas de gas da comgas sobem 4 05 em sp a partir de quinta feira 10 define arse",
   "titulo": "Contas de gás da Comgás sobem 4,05% em SP a partir de quinta-feira (10), define Arsesp",
   "fonte": "UOL",
@@ -28072,6 +28054,24 @@
    "aeroporto",
    "f-cancel",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sandy e junior anunciam nova turne e surpreendem os fas",
+  "titulo": "Sandy e Junior anunciam nova turnê e surpreendem os fãs",
+  "fonte": "band.com.br",
+  "fonteUrl": "https://www.band.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeExNTkVLOGdYZzR1U1VneWhjSHIzd1ZlejByemFERWRmZU0xQi1fSDBuRElqRzhQWHlQMmlTVG0ybXp4U0dFNnB4eWo5aF9Oa0RVZUJzUjVtYXBGUmdnQ1VwM2RiS3FWMFRTeWlETm1CbEdzZ0h0TGZPOTRMZjhtQmlfZ0pxcUlQMGJjUFZDTmRnWmJOSGQtYWNaYw?oc=5",
+  "publicado": "2026-12-24T19:19:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-24T20:14:10.732299+00:00",
+  "artista": "Sandy e Junior",
+  "tags": [
+   "pop-br",
+   "f-anuncio"
   ],
   "enviado": false
  }
