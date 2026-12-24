@@ -1,25 +1,5 @@
 [
  {
-  "id": "charlotte wessels show extra no carioca club em sao paulo 11 12",
-  "titulo": "Charlotte Wessels : show extra no Carioca Club em São Paulo (11/12)",
-  "fonte": "Cultura em Peso",
-  "fonteUrl": "https://culturaempeso.com",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYV8wVVVnNU5YQUkwb29zdDdGc1RLTHl5NU9mLVFmeVpZNGN0cjBRRWdDRzZSTlc2eVBIelVYZkxYbk9SeVVZSFdfdEFuOHRvWVZkMm5ocXNKdkNBemFiWWpHNFBLNHYydnFQRW81Y3dXbkVyenFXY040UzFZSHMtaVNyemdqQU9FdHVSdDJSdzAwaFMw?oc=5",
-  "publicado": "2026-12-08T15:41:52+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-08T16:00:52.644777+00:00",
-  "tipoAlerta": "mudanca-data",
-  "anuncio": true,
-  "tags": [
-   "f-extra",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "fonte:visitesp:forum-de-estrategias-em-compras-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Fórum de Estratégias em Compras (15/06 a 16/06) · Blue Tree Premium Morumbi",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28093,5 +28073,25 @@
   ],
   "enviado": false,
   "naFila": true
+ },
+ {
+  "id": "lauryn hill em sao paulo 2027 ingressos precos e horarios",
+  "titulo": "Lauryn Hill em São Paulo 2027: ingressos, preços e horários",
+  "fonte": "Rap Mídia",
+  "fonteUrl": "https://rapmidia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XeTBGanVVaHhKUThMeWlBLWNGY0xGaWJLMV9CVU9MWThNZVBFbl85cEI2dkc1NFMxZHNNSXlkQjN0ZTFMX1RzV1JiOXdUdi00N3hUd0NCTTVZV0xxb1FCWVZVTGJrbzd3YjBMbmFyN3dIYmtuYlhuY2sya0VKZw?oc=5",
+  "publicado": "2026-12-24T13:41:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show rap trap São Paulo 2027",
+  "detectadoEm": "2026-12-24T14:12:53.996379+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-inter",
+   "f-venda",
+   "f-guia",
+   "l-capital"
+  ],
+  "enviado": false
  }
 ]
