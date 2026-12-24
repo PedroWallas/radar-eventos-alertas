@@ -1,45 +1,5 @@
 [
  {
-  "id": "agenda:vice-versa-turne-de-arnaldo-antunes-e-adriana-calcanhotto-2027-03-06-3550308",
-  "titulo": "Vice-Versa Turnê de Arnaldo Antunes e Adriana Calcanhotto · 06/03/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/vice-versa-turne-de-arnaldo-antunes-e-adriana-calcanhotto-2027/",
-  "publicado": "2026-12-08T17:02:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T17:12:20.996515+00:00",
-  "evento": {
-   "nome": "Vice-Versa Turnê de Arnaldo Antunes e Adriana Calcanhotto",
-   "inicio": "2027-03-06",
-   "fim": "2027-03-06",
-   "local": "Espaço Unimed",
-   "tipo": "Show",
-   "participantes": 7500
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:startse-rh-leadership-festival-2027-03-10-3550308",
-  "titulo": "StartSe RH Leadership Festival · 10/03/2027 a 11/03/2027 · Pro Magno Centro de Eventos, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/startse-rh-leadership-festival-2027/",
-  "publicado": "2026-12-08T17:02:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T17:12:21.000807+00:00",
-  "evento": {
-   "nome": "StartSe RH Leadership Festival",
-   "inicio": "2027-03-10",
-   "fim": "2027-03-11",
-   "local": "Pro Magno Centro de Eventos",
-   "tipo": "Conferência",
-   "participantes": 6000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-da-industria-de-reciclagem-animal-2027-03-23-3550308",
   "titulo": "Feira da Indústria de Reciclagem Animal* · 23/03/2027 a 25/03/2027 · Distrito Anhembi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -28061,6 +28021,49 @@
   "tags": [
    "futebol",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "defesa civil emite alerta severo para chuva forte e risco de granizo apos sp bat",
+  "titulo": "Defesa Civil emite alerta severo para chuva forte e risco de granizo após SP bater recorde de calor; ventos interrompem duas linhas de trem",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOakdGYkZWUXRqVXhzdmdVbElFdlYwVnVjRHFoeVR3aHI3MkpZbnJVTmdUa3FJbWV5Q3JCMVl4dlRuVG9tZ1JkVFV6bGlHNUN2N1NaaUpsUi0yR1FiV3lWNlFxM2hvSmdfNFFWNzg1OEhaM1k0VkxWQnI1T2Zxc0JJUk0ydW5sbXlEblE2d285cDF2U3VMTmxnRFBHbTl4OW5nRUE1MDdjbDRhc1QyLTViZUk0ekdpSnRuTTBlUVo1cDNNUUlwNjlHS254bjFsUEF3aVJ4RjJ6a01HRXh0Zmg4T3k5YmZJaXpHdERHQ0p6NzE0aW4zRDZ2X3IyY3psWXROSGJLSHVQdE5jZ9IBmAJBVV95cUxQU295dWdkM2RsS3p2emlvQlpsclp1NUM2empzN0NnRjRwT2xJdVNtbzFzZkdROGEwdHpsNTB0dmdJX0s0VEdUQm1KUERUWFM0QjlDQ1l2ZXBBUlFMRUpIdWhoZ3ZGS01EN2lnczBIZGNVNHQ0TGxibFg0aFhkUVdJYmJEakFjNGZxYTNBWmtyQU1SeU12RmdqTWpFajU2SnZPM3hrcEFzNm91NFNDU3d5VkpDUUNMcVkzZXg4OEMtM3UyRkgwTG15TmNXZnhpYUlQQmZrWmlNdEVYV3RNNXFIZ21adF9kcVZPWnRUUS1GdElNQnBlRmlJbEh2OVE3SVNSUmxFaXBoanA5ZTVLazdqS1oxV2NWMVhI?oc=5",
+  "publicado": "2026-12-24T20:29:46+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-24T22:01:55.990639+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.msn.com/pt-br/noticias/noticias/defesa-civil-emite-alerta-severo-para-chuva-forte-e-risco-de-granizo-ap%C3%B3s-sp-bater-recorde-de-calor-ventos-interrompem-duas-linhas-de-trem/ar-AA2khNPU",
+  "tags": [
+   "trem",
+   "chuva",
+   "calor-frio",
+   "f-balanco",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "mau tempo cancela e desvia voos em guarulhos na vespera de natal",
+  "titulo": "Mau tempo cancela e desvia voos em Guarulhos na véspera de Natal",
+  "fonte": "Poder360",
+  "fonteUrl": "https://www.poder360.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRG9QUm1ISW5CcG9ib2huVTEzRkVOUHdzR2FZamJkcno1d3hfSTU2QWxGNXI5elJ3bXE3Q2JBWk9ZVDhMVzhMMUFRZ0l0MXM4Ulk4R2o1anhfUHBWbm5UYUZMVG8yamItS3p6d2xSdVI2QS02WllwNnpxOURPalpnZGd6UEQ5d0dkWTNDX0RKWTRhaFBfSlBBOGNUaVh1SjkzZFZkOERab0lqUQ?oc=5",
+  "publicado": "2026-12-24T21:15:16+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "congresso internacional São Paulo 2027",
+  "detectadoEm": "2026-12-24T22:02:29.774348+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.poder360.com.br/poder-brasil/mau-tempo-cancela-e-desvia-voos-em-guarulhos-na-vespera-de-natal",
+  "tags": [
+   "natal",
+   "aeroporto",
+   "f-cancel",
+   "l-grandesp"
   ],
   "enviado": false
  }
