@@ -1,42 +1,5 @@
 [
  {
-  "id": "contas de gas da comgas sobem 4 05 em sp a partir de quinta feira 10 define arse",
-  "titulo": "Contas de gás da Comgás sobem 4,05% em SP a partir de quinta-feira (10), define Arsesp",
-  "fonte": "UOL",
-  "fonteUrl": "https://www.redetv.uol.com.br",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT3o4VDhETUxQMmVfZHE1MW9kaTdTQUJscEdYaGppNnE0MUVfTTI0R1A5aVdBaW5Kd005Zm1TU1BwT2dpSzZjQlpkakVOUzlMdFltU2U0enpYeUVFMjhuQi1WVDRXRERROEJ5aWpra2dWaUVLUWFVMDRBSjkzMWRmdW5rSC1fV1dHRS1UWGxBQTd6ZXR2M0hxQ1hPNkxGQnBJNEVxV3J0U21VWnZQTWkyMlZ3?oc=5",
-  "publicado": "2026-12-08T16:18:37+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "feira de negócios São Paulo 2027",
-  "detectadoEm": "2026-12-08T16:51:09.072423+00:00",
-  "tags": [
-   "l-capital",
-   "outros"
-  ],
-  "enviado": true
- },
- {
-  "id": "agenda:gravacao-de-dvd-rick-renner-pra-sempre-o-legado-2027-01-21-3550308",
-  "titulo": "Gravação de DVD Rick & Renner Pra Sempre O Legado · 21/01/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/gravacao-de-dvd-rick-renner-pra-sempre-o-legado-2027/",
-  "publicado": "2026-12-08T17:02:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T17:12:20.965543+00:00",
-  "evento": {
-   "nome": "Gravação de DVD Rick & Renner Pra Sempre O Legado",
-   "inicio": "2027-01-21",
-   "fim": "2027-01-21",
-   "local": "Espaço Unimed",
-   "tipo": "Show",
-   "participantes": 5156
-  },
-  "enviado": false
- },
- {
   "id": "agenda:sns-summit-seguros-negocios-e-inovacao-2027-01-15-3550308",
   "titulo": "SNS Summit – Seguros, Negócios e Inovação · 15/01/2027 a 16/01/2027 · Distrito Anhembi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -28072,6 +28035,41 @@
   "tags": [
    "pop-br",
    "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "shakira vem mesmo ao brasil cantora mantem dois shows em janeiro mas paulistanos",
+  "titulo": "Shakira vem mesmo ao Brasil! Cantora mantém dois shows em janeiro, mas paulistanos terão que viajar para ver a Loba",
+  "fonte": "São Paulo Secreto",
+  "fonteUrl": "https://saopaulosecreto.com",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JNTJpcnRCT2ZfSHhCOXhMQzQ4b0dMMHdMUkprSmd1bHZ0TWlqQjBFTVRkRzY4aktYcDk1bU5EamVGRXBtSFAySENEdXRXQVpMUnpDVC1HU0NkSm9IUE9xSlRHM01JXzVaRHpr?oc=5",
+  "publicado": "2026-12-23T19:51:19+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-24T20:20:50.126232+00:00",
+  "tags": [
+   "pop-inter",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "calor e pancadas de chuva isoladas em sp nesta quarta feira",
+  "titulo": "Calor e pancadas de chuva isoladas em SP nesta quarta-feira",
+  "fonte": "PlanetaOsasco.com",
+  "fonteUrl": "https://planetaosasco.com",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWhnRnJKTEp2MmRBTXkyUUIwVDcxRXFyeTlsLUxWYlFmOGVTRVc3UGZGOVMzT1pVV2NEQ2lwdHVjSlZDdmNJQUdXb2RhTGhaMmNrbmhWS044S2JobGtpcVllQ0JrbjRyMkpiUGxvalBTSUtlb0RYakM4bWhUdjhCeGt5NFhqQWVOb2FESzVneFYtb1NvZE5OeGNZQnY4bkdreldYMjU1ak0?oc=5",
+  "publicado": "2026-12-22T23:52:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-24T20:20:59.178749+00:00",
+  "tags": [
+   "chuva",
+   "calor-frio",
+   "l-capital"
   ],
   "enviado": false
  }
