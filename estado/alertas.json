@@ -1,25 +1,5 @@
 [
  {
-  "id": "transporte de onibus em sao paulo pode sofrer um apagao entenda",
-  "titulo": "Transporte de ônibus em São Paulo pode sofrer um apagão; entenda",
-  "fonte": "VEJA",
-  "fonteUrl": "https://veja.abril.com.br",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGp6bUJLVHhGcG9LNkg5V3Y3UnF6dEtVR2c5UTdUbHRUal9manotRjdWMk5NVGc5RDdCbVBXc3BBYmpCYWRldWlscEdCclJUeEl0LVY3N1VJYThlTVpYSlY5RU9sY25oNGI2eTlsTDViMWV1UEdvV0NBUlVRanBWbUNfMHduc1JfWHN5TDBjSEtKcHgwUjhiWUdIYzRHSVJj?oc=5",
-  "publicado": "2026-12-08T16:00:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-12-08T16:11:12.567551+00:00",
-  "tipoAlerta": "ruptura",
-  "linkReal": "https://veja.abril.com.br/economia/transporte-de-onibus-em-sao-paulo-pode-sofrer-um-apagao-entenda/",
-  "tags": [
-   "onibus",
-   "energia",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "fonte:visitesp:finance-executive-summit-2027-trends-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Finance Executive Summit 2027 – Trends (26/10) · WTC Events Center",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28092,6 +28072,24 @@
    "onibus",
    "greve",
    "l-oeste"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "belo fara dois shows no aniversario de santos um deles gratuito na praia do gonz",
+  "titulo": "Belo fará dois shows no aniversário de Santos, um deles gratuito na praia do Gonzaga",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmdRWWhHbmVlaXFzTFZ5dnJuZjVMNXhXOFN1dmRUazMyVG1qSXB3YlQxRFlCTjVSeHRZUTc5NlptRzJ1RElIOV81VU5vQ204eGNOVDNuRGJFY2V2VjFLYWViSnBOLWVvNzlfcEFhTWdNUTZtXzBtMTN5VWlnZDB6M0g2cXJXVDNWdHpqR2Y4UXg2S1dhdHBjX0NvM3lwbFJRRWhRQ1l0a2tsVlNG?oc=5",
+  "publicado": "2026-12-23T21:35:52+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-24T15:42:15.483069+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "l-santos"
   ],
   "enviado": false
  }
