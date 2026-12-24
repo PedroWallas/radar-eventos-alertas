@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:feira-da-industria-de-reciclagem-animal-2027-03-23-3550308",
-  "titulo": "Feira da Indústria de Reciclagem Animal* · 23/03/2027 a 25/03/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-da-industria-de-reciclagem-animal-2027/",
-  "publicado": "2026-12-08T17:02:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T17:12:21.006198+00:00",
-  "evento": {
-   "nome": "Feira da Indústria de Reciclagem Animal*",
-   "inicio": "2027-03-23",
-   "fim": "2027-03-25",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-internacional-de-negocios-mercado-intimo-sensual-wellness-2027-04-02-3550308",
   "titulo": "Feira Internacional de Negócios Mercado Íntimo, Sensual Wellness · 02/04/2027 a 04/04/2027 · Distrito Anhembi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -28061,6 +28042,26 @@
   "linkReal": "https://www.poder360.com.br/poder-brasil/mau-tempo-cancela-e-desvia-voos-em-guarulhos-na-vespera-de-natal",
   "tags": [
    "natal",
+   "aeroporto",
+   "f-cancel",
+   "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "voos cancelados causam impacto no aeroporto internacional de guarulhos",
+  "titulo": "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos",
+  "fonte": "Agência Brasil",
+  "fonteUrl": "https://agenciabrasil.ebc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObmFHcUt5U2JmU3B0bjdIV3B4SzBJeE9wX2QzR3lhQWFyYUlJU2JuM0F6NUIwbFhVbzZkaGhZaFVobWNLNWFJNnVRbWlMXzBNN01IalpDc2hQZWgwWjEyU0dlWE9famQ5SHZBT0FHZUh2NGpwZnhzOXhjQXRBYkJxczRsSWZYSVRuUWtYS0o5QlZmalNVcWxnMXE1WWZORzNCY2NyRHdqZnZtNE04c1VWc0JxZmFpck85Y0MybExNOXBSa2s?oc=5",
+  "publicado": "2026-12-24T21:05:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "aeroporto de Guarulhos parceria hotel",
+  "detectadoEm": "2026-12-24T22:12:18.464967+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://veja.abril.com.br/brasil/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos/",
+  "tags": [
    "aeroporto",
    "f-cancel",
    "l-grandesp"
