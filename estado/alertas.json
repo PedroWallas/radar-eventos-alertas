@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:finance-executive-summit-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Finance Executive Summit (14/04) · WTC Events Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/finance-executive-summit-2027/",
-  "publicado": "2026-12-08T16:01:30.818444+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T16:01:30.818444+00:00",
-  "evento": {
-   "nome": "Finance Executive Summit",
-   "inicio": "2027-04-14",
-   "fim": "2027-04-14",
-   "local": "WTC Events Center",
-   "tipo": "Conferência",
-   "participantes": 250
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:procurement-executive-summit-2027-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Procurement Executive Summit 2027 (28/04) · WTC Events Center",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28088,6 +28068,24 @@
    "reveillon",
    "f-cancel",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa volta ao maracana em 2027 veja ingressos e datas",
+  "titulo": "Xuxa volta ao Maracanã em 2027; veja ingressos e datas",
+  "fonte": "O Fluminense",
+  "fonteUrl": "https://ofluminense.com.br",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VQjNHSEY5N3F0VmZ5TVYwVTB4dGV1WmFFaUVtc3JxM2lJQVQ3OGVFeVR1TVFndzlkRmJ0aW03V0RiNEdkU1NuM3RMdjB1Tk90MnN3OEpSdjRLSjJYaDJSenFyb200NDVnaDEzcEdPNA?oc=5",
+  "publicado": "2026-12-24T11:09:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-24T12:42:13.359308+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda"
   ],
   "enviado": false
  }
