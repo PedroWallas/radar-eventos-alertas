@@ -1,64 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:congresso-brasileiro-opmedmi-para-auditores-em-saude-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso Brasileiro OPME/DMI para Auditores em Saúde (17/09 a 18/09) · Blue Tree Premium Morumbi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-brasileiro-opmedmi-para-auditores-em-saude-2027/",
-  "publicado": "2026-12-08T16:21:53.351083+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T16:21:53.351083+00:00",
-  "evento": {
-   "nome": "Congresso Brasileiro OPME/DMI para Auditores em Saúde",
-   "inicio": "2027-09-17",
-   "fim": "2027-09-18",
-   "local": "Blue Tree Premium Morumbi",
-   "tipo": "Congresso",
-   "participantes": 600
-  },
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:congresso-nacional-da-associacao-brasileira-de-radiologia-odontologica-e-diagnostico-por-imagem-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso Nacional da Associação Brasileira de Radiologia Odontológica e Diagnóstico por Imagem (29/09 a 01/10) · Expo Center Norte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-nacional-da-associacao-brasileira-de-radiologia-odontologica-e-diagnostico-por-imagem-2027/",
-  "publicado": "2026-12-08T16:21:53.351083+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T16:21:53.351083+00:00",
-  "evento": {
-   "nome": "Congresso Nacional da Associação Brasileira de Radiologia Odontológica e Diagnóstico por Imagem",
-   "inicio": "2027-09-29",
-   "fim": "2027-10-01",
-   "local": "Expo Center Norte",
-   "tipo": "Congresso",
-   "participantes": 1500
-  },
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:blastech-congress-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Blastech Congress* (01/09 a 02/09) · Centro de Convenções Frei Caneca",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/blastech-congress-2027/",
-  "publicado": "2026-12-08T16:21:53.351083+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-08T16:21:53.351083+00:00",
-  "evento": {
-   "nome": "Blastech Congress*",
-   "inicio": "2027-09-01",
-   "fim": "2027-09-02",
-   "local": "Centro de Convenções Frei Caneca",
-   "tipo": "Congresso"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:forum-negocios-brasil-2027-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Fórum Negócios Brasil 2027 (11/08 a 12/08) · Teatro Bradesco",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28082,6 +28023,62 @@
    "aeroporto",
    "f-cancel",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "u2 rush sandy junior os shows mais aguardados de 2027 em sp",
+  "titulo": "U2, Rush, Sandy & Junior: os shows mais aguardados de 2027 em SP",
+  "fonte": "VEJA SÃO PAULO",
+  "fonteUrl": "https://vejasp.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcFNnVUctWHVhNC1pTXAta3RnQmNQaFFmaWUwSFdkTGduQUJIcnRQbENlZkh5c2VndHd4OV90Mm5kaWRpN0VBeDdCVi1pRVI1SDlGVHZTd3NkNV9UODhheFFzcE5QZktVcVN1eVZTNktrdGVHcC1oMXFrY2FYT2dwNVFPVDFqV3p5VTFFUy1nUi1RWk0?oc=5",
+  "publicado": "2026-12-24T18:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-24T18:10:49.353753+00:00",
+  "tags": [
+   "rock",
+   "pop-br",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "skasu estreia no reveillon de santos com show gratuito",
+  "titulo": "SKASU estreia no Réveillon de Santos com show gratuito",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://www.abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT3VUdmM5QWVuVU0xRWxBa1AwRVl5YmZfYVo2bFc4VmliNUtOZktwUnBxcUVoamhkS0tIMG9fY2dtbHFvNGV2SmhJeE1lV0Yyc1ZpSUxOT292YmNkWTN3Yklfb1g0QU85NE5iT3IzU0k3RnFDMHlTS1NBRW1SM0E2NXlB?oc=5",
+  "publicado": "2026-12-24T11:46:47+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-24T18:12:01.507008+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "reveillon",
+   "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "campos do jordao tera reveillon com neve artificial fogos silenciosos e shows no",
+  "titulo": "Campos do Jordão terá Réveillon com neve artificial, fogos silenciosos e shows no Parque Capivari",
+  "fonte": "T7news",
+  "fonteUrl": "https://t7news.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPenBpdnhZcjlLQmlhV2hnbVQ5bERkd3luUWJnQjBnSkNsMTdSY3BCZ0JDeHBlS0cwVXVhSkRqdzlRZFYyMEpMVVFSYkdWZ3JBTEdMek1ielBINjBuMzBYamZ0elBQS2FnQUNTZElBSV9MQndVbWRMRWxpZmwtVFBCT2psZnB1M3hHVUxsb1VuN0RxbExlVWJfOUhMa1psdW9IZnVTLU82MkVEZW1FV3FianhtZ1pZSjZ6VlVfQ2x2eFFWSndX?oc=5",
+  "publicado": "2026-12-24T15:52:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Campos do Jordão evento 2027",
+  "detectadoEm": "2026-12-24T18:12:31.151209+00:00",
+  "tags": [
+   "parques",
+   "reveillon",
+   "l-interior",
+   "show-outros"
   ],
   "enviado": false
  }
