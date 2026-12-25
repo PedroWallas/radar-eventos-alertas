@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:animal-health-science-2027-04-06-3550308",
-  "titulo": "Animal Health Science* · 06/04/2027 a 08/04/2027 · Expo Center Norte, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/animal-health-science-2027/",
-  "publicado": "2026-12-08T17:02:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T17:12:21.017889+00:00",
-  "evento": {
-   "nome": "Animal Health Science*",
-   "inicio": "2027-04-06",
-   "fim": "2027-04-08",
-   "local": "Expo Center Norte",
-   "tipo": "Feira",
-   "participantes": 15000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-internacional-de-negocios-em-puericultura-2027-04-06-3550308",
   "titulo": "Feira Internacional de Negócios em Puericultura* · 06/04/2027 a 08/04/2027 · Distrito Anhembi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -28065,6 +28045,24 @@
    "aeroporto",
    "f-cancel",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sorriso maroto no juventus live hall em sao paulo pre reveillon",
+  "titulo": "Sorriso Maroto no Juventus Live Hall em São Paulo: pré-réveillon",
+  "fonte": "topingressos.com.br",
+  "fonteUrl": "https://topingressos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12QlpJdVg3SzM4RkticTZDakR2ODFwODlHRXN1UjFBeU5COUQ4R1pfS2Nqbjk2YXhXX29BQVBJbGR6S3o1VDRGTHVuclF4U3Fxc0gzMzNXcVU2SEdVbWZ2OUR0SzVXT05LVXVIekRSRi1yYzZuVWc?oc=5",
+  "publicado": "2026-12-24T21:59:23+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "pré-venda ingressos São Paulo show",
+  "detectadoEm": "2026-12-25T01:12:28.020619+00:00",
+  "tags": [
+   "samba",
+   "reveillon",
+   "l-capital"
   ],
   "enviado": false
  }
