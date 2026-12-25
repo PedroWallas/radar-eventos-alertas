@@ -3303,6 +3303,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:1preselecaosp-818978":{
+"e":[],
+"em":"2026-12-25"
+},
 "e3:1st-international-symposium-on-agriculture-biodiversity-and-sustainability-785919":{
 "e":[],
 "em":"2026-12-03"
@@ -3904,6 +3908,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:2entrevistadetiragemsp-818975":{
+"e":[],
+"em":"2026-12-25"
+},
 "e3:3-aninhos-cecilia-816562":{
 "e":[],
 "em":"2026-12-08"
@@ -3942,6 +3950,10 @@
 "e3:3-confraternizacao-planejamento-802354":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:3-congresso-brasileiro-de-metodologias-ativas-no-ensino-818976":{
+"e":[],
+"em":"2026-12-25"
 },
 "e3:3-congresso-de-desenvolvimento-economico-do-vale-do-paranapanema-805364":{
 "e":[],
@@ -4214,6 +4226,20 @@
 "e3:3SEMINARIOPROALFARONDONIA2026-805224":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:3campeonato-dos-estudantes-da-umes-mogi-818973":{
+"e":[
+{
+"fim":"2027-03-14",
+"inicio":"2027-03-13",
+"local":"Mogi das Cruzes",
+"nome":"3°Campeonato dos Estudantes da Umes Mogi",
+"tipo":"Curso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/3campeonato-dos-estudantes-da-umes-mogi-818973/"
+}
+],
+"em":"2026-12-25"
 },
 "e3:3encontroMAPERA-806652":{
 "e":[],
@@ -5149,6 +5175,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:MMM-818969":{
+"e":[],
+"em":"2026-12-25"
+},
 "e3:Narrativas-811585":{
 "e":[
 {
@@ -5761,6 +5791,10 @@
 "e3:acorde-o-seu-eu-empreendedor-813397":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:acqua-fest-pool-party-818958":{
+"e":[],
+"em":"2026-12-25"
 },
 "e3:activade-alusivo-ao-encerramento-do-ano-812231":{
 "e":[],
@@ -8043,6 +8077,10 @@
 "e3:assembleia-paroquial-de-pastoral-810068":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:assessoria-marcos-headhunter-818979":{
+"e":[],
+"em":"2026-12-25"
 },
 "e3:assinatura-de-propostas-817362":{
 "e":[],
@@ -13366,6 +13404,10 @@
 "e3:congresso-cientifico-imigracao-haitiana-no-brasil-historia-sociedade-e-desafios-contemporaneos-20102024-688812":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:congresso-de-africanidades-educacao-e-psicologia-mulheres-negras-memoria-cuidado-resistencia-e-legado-818971":{
+"e":[],
+"em":"2026-12-25"
 },
 "e3:congresso-de-ciencias-farmaceuticas-e-inovacao-em-saude-818573":{
 "e":[],
@@ -21163,6 +21205,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:i-cimult-818972":{
+"e":[],
+"em":"2026-12-25"
+},
 "e3:i-cofipa-818737":{
 "e":[],
 "em":"2026-12-22"
@@ -22567,6 +22613,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:ii-golden-day-818956":{
+"e":[],
+"em":"2026-12-25"
+},
 "e3:ii-inova-aesp-mostra-interdisciplinar-de-conhecimento-e-pratica-saberes-em-acao-educacao-tecnlogia-e-cuidado-para-transformar-vidas-813482":{
 "e":[],
 "em":"2026-12-03"
@@ -22688,6 +22738,10 @@
 "e3:ii-seim-seminario-de-educacao-inclusiva-e-matematica-816657":{
 "e":[],
 "em":"2026-12-09"
+},
+"e3:ii-sema-seminario-estadual-mestre-avaliador-818960":{
+"e":[],
+"em":"2026-12-25"
 },
 "e3:ii-semana-academica-fapaz-817344":{
 "e":[],
@@ -25130,6 +25184,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:karate-as-6-30h-segunda-e-quarta-818962":{
+"e":[],
+"em":"2026-12-25"
+},
 "e3:karina-40-anos-817992":{
 "e":[],
 "em":"2026-12-16"
@@ -27105,6 +27163,10 @@
 "e":[],
 "em":"2026-12-09"
 },
+"e3:na-praia-27-12-26-818963":{
+"e":[],
+"em":"2026-12-25"
+},
 "e3:na-rua-de-olho-pra-lua-805832":{
 "e":[],
 "em":"2026-12-03"
@@ -27346,6 +27408,21 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:neighbourhood-project-818959":{
+"e":[
+{
+"cidade":"Cubatão",
+"fim":"2027-06-13",
+"inicio":"2027-06-12",
+"local":"Parque Anilinas",
+"nome":"Neighbourhood Project",
+"tipo":"Curso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/neighbourhood-project-818959/"
+}
+],
+"em":"2026-12-25"
+},
 "e3:neon-caos-818583":{
 "e":[],
 "em":"2026-12-21"
@@ -27393,6 +27470,10 @@
 "e3:nexo-818050":{
 "e":[],
 "em":"2026-12-17"
+},
+"e3:nexo-818982":{
+"e":[],
+"em":"2026-12-25"
 },
 "e3:nexo-multidisciplinar-da-saude-809848":{
 "e":[],
@@ -28832,6 +28913,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:palestra-volta-as-aulas-818974":{
+"e":[],
+"em":"2026-12-25"
+},
 "e3:palestrante-em-educacao-fisica-814042":{
 "e":[],
 "em":"2026-12-03"
@@ -30228,6 +30313,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:qa-tayler-2412-818964":{
+"e":[],
+"em":"2026-12-25"
+},
 "e3:qual-a-importancia-de-se-falar-de-genero-e-sexualidade-na-saude-811877":{
 "e":[],
 "em":"2026-12-03"
@@ -30880,6 +30969,10 @@
 "e3:retiro-de-carnaval-2027-818380":{
 "e":[],
 "em":"2026-12-18"
+},
+"e3:retiro-de-carnaval-de-simonesia-818965":{
+"e":[],
+"em":"2026-12-25"
 },
 "e3:retiro-de-carnaval-guarabira-pb-2027-810633":{
 "e":[],
@@ -32613,6 +32706,10 @@
 "e3:seminario-participativo-vozes-da-comunidade-no-plano-museologico-do-museu-regional-de-caete-812008":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:seminario-ppgedv-2027-5-anos-818713":{
+"e":[],
+"em":"2026-12-25"
 },
 "e3:seminario-regional-de-atendimento-pre-hospitalar-e-emergencia-813115":{
 "e":[],
@@ -35081,6 +35178,10 @@
 "e":[],
 "em":"2026-12-18"
 },
+"e3:trilhao-do-gatim-818957":{
+"e":[],
+"em":"2026-12-25"
+},
 "e3:trilhas-818906":{
 "e":[],
 "em":"2026-12-24"
@@ -35258,6 +35359,10 @@
 "e3:universo-geek-bj-818594":{
 "e":[],
 "em":"2026-12-21"
+},
+"e3:universo-geek-bj-818980":{
+"e":[],
+"em":"2026-12-25"
 },
 "e3:universo-theia-815353":{
 "e":[],
@@ -37227,6 +37332,10 @@
 "e3:xiii-semana-preta-810580":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:xiii-seminario-interdisciplinar-818725":{
+"e":[],
+"em":"2026-12-25"
 },
 "e3:xiisimp_2027-796525":{
 "e":[],

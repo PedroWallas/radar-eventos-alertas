@@ -5441,6 +5441,10 @@
 "lat":-23.48701,
 "lng":-46.64465
 },
+"natal estrelado 2026|itupeva":{
+"v":2,
+"x":"2026-12-25"
+},
 "neo quimica arena|sao paulo":{
 "b":"Cidade Antônio Estêvão de Carvalho",
 "lat":-23.5445,
@@ -5620,6 +5624,11 @@
 "b":"Jardim Britânia",
 "lat":-23.42471,
 "lng":-46.77742
+},
+"parque anilinas|cubatao":{
+"b":"Vila Nova",
+"lat":-23.88671,
+"lng":-46.41881
 },
 "parque bruno covas pomar urbano|sao paulo":{
 "b":"Jardim São Luís",
