@@ -1,24 +1,5 @@
 [
  {
-  "id": "lollapalooza fora de interlagos quais shows paralelos ainda tem ingresso",
-  "titulo": "Lollapalooza fora de Interlagos: quais shows paralelos ainda têm ingresso?",
-  "fonte": "Site GLP4",
-  "fonteUrl": "https://glp4.com",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOak0wbkxPMWstVnN2YVZBTndySkl3ZEhYSnVwaHRZRjFGc1lJY1NGMWNGR1pWbWExdFlEbjJ0ZXRPRW1TWlBkU0JHdjIzWGM4WTlOakZEa2tTMTYwc1dzbGsxQTNKMFBEMHVfRWdGeG9iVEtubkp5aXNseDNlQ3lLeGhpeno3R1VudDh0VzlzVGRQWlJXNUpTYzdoc01rQQ?oc=5",
-  "publicado": "2026-12-08T21:50:09+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "festival Interlagos 2027",
-  "detectadoEm": "2026-12-08T22:31:08.684436+00:00",
-  "tags": [
-   "lolla",
-   "f-venda",
-   "l-interlagos",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "pre venda de ingressos para shows extras de sandy e junior comeca nesta terca 8",
   "titulo": "Pré-venda de ingressos para shows extras de Sandy e Junior começa nesta terça (8)",
   "fonte": "Repórter Diário",
@@ -28028,6 +28009,22 @@
    "trem",
    "chuva",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "iape e araioses olimpia fazem final em jogo unico com possibilidade de penaltis ",
+  "titulo": "IAPE e Araioses/Olímpia fazem final em jogo único, com possibilidade de pênaltis; veja todas as regras",
+  "fonte": "ge",
+  "fonteUrl": "https://ge.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQVF2YzJSbFl5VmJGSTlaVkNGbU5vdEtPTldCanhYZ212Z2FSUm9PcTc3WWFQMEpicHRQNjVOVl9sZmlnam5iRlVnT1piSHhGOTZNREZ1OUdhMTJ0dmVQWlRWMGRSQ1hSY25sTmtNcUZydU0tekwwcTM3N2x2THpWd1JqY1MybXZLQ2VKOUdrZlRpQzRSMHUwY1ptX2w0eWxaNVRYZl92aWVnaGVhcVl2bFhfWHVkeWRhUTFFU0dqOXFsR01RUFVrdFdOYktkajlEZGV0MmF6d0xLRUJkbUgybEY3bjZzSThWdTBmcUNGbVJKUdIBgAJBVV95cUxPd1hQZV9aREUwMnJCck5YeXkwbWZRYmlSN0JZdEgxcTlZb2ZQRU1DTE5rTlFVMWZDVGE0cnJWa1BhMGxGSkdoOTFkR3RYSThjSDFVd1dJN2d4cVRubkFtQV84U1BHQjFxNFk1TUdyMURIcVIyMVdRYTZGM09XWWN3NUhBSlhUb1BOa0pRUnEzRlh4VmhxcHBGUTRzZWVKUGlab2NLYlY5c3YxbmlCZzA5S0hSUTJKRGx0Y3NKTGJadmNaQkhtWllTR3ZlQTFKZ0hnQWhGeUVhcWVyWVowVWxWRHp2dG5QUmhvdFc1eDVoNDZ2bzlaWllEc2J2NEVER0ty?oc=5",
+  "publicado": "2026-12-24T12:30:36+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-25T23:20:49.773389+00:00",
+  "tags": [
+   "outros"
   ],
   "enviado": false
  }
