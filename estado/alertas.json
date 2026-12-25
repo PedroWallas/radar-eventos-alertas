@@ -1,24 +1,5 @@
 [
  {
-  "id": "lollapalooza brasil 2027 ingressos para os sideshows by flying fish de adela e g",
-  "titulo": "Lollapalooza Brasil 2027: ingressos para os Sideshows by Flying Fish de ADÉLA e Geese esgotam em menos de 10 minutos após a abertura das vendas",
-  "fonte": "Sopa Cultural",
-  "fonteUrl": "https://sopacultural.com",
-  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVGpLcDZDckc2a0xwTE1xa1VLclR4VWtiN2hvZy1tVnZvc21hM21uOExTTE1JdXZPcHdUV2lsR1V4eUhpSHRyTVFIbHY1enA3cnc5c1hqZ0ZjbHBwQVdGWWM3RDJxSDc2Y19fSVpoTElkNWUtUUp0bjBNTm1PZHAtSlo2QUZqVl9MT2ZSYWh2VDAyclB1RDhadmM0d0ZzeGl1RktHS0Y4V2dIbXN5ZzNWSkpVTWFMLUJqSFhRYlFaMTFUME1Tb1ByUnJlUlM4ZGFjOEtJNW9JNGlRS0dTYWNlSjFBbXZYQlEtRmRaM0pmWV9LdjQ1cE5vbHF2R0k?oc=5",
-  "publicado": "2026-12-08T16:40:22+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "final campeonato São Paulo 2027 ingressos",
-  "detectadoEm": "2026-12-08T17:21:20.803606+00:00",
-  "anuncio": true,
-  "tags": [
-   "lolla",
-   "f-venda",
-   "f-esgotado"
-  ],
-  "enviado": true
- },
- {
   "id": "fanbase apaixonada hyperpop e hits marcam show de underscores no primavera sound",
   "titulo": "Fanbase apaixonada, hyperpop e hits marcam show de Underscores no Primavera Sound SP 2026",
   "fonte": "escutai",
@@ -28030,6 +28011,26 @@
    "gratuito",
    "reveillon",
    "f-esgotado"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "cancelamentos e atrasos em guarulhos causam transtornos para passageiros",
+  "titulo": "Cancelamentos e atrasos em Guarulhos causam transtornos para passageiros",
+  "fonte": "InfoMoney",
+  "fonteUrl": "https://www.infomoney.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMjZ4ZW1xMndvZ2VZQk1VYUF6WjZWNllmdE12NTlES2ZMdUIwMVpYVWxvU1lEc3ZtaXVXYWxDTlk3UDhKTXZrRnY2MS1oZERwS3hGeHIwWWJ1UnNPTk9Ga0tOMnVySzl4N0tSblJWQWgxdGd6N0FyWWwxcW15aWk0SEdIVWdDZWRqVC1pN3AwcVBKOUlSY1JCZlVNTkhsY0MxMnZUZFRRMmxhc1VnWUHSAbMBQVVfeXFMUHgtNXlRLU1VMEFpNkFyYWtZcW9zZGtKX3cyTm5mU0ZCWVdZV3FXUEN1YTJkNkprVkhYeTc0RThHd05hdzRYcHowaV8yUUVHZDF4TFJ4bEJURlY2VzYxa0V0ZXNnWjNIbVNsSTh5QmNIXzViUWZ5Y3lYaENmWG5tU2JTbS1KY012YjV0RlpHbXYzQTZUazZZSUV3bHowV0VQcXFxeHZka3h6Q1RZRGlNaXI1cWs?oc=5",
+  "publicado": "2026-12-24T19:15:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2026-12-25T13:02:12.792022+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.infomoney.com.br/brasil/cancelamentos-e-atrasos-em-guarulhos-causam-transtornos-para-passageiros/",
+  "tags": [
+   "f-cancel",
+   "l-grandesp",
+   "outros"
   ],
   "enviado": false
  }
