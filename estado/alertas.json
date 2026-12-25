@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:congresso-nacional-da-associacao-brasileira-de-radiologia-odontologica-e-diagnostico-por-imagem-2027-09-29-355",
-  "titulo": "Congresso Nacional da Associação Brasileira de Radiologia Odontológica e Diagnóstico por Imagem · 29/09/2027 a 01/10/2027 · Expo Center Norte, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/congresso-nacional-da-associacao-brasileira-de-radiologia-odontologica-e-diagnostico-por-imagem-2027/",
-  "publicado": "2026-12-08T17:02:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T17:12:21.066850+00:00",
-  "evento": {
-   "nome": "Congresso Nacional da Associação Brasileira de Radiologia Odontológica e Diagnóstico por Imagem",
-   "inicio": "2027-09-29",
-   "fim": "2027-10-01",
-   "local": "Expo Center Norte",
-   "tipo": "Congresso",
-   "participantes": 1500
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-internacional-para-hotelaria-e-gastronomia-2027-10-09-3550308",
   "titulo": "Feira Internacional para Hotelaria e Gastronomia* · 09/10/2027 · Centro de Eventos São Luís, São Paulo",
   "fonte": "Visite São Paulo",
@@ -28053,6 +28033,25 @@
    "chuva",
    "obras",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "aquario de sao paulo ingressos e estacionamento",
+  "titulo": "Aquário de São Paulo, ingressos e estacionamento",
+  "fonte": "deeparrival.com",
+  "fonteUrl": "https://deeparrival.com",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2w4WUJqemdQYWxQS09pR0p6UjlSZlA5RmxRZExkcjJyazEyOEFmUkFSN0hUSXppSTB1R0dNNjVzbnd5QkFZV2l3VGFPaUpwMHo3bTV5bUNZU09acG9Tc2NOdkdGdmJqc2ZnUmE4dzFjbS1DQWxvd0l0Q2ZUbmtOcmE1N0taTEtQSElwdjZpaw?oc=5",
+  "publicado": "2026-12-25T07:38:50+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-25T08:41:59.240217+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
