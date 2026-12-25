@@ -1,41 +1,5 @@
 [
  {
-  "id": "natal encantado de barueri comeca com shows de jao e mariana fagundes programaca",
-  "titulo": "Natal Encantado de Barueri começa com shows de Jão e Mariana Fagundes; programação segue até dia 20",
-  "fonte": "Correio Paulista",
-  "fonteUrl": "https://correiopaulista.com",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZGJTZGM4YTVwVmdPNGFhd21vNmg5U05ySUQwZmRhZjFjM2RVaGlza1p5OEpseHhyWjR6MVljX3BtUFQ5Nm5iMVpGbnVnQ3FMRzlSQUJMUklaRFRpQ01ncU5ab2o1ZWNFV1FJMHVSX256cHBsdmp0UmpPN1pPUXlEUkFxS0wwQ2VBSTl0R2NBcy1RcnRrcGxuT01LUVBaVndrNk9pYmx0ZEFUcnQwTFVxU1ZRMkI5aDZuQ2wzX0JrYlZ3VGlFVWc?oc=5",
-  "publicado": "2026-12-08T18:51:08+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-12-08T19:00:35.884915+00:00",
-  "tags": [
-   "pop-br",
-   "natal",
-   "f-guia",
-   "l-grandesp"
-  ],
-  "enviado": true
- },
- {
-  "id": "xuxa reflete sobre criticas aos looks cavados de sua turne me taxaram de vulgar",
-  "titulo": "Xuxa reflete sobre críticas aos looks cavados de sua turnê: \"Me taxaram de vulgar\"",
-  "fonte": "O Tempo",
-  "fonteUrl": "https://www.otempo.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTFpKZE9VZGZReTM2ai1zVWs2WXhaNUI3OFFRU2RTazhHamNhdjAzZmFCSVpjZTd0bXNleVREME9IY1ZLUUxWRkZRM2FwOWZmSkVZRHU4X1IwZ1VlejUyTHlqRWhrUzR0dWpQMXpHMmp5b0Mta2U3bVdvWE9NLXhmYXo0T2IybzhDUU1yanFMRF9lVmowblk4Y1JWMVRtTzVyY0JJV0Nrd2RtUUVIVlVoeEVzOXB1bTh1SmF3S0NhZzdkY1JGU1FBXzl3?oc=5",
-  "publicado": "2026-12-08T18:59:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-08T19:12:01.360135+00:00",
-  "artista": "Xuxa",
-  "tags": [
-   "pop-br"
-  ],
-  "enviado": true
- },
- {
   "id": "rio jungle fight 158 tem ingresso gratis no riocentro e dois cinturoes em 12 de ",
   "titulo": "Rio: Jungle Fight 158 tem ingresso grátis no Riocentro e dois cinturões em 12 de dezembro - ABIH-RJ",
   "fonte": "ABIH-RJ",
@@ -28034,6 +27998,42 @@
    "classica",
    "natal",
    "f-cancel",
+   "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "a musa de tigresa volta a cantar caetano zeze motta anuncia dois shows em sao pa",
+  "titulo": "A musa de Tigresa volta a cantar Caetano: Zezé Motta anuncia dois shows em São Paulo",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMWQzTmxPUUJub0drNnVSYXNkOF9HYkhJNHhYVHBuWjdlUUZOaktCWGtEXzNGeE5aVUdRQ3Y4UVUycHJBNzZoQVJhY0cwS3F6OENfY2hBUmVVelJRVjBfSS1rOVgzMHAzdHlpQ1NOdTFLTWNPaDEwNjN0YTRIWHpLZjlDZU5RQXVLbHFtLV8yZzhzQjJzcUotaExQSjRSQU1ZbU94em1vOXJxNUct?oc=5",
+  "publicado": "2026-12-25T15:32:03+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-25T15:40:51.016875+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-br",
+   "f-anuncio",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo tera 2 jogos no abc durante o paulistao 2027",
+  "titulo": "São Paulo terá 2 jogos no ABC durante o Paulistão 2027",
+  "fonte": "ABCD Jornal",
+  "fonteUrl": "https://abcdjornal.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTVVwVzFLZHUzTjllWnBMYXJVdHVldWg0TklXaHRUblRKVkhGa2YyQzZneUI0V3RrSjRNU2MyQmZHMVRyd1A3UVhiNDhSTlNJeEVhR2NLenRHaC1VRWRza3RqLU94Nm84Y3lma3VIWC1jOHVZaUwwc3N3VXlTXzFEZ2U3ZzNlM0RoZHQtTmgwbEk3WGRXOFVwZXUxOVZWMWU0czgwUzNmMDRiSkJt0gGyAUFVX3lxTE5oc0RBeWkzWDdqY19RUnJ5c2tIdTFUUFhlMEZSM1VPTEMzc0tYeDdsSm1YbEFwLU1kWmNtVjdDZkZDa2lGVDQzMndSczF2UktwakF4VUxRRGM1SGhGOUNzMHJ4QTNhOWplRlVQSl9UWHJoU1RXcGdLLTRzRDVPSVJLVjBBVkdwcXNOZjB2UnNLRUpoSEw5OG9aWjVQY0JDdFdJNENKSldLaTd5SktmeGZYVWc?oc=5",
+  "publicado": "2026-12-25T14:49:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-25T15:41:06.054633+00:00",
+  "tags": [
+   "futebol",
    "l-grandesp"
   ],
   "enviado": false
