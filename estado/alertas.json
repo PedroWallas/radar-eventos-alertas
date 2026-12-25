@@ -1,24 +1,5 @@
 [
  {
-  "id": "primavera sound sao paulo 2026 com headliners a altura festival ainda precisa ac",
-  "titulo": "Primavera Sound São Paulo 2026: com headliners à altura, festival ainda precisa acertar o ritmo",
-  "fonte": "Music Non Stop",
-  "fonteUrl": "https://musicnonstop.uol.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wdXF6RHBiMUU3Y3BqVV9CdU1raGtoQWNnSUsteWFJaW1KV29PYllEMWVHcFNEeDZqQzBpUkF0RnNHQVpWYnlWWUItVkp0blJVVkNuOTl3enZtZ25IQVAxSGhZcEhKc3pCbXQzdzg0eVNRd1FpMGVfY0VB0gF_QVVfeXFMTU93d2wtZXhUTUtWZU5GUVFRUFQ3N0Y5MEc4WmZGWHNpQlZyMThpNDlqSDVoWXNVbWhBOHZKQnRFdFVEdmFvTjM4SG9TUHhMZXNYNm5BS3R0UDJ1SVlHRHpadzRBRVdwMUYxYzhVcGpBUlplVS1vdUFXeUZNUnpadw?oc=5",
-  "publicado": "2026-12-08T13:01:07+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival gastronômico São Paulo 2027",
-  "detectadoEm": "2026-12-08T17:21:45.650570+00:00",
-  "tags": [
-   "primavera",
-   "festival-musica",
-   "f-atracoes",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "sp house tera shows e debates no sxsw 2027",
   "titulo": "SP House terá shows e debates no SXSW 2027",
   "fonte": "www.correiodamanha.com.br",
@@ -28032,6 +28013,25 @@
    "corrida",
    "turismo-sp",
    "l-ibirapuera"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "voo cancelado em guarulhos 5 direitos para cobrar ja",
+  "titulo": "Voo cancelado em Guarulhos: 5 direitos para cobrar já",
+  "fonte": "NCNews",
+  "fonteUrl": "https://ncnews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CSDVHTHVNYnlsb2FlS0VtT0owRFFlOUt2OU82YVFEend0LU5LNlppaGQwODcxbHhNMk12aktNSWtGdm41Z0ozVmMzaDBTVFJUMlZFMDhud21ZLU1fampQeDNudTVPd18yMUxOWg?oc=5",
+  "publicado": "2026-12-25T12:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "aeroporto de Guarulhos parceria hotel",
+  "detectadoEm": "2026-12-25T14:51:21.013227+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "aeroporto",
+   "f-cancel",
+   "l-grandesp"
   ],
   "enviado": false
  }
