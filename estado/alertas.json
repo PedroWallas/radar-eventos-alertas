@@ -1,44 +1,5 @@
 [
  {
-  "id": "ilha ecomax anuncia luan santana nattan e ze vaqueiro no verao 2027 pre venda co",
-  "titulo": "Ilha Ecomax anuncia Luan Santana, Nattan e Zé Vaqueiro no verão 2027; pré-venda começa nesta terça (8)",
-  "fonte": "Portal 98 FM Natal",
-  "fonteUrl": "https://98fmnatal.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbUtOUEcwWXZxbkpJUURZVWRlbXIwTFlMNTRyM3NtRUFwbl9OZDN3VkswUTZ0bktOTlQwWFgxcnBzQWlCeDF0alplemNoUWFEcDhvWDRiaUJZRW0ybXBvOHJCN3ZhYWd0bGNFcldfZ2dXZ2QtTVVtZGR1VkRHWmFsN1k5OG1CbHhwaEVQbXN4d3B2VWxXNXZESmViYnpuZzcxN2c?oc=5",
-  "publicado": "2026-12-08T21:28:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-08T21:43:00.295637+00:00",
-  "artista": "Luan Santana",
-  "tags": [
-   "sertanejo",
-   "nordeste",
-   "f-anuncio",
-   "f-venda"
-  ],
-  "enviado": true
- },
- {
-  "id": "agenda:thiaguinho-25-anos-2027-04-17-3550308",
-  "titulo": "Thiaguinho 25 Anos · 17/04/2027 · Mercado Livre Arena Pacaembu, São Paulo",
-  "fonte": "Ticketmaster",
-  "link": "https://www.ticketmaster.com.br/event/thiaguinho-25-anos-sao-paulo",
-  "publicado": "2026-12-08T21:52:18+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T22:02:01.949816+00:00",
-  "evento": {
-   "nome": "Thiaguinho 25 Anos",
-   "inicio": "2027-04-17",
-   "fim": "2027-04-17",
-   "local": "Mercado Livre Arena Pacaembu",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feijoada-de-jorge-3-edicao-by-frimesa-2026-12-20-3550308",
   "titulo": "Feijoada de Jorge 3 Edição by Frimesa · 20/12/2026 · Varanda Estaiada, São Paulo",
   "fonte": "Ticket360",
@@ -28035,6 +27996,40 @@
    "aeroporto",
    "f-cancel",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "30e no pacaembu o que pode mudar para quem produz shows",
+  "titulo": "30e no Pacaembu: o que pode mudar para quem produz shows",
+  "fonte": "Música & Mercado",
+  "fonteUrl": "https://musicaemercado.org",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40UWplTWRHVFNMMGhXa212Q1VBS0xKTl92UXZyRXAzMXdfYkFGVWxVeVBycjZUdmZ3UU84eExIT1ZPVzhKWWlkM3ZhZUZvY2txMDUteEdTR3RlcDJQRC1sMVFuejhNYi0tRk56LWJEZmU?oc=5",
+  "publicado": "2026-12-25T13:28:03+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Nubank Parque",
+  "detectadoEm": "2026-12-25T22:51:06.180883+00:00",
+  "tags": [
+   "l-pacaembu",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "claudia leitte leva turne intemporal ao vivo rio com show intimista e conexao pr",
+  "titulo": "Claudia Leitte leva turnê “Intemporal” ao Vivo Rio com show intimista e conexão próxima com o público",
+  "fonte": "Diário da Guanabara",
+  "fonteUrl": "https://dgrj.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY3lrSm4zWmZqLXJYNHdjXzBfVHJJbUVGcXZnbVI1WlpNZmNjOGtJa0Z0QjFlT1hFWXpDWkk0TFUwenFKLXFwdlg5N2ZXaEJHTXdpdW5RMHJoNjVyaGxTUlpCYVpRdmRQd05QRGdEcXBjRXFKSGlFckc1RGM0M1hDSFptQ1d1bDRDd29RRzUweXVsNHlndXltbUFXc0MtNGw0M2NvdXhNM0lBaDgzUEhnQnBvRFkyUzhYYmx1R1VjUDJNcDc3b29oR0owTnJNdENLbzVWOUhYZ3N0QQ?oc=5",
+  "publicado": "2026-12-25T09:52:03+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Claudia Leitte\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-25T22:52:20.242332+00:00",
+  "artista": "Claudia Leitte",
+  "tags": [
+   "nordeste"
   ],
   "enviado": false
  }
