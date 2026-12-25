@@ -1,24 +1,5 @@
 [
  {
-  "id": "gorillaz no primavera sound sp show sob chuva vira celebracao",
-  "titulo": "Gorillaz no Primavera Sound SP: show sob chuva vira celebração",
-  "fonte": "Moodgate",
-  "fonteUrl": "https://moodgate.com.br",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXVXMVVuX1ZwbnRyQ0JzMkpQV0tnbjYzZ3RKemNTbGtaSWpNeEYwY3BxRV83T1ZWemwtTnUyZ2ZNcEdsRGRjeG5UeW9oRTBsejdHTnRnamNzdXQtanF6R3lxUlJQd3ZScHdoVG1kTUhvS1VONHAyV3FRX1ZrVnR3Y2JNRHgxZms?oc=5",
-  "publicado": "2026-12-07T19:58:38+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Primavera Sound São Paulo 2027",
-  "detectadoEm": "2026-12-08T21:41:41.965741+00:00",
-  "tags": [
-   "primavera",
-   "chuva",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "sp lanca 4a edicao da sao paulo house no festival sxsw 2027 e coloca pessoas no ",
   "titulo": "SP lança 4ª edição da São Paulo House no festival SXSW 2027 e coloca pessoas no centro da programação",
   "fonte": "bra1.com.br",
@@ -28035,6 +28016,23 @@
   "detectadoEm": "2026-12-25T21:32:33.192536+00:00",
   "tags": [
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "cuca abre o jogo sobre situacao de rollheiser no santos falta uma sequencia de j",
+  "titulo": "Cuca abre o jogo sobre situação de Rollheiser no Santos: \"Falta uma sequência de jogos\"",
+  "fonte": "Bolavip Brasil",
+  "fonteUrl": "https://br.bolavip.com",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTEFUUWNBb0lqUFNveFRvQUZSWW9BdndfUmY3X3ZyVDhaZlpLajBZcXdyRmJSUFZLQThVTlNTUnBSZWh0Z0ZGcDB3amZaczAwazZkczhTeVFTTE9JVWJVVk91VDhQSkE0UEt1aXN6Y2NtWGd1VFpyb2FqYkQzNHFrQjl3?oc=5",
+  "publicado": "2026-12-25T16:34:18+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-25T21:41:45.990858+00:00",
+  "tags": [
+   "l-santos",
+   "esporte-outros"
   ],
   "enviado": false
  }
