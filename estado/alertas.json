@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:congresso-brasileiro-opme-dmi-para-auditores-em-saude-2027-09-17-3550308",
-  "titulo": "Congresso Brasileiro OPME/DMI para Auditores em Saúde · 17/09/2027 a 18/09/2027 · Blue Tree Premium Morumbi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/congresso-brasileiro-opmedmi-para-auditores-em-saude-2027/",
-  "publicado": "2026-12-08T17:02:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T17:12:21.057369+00:00",
-  "evento": {
-   "nome": "Congresso Brasileiro OPME/DMI para Auditores em Saúde",
-   "inicio": "2027-09-17",
-   "fim": "2027-09-18",
-   "local": "Blue Tree Premium Morumbi",
-   "tipo": "Congresso",
-   "participantes": 600
-  },
-  "enviado": false
- },
- {
   "id": "agenda:congresso-nacional-da-associacao-brasileira-de-radiologia-odontologica-e-diagnostico-por-imagem-2027-09-29-355",
   "titulo": "Congresso Nacional da Associação Brasileira de Radiologia Odontológica e Diagnóstico por Imagem · 29/09/2027 a 01/10/2027 · Expo Center Norte, São Paulo",
   "fonte": "Visite São Paulo",
@@ -28052,6 +28032,26 @@
   "detectadoEm": "2026-12-25T06:30:47.447079+00:00",
   "tags": [
    "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "mp da 15 dias para sp explicar r 4 6 bilhoes em obras de enchentes",
+  "titulo": "MP dá 15 dias para SP explicar R$ 4,6 bilhões em obras de enchentes",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS0hYcDRnaHM5dUVqcDg0NDNlYWFfY0RoX002LWpvSE14bzJaZ2pFaU9oaXh6cVptelpFV0RfZWRkYm4xeUpZRDJ5Zk9jbG5CTE01ZklNNGc1dTlPd2JNVzNnbFJ4bEI4YjZ3c3NRdWpTbFVJbnhXNF9HTjFfN2hFRTYwbHZjNzk2N051aUk1RWVlY09tTlp5X1d4Y2IwaldnZS1KVmV6YzhobkpaWmkzdQ?oc=5",
+  "publicado": "2026-12-25T07:30:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-25T07:40:56.821370+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/colunas/bruno-luiz/mp-da-15-dias-para-sp-explicar-r-46-bilhoes-em-obras-de-enchentes",
+  "tags": [
+   "chuva",
+   "obras",
    "l-capital"
   ],
   "enviado": false
