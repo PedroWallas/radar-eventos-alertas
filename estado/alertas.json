@@ -1,23 +1,5 @@
 [
  {
-  "id": "sp lanca 4a edicao da sao paulo house no festival sxsw 2027 e coloca pessoas no ",
-  "titulo": "SP lança 4ª edição da São Paulo House no festival SXSW 2027 e coloca pessoas no centro da programação",
-  "fonte": "bra1.com.br",
-  "fonteUrl": "https://www.bra1.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUjh5YkVWQWVXSjNva2tfTGstWC1FTTVCeDVSclRVcFdvTWxlV3RfNmhfOXhhSElBUFl1aHF0T0dKTzB5OVRJOWlaUENsM2d0OHVPeUNXT2tETENTRmE5OGNGY1RlX1ExWjBoZjlnVFNMbkF5aGFmRExLdmswbzF3bnN4OXZ5Tkd5SmhTNjlUVXluYTBqZFpvUzV6V3NZb3VqWjVMUXlfRVhFMXpQaEt4MktaU0dleVZBS3JZMkl2MUZ4YkdWam16eWhwMEx2TlAwT3ExbURSU08?oc=5",
-  "publicado": "2026-12-08T21:10:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival São Paulo 2027",
-  "detectadoEm": "2026-12-08T21:41:43.633363+00:00",
-  "tags": [
-   "f-guia",
-   "festival-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "mauricio manieri leva a turne classics ao qualistage",
   "titulo": "Maurício Manieri leva a turnê Classics ao Qualistage",
   "fonte": "Jornal O Fluminense",
@@ -28033,6 +28015,23 @@
   "tags": [
    "l-santos",
    "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "corinthians tem tres jogos em sorocaba para buscar vaga no mata mata da copinha ",
+  "titulo": "Corinthians tem três jogos em Sorocaba para buscar vaga no mata-mata da Copinha 2027",
+  "fonte": "brasileirao.com.br",
+  "fonteUrl": "https://www.brasileirao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4R2hKNTgwcUR5TFRtakt5QlpKNUZILWNlT000cHNSWVJ3c0JoMjZQMnhxZnlMMFMzWGVmTURobG1rdmxlR3hxUnl3Yk8wX1V6SzBqdTFQY0k2U2FHN3ZncEFXWFJuVmdha1FLZ0lURQ?oc=5",
+  "publicado": "2026-12-25T15:27:53+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Neo Química Arena 2027",
+  "detectadoEm": "2026-12-25T22:02:01.216908+00:00",
+  "tags": [
+   "futebol",
+   "l-interior"
   ],
   "enviado": false
  }
