@@ -1,21 +1,5 @@
 [
  {
-  "id": "chuva em olimpia segue com trovoadas ate quinta feira 10",
-  "titulo": "Chuva em Olímpia segue com trovoadas até quinta-feira (10)",
-  "fonte": "Diário de Olímpia",
-  "fonteUrl": "https://leonardoconcon.com.br",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV1VpVmF3SjM5dkI1S29GUXEyaGs0MGN1eUpIVVJGMlh4eTA4cXJOQTQ4U3BXTnJ1MUY2N2FfRXBZQTRhY1dhOEtFcFVCZkxYTldUVW03bmxNZ3JudXlhRllERXZzaElBQnR3am9hd2d2amxLUGduODNMUW05WDlCMg?oc=5",
-  "publicado": "2026-12-08T21:54:56+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show São José do Rio Preto 2027",
-  "detectadoEm": "2026-12-08T22:11:15.999498+00:00",
-  "tags": [
-   "chuva"
-  ],
-  "enviado": true
- },
- {
   "id": "lollapalooza fora de interlagos quais shows paralelos ainda tem ingresso",
   "titulo": "Lollapalooza fora de Interlagos: quais shows paralelos ainda têm ingresso?",
   "fonte": "Site GLP4",
@@ -28024,6 +28008,26 @@
   "tags": [
    "feira",
    "saude"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "alagamento em trilhos afeta circulacao de trens da linha 7 rubi em sao paulo vej",
+  "titulo": "Alagamento em trilhos afeta circulação de trens da Linha 7-Rubi, em São Paulo; veja vídeo",
+  "fonte": "O GLOBO",
+  "fonteUrl": "https://oglobo.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON3hfcnV1czY3X29ySkx4R3JPUkFEaEt6ck1xS1RoTXp5bXpQeHhneDEzSHZWaERJSzdKbjRjLTFJYzdqYzZSZ3h3dlhWMTNQOUpzcFdRZkFVVzBjaTZaTW9ZSlNhMW9lVEgxaGtUc2JVV3NndFQ0WmNzYlJibWtCb2lWa3pmX0stY0dBTkNTYXR0SEtRVXd1b0FqUkJPcnFNVnByYzg3OFZrSkZBQ3lBNGJYSTFOUWQwbWY1cm01ZllXMlRlbFBB0gHWAUFVX3lxTFBVV3EtS3ZwMmxlS2JTb1Qzak1UTzU0U3VpTkNuX3VjaXdKVjZQTTVZeXhnNkp1dFM2dngxLXZuQkNkSXgzcXJVSkJoY0hBWUFLV212OE1LRlRfajllSlY2REtWUTJhaVZLem56R1laU3kydjFWblFFaDhUS2VPanpCeUhiaGdRYjNfemVWNlBwWUlENW5tQ3NnU1RGRHB3TFkzVXdVN1NOTTlYVDdaQndaZnFqOEl5amNNYmxVdE9Zc2JLdGc3OE5kMDA1RGpyYldVdHdieGc?oc=5",
+  "publicado": "2026-12-25T22:02:45+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-25T23:11:11.398559+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://oglobo.globo.com/brasil/sao-paulo/noticia/2026/12/25/alagamento-em-trilhos-afeta-circulacao-de-trens-da-linha-rubi.ghtml",
+  "tags": [
+   "trem",
+   "chuva",
+   "l-capital"
   ],
   "enviado": false
  }
