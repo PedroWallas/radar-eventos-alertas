@@ -1,23 +1,5 @@
 [
  {
-  "id": "fanbase apaixonada hyperpop e hits marcam show de underscores no primavera sound",
-  "titulo": "Fanbase apaixonada, hyperpop e hits marcam show de Underscores no Primavera Sound SP 2026",
-  "fonte": "escutai",
-  "fonteUrl": "https://escutai.com",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JaVhpMVdscENIaDRYVTN5S0YtVnNoNXZFaVpXSGZhdkNqLXB2WDhXREp0N0RkZ3gzM1h2bGJFT3k5WGZTcUxyQllaS1ZuMkZZQkVtTjJsaHhGWTV4TFYzU2U0M3FMQlE4SzJHZV8tSy0?oc=5",
-  "publicado": "2026-12-08T03:24:51+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "exposição imersiva São Paulo estreia",
-  "detectadoEm": "2026-12-08T17:21:37.053248+00:00",
-  "tags": [
-   "primavera",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "primavera sound sao paulo 2026 com headliners a altura festival ainda precisa ac",
   "titulo": "Primavera Sound São Paulo 2026: com headliners à altura, festival ainda precisa acertar o ritmo",
   "fonte": "Music Non Stop",
@@ -28031,6 +28013,25 @@
    "f-cancel",
    "l-grandesp",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "expo da sao silvestre espera receber 100 mil visitantes no ibirapuera",
+  "titulo": "Expo da São Silvestre espera receber 100 mil visitantes no Ibirapuera",
+  "fonte": "Terra",
+  "fonteUrl": "https://www.terra.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSERXTWk2YmdEQTZBclJESlRPY3BXTjZueTNLVjhiVmNSYUdqdE03VGRIZnRVaHNCRVRFMkdQNlRBRHBVWlowaEgyTndZMENBdm80REtYWDhrMUVpUmZKODdadmlsd1FmSHlZSG5lUER1djlveFB6Z0xjVzZTaWlPeEt2SU83OW9uMWRxSnhBLV9fS0lDYVAtY3lmNGN1X2tqQUpRTWhTa3o2c3lYbGN4WlNORjdWRnVmSWpYUkhRQ3UtNm5wM2ZVOWtCcWRLRUxxQWdfdXNMQ3lPTWlVZV9nMDI2a2tMb2lZZmRKc3N0TzRha2VWemlOVjNiRHU?oc=5",
+  "publicado": "2026-12-25T14:02:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "feira São Paulo Expo 2027",
+  "detectadoEm": "2026-12-25T14:41:06.293712+00:00",
+  "linkReal": "https://www.terra.com.br/vida-e-estilo/partiu-correr/expo-da-sao-silvestre-espera-receber-100-mil-visitantes-no-ibirapuera,5390fff1680a52beb4354eed88424633iam5ce2d.html",
+  "tags": [
+   "corrida",
+   "turismo-sp",
+   "l-ibirapuera"
   ],
   "enviado": false
  }
