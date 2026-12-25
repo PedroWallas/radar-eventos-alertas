@@ -1,22 +1,5 @@
 [
  {
-  "id": "mauricio manieri leva a turne classics ao qualistage",
-  "titulo": "Maurício Manieri leva a turnê Classics ao Qualistage",
-  "fonte": "Jornal O Fluminense",
-  "fonteUrl": "https://ofluminense.com.br",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZW5DcERfVWJha1hDbW1aQlE5SG9GdV9XekVQNE82bE5ZWUFjUG4wRXZ4aWFhMnFacy1WR045Q3k4SDRPcjRnMk01MlNaWmZVbUNpZzNKbHl6U0Z0VVV5S2tCTzFwd2xEWWhkWHlOWThWQl9DT1NPNzAwMV9LT0NpMlZ4WFg?oc=5",
-  "publicado": "2026-12-08T19:45:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Maurício Manieri\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-08T21:41:49.514168+00:00",
-  "artista": "Maurício Manieri",
-  "tags": [
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "ilha ecomax anuncia luan santana nattan e ze vaqueiro no verao 2027 pre venda co",
   "titulo": "Ilha Ecomax anuncia Luan Santana, Nattan e Zé Vaqueiro no verão 2027; pré-venda começa nesta terça (8)",
   "fonte": "Portal 98 FM Natal",
@@ -28032,6 +28015,26 @@
   "tags": [
    "futebol",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "vou passar o natal no aeroporto o caos no aeroporto internacional de sao paulo e",
+  "titulo": "'VOU PASSAR O NATAL NO AEROPORTO' | O caos no Aeroporto Internacional de São Paulo, em Guarulhos, vai fazer passageiros passarem a noite de Natal no aeroporto ou dentro do avião. A operação foi afetada por atrasos e cancelamentos de voos nest",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBleU5mNUtBcnRSWDZqRWhENURFdnpwSDRwQ2pmWE01TzBiSm9Ec2pVX0t3aHVUTmlteEJEUm53RXNqR3FqSTRMX0ZNNDM5elVIekE?oc=5",
+  "publicado": "2026-12-25T20:57:26+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "aeroporto de Guarulhos parceria hotel",
+  "detectadoEm": "2026-12-25T22:21:20.662775+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "natal",
+   "aeroporto",
+   "f-cancel",
+   "l-grandesp"
   ],
   "enviado": false
  }
