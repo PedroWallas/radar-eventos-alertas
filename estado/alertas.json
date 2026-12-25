@@ -1,25 +1,5 @@
 [
  {
-  "id": "quiet riot marca show extra em sp em 2027",
-  "titulo": "Quiet Riot marca show extra em SP em 2027",
-  "fonte": "89 A Rádio Rock",
-  "fonteUrl": "https://www.radiorock.com.br",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGc4UzJrZHNxMnVuZ1NpYXY3TzQ3Sm1rQVh2X29mcjdST2FieDFQU0Q1TnVSb2FRdklWRF9udHBLUXVpVjFvM2c2aG5mQXU5cW1uVUl5eFpDb2ZXTVlVMVJYWGxLT21IQVVrRmV0RUlyM3l4Z2wyTGFMbU80azVDX3FETGdhblg4UnNqS1R2ckpWUVpnWmc?oc=5",
-  "publicado": "2026-12-08T20:54:46+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-08T21:00:43.712866+00:00",
-  "tipoAlerta": "mudanca-data",
-  "anuncio": true,
-  "tags": [
-   "f-extra",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "sao jose dos campos escolhe a corte do carnaval 2027 neste sabado 12 com show e ",
   "titulo": "São José dos Campos escolhe a Corte do Carnaval 2027 neste sábado (12) com show e escolas de samba",
   "fonte": "Costa Norte",
@@ -28039,6 +28019,25 @@
    "teatro",
    "f-venda",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "capital inicial em rio branco promocao de natal da ate r 60 de desconto na compr",
+  "titulo": "Capital Inicial em Rio Branco: promoção de Natal dá até R$ 60 de desconto na compra de ingressos",
+  "fonte": "A Gazeta do Acre",
+  "fonteUrl": "https://agazetadoacre.com",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdWFMOTVBVVo1bGl0MlE1UGh0ZVlkVmxDb1hXTFFKU1laWXBxVzZueG4xcVNTdUhGci1fYmJrSHRoTWRONkN4WXlDeGtPemY0V2s0VG9xYmEyalh0RlN6U2dQS2k2WE9tZkszYkIycHRGNmczVmVuQjg0T0hPZ3psblZBcmhnelVkeHM2UUJ5UXZiZGVVUEI1WUVuWXZQTTFwb20tOG5IYkY2VzF0eWtZNTNRMjBUNmlTbHg2cjNLREhmWmwzTnVoVndoMmxMVFRlOFJLdVBVdEpzZGtZ?oc=5",
+  "publicado": "2026-12-25T16:58:45+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Capital Inicial\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-25T17:54:16.018013+00:00",
+  "artista": "Capital Inicial",
+  "tags": [
+   "rock",
+   "natal",
+   "f-venda"
   ],
   "enviado": false
  }
