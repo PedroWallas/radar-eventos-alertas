@@ -1,23 +1,5 @@
 [
  {
-  "id": "banda djavu faz show gratuito no aniversario de 67 anos de diadema nesta terca 8",
-  "titulo": "BANDA DJAVÚ FAZ SHOW GRATUITO NO ANIVERSÁRIO DE 67 ANOS DE DIADEMA NESTA TERÇA (8)",
-  "fonte": "TV São Bernardo",
-  "fonteUrl": "https://tvsaobernardo.com",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd05BRFJjOWRMaWFLVXUzNWJnbFlobnhsNFFsQXNkZlpDaGozZ3B2cS1rcmZ3YTlyWGxOVm01S00zOVRjdlhaVHlJU252T1BSMk8ycWxrY0gzc2NMelNMZTNzd2JWaTJhNC1yQ0E3TTlNUzZUYTB3UHE0Q3FPRUxhRVVhQlNKZm1lZm5fdTNEVXZLZGgxVW1DaWpIYk5iX3FQNzRiSVN3WWxsMEE?oc=5",
-  "publicado": "2026-12-08T20:49:52+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show São Bernardo do Campo 2027",
-  "detectadoEm": "2026-12-08T21:21:33.392534+00:00",
-  "tags": [
-   "show-gratis",
-   "gratuito",
-   "l-grandesp"
-  ],
-  "enviado": true
- },
- {
   "id": "fim de ano em ubatuba festival gratuito tera cerca de um mes de shows e festa da",
   "titulo": "Fim de ano em Ubatuba: festival gratuito terá cerca de um mês de shows e festa da virada",
   "fonte": "Costa Norte",
@@ -28038,6 +28020,23 @@
    "circo",
    "f-venda",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "o classico da 2a rodada do paulistao 2027 entre portuguesa x sao paulo com mando",
+  "titulo": "🏟️ O clássico da 2ª rodada do Paulistão 2027 entre Portuguesa x São Paulo, com mando da Lusa, será disputado na Arena Inamar, em Diadema. A Portuguesa também mandará outros três jogos da primeira fase do estadual na Arena Inamar, contra Mirass",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QRU5ZR1I1dW9teUlpT28zYUk1aTQwVmJudldsTXVQOWpxMXhWN0FTaVFRcklXODNIRVVFUzFIeFd0bVVSeXlkanFCaUpPZWd1a1E?oc=5",
+  "publicado": "2026-12-25T20:00:24+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "campeonato e-sports São Paulo 2027",
+  "detectadoEm": "2026-12-25T20:12:26.679912+00:00",
+  "tags": [
+   "futebol",
+   "l-grandesp"
   ],
   "enviado": false
  }
