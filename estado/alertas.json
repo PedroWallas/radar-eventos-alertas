@@ -1,23 +1,5 @@
 [
  {
-  "id": "backstreet boys anunciam shows em 2027 mas ainda nao tem previsao de voltar a am",
-  "titulo": "Backstreet Boys anunciam shows em 2027, mas ainda não têm previsão de voltar à América do Sul",
-  "fonte": "96FM Bauru",
-  "fonteUrl": "https://96fmbauru.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjhkWGlRWTc1RGdWWTNJZzQ4endCeHcxMUdCMHNUVW5jTjFWbFhWdkxqaXZoRUpiWV9Wb0hZeWFLRGpUNHQ4azAxYUMzeURxZHZtS1FRbjJDMlROd1psZHJCWTB1aEhuYlUwZE5IeDN5YWVKZnFsdEZQWk44ZFlGUmFsN19SazdOODd5dE1oZ3NiZ3BHQ3NlcHhCVjNVbVJzeXE5MUpUWjBZbk5qMmw0VWhPYjBHbnZ0?oc=5",
-  "publicado": "2026-12-08T19:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Bauru 2027",
-  "detectadoEm": "2026-12-08T19:41:27.296649+00:00",
-  "anuncio": true,
-  "tags": [
-   "pop-inter",
-   "f-anuncio"
-  ],
-  "enviado": true
- },
- {
   "id": "lulu santos anuncia novo projeto com shows no rio e em sao paulo em 2027",
   "titulo": "Lulu Santos anuncia novo projeto com shows no Rio e em São Paulo em 2027",
   "fonte": "Gshow",
@@ -28037,5 +28019,24 @@
   ],
   "enviado": false,
   "naFila": true
+ },
+ {
+  "id": "queremos anuncia show do kokoroko em sao paulo",
+  "titulo": "QUEREMOS! ANUNCIA SHOW DO KOKOROKO EM SÃO PAULO",
+  "fonte": "onstage.mus.br",
+  "fonteUrl": "https://onstage.mus.br",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWXNaNUcwYm1xclpQZHZlNUZrMjBJc19feTNObC1WVl80ZnRYYVE5dHZWMHpRT3doSmJpYWl3bG1rcUVJVmt5VXNJbGVWZVpwM19DcEtqYzg2UHByaGctN29YY1RvNlpaVGVVRWFXV1lWZ2Z6VFVKVGdaUVN4aTN0ZXJPcjc?oc=5",
+  "publicado": "2026-12-25T16:08:22+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-25T16:10:47.875083+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-anuncio",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
  }
 ]
