@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:forum-de-estrategias-em-compras-2027-06-15-3550308",
-  "titulo": "Fórum de Estratégias em Compras · 15/06/2027 a 16/06/2027 · Blue Tree Premium Morumbi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/forum-de-estrategias-em-compras-2027/",
-  "publicado": "2026-12-08T17:02:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T17:12:21.038550+00:00",
-  "evento": {
-   "nome": "Fórum de Estratégias em Compras",
-   "inicio": "2027-06-15",
-   "fim": "2027-06-16",
-   "local": "Blue Tree Premium Morumbi",
-   "tipo": "Fórum",
-   "participantes": 200
-  },
-  "enviado": false
- },
- {
   "id": "agenda:forum-de-praticas-em-s-op-e-ibp-supply-chain-2027-08-10-3550308",
   "titulo": "Fórum de Práticas em S&OP e IBP _Supply Chain · 10/08/2027 a 11/08/2027 · Blue Tree Premium Morumbi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -28060,6 +28040,22 @@
   "tags": [
    "chuva",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "mis realiza show em homenagem aos 80 anos de david bowie",
+  "titulo": "MIS realiza show em homenagem aos 80 anos de David Bowie",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xMEVDejJWNFg4ajdrZF9wSUNIOUpVb3NvVjdsV1FadzNNMHc1R1d2WFAwTEVOa29PU0Y2S3RUMWFpbVgzbldablBNOXhtTUprWTRtQXlNczlwSFE5bzdOQ2NLdlpqSHA1bmkxUnlGZDZsZWtFcExGX0FMZw?oc=5",
+  "publicado": "2026-12-24T11:45:05+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "musical estreia São Paulo 2027",
+  "detectadoEm": "2026-12-25T06:02:45.814284+00:00",
+  "tags": [
+   "show-outros"
   ],
   "enviado": false
  }
