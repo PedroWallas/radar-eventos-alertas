@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:forum-de-praticas-em-s-op-e-ibp-supply-chain-2027-08-10-3550308",
-  "titulo": "Fórum de Práticas em S&OP e IBP _Supply Chain · 10/08/2027 a 11/08/2027 · Blue Tree Premium Morumbi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/forum-de-praticas-em-sop-e-ibp-supply-chain-2027/",
-  "publicado": "2026-12-08T17:02:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T17:12:21.050141+00:00",
-  "evento": {
-   "nome": "Fórum de Práticas em S&OP e IBP _Supply Chain",
-   "inicio": "2027-08-10",
-   "fim": "2027-08-11",
-   "local": "Blue Tree Premium Morumbi",
-   "tipo": "Fórum",
-   "participantes": 280
-  },
-  "enviado": false
- },
- {
   "id": "agenda:congresso-brasileiro-opme-dmi-para-auditores-em-saude-2027-09-17-3550308",
   "titulo": "Congresso Brasileiro OPME/DMI para Auditores em Saúde · 17/09/2027 a 18/09/2027 · Blue Tree Premium Morumbi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -28056,6 +28036,23 @@
   "detectadoEm": "2026-12-25T06:02:45.814284+00:00",
   "tags": [
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "vocalista do hot water music volta a sao paulo para show acustico",
+  "titulo": "Vocalista do Hot Water Music volta a São Paulo para show acústico",
+  "fonte": "Trambicast",
+  "fonteUrl": "https://www.trambicast.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV2oxOEVBQ2VDYWppaVBEeGVjazNMWGRUSWNFa252U3dSS0I5bDFHSktkVV94RVE2RVhsc3ZjQUQ2UGdmVHluUnRiX2MyYVVBbVNrSHkzSTg1SWE1dms5TmwxX1hxVjZwLUlRTEFPNUxMMDF5UHR4RXNrRkNBeXZOUXR5MW9leFhyTlZKck50UnA0dG40T2N6Mg?oc=5",
+  "publicado": "2026-12-25T00:22:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-25T06:30:47.447079+00:00",
+  "tags": [
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
