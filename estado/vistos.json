@@ -1,9 +1,5 @@
 {
  "chaves": [
-  "tres perguntas para sheyla resende",
-  "grand prix do premio caio reconhece personalidades do setor de eventos e turismo",
-  "hotelaria paulista projeta faturamento de r 395 milhoes no natal e reveillon",
-  "hotelaria do algarve tera aumentos salariais de cerca de 5 em 2027",
   "itanhaem reajusta taxa para onibus e vans de turismo cobranca chega a r 811 50 em 2027",
   "brasilia icmbio busca fortalecer ecoturismo e infraestrutura em unidades de conservacao",
   "sem passagens de volta 85 colombianos ficam em foz do iguacu as vesperas do natal portal da cidade",
@@ -4999,10 +4995,14 @@
   "franquias faturam mais de r 766 milhoes no amazonas no terceiro trimestre",
   "sucesso na ultima temporada de verao em praia grande cubos de led estao de volta a partir do dia e 29",
   "fortaleza da barra grande recebe o verao no museu 2027 com oficinas e caminhadas gratuitas a partir de janeiro",
-  "turista morre apos ser espancado por grupo ao tentar separar briga no guaruja"
+  "turista morre apos ser espancado por grupo ao tentar separar briga no guaruja",
+  "show sertanejo por ms reune artistas para arrecadar alimentos as vitimas das chuvas",
+  "chuva forte e granizo entram no radar em sao paulo e guarulhos",
+  "estadio em diadema vai receber o jogo entre portuguesa e sao paulo pelo paulistao",
+  "concurso prefeitura de brotas sp edital com 1 vaga imediata e cr"
  ],
  "iniciado": true,
- "ultimaExecucao": "2026-12-25T10:53:19.143599+00:00",
+ "ultimaExecucao": "2026-12-25T11:04:04.265409+00:00",
  "agendaAte": "2026-12-18T16:03:44+00:00",
  "cidadeAte": "2026-12-25T10:26:44",
  "avisados": {
@@ -5344,5 +5344,5 @@
   }
  },
  "avisadosSemeado": true,
- "resumoEm": "2026-12-24T17:00:00-03:00"
+ "resumoEm": "2026-12-25T08:00:00-03:00"
 }

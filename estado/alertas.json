@@ -1,29 +1,5 @@
 [
  {
-  "id": "agenda:salao-casanoivas-2027-2027-05-14-3550308",
-  "titulo": "Salão CasaNoivas 2027 · 14/05/2027 a 16/05/2027 · Casa Higienópolis, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/salao-casanoivas-2027-2027/",
-  "publicado": "2026-12-08T17:02:14+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Evento novo na agenda",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T17:12:21.033347+00:00",
-  "evento": {
-   "nome": "Salão CasaNoivas 2027",
-   "inicio": "2027-05-14",
-   "fim": "2027-05-16",
-   "local": "Casa Higienópolis",
-   "tipo": "Salão",
-   "participantes": 3000
-  },
-  "tags": [
-   "l-capital",
-   "outros"
-  ],
-  "enviado": true
- },
- {
   "id": "agenda:festivalzinho-2027-2027-07-31-3550308",
   "titulo": "Festivalzinho 2027 · 31/07/2027 · Jockey Club de São Paulo, São Paulo",
   "fonte": "Visite São Paulo",
@@ -28047,6 +28023,23 @@
   "tags": [
    "aeroporto",
    "f-cancel",
+   "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "estadio em diadema vai receber o jogo entre portuguesa e sao paulo pelo paulista",
+  "titulo": "Estádio em Diadema vai receber o jogo entre Portuguesa e São Paulo pelo Paulistão",
+  "fonte": "Arquibancada Tricolor",
+  "fonteUrl": "https://www.arqtricolor.com",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV0s1bXZrM29OamhwQXd5QTlrN1RSQS00ZVl1Y19zSlh1NkdtV21qbTFPd0VlaDZjRmJSVnVpUDNDMUwxMm5nRE1CYjBaajh5Y1B6a2F5cGhzQTdVV1FfU0puUlUwY3JOQ3hjQVREZXJaT0U1SVlqcE9GRkRqVlBEQmRzUTJvQlowMkF6aDF3?oc=5",
+  "publicado": "2026-12-25T00:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "final campeonato São Paulo 2027 ingressos",
+  "detectadoEm": "2026-12-25T11:02:07.512028+00:00",
+  "tags": [
+   "futebol",
    "l-grandesp"
   ],
   "enviado": false
