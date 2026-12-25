@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:feira-internacional-para-hotelaria-e-gastronomia-2027-10-09-3550308",
-  "titulo": "Feira Internacional para Hotelaria e Gastronomia* · 09/10/2027 · Centro de Eventos São Luís, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-para-hotelaria-e-gastronomia-2027/",
-  "publicado": "2026-12-08T17:02:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T17:12:21.072625+00:00",
-  "evento": {
-   "nome": "Feira Internacional para Hotelaria e Gastronomia*",
-   "inicio": "2027-10-09",
-   "fim": "2027-10-09",
-   "local": "Centro de Eventos São Luís",
-   "tipo": "Feira",
-   "participantes": 3500
-  },
-  "enviado": false
- },
- {
   "id": "stf nega prisao domiciliar a deolane e influenciadora segue presa em sao paulo",
   "titulo": "STF nega prisão domiciliar a Deolane e influenciadora segue presa em São Paulo",
   "fonte": "Portal Felipeh Campos",
@@ -28052,6 +28032,25 @@
    "f-venda",
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon olimpia paradise 2027 atracoes e ingressos",
+  "titulo": "Réveillon Olímpia Paradise 2027: atrações e ingressos",
+  "fonte": "www.guairanews.com",
+  "fonteUrl": "https://www.guairanews.com",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNks0N2haYXBERDlaa05yVDkzU0N2MzAwalljZGdiRGxhUXZ4aEVmUVV5d3FYTENQb2RuWlBOTkc4MURvakxCQ1l0SFpISXVLRGhYZ1pMUTRlSEdsOENHRGRQZmNsUVNQZEduYldqMllVbUhNQTlialJxNWJwSUVFYzI0SzJfUERGQjZ4b012Yw?oc=5",
+  "publicado": "2026-12-25T00:06:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Réveillon Avenida Paulista 2027",
+  "detectadoEm": "2026-12-25T09:02:47.556353+00:00",
+  "anuncio": true,
+  "tags": [
+   "reveillon",
+   "f-venda",
+   "f-atracoes"
   ],
   "enviado": false
  }
