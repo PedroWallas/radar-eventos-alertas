@@ -1,24 +1,5 @@
 [
  {
-  "id": "lulu santos anuncia novo projeto com shows no rio e em sao paulo em 2027",
-  "titulo": "Lulu Santos anuncia novo projeto com shows no Rio e em São Paulo em 2027",
-  "fonte": "Gshow",
-  "fonteUrl": "https://gshow.globo.com",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON0tFSVVtZWd5aWxfbkZBSV9wWEVvSE9TU2JqWDIxNVFUYkVkblVWbTJpZXRXMEpTV3VaZEZ6eDZ6ODE0WTZmMHF5QzE0VE1nOGo3NDNJTk81alc2RTFiRjVkM1FDVHpRR0trWmVtWVdaOTZINWIwV2FwMEFhOUpfc2pWU05XSHVvVlNPTDJnRWR4VTlyWkRvdDVEeGxxZFpiTVZUR0xNWU9MMXcyQS1qb21n0gHAAUFVX3lxTE5XRzlVV21LRTFvVUdwTzNqX2gyamh0RnJVWmRacXNoUW56a1FzNFcyMzBuNVA0N3J6TEpDRW1YN1ZNV0lDaGFNdmpJX09IQ1MzTUpXWDBUeWpMSnRseWlzSUd0UGxXSTFET1BLbUVleFRvQkQ0NjIydEhET3RmU2psVWZfOXpRR1U1cXdVVTJzeGF3eG00N0VYN3R1M0g4ZzdZWE9SeGhJYlVNR1U1Q3F1U2ZHMzdNS3Zkck9ESjRFdw?oc=5",
-  "publicado": "2026-12-08T20:30:28+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-08T20:40:42.680067+00:00",
-  "anuncio": true,
-  "tags": [
-   "f-anuncio",
-   "l-santos",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "tabela do nbb 2026 27 classificacao e jogos por rodada",
   "titulo": "Tabela do NBB 2026/27: classificação e jogos por rodada",
   "fonte": "Olimpíada Todo Dia",
@@ -28035,6 +28016,25 @@
   "tags": [
    "f-anuncio",
    "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "a circulacao da linha 7 rubi em sao paulo opera parcialmente na manha desta quin",
+  "titulo": "A circulação da Linha 7-Rubi, em São Paulo, opera parcialmente na manhã desta quinta-feira (24), véspera de Natal, após a queda de um balão provocar um incêndio na rede elétrica por volta das 8h41. Segundo a concessionária TIC Trens, os trens circula",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51THdXSXBpMzNCNUJ4YmtISkE4RXo4ZG1YM2pfSjA0c3JpMHZaX056bXc1VTZzQkZiSzZhTFVlTXdEYXlvNkZvb1M1UE52NTRaMkpjaV93?oc=5",
+  "publicado": "2026-12-24T15:59:25+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "greve CPTM ônibus São Paulo",
+  "detectadoEm": "2026-12-25T16:21:07.822884+00:00",
+  "tags": [
+   "classica",
+   "natal",
+   "trem",
    "l-capital"
   ],
   "enviado": false
