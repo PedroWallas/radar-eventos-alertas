@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:feira-internacional-de-negocios-em-puericultura-2027-04-06-3550308",
-  "titulo": "Feira Internacional de Negócios em Puericultura* · 06/04/2027 a 08/04/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-negocios-em-puericultura-2027/",
-  "publicado": "2026-12-08T17:02:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T17:12:21.023785+00:00",
-  "evento": {
-   "nome": "Feira Internacional de Negócios em Puericultura*",
-   "inicio": "2027-04-06",
-   "fim": "2027-04-08",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "agenda:os-paralamas-do-sucesso-2027-05-01-3550308",
   "titulo": "Os Paralamas do Sucesso · 01/05/2027 · Espaço Unimed, São Paulo",
   "fonte": "Ticket360",
@@ -28063,6 +28044,23 @@
    "samba",
    "reveillon",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "placebo traz turne comemorativa a curitiba em fevereiro",
+  "titulo": "Placebo traz turnê comemorativa a Curitiba em fevereiro",
+  "fonte": "Me Gusta Curitiba",
+  "fonteUrl": "https://www.megustacuritiba.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWF9jQ01pM0NrTThBcS1ZNkpsU0FXbFJGRzI0R1ZuOTB3QTFRa2h4UFF5MV93Z2N6dURVMWtPRzZhSEhHeDAzdTVVMEZXNWFzRzI1a0V6Q29uZEJUZ2FrX1I4WUlQbXJvVlhhZVlLTnQ5cUhzUExSN3ZIQTl2NUJNeng1MWtOZjE3Sjhsa2xwN19NaVdXa0JTZVhUQTdFY0NVOXFOdQ?oc=5",
+  "publicado": "2026-12-25T04:00:10+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Placebo\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-25T04:33:48.939518+00:00",
+  "artista": "Placebo",
+  "tags": [
+   "rock"
   ],
   "enviado": false
  }
