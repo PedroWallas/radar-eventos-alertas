@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:os-paralamas-do-sucesso-2027-05-01-3550308",
-  "titulo": "Os Paralamas do Sucesso · 01/05/2027 · Espaço Unimed, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34683/ingressos-para-os-paralamas-do-sucesso",
-  "publicado": "2026-12-08T17:02:14+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T17:12:21.028137+00:00",
-  "evento": {
-   "nome": "Os Paralamas do Sucesso",
-   "inicio": "2027-05-01",
-   "fim": "2027-05-01",
-   "local": "Espaço Unimed",
-   "tipo": ""
-  },
-  "enviado": false
- },
- {
   "id": "agenda:forum-de-estrategias-em-compras-2027-06-15-3550308",
   "titulo": "Fórum de Estratégias em Compras · 15/06/2027 a 16/06/2027 · Blue Tree Premium Morumbi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -28061,6 +28042,24 @@
   "artista": "Placebo",
   "tags": [
    "rock"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "previsao do tempo hoje para guarulhos sp sol e muitas nuvens a tarde a noite oco",
+  "titulo": "Previsão do tempo hoje para Guarulhos (SP): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNQVFoaGEtNk43WjlPSDJKMmJGOUo0REJMczJTeVBKOWQ1OFBQSDVqOTNCTGFtYUUxTjY3cXJHelhobkcwUjNWNXhEM2ZLckswbzFlbV9UcFhja1pqbkJsNmdpQWk1R2tmLUIyRkhFbEJGT3B5UnpETzlwYmhPRXloUTlfMjhYbHhYVXh0cXpmYWpJYW8tbWdIQ3Z1Rm5IeXhtdkxxbmlGMWpoR0xHb2F2bEhkaE43aTRpYWhRU0JoT2pUZ1lmRnZXV1NSUUd4eGlJbVg4RTBKNWhnNFA3RTlITDFXRFlOSXowc1gwN3JMdnl1OVJDZkhZT3R5R2d4VU5Sb1o5TW1wQUZrSU3SAZoCQVVfeXFMT1FndG0xQzlZU0J2QTBVYWNveXBjZTk5SnI3TVZzZGVOVDlZLW42YkVKODluSEhqUGVjZTdPMk44bF8tWWdYRnJNY3B6RmlPSEs0WWJkZXYtLVgxcHZ5bml5VjVzd2VJMjZFaEFhY0p6WTY4Z3RReVJLdjhyZEJoYmZFRUJtVU1wWTZiZms2WjZZejNWRjJrNmVTUHFvUUxLMHpXTmszaUFUSThpdUtoSnVNc3ljV3N2ZmphY1VjZzN2bGV6MVB4Tl9rNzR6LVp2WnltRjZwaS1HcnJzTXVRdzZJT25GSFdTMDNBOUxVeVRxdl85dzZQU3JrTmxvSTd0TU1VNVpTY19taHdmLXFTZUhES19EeVRWUHRB?oc=5",
+  "publicado": "2026-12-25T04:59:12+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-25T05:10:58.747039+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "chuva",
+   "l-grandesp"
   ],
   "enviado": false
  }
