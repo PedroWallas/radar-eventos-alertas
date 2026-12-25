@@ -1,23 +1,5 @@
 [
  {
-  "id": "sao jose dos campos escolhe a corte do carnaval 2027 neste sabado 12 com show e ",
-  "titulo": "São José dos Campos escolhe a Corte do Carnaval 2027 neste sábado (12) com show e escolas de samba",
-  "fonte": "Costa Norte",
-  "fonteUrl": "https://costanorte.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWlJXRndHODhsNEF3bVl3bm9aNWRUX1N4dkVIczI0S2c5UVc5UFJFdGp0cGZzcnNOeEhRNE1McWRjeEpKYkNaN0psMUdOZ2p6a2JQZEcwdS12WDZjeG1SRlh2eHVqQ0ZBR0pPZE1UeUJmX05taUo5SGVzQkpaVnI0YTk0bzBuaW9ULTZtbXgtd0cyN2ZZZFdXOGtWdTVYNEMzSlJzazdNQ09keGs2aDMzT24xeVJ1UUk1QkhGME9VT0VMRTdLZGJXak9qb1hLUTBVTHh6eWpWU21YZWvSAeABQVVfeXFMTjBKQlBra2dhU3FXMUNqM2NXVF9zNWJnNjlFNDRCb3NLUU93dkRYRURJMjZvMS1vZ1E0a0tDTWtlR2M0NnlmTHBOVFJybWFKS2hOajhLNVlpUjZzZUNQejFfd1hvbjRKQ1E4VEx3a0tRZERMekpkdnRtOUtCeHliOXNWQ21YTUlhcEVWVWFhRXhac3Z1dnVUYTZRMzlueUJSRHpVMkxyd2gwTHA3ZFliSW1aTjRfMkNoLVlmbFlmLWRjREswVUpwXzdDTjd3NV8yTF9JOE9YQXI2XzVEd2VhUTk?oc=5",
-  "publicado": "2026-12-08T20:09:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show São José dos Campos 2027",
-  "detectadoEm": "2026-12-08T21:21:23.881782+00:00",
-  "tags": [
-   "samba",
-   "carnaval",
-   "l-interior"
-  ],
-  "enviado": true
- },
- {
   "id": "banda djavu faz show gratuito no aniversario de 67 anos de diadema nesta terca 8",
   "titulo": "BANDA DJAVÚ FAZ SHOW GRATUITO NO ANIVERSÁRIO DE 67 ANOS DE DIADEMA NESTA TERÇA (8)",
   "fonte": "TV São Bernardo",
@@ -28038,6 +28020,25 @@
    "rock",
    "natal",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "circo de famoso ator brasileiro tera espetaculos de 90 minutos no litoral de sp ",
+  "titulo": "Circo de famoso ator brasileiro terá espetáculos de 90 minutos no litoral de SP com ingressos a partir de R$ 25 e sessões até o fim de janeiro",
+  "fonte": "Diário do Litoral",
+  "fonteUrl": "https://www.diariodolitoral.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNQmM4OEJWX1VheVI5RVUxTGZoaWxNMWQwX1RaUEtJb1NIb3hjV3gtZTdqajdFQ2MwY1hldWNHeExoMUE5enQ0ZFg2NVZYREdvUzc2NkJvdHdMd19nZHFvdnZFZm9kb0tJbkNvQ2RiakMwUjdBU3JhclJ6cW5IMUN1QlhCeFFuQUdyWDJIMndCamFSRDl2S3ZXUVB2M281dGZJWW5pYkt1UUpzZDN2OTV5blhQUHZXRGlvZ0dlSmhrNmUyWVNWY3E5aTlmUE96Z1RWUlVkOHh5ZExOR21oWkxDNEwycmt6dDkyUGlHM3BWN19IeERoMHFVRlpXTGYzWl9heTk1QmZXTHR6dFFGOTBmX2xn?oc=5",
+  "publicado": "2026-12-25T18:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-25T18:41:56.386267+00:00",
+  "anuncio": true,
+  "tags": [
+   "circo",
+   "f-venda",
+   "l-santos"
   ],
   "enviado": false
  }
