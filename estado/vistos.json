@@ -1,17 +1,5 @@
 {
  "chaves": [
-  "biofarmaceutica amplia parceria com chineses",
-  "reforma tributaria e saude parte 2",
-  "complexo medico do cerrado sera construido em patrocinio com investimento de r 150 milhoes",
-  "atualizacao de honor of kings traz novo heroi e recompensas gratis",
-  "trailer de the legend of zelda revela nova fase da aventura nos cinemas",
-  "analise bortoleto termina segundo ano na f1 bem apesar de falhas da audi mas com pontos a melhorar motorsport com",
-  "premier league xabi alonso otimo ter joao pedro de volta ele vai ficar mais afiado com mais minutos",
-  "atletico encaminha emprestimo de junior santos ao juventude",
-  "sporting x estoril onde assistir ao vivo e provaveis escalacoes",
-  "bahia mira zagueiro wagner leonardo do gremio",
-  "de ferias da formula 1 gabriel bortoleto acelera em interlagos",
-  "cse anuncia sete reforcos de olho na primeira fase da copa do brasil",
   "mostra pitanga revisita a trajetoria de antonio pitanga no cinema brasileiro",
   "sao paulo concluiu aquisicao de zagueiro cobicado na europa pagamento sera parcelado",
   "linha 7 rubi opera em via unica entre francisco morato e jundiai no pico com intervalos de ate 16 minutos",
@@ -4999,10 +4987,22 @@
   "casa facil parana beneficia mais de 154 mil familias e alcanca investimento historico em habitacao",
   "petrobras investe em usina eolica na bahia e retoma setor apos anos",
   "nos quintais guarani o cuidado com as arvores frutiferas tambem cultiva autonomia",
-  "comissao aprova criacao de sistema nacional para mapear violencia contra mulheres com deficiencia"
+  "comissao aprova criacao de sistema nacional para mapear violencia contra mulheres com deficiencia",
+  "latam anuncia parceria com hbo e levara universo de harry potter a aeronaves e voos",
+  "wu tang clan abre venda de ingressos para show unico em sao paulo",
+  "o disco controverso do megadeth que sumiu dos shows tres anos apos seu lancamento",
+  "revisiting creedence confirma show no espaco unimed em abril de 2027",
+  "conheca os novos nomes que estarao na fazenda na gestao de trabuco",
+  "maringa fc ganha do gremio prudente por 2 a 0 no primeiro jogo treino da pre temporada",
+  "entre recordes e polemicas como foram os brasileiros na arbitragem da copa do mundo",
+  "f1 veja ate quando vai o contrato dos 24 gps de 2027",
+  "iza estreia nova turne radio zaza em sao paulo no tokio marine hall",
+  "calendario do inss 2027 datas do beneficio de janeiro por final",
+  "gdf lanca edital para carnaval de rua de 2027 com apoio de mais de r 4 milhoes",
+  "volta redonda 90 vagas em oficinas gratuitas de carnaval"
  ],
  "iniciado": true,
- "ultimaExecucao": "2026-12-25T15:53:16.807006+00:00",
+ "ultimaExecucao": "2026-12-25T16:04:15.193242+00:00",
  "agendaAte": "2026-12-18T16:03:44+00:00",
  "cidadeAte": "2026-12-25T15:23:51",
  "avisados": {
@@ -5341,6 +5341,13 @@
    "a:conexao": "2026-12-22T15:13:28.527104+00:00",
    "a:farma": "2026-12-22T15:13:28.527104+00:00",
    "anuncio": "2026-12-22T15:13:28.527104+00:00"
+  },
+  "revisiting creedence": {
+   "a:revisiting": "2026-12-25T16:04:15.190626+00:00",
+   "a:creedence": "2026-12-25T16:04:15.190626+00:00",
+   "a:espaco": "2026-12-25T16:04:15.190626+00:00",
+   "a:unimed": "2026-12-25T16:04:15.190626+00:00",
+   "anuncio": "2026-12-25T16:04:15.190626+00:00"
   }
  },
  "avisadosSemeado": true,

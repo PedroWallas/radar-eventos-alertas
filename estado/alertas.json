@@ -1,46 +1,5 @@
 [
  {
-  "id": "rio jungle fight 158 tem ingresso gratis no riocentro e dois cinturoes em 12 de ",
-  "titulo": "Rio: Jungle Fight 158 tem ingresso grátis no Riocentro e dois cinturões em 12 de dezembro - ABIH-RJ",
-  "fonte": "ABIH-RJ",
-  "fonteUrl": "https://abihrj.com.br",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnJMWmdlYU9GdlVnWnRMcDhJYnM2S2tiaWRfa2p6NnU0YkpCSDdjZVJjREZ5N3dQQmFkS3JmRmRtc082YTlKV1UwZGh0Y2RFZi0wdGlDNFVPNTUyR3ljcVVERWRYSWlpc3diRHFKNzNUQTExQkJRZ0JpZzdYRUJsWFg1REFjQkc4c0o3d2c4YUFGMmhkOW1QM0VR?oc=5",
-  "publicado": "2026-12-08T18:36:35+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Jungle\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-08T19:12:11.167682+00:00",
-  "artista": "Jungle",
-  "tags": [
-   "pop-inter",
-   "luta",
-   "gratuito",
-   "ocupacao",
-   "f-venda"
-  ],
-  "enviado": true
- },
- {
-  "id": "quiet riot anuncia sideshow em sao paulo antes do bangers open air",
-  "titulo": "Quiet Riot anuncia sideshow em São Paulo antes do Bangers Open Air",
-  "fonte": "Whiplash.Net Rock e Heavy Metal",
-  "fonteUrl": "https://whiplash.net",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkTmcwU29FdFlMYXhHSGcxZzh1dnZ5Q2pEYjR5WmhBa1hndjVDaGthb1FOd1NpaFItYUxRbk9VNjNubktqVm1acEhwN2dBZXNfOVhzRUZ1YmdBRWxRX3FpOWpLQllXTjczSG16Qw?oc=5",
-  "publicado": "2026-12-08T19:14:11+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-08T19:30:42.891776+00:00",
-  "anuncio": true,
-  "linkReal": "https://whiplash.net/materias/news_664/385691-quietriot.html",
-  "tags": [
-   "rock",
-   "f-anuncio",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "backstreet boys anunciam shows em 2027 mas ainda nao tem previsao de voltar a am",
   "titulo": "Backstreet Boys anunciam shows em 2027, mas ainda não têm previsão de voltar à América do Sul",
   "fonte": "96FM Bauru",
@@ -28037,5 +27996,46 @@
    "l-grandesp"
   ],
   "enviado": false
+ },
+ {
+  "id": "wu tang clan abre venda de ingressos para show unico em sao paulo",
+  "titulo": "Wu-Tang Clan abre venda de ingressos para show único em São Paulo",
+  "fonte": "onstage.mus.br",
+  "fonteUrl": "https://onstage.mus.br",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYXM3QjRUWDlUNmhibGNQSzFsNkxDejBMekJ2RF9rNnhXMWRVeUlNczJRNUlmeko4ek1DM2NHcTg0Qnc3V1dpdm1CVHlmcEp2YTZMbDl6LUswZS10SVVZYjM5dE9rZFl6SEtSamZxc08zQjRVX0x2emotOEthbmE0alc3U0ZCc0hLX1cxQ1VPNW5jUmJqT1BFRWd4QmY1QQ?oc=5",
+  "publicado": "2026-12-25T15:57:20+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-25T16:00:50.325673+00:00",
+  "anuncio": true,
+  "linkReal": "https://portalrapmais.com/wu-tang-clan-abre-venda-ingressos-show-sao-paulo/",
+  "tags": [
+   "f-venda",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "revisiting creedence confirma show no espaco unimed em abril de 2027",
+  "titulo": "Revisiting Creedence confirma show no Espaço Unimed em abril de 2027",
+  "fonte": "onstage.mus.br",
+  "fonteUrl": "https://onstage.mus.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN0stc3VZMExmbV9yTzYzN0dqY3d2NjdLdFNHbVdMTHZ2bjVjQkd1UFRNMDNidHVzbmVyaDhDZDE5ZTNQVWd5aFdxZHY0SEFyb1hlTDBmY1JBbGQyT21KNUtwVm1tT1RNVjhwMXZpNFdwaWpYX0djZFNUMk5lWnFUT25vdmxlRFZiYVZrMGdaU3MyeHl1QXFNMnZEbndNck1nbEE?oc=5",
+  "publicado": "2026-12-25T15:52:18+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-25T16:00:54.847223+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.segs.com.br/eventos/461430-revisiting-creedence-confirma-show-no-espaco-unimed-em-abril-de-2027",
+  "tags": [
+   "f-anuncio",
+   "l-unimed",
+   "show-outros"
+  ],
+  "enviado": false,
+  "naFila": true
  }
 ]
