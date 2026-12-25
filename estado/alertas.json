@@ -1,28 +1,5 @@
 [
  {
-  "id": "agenda:feijoada-de-jorge-3-edicao-by-frimesa-2026-12-20-3550308",
-  "titulo": "Feijoada de Jorge 3 Edição by Frimesa · 20/12/2026 · Varanda Estaiada, São Paulo",
-  "fonte": "Ticket360",
-  "link": "https://www.ticket360.com.br/evento/34681/ingressos-para-feijoada-de-jorge-3-edicao-by-frimesa",
-  "publicado": "2026-12-08T21:52:18+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Evento novo na agenda",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-08T22:02:01.947023+00:00",
-  "evento": {
-   "nome": "Feijoada de Jorge 3 Edição by Frimesa",
-   "inicio": "2026-12-20",
-   "fim": "2026-12-20",
-   "local": "Varanda Estaiada",
-   "tipo": ""
-  },
-  "tags": [
-   "l-capital",
-   "outros"
-  ],
-  "enviado": true
- },
- {
   "id": "chuva em olimpia segue com trovoadas ate quinta feira 10",
   "titulo": "Chuva em Olímpia segue com trovoadas até quinta-feira (10)",
   "fonte": "Diário de Olímpia",
@@ -28030,6 +28007,23 @@
   "artista": "Claudia Leitte",
   "tags": [
    "nordeste"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "saude hospitalar clinicas medicas crm exames equiparacao hospitalar 2027 ihsp 30",
+  "titulo": "Saúde Hospitalar, Clínicas Médicas CRM, Exames & Equiparação Hospitalar 2027 (IHSP-30 #123) — DATAX 3.0",
+  "fonte": "PIRANOT",
+  "fonteUrl": "https://www.piranot.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVlBWeXAwNUM4T0h6TG01UU5VM044U1hIUHJQSWhleE0xN3ktVDJ4MHg0RXk0bFFQQzl6eXJmdVMzMkt0Vi1JZ2x2bXNqMDlpbFJLc3RrSE00S2sxdGpBcW9jNTEtbENDeUFiSTVldHdvRVUzNDk5bFMwUVl6UnF5YkdWVEVnS0dTNmc?oc=5",
+  "publicado": "2026-12-25T21:50:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "Hospitalar 2027",
+  "detectadoEm": "2026-12-25T23:02:35.568128+00:00",
+  "tags": [
+   "feira",
+   "saude"
   ],
   "enviado": false
  }
