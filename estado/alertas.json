@@ -1,22 +1,5 @@
 [
  {
-  "id": "gtc summit sao paulo 2027 27 e 28 de janeiro",
-  "titulo": "GTC Summit São Paulo 2027 | 27 e 28 de janeiro",
-  "fonte": "NVIDIA",
-  "fonteUrl": "https://www.nvidia.com",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WOU0yNzloWWhYWGhFOXd3Y0ZDS0Qza2piT1BsYjBQeHhqLUJpYzd3OG5nZ1hQRjVFZllYbUFJS0VidGV2RVo2Rmp6c0V4UzlNeEE?oc=5",
-  "publicado": "2026-12-09T01:06:44+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Transamerica Expo Center 2027",
-  "detectadoEm": "2026-12-09T01:11:07.942806+00:00",
-  "tags": [
-   "summit",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "chico aafa em sao paulo para show gratuito com o violonista felipe valoz e socor",
   "titulo": "Chico Aafa em São Paulo para show gratuito com o violonista Felipe Valoz e Socorro Lira",
   "fonte": "Gazeta da Semana",
@@ -28019,6 +28002,24 @@
   "detectadoEm": "2026-12-26T10:51:26.393017+00:00",
   "tags": [
    "gratuito",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "carnaval de rua de sp cresce para 780 blocos mas justica trava megashow",
+  "titulo": "Carnaval de rua de SP cresce para 780 blocos, mas Justiça trava megashow",
+  "fonte": "TV Sim Brasil",
+  "fonteUrl": "https://tvsimbrasil.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSkJCX19peVFuLVk2Rmh4bUpwSk54TW1ldVZwSW5ncGxRZVJTczB2SlhKNmp2a3lsUTFJd1N4UE93Q0QyOFlFRHlSSkE1NERIcTdiOUJyU213TFlZYjctR0Nrc2t3V0U2UU1vVGV3Q3dqQmNkZFpZRTd6LXpNTXlid2g4NVJjQld4VlhVZU9aNjBaem1nNENFZWx0T3RHYkRYdkZFVWpfR2pmVjRSbEJNaw?oc=5",
+  "publicado": "2026-12-26T10:48:35+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "megashow Avenida Paulista",
+  "detectadoEm": "2026-12-26T11:00:41.128385+00:00",
+  "tags": [
+   "show-gratis",
+   "carnaval",
    "l-capital"
   ],
   "enviado": false
