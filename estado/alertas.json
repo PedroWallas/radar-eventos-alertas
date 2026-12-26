@@ -1,24 +1,5 @@
 [
  {
-  "id": "ribeirao rodeo music abre pre venda exclusiva do lote raiz para edicao de 2027",
-  "titulo": "Ribeirão Rodeo Music abre pré-venda exclusiva do Lote Raiz para edição de 2027",
-  "fonte": "Cartão de Visita News",
-  "fonteUrl": "https://cartaodevisita.r7.com",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONnl6MnF5NGlWVG1CRnZfZHNKNmgtaE52ODFVeHhGRWtDdkZHVTg3T3VORzJFQ0JaSTRiSnBldF9qNF82aDhaTExpQ0tiSU5qZ0NXbl9UZW5tMnhad3FYNmlSX0lGXzg4elV6V0dhN0dCZU5hMmM0a2pEblRseTNqeDhaVjRIMUo2WHl3RWFkNE5SaWNrN2x3ODRPcXhCOFNRcWxPdy1uRnU2WXVtZnRGRjJlVTBSdU1zUU9abXJma2k?oc=5",
-  "publicado": "2026-12-09T00:32:10+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "rodeio 2027 interior de São Paulo",
-  "detectadoEm": "2026-12-09T00:41:02.754022+00:00",
-  "anuncio": true,
-  "linkReal": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/01/ribeirao-rodeo-music-abre-pre-venda-de-ingressos-para-edicao-2027.ghtml",
-  "tags": [
-   "f-venda",
-   "outros"
-  ],
-  "enviado": true
- },
- {
   "id": "gtc summit sao paulo 2027 27 e 28 de janeiro",
   "titulo": "GTC Summit São Paulo 2027 | 27 e 28 de janeiro",
   "fonte": "NVIDIA",
@@ -28022,6 +28003,23 @@
   "detectadoEm": "2026-12-26T10:41:42.802318+00:00",
   "tags": [
    "saude"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "feira benedito calixto em sp arte e artesanato gratuitos aos sabados",
+  "titulo": "Feira Benedito Calixto em SP: arte e artesanato gratuitos aos sábados",
+  "fonte": "Espaço do Povo",
+  "fonteUrl": "https://espacodopovo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUEUyRWtfWkNRNzBNZzE4MW9ZTmJlc25aTng5cVBJMTFYRjZXQmpxRHBqN3BpT29PY00wQVBJT2RmWnVtbHlzNUswMTkyaUNJTmlZbFRUZWszZWo2VVJtUzlnMF8zdUp4LVRDcU1ab2NRNWp4MlRRZUh6TkN3NnRNTlVUSnlXb19fd2R0bEFjQmRwT28?oc=5",
+  "publicado": "2026-12-26T10:35:30+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "calendário de eventos São Paulo 2027",
+  "detectadoEm": "2026-12-26T10:51:26.393017+00:00",
+  "tags": [
+   "gratuito",
+   "l-capital"
   ],
   "enviado": false
  }
