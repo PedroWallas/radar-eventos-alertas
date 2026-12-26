@@ -1,22 +1,5 @@
 [
  {
-  "id": "xuxa atribui a etarismo criticas ao figurino de sua turne",
-  "titulo": "Xuxa atribui a etarismo críticas ao figurino de sua turnê",
-  "fonte": "GazetaWeb",
-  "fonteUrl": "https://www.gazetaweb.com",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNDNudjJiWUlxQmxNQ25PVml3dEJFcUVGdDdaUFlqVjVuNEp4RzZMV2xEZTM5dXlhYXZDQ1NVS2VpQllyYVV0ajJzMXhZQUFCZFQ0TFBqNlpLbGh3b1J0LXlPWEVSbmVwd01rSzNoak81U1dmMmtVUDRiZmlMOVlvZFUtaXkta1oyUmZ1U29NTENzVVFOUlNUaWtKRHhfVXNHeDF1dV9mOHF4S0pqWHlvRFNaeGgzcXlSQW03YXA1MmV4ZXdjR2VNRmZWM0plM05McXBz0gHbAUFVX3lxTE5TUjZ3TmJnQmZMZlJrNXNjdjFERS1jb3FZeDVpZzJyMGdIS2U5UnBMQXlTbWV1Y201aWRSQWRsb2FPZ0JfMFBRSWtWNEFmb0lVbE1Pc2l2ZHJObS1GN1JaUVFyN0pfWUZmT3ZvTlJQeURVaXNWalBNU2dxZzdJTlFhVFpaR1JrZmh0aGJibVlaMTNyLUFnNG9pTUJLWXBiS2VoWE9pM3FwM2ozd2NxZVJHeGtHeVY3QjFCVzNTQUFTZG9BZTVJTFJ1amkwZndDTjlWeUd4djY0ZmpVSQ?oc=5",
-  "publicado": "2026-12-09T00:30:01+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-09T01:52:13.598586+00:00",
-  "artista": "Xuxa",
-  "tags": [
-   "pop-br"
-  ],
-  "enviado": true
- },
- {
   "id": "apos esgotar seis shows sandy e junior anunciam seis datas extras e estendem a r",
   "titulo": "Após esgotar seis shows, Sandy e Junior anunciam seis datas extras e estendem a residência “Nada É Por Acaso” em São Paulo",
   "fonte": "Bastidores da TV",
@@ -28020,6 +28003,25 @@
   "tags": [
    "congresso",
    "saude",
+   "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "mais de 30 linhas de onibus terao horarios de ferias em sao jose dos campos a pa",
+  "titulo": "Mais de 30 linhas de ônibus terão horários de férias em São José dos Campos a partir de segunda-feira (28)",
+  "fonte": "AgoraVale",
+  "fonteUrl": "https://agoravale.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT3BpSE01ZEdvRVJGOUxzdG82MXQ0cmtsRnFDQ2ZVTTl6RndkalVvRXpVcTVUdmF3X3dpSXNRQUQ3WDBZWEJTZU5Xd0hhTWczUHlNZFVwU0xPalBfRGp3QmJtV2ZKOVhHcFcyQ043TnhoNGd2dC1EZFpZVG9lR0JMaHh2QUNkQ2ZVMGtEOUl5OFlfald2dkZDb2VUM1lfYnJhcXVfTjVQQWdXVWRxS1dneEVDU1NHb0RWWnhlRzJVR2s5RnRqblV2RmtGd2gzdXhEZERRNHdwbHJlTWpmOXlrMHF6WQ?oc=5",
+  "publicado": "2026-12-26T11:52:46+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José dos Campos 2027",
+  "detectadoEm": "2026-12-26T11:58:38.629120+00:00",
+  "tags": [
+   "feriado",
+   "onibus",
+   "f-guia",
    "l-interior"
   ],
   "enviado": false
