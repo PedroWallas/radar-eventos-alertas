@@ -1,22 +1,5 @@
 [
  {
-  "id": "show de ferrugem e pixote em campinas neste domingo 13",
-  "titulo": "Show de Ferrugem e Pixote em Campinas neste domingo (13)",
-  "fonte": "Portal Hortolândia",
-  "fonteUrl": "https://portalhortolandia.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUGRtM3RPeUt0Rm5vMVk1b2FIazFoSDNnLVNBVWlvNUJCaHkyVVRiZW8wNVVWSDlRS3ZFTjRJNkc1QVBJRTV3cUpNbmZTUm9YdHRqdFRVWnhDTlUzLXdoRi1QQjR6Q2RoS2lCcXllNHZzRzRoUDZkejRrSTN2SDlnbDN0ODVCSDRPV2lOQ0l6eDBZODFIcXpKdkpLaHh2bXRsSDZHc3QwRURMbG1pYi10UWltdWVsbDNVTUM0?oc=5",
-  "publicado": "2026-12-08T23:02:24+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Campinas 2027",
-  "detectadoEm": "2026-12-09T05:41:13.700314+00:00",
-  "tags": [
-   "samba",
-   "l-interior"
-  ],
-  "enviado": true
- },
- {
   "id": "the town card ingresso antecipado vira opcao de presente de natal",
   "titulo": "The Town Card: ingresso antecipado vira opção de presente de Natal",
   "fonte": "89 A Rádio Rock",
@@ -28014,6 +27997,26 @@
   "tags": [
    "corrida",
    "f-cancel"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "atracao do rock in rio avril lavigne anuncia show em sao paulo",
+  "titulo": "Atração do Rock In Rio, Avril Lavigne anuncia show em São Paulo",
+  "fonte": "www.portalviu.com.br",
+  "fonteUrl": "https://www.portalviu.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSWloMVVsLTIzY0FjUHd2dnA4UWtNSDY3ZllkSl9odDg0ZExQLVB5M1RVM25wM0d4cVEwUmJKUUk5WWNkX3ppMHhHZU5qTFhiR3R5QkZlT0RYdUxsZmJSUUM2OWVWSXNoRnpwOGdEWVBNNmMxamRsbDdSWUlrQTBKdElqWXk3RW1JX3lkei1MT2NyWTlJcnllQ3VNYWpiejlsVjVVRFB0TW9KUjljWGVlMDVyc2E?oc=5",
+  "publicado": "2026-12-26T20:14:01+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia turnê Brasil",
+  "detectadoEm": "2026-12-26T21:50:50.984416+00:00",
+  "anuncio": true,
+  "tags": [
+   "rock",
+   "rock-in-rio",
+   "f-anuncio",
+   "l-capital"
   ],
   "enviado": false
  }
