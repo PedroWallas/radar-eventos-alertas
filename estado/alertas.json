@@ -1,23 +1,5 @@
 [
  {
-  "id": "xuxa ve etarismo em criticas a figurino usado na turne o ultimo voo da nave",
-  "titulo": "Xuxa vê etarismo em críticas a figurino usado na turnê “O Último Voo da Nave”",
-  "fonte": "Portal MPA",
-  "fonteUrl": "https://www.sistemampa.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSWE4c1I0TnB2Nkd1YlQ1ZDc3elhya1NrT0FYcHBsOHd2dzlnY3RqS1Q1cndUQ3libjBpZDh5dVF3VFNtbUh4UzBLSUlTOWtlb2JGNTFyel93dUl6UFdEUTNMbU9SOU81aFI4RXFxdnAzY0tSRzNabWVWeHktUS1jSi1YVjFKOGNfWi1LZWZ5NlRZOTVoSWRsb3YyTkZSdzRDd1d3TzdhalRvTERZd1JWLVdKNzJFRGs1TUhkYkJB?oc=5",
-  "publicado": "2026-12-08T21:17:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-08T23:22:09.672674+00:00",
-  "artista": "Xuxa",
-  "tags": [
-   "pop-br",
-   "aeroporto"
-  ],
-  "enviado": true
- },
- {
   "id": "turne que celebra 50 anos de carreira de djavan com dose dupla em sp",
   "titulo": "Turnê que celebra 50 anos de carreira de Djavan com dose dupla em SP",
   "fonte": "djsound.com.br",
@@ -28026,6 +28008,23 @@
    "l-capital"
   ],
   "repetida": true,
+  "enviado": false
+ },
+ {
+  "id": "cptm reassume temporariamente linhas privatizadas apos falhas e incendio",
+  "titulo": "CPTM reassume temporariamente linhas privatizadas após falhas e incêndio",
+  "fonte": "Diário da Guanabara",
+  "fonteUrl": "https://dgrj.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdmF0YXZsaEd3dllGbndieHV1cGNCdHY5Z3VfVkMzTXlVNy11OUF0STBxZjU2RGdlZkZkenZfNkFPVkdTRnVrRWRqUFRZTUdUdzVJMTVNc1UwOVRoTklkNlgxekZJb3FrYUpmSXZFYWh6aXdHQ29hMFZTUjRJWWFvYWthREVHTGp6bGFNTlBycnRLMjRPbndyMk9NbS1mQTdPVnc?oc=5",
+  "publicado": "2026-12-25T16:39:06+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "show gospel São Paulo 2027",
+  "detectadoEm": "2026-12-26T02:02:28.373080+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "trem"
+  ],
   "enviado": false
  }
 ]
