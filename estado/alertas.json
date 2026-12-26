@@ -1,24 +1,5 @@
 [
  {
-  "id": "festival gratuito em sao paulo exibe filmes raros e producoes restauradas",
-  "titulo": "Festival gratuito em São Paulo exibe filmes raros e produções restauradas",
-  "fonte": "Viagem e Turismo",
-  "fonteUrl": "https://viagemeturismo.abril.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDg4S21CZlpwX2U3X1lWR01ibnYzLWRtdGFqaE1OS2VEQy1tSFNYRDd0b01HTzRDd3JGNWlFWUt2MVBnWDhMSnhQeGdycm02ZVF0ZnZBV3FqNDl6RnptSml0U1JwVjlKdzZ3ZjlVZFlzWGFGYk9WS2FNeDliQkVFTkV3MXA2T0NaYmhIZC1tWEctaGduVHYzcFdNRFpZcUdEWHJITFFjdnUweTVqdUJyVFhYRV9VaURV?oc=5",
-  "publicado": "2026-12-08T17:40:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-12-08T23:41:11.970919+00:00",
-  "tags": [
-   "cinema",
-   "gratuito",
-   "festival-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "paulo miklos abre venda de ingressos para show unico de coisas da vida em sao pa",
   "titulo": "Paulo Miklos abre venda de ingressos para show único de Coisas da Vida, em São Paulo",
   "fonte": "Os Garotos de Liverpool",
@@ -28023,6 +28004,30 @@
    "cinema",
    "l-capital"
   ],
+  "enviado": false
+ },
+ {
+  "id": "agenda:camarote-fiel-torcedor-corinthians-x-gremio-novorizontino-2027-01-09-3550308",
+  "titulo": "Camarote Fiel Torcedor Corinthians x Grêmio Novorizontino · 09/01/2027 · Neo Química Arena, São Paulo",
+  "fonte": "Ticket360",
+  "link": "https://www.ticket360.com.br/evento/34758/ingressos-para-camarote-fiel-torcedor-corinthians-x-gremio-novorizontino",
+  "publicado": "2026-12-26T04:23:58+00:00",
+  "prioridade": "FONTE",
+  "rotulo": "🆕 Evento novo na agenda",
+  "busca": "agenda do estado",
+  "detectadoEm": "2026-12-26T04:34:05.087049+00:00",
+  "evento": {
+   "nome": "Camarote Fiel Torcedor Corinthians x Grêmio Novorizontino",
+   "inicio": "2027-01-09",
+   "fim": "2027-01-09",
+   "local": "Neo Química Arena",
+   "tipo": ""
+  },
+  "tags": [
+   "futebol",
+   "l-neoquimica"
+  ],
+  "repetida": true,
   "enviado": false
  }
 ]
