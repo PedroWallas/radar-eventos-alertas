@@ -1,27 +1,5 @@
 [
  {
-  "id": "apos esgotar seis shows sandy e junior anunciam seis datas extras e estendem a r",
-  "titulo": "Após esgotar seis shows, Sandy e Junior anunciam seis datas extras e estendem a residência “Nada É Por Acaso” em São Paulo",
-  "fonte": "Bastidores da TV",
-  "fonteUrl": "https://www.bastidoresdatv.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPN3BBcmFORDlqbVVETG5Ec3Z2MGRIaVJzb0duRVNhcmZQVU5aTE02bUlmVjFLc19adm9hckdVemJWeDgwbHhpeVZYeDkzSW1JWVJ6V25rd0dNclZoM0puNGY5Q25WOWc1QzNMS3QwRVBpc0hxZ3B0U2U1ZEJ3NDhpTjI1TzlfZ3AyZkhOZmVrR0w5VURyNk1kbkdObFluUjNjNlBxWjUwclJoeW1WVGZkLXJncWwta0tHM3VpZ3FGRDhiU0dpRFBkTm9rTEUyNURITmR2YTNZak1GOTAzMkdTeUJJZHBxQmctVFRMRjQxbFlNUQ?oc=5",
-  "publicado": "2026-12-08T09:49:11+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "Live Nation Avenida Paulista",
-  "detectadoEm": "2026-12-09T02:40:40.484136+00:00",
-  "anuncio": true,
-  "linkReal": "https://www.terra.com.br/diversao/musica/apos-esgotar-seis-shows-sandy-e-junior-anunciam-datas-extras-de-residencia-em-sao-paulo,8cf4c283cb1770fe7704e3bce9b4e9a7yi91zslc.html",
-  "tags": [
-   "pop-br",
-   "f-anuncio",
-   "f-esgotado",
-   "f-extra",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "nis nutri ingredients summit 2027 14 a 15 de abril de 2027 em sao paulo sp",
   "titulo": "NIS – Nutri Ingredients Summit 2027 – 14 a 15 de abril de 2027 em São Paulo (SP)",
   "fonte": "Portal Radar",
@@ -28023,6 +28001,25 @@
    "onibus",
    "f-guia",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "tombamento de carreta bloqueia parcialmente acesso ao rodoanel em sao bernardo",
+  "titulo": "Tombamento de carreta bloqueia parcialmente acesso ao Rodoanel em São Bernardo",
+  "fonte": "Diário de São Paulo",
+  "fonteUrl": "https://spdiario.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcm9rV19XdVFGY0Z6bkRCa1d1U3ZqaGdMMkRDVzdLX1VwN1hVb0Nabk0xOEVBT0YwbFozb3FILXA0Z0hmQXItZnlvVmdNcm1VMkpUcGdfbFZfRkpqUmFpdU5oXzVLMnRsSkNZTVRlcTVHc1I1OUVVZUYwQUdMOTFaQmNFaG5SMlhxU1c4eW8xWERNOEZ1RF9OXzZHVjIxS29qM2pCU3ZkRUJNMlhYcUdkc0ljWkZXajNqVlpxdlFnTER6aVlsVHNZcEppWdIB0AFBVV95cUxONFd5TnRDZFpkN0s4c2tVdEFKcEpPaEpYWTNYSkJTLVRfcUdHVVoybjdzTWxjY1puUHk0WExyQndyem1NRUZkR1hPdUIxZDVtdlA3THY1eVlSSW4xcEViRUxpM2hnMHgzcDJZRHN1b0J3VGUxWEN1UUI4cDRCVEFla1ROZUdnWmNTeld4bHRKMjdHcENSbDdweEdNMmp5OGdHVjlQNU5oRFFWVF9YdHM0T2ZhclQ0eWV0RTBOMTd0eVRqOFVBeFo2eUp1X0FSS0Uy?oc=5",
+  "publicado": "2026-12-26T11:39:27+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2026-12-26T12:42:17.453883+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "transito",
+   "interdicao",
+   "l-grandesp"
   ],
   "enviado": false
  }
