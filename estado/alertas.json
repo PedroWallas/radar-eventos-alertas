@@ -1,23 +1,5 @@
 [
  {
-  "id": "pre venda de ingressos para shows extras de sandy e junior comeca nesta terca 8",
-  "titulo": "Pré-venda de ingressos para shows extras de Sandy e Junior começa nesta terça (8)",
-  "fonte": "Repórter Diário",
-  "fonteUrl": "https://www.reporterdiario.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSTBESGtmMS10dzdacFRoMmVVbmdqbC10allBQVhPVF9NVW9oemx3Qml2YWRwbXhEckxLSU5kX29jejRCaHRLS2xGTW9abFNiSHBjOFd0YzAtZzlRYUpfelFBem5USXI3NC1oOU91YnVpZGg2MkdVN2VvTHVST0EtM05xaUZrQnVXaldXYThmeFdIMFNBaXpfdUI2aDlpbHhJVEZvcXVQLUN6MHpYcExhOEVTaVBobkU4TVVLMjRncXV4OEU?oc=5",
-  "publicado": "2026-12-08T19:11:22+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-08T22:32:22.560435+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br",
-   "f-venda"
-  ],
-  "enviado": true
- },
- {
   "id": "checagem de fatos e falso que sandy e junior estejam sem publico apos serem canc",
   "titulo": "Checagem de fatos: É falso que Sandy e Junior estejam \"sem público\" após serem \"cancelados\"; dupla anunciou shows extras",
   "fonte": "Reuters",
@@ -28025,6 +28007,24 @@
   "detectadoEm": "2026-12-25T23:20:49.773389+00:00",
   "tags": [
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "granizo em sp motoristas que percorriam a rodovia dos bandeirantes na zona noroe",
+  "titulo": "GRANIZO EM SP | Motoristas que percorriam a Rodovia dos Bandeirantes, na zona noroeste de São Paulo, no fim da tarde desta sexta-feira, 25, foram surpreendidos por uma forte chuva de granizo nas proximidades do Pico do Jaraguá. ⁣ ⁣ 📲 Saiba mais n",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Fc1NNcXRhVkN6cUtEcEM2dVE0Q3ZmOUU1S0R1WnNtODJkRl9heHEwMXd3dkEwUV9OS3QtdGowVlZlUTJGREhPbVFfOGN2VUM3SkJDWG13?oc=5",
+  "publicado": "2026-12-26T00:31:30+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-26T00:40:57.114730+00:00",
+  "tags": [
+   "rodovia",
+   "chuva",
+   "l-capital"
   ],
   "enviado": false
  }
