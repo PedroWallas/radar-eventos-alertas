@@ -1,22 +1,5 @@
 [
  {
-  "id": "stock car pro series define campeao e vice em interlagos motorsport com",
-  "titulo": "Stock Car Pro Series define campeão e vice em Interlagos - Motorsport.com",
-  "fonte": "Motorsport.com - Fórmula 1, NASCAR, MotoGP, Fórmula Indy",
-  "fonteUrl": "https://motorsport.uol.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObW1QQWlZYlZrcS1hTGdFaHhsMVRVRndyR1VxU0EtQWpXOUFIV0VGbmI4UUZsWEpKaTRSbjBvUjNSYVYySUtvc21rWUtDWThxRDRueHBTa3N1b1FXUzEzUnc4MGUtbDVaYnVyU3ZoYUx2V1prQWJOT0EtLThhZlFqNnFNYzNNc01wM1FGbWdqX3FZSjloSUI5YWRBM1lienEzNFBlR0lpSGdHMHdMbG9vVWotMA?oc=5",
-  "publicado": "2026-12-08T19:55:47+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "Stock Car Interlagos 2027",
-  "detectadoEm": "2026-12-09T00:21:32.020453+00:00",
-  "tags": [
-   "motor",
-   "l-interlagos"
-  ],
-  "enviado": true
- },
- {
   "id": "the town anuncia three days grace e crypta no line up do festival",
   "titulo": "The Town anuncia Three Days Grace e Crypta no line-up do festival",
   "fonte": "Gshow",
@@ -28026,6 +28009,23 @@
    "gratuito",
    "reveillon",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "fora da turne braco direito de xuxa vive recluso ha anos a fama acabou",
+  "titulo": "Fora da turnê, braço direito de Xuxa vive recluso há anos: “A fama acabou”",
+  "fonte": "TV Foco",
+  "fonteUrl": "https://tvfoco.uai.com.br",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbUVIdVlZREFTUkdvZEhJQmU3Mk1WcktIWHlVOXBtTEFQZlhUSFZNZjZEbGFFZDlyYWJSbEtnSVpXN1E4N05mSTEzWWRYZVBtVm15ZnItdkNNeFp4V1MtX0o2cU5nSDNIZzBlMEFxNy1CU2JQQVlhRXppSkNaSzRjaUlta1pKY3BJc05OOW8tZklfWFVZMmd2VnZab2ZiZ9IBowFBVV95cUxNUGV6WldBRFJWN29MeWpCUERXMzlXM0JqUGdGZU9jcW5TRjhPUnhfbmM4WENxX05KMnpkS0h1ZGVoRDdkSHc5Nm41bF94OVp4REtTTElWRGE5aDd3akRPVmtGSXgxWVpOSWkzSkF6eV9lbmlHa1dqNEttQkF4bEZXUlkwMFVEd1c5ajB4NEhUV1RLdTdQWUwwSm9peDg0NzAwaXBr?oc=5",
+  "publicado": "2026-12-26T10:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-26T10:33:36.823143+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br"
   ],
   "enviado": false
  }
