@@ -1,24 +1,5 @@
 [
  {
-  "id": "ingressos sandy e junior venda geral para datas extras comeca as 10h",
-  "titulo": "Ingressos Sandy e Junior: venda geral para datas extras começa às 10h",
-  "fonte": "tmc.com.br",
-  "fonteUrl": "https://tmc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNTYtRzVhUDBLQURTWGt0cklDYVlqclpFM2dNWlphV05uSnJGMEZHQU8xUjcyR0p5RDhqOWZBMmYwd09oTzNWb3NNdmhzOEdxcWNFWEZqR2NJRkJXMWZGUDA5NHNNNjBVQlhobDJ4UlpmR1hPaUlmd3A5Y3JhWm1heUZXZDY0UExTMTFucG5Maw?oc=5",
-  "publicado": "2026-12-09T08:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-09T08:32:27.937130+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br",
-   "f-venda",
-   "f-extra"
-  ],
-  "enviado": true
- },
- {
   "id": "luan santana e projeto com nattan e ze vaqueiro confirmados no verao da ilha eco",
   "titulo": "Luan Santana e projeto com Nattan e Zé Vaqueiro confirmados no verão da Ilha Ecomax; ingressos à venda",
   "fonte": "Blog do Gustavo Negreiros",
@@ -28015,6 +27996,25 @@
    "f-venda",
    "l-interior",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao sebastiao espalha shows gratuitos danca e teatro por praias e pracas ate 3 d",
+  "titulo": "São Sebastião espalha shows gratuitos, dança e teatro por praias e praças até 3 de janeiro",
+  "fonte": "Costa Norte",
+  "fonteUrl": "https://costanorte.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ0lVZ3hTZ0psVFJpeFdteFNyeXFrWGhiRWdTVzA1Zm1Vc01NSEl3bFhnS0Z4QTVQNjZtby1DdlA5WlU1SkZvaUx4a0hUVzdOZHp3eWxYaW5JRVNmQ1JaUWZNRjVQb0lnUVVPUTZkM0M5OS1VUkNnb29tQ2NxRUl1dk9jdGNmVW9hemtlUTJ2VnpqX05jUDFia3lBSkozaUxseF9qTU84ZnlBOGxQcWlic1hPUWlIZENCUU5qT3NtR3pDMlBxbFZYZ01vTFJqTndIUld6RlZBMUXSAd4BQVVfeXFMTktyT1BKM3FvYmZMdUdVS0YxTFhBcF8tTFMxNTI4blFKQl9zcXRETzc5VDRaeXVkcFJoY0VNTUxtQ2txZnVWS2RoMWxrM09WcjNfanJjTk5faGhUaHJjTDJ1dk42bUFFUXo4ZXJ2ZDNZck1qMERMT045ZnlWLVR0eGZNMTJvcERJbU40S3NMWUM2TGdtZHhxNTk5NkNCNTlwOWhyOEVsRmJqQVc1OXZFUy1kU3c4Ul8wXzFSQ2hEem9fTzhQck90Q1ZqdzU1YjNUMGxhTnkyMEdOUVBhbWxn?oc=5",
+  "publicado": "2026-12-26T15:37:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival Ilhabela São Sebastião 2027",
+  "detectadoEm": "2026-12-26T23:32:55.987730+00:00",
+  "tags": [
+   "show-gratis",
+   "teatro",
+   "danca",
+   "gratuito"
   ],
   "enviado": false
  }
