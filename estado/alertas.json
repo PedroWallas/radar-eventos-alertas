@@ -1,24 +1,5 @@
 [
  {
-  "id": "checagem de fatos e falso que sandy e junior estejam sem publico apos serem canc",
-  "titulo": "Checagem de fatos: É falso que Sandy e Junior estejam \"sem público\" após serem \"cancelados\"; dupla anunciou shows extras",
-  "fonte": "Reuters",
-  "fonteUrl": "https://www.reuters.com",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX3BNLVVkajg1YS1JWk4zTTh0R19XeURNVXdZaENYMjRURllMalY2d2x5YjF1NDVvMGhsZFJuSnVaUTl1Q2hYR2x2QWhzMXdfbUxaNHh1X2lmdkw1Tlk2VTFhXzUzb1BjY0dXSDJhNzdrNmtTUEJZNlpuRGZVdGdsRENSc3ltZElIdmgw?oc=5",
-  "publicado": "2026-12-08T20:56:07+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-08T22:32:22.560917+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br",
-   "f-anuncio",
-   "f-cancel"
-  ],
-  "enviado": true
- },
- {
   "id": "xuxa ve etarismo em criticas a figurino usado na turne o ultimo voo da nave",
   "titulo": "Xuxa vê etarismo em críticas a figurino usado na turnê “O Último Voo da Nave”",
   "fonte": "Portal MPA",
@@ -28026,6 +28007,25 @@
    "chuva",
    "l-capital"
   ],
+  "enviado": false
+ },
+ {
+  "id": "monica bergamo turismo de verao deve movimentar r 45 25 bilhoes em sao paulo",
+  "titulo": "Mônica Bergamo: Turismo de verão deve movimentar R$ 45,25 bilhões em São Paulo",
+  "fonte": "Folha de S.Paulo",
+  "fonteUrl": "https://www1.folha.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ3NFT3RpRWIwREh5azFSQTEwUDdfNXk2bm5lUTdCNm9DUXV5bW9XN2pZNUI2Wm8yQW1LQzhiZjRjeXhwRTlaUDdSZmtaY001eTNDaTdVNktSMjNERDZRLVcxeWFDNG1OM1ExSUNVRFBkM2NPVEQzN0VUTGplYllHQmRrUjJlTnp6VEJkZ0ZxWUdvRVVDaHJ3OV93TXJUck10YkFsMmV5MTl6dndiZ0dBTldkU0RrQXBIWVdOZFVXeXYzeFdF?oc=5",
+  "publicado": "2026-12-25T23:00:00+00:00",
+  "prioridade": "COMERCIAL+",
+  "rotulo": "🏨 Hotelaria em SP: ocupação e demanda",
+  "busca": "agências de viagem evento São Paulo",
+  "detectadoEm": "2026-12-26T01:41:34.110245+00:00",
+  "linkReal": "https://www.reporterpb.com.br/noticia-extra/2026/12/25/turismo-de-verao-deve-movimentar-r-45-25-bilhoes-em-sao-paulo/153587.html",
+  "tags": [
+   "hotel-outros",
+   "l-capital"
+  ],
+  "repetida": true,
   "enviado": false
  }
 ]
