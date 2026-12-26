@@ -1,24 +1,5 @@
 [
  {
-  "id": "machete bomb e freitera lancam o album mundo cao e anunciam shows pelo brasil",
-  "titulo": "Machete Bomb e Freitera lançam o álbum “MUNDO CÃO” e anunciam shows pelo Brasil",
-  "fonte": "Tenho Mais Discos Que Amigos",
-  "fonteUrl": "https://www.tenhomaisdiscosqueamigos.com",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRURxYmxmSFBQR3lJNWRXWkE3b251OEVhcGtzUTlTUDgxXzNxcm9scEFubm5yVG1GS29MeC1xZ2FPcERFcmdQZ0ZRYk5MRU5nTzB6LTNxVEVnVlRRNHlpVWdxeWRFQ0kzY2pTcGdzLU1SNGFmVExmYklrRjBEOERVcmd2cW51WDFCenZfRllBblRBdjdSZlBYQjJPMTZvejdrN21waHVn?oc=5",
-  "publicado": "2026-12-07T18:59:26+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🌎 Show no Brasil (confira a cidade)",
-  "busca": "festival Campinas 2027",
-  "detectadoEm": "2026-12-08T23:51:35.459819+00:00",
-  "anuncio": true,
-  "linkReal": "https://www.msn.com/pt-br/noticias/noticias/machete-bomb-e-freitera-lan%C3%A7am-o-%C3%A1lbum-mundo-c%C3%A3o-e-anunciam-shows-pelo-brasil/ar-AA2j3e16",
-  "tags": [
-   "f-anuncio",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "stock car pro series define campeao e vice em interlagos motorsport com",
   "titulo": "Stock Car Pro Series define campeão e vice em Interlagos - Motorsport.com",
   "fonte": "Motorsport.com - Fórmula 1, NASCAR, MotoGP, Fórmula Indy",
@@ -28026,6 +28007,25 @@
    "energia-esg",
    "energia",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon de santos espera mais de 1 milhao de pessoas com show de graca 10 bals",
+  "titulo": "Réveillon de Santos espera mais de 1 MILHÃO de pessoas com show de graça, 10 balsas e 14 minutos de fogos!",
+  "fonte": "Trambicast",
+  "fonteUrl": "https://www.trambicast.com.br",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbDVLNkNGTExMdEtpeEFZZ2FPSTZvTVZHa1hUR0FqU1M0TVNwclhLVUI2V0M4QVVwTkMxU3ZLQzlJUFJ1aGV1ZjBsSGhDNmZ0ckRCU0N5WHEzTVZVVWFXTmFmNDRrVGoteWhCbmFHREJpdkZZcEtMZmxFbDZmU0NLS1I0MEFwS0FWVnhWWnNpbFdENkJQZ1V2MzFEakh3Z3M?oc=5",
+  "publicado": "2026-12-26T02:02:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Réveillon Avenida Paulista 2027",
+  "detectadoEm": "2026-12-26T08:22:09.823729+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "reveillon",
+   "l-santos"
   ],
   "enviado": false
  }
