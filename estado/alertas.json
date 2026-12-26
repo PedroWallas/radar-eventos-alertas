@@ -1,22 +1,5 @@
 [
  {
-  "id": "santos comeca troca do gramado da vila belmiro e deve mandar jogos fora",
-  "titulo": "Santos começa troca do gramado da Vila Belmiro e deve mandar jogos fora",
-  "fonte": "Diário de São Paulo",
-  "fonteUrl": "https://spdiario.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yQVBqc0lUQjZjWG83RHpGV0pfb0ZzdkRFTUIxbWppZTk1M0tmazNFT3B5ZHVtSWtNRWdRRzFDVHhxajBGcWJjSUZFUDhOb01GdDIxcXFESFZNZEJKUDhtR3ByU2k2SjQ4aTI0c04tTHhtNFpSWFJLblVR0gF_QVVfeXFMTnBQN3FRem05amNZYV9SOHI0WThMZkQ4SVBmNVNvdTk2ZkMzeGd5blM5bWxNSHVnWi1WRVpaMG5XUFFCTlhxVTJQb0cyYkNKQzRZYm5mcW5oZElvSUE2a25qMkJOV0lWRnZWMEJaTUhwb09BcHVmS2thTDNvX1dRSQ?oc=5",
-  "publicado": "2026-12-08T00:07:03+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Neo Química Arena 2027",
-  "detectadoEm": "2026-12-09T04:21:05.486151+00:00",
-  "tags": [
-   "l-santos",
-   "esporte-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "agenda:hydrocephalus-2027-2027-08-27-3550308",
   "titulo": "Hydrocephalus 2027 · 27/08/2027 a 30/08/2027 · São Paulo",
   "fonte": "nFeiras",
@@ -28019,6 +28002,24 @@
    "gratuito",
    "f-guia",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "praias de sao paulo terao fiscalizacao reforcada no verao com 76 vistorias em si",
+  "titulo": "Praias de São Paulo terão fiscalização reforçada no verão, com 76 vistorias em sistemas de esgoto e uso de satélites e inteligência artificial para detectar poluição",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNZGxyUURTYUNhM1Bpczcxb3U2dEV1V2dSWVdsb1RWVkd6TGNkYmVqVmRfM1NVdERMbDNab0VmcjljVmJVUXI3WTBsbndSb3JsWVFSUHowMmRyTTRaUjhNbUxOamxFV1ZPMzgtN1J6dHFRT0dkZTM5RkVkaFFWTHVWWFVhejJkLVMzTHZ2ZC03OGp0YmhvSTdjVnJpMnpoQWpob1BENHJaYXE5alJ4V3VHX0Y4a3dLTFFheFdvQlFwVXlPT2pEQ1o1dUlpamg1TG8weGNTaDlDYVZwZ1VhQ0RENWNFVkl3SEwyc08xUE9BWUpkYTM0ZEctWWo5MmRtUEZFZWJZS3gwQmRNZjBDVWdRbnR1bVdLcmt2MXctcFVFSFE4TEo4X1ZB?oc=5",
+  "publicado": "2026-12-26T19:30:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Guarujá Praia Grande show verão",
+  "detectadoEm": "2026-12-26T20:12:59.966818+00:00",
+  "tags": [
+   "tecnologia",
+   "f-esgotado",
+   "l-capital"
   ],
   "enviado": false
  }
