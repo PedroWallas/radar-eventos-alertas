@@ -1,44 +1,5 @@
 [
  {
-  "id": "the town card ingresso antecipado vira opcao de presente de natal",
-  "titulo": "The Town Card: ingresso antecipado vira opção de presente de Natal",
-  "fonte": "89 A Rádio Rock",
-  "fonteUrl": "https://www.radiorock.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPekFQNjFreEl0cG1PRmtKa3d6RTB6Y3FJQllqWlFVTEdMUTYyc2plN1hZbFpzN0s1MDZWTlAzQXBEQ0dBZ3VpWFJUUS1peTVRY01iSmFIS2pBbG0zYnlyei1VdE5RaTVfYXF5S1NZa252ajZFSWp6WFB0ZHlsdUxXeTR3?oc=5",
-  "publicado": "2026-12-09T06:29:55+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "Ticketmaster Brasil anuncia show",
-  "detectadoEm": "2026-12-09T06:51:25.776943+00:00",
-  "linkReal": "https://www.radiorock.com.br/noticias/the-town-card-ingresso-antecipado-vira",
-  "tags": [
-   "the-town",
-   "natal",
-   "f-venda"
-  ],
-  "enviado": true
- },
- {
-  "id": "sfx do spotify line up ingressos e datas do evento de superfas em sao paulo",
-  "titulo": "SFX do Spotify: line-up, ingressos e datas do evento de superfãs em São Paulo",
-  "fonte": "Rap Mídia",
-  "fonteUrl": "https://rapmidia.com.br",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVXpSb2dfRTVRcktIVUhUakNrdHBuMDFpTUdtTVdrSHh6T0s0VWJtdzhqSEhyX0FRcERWUHc1eVdSbjFVSk9qYkFPZW53aEpjdW5xVDV3bXJNNFVwR0doM21QLVB0OF91ektlY3M1RFJCbUxwZEJLUmxKWnJ3MHF0OQ?oc=5",
-  "publicado": "2026-12-08T15:43:52+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "anunciado festival São Paulo line-up",
-  "detectadoEm": "2026-12-09T08:20:50.023526+00:00",
-  "anuncio": true,
-  "tags": [
-   "festival-musica",
-   "f-venda",
-   "f-atracoes",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "ingressos sandy e junior venda geral para datas extras comeca as 10h",
   "titulo": "Ingressos Sandy e Junior: venda geral para datas extras começa às 10h",
   "fonte": "tmc.com.br",
@@ -28017,6 +27978,43 @@
    "rock-in-rio",
    "f-anuncio",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "a praca e nossa tera show de despedida com elenco em sao paulo",
+  "titulo": "“A Praça é Nossa” terá show de despedida com elenco em São Paulo",
+  "fonte": "tmc.com.br",
+  "fonteUrl": "https://tmc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZklwTTFKRmctaXBGbm5KNnpHV2UwMmcwaURrcklBamV6SDNlRnhQaVNTV1RkaFRvdFlYX3MtZS1OZ2VSamVWbERWSWRXZnhYTXFzVjg5aFZmcDJVbllpTnNKX3dBSE82NUxIbDctLUdYMVB6Q2QwX3c3el9qRGdDWHRLMFA4QWZGMjEwOWhVek5iMDV6UGk1d0Jwc3RBUQ?oc=5",
+  "publicado": "2026-12-26T22:02:47+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-26T22:10:57.592926+00:00",
+  "tags": [
+   "f-anuncio",
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "cine araujo de itu abre pre venda de ingressos para nosso lar 3 vida eterna",
+  "titulo": "Cine Araújo de Itu abre pré-venda de ingressos para “Nosso Lar 3: Vida Eterna”",
+  "fonte": "Jornal de Itu",
+  "fonteUrl": "https://www.jornaldeitu.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3h3S0dlVHdseS05UW1JTU1ZQVNtUG53NngxcEZ6Ul9FclF2ZHJMMWNtNkxjN3NHR0ZiWHZMVUQxTjQtangwOWlnT1poTkRhcEF2emROY0gyMzgxQ0tzTUFHUmRjUWtpRTlfUzd1T0NIUkNjS1lQLVg2RWVHdU1fb0oxNUVPRTNCOGxSa3hQeU1pbmRMR1Zkd2VhTkZsU0paWWVwMl94VGZEZw?oc=5",
+  "publicado": "2026-12-26T21:51:46+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "pré-venda ingressos São Paulo show",
+  "detectadoEm": "2026-12-26T22:12:18.873220+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "l-interior",
+   "outros"
   ],
   "enviado": false
  }
