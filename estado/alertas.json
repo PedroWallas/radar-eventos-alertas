@@ -1,22 +1,5 @@
 [
  {
-  "id": "sandy e junior ampliam residencia e terao 4 shows no morumbis em 2027",
-  "titulo": "Sandy e Junior ampliam residência e terão 4 shows no MorumBIS em 2027",
-  "fonte": "Portal iG",
-  "fonteUrl": "https://lorena.ig.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UQS1uY3U4SW9MdUJLZmxLWV9vVFlJOWluV2dzOFdMNUV1ZnlnS2xKNzM3YmdndFhkMEQ1UVFVT0pNVHgzVi05TFBBVlVNU014THIzd3JzVWxkTlhMM2lRX2x3cWxBd3c?oc=5",
-  "publicado": "2026-12-08T15:17:11+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Nubank Parque",
-  "detectadoEm": "2026-12-09T04:21:02.530120+00:00",
-  "tags": [
-   "pop-br",
-   "l-morumbis"
-  ],
-  "enviado": true
- },
- {
   "id": "santos comeca troca do gramado da vila belmiro e deve mandar jogos fora",
   "titulo": "Santos começa troca do gramado da Vila Belmiro e deve mandar jogos fora",
   "fonte": "Diário de São Paulo",
@@ -28015,6 +27998,27 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "virada recife comeca neste sabado com shows gratuitos de claudia leitte ludmilla",
+  "titulo": "Virada Recife começa neste sábado com shows gratuitos de Claudia Leitte, Ludmilla e Raphaela Santos; veja horários e saiba como chegar",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVk0ycUdUYjlMYjNLSEQwVTFqZUJOb1RyQnR6NzU5NmJjUXN5Ml9DTnhnTW91RWVYNTRveXRDdThnYnhwQm5qUW9ucFRQRFhCaDlpbWVPWURtSDQ1NXdNcXBsRjR5allkaEJuU21YbmhmR2V2U01RRXpaTzUwYTR5TmdFQkpiSElEeTdDSGhsUXlHMC02N3VxdWZsc0xfbWRYcm5BbXBOWFd3WUw3blJpUHFvRGY5R0puYkR5X0tncjVSUdIB0AFBVV95cUxQOFJZZkZWQjVmMHduOXN1QU92LXdabE1KbXB3UEJpcHc3SUNYRURzZzZBMWQ1RGI2YTVxRFVha3puU2FCdkRfNjdOeDJqWjE4dDB3ekJhaHp2RVFhVXdtVDRaY3JFZXhsNTd6X2JIeFlteDNwdDVvMTlnanVyczd2RENyYi1zejFfUEhpLXFBNzVCbExEMS1Ya0luZ3hmcndmVzdrWWJVQUNOTWQ0Sy1ZbFdUYk0wUW1wdDY2eFFEeGw1VU02Y09nM1ZQcUdjMVdG?oc=5",
+  "publicado": "2026-12-26T14:21:09+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agências de viagem evento São Paulo",
+  "detectadoEm": "2026-12-26T17:31:16.953335+00:00",
+  "tags": [
+   "pop-br",
+   "nordeste",
+   "show-gratis",
+   "gratuito",
+   "f-guia",
+   "l-santos"
   ],
   "enviado": false
  }
