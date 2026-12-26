@@ -1,24 +1,5 @@
 [
  {
-  "id": "turne que celebra 50 anos de carreira de djavan com dose dupla em sp",
-  "titulo": "Turnê que celebra 50 anos de carreira de Djavan com dose dupla em SP",
-  "fonte": "djsound.com.br",
-  "fonteUrl": "https://djsound.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0yOW5RdGdaVFg3Z2hhOElVbjItWnZ5RExaQXJpa0U3aVJLZnZhTG04eXRSMFBSVnJEM283WU1sYnphamxPRkE?oc=5",
-  "publicado": "2026-12-07T20:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Djavan\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-08T23:22:56.198988+00:00",
-  "artista": "Djavan",
-  "tags": [
-   "pop-br",
-   "rh",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "festival gratuito em sao paulo exibe filmes raros e producoes restauradas",
   "titulo": "Festival gratuito em São Paulo exibe filmes raros e produções restauradas",
   "fonte": "Viagem e Turismo",
@@ -28024,6 +28005,23 @@
   "tipoAlerta": "ruptura",
   "tags": [
    "trem"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "trailers do filme bring me the horizon l i v e in sao paulo",
+  "titulo": "Trailers do filme Bring Me The Horizon - L.I.V.E. in São Paulo",
+  "fonte": "Ingresso.com",
+  "fonteUrl": "https://www.ingresso.com",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNkl4czY0NE5WSFdvR1V2Vl9RZGJFaV9HR3B1clRjR2JxR25GWWRVVFhGMThjT0JMUHNseTBuckdvSGFzTWlxMjhZTzJNNHVLRTFOV2t0ZzZndnV2WmtrOUhSZFdXVGZaMXJhb21pc2VWN1BZQ21OVDFIWjF5QUpEaU95NGQybUw0SjNDTG5Fb3d5YTRCczhPMFo4S0duSHZvYzlDeVZpbHpMdFJBZzQ5Q2NwUU9CQzROcG0wejhyajUyTEdaODh1ekRjQlpPQU5mekwtbzdMX3B6dHE2U0VnVnlVUEI1N2s?oc=5",
+  "publicado": "2026-12-25T13:40:54+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-26T02:12:07.834695+00:00",
+  "tags": [
+   "cinema",
+   "l-capital"
   ],
   "enviado": false
  }
