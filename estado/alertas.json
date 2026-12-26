@@ -1,24 +1,5 @@
 [
  {
-  "id": "the town 2027 as duas bandas de rock anunciadas para o dia do slipknot",
-  "titulo": "The Town 2027: as duas bandas de rock anunciadas para o dia do Slipknot",
-  "fonte": "Igor Miranda",
-  "fonteUrl": "https://igormiranda.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWNKQmhRVVd2QnJ5TXd2cEswc1NaQ3B0MWNYUGNoSk43bGlCa0haZ0hSOHJZWEFSSHhHMllOb29BLVhKNjl6WXVMOFUzUmEwMHd6amhpakhDX1hDc2ZqbFVLU3FzYkxRNnRBZ0tyTk9hY2ZBTWowdTZnemJiRHpTNElYNVhGU2FzQnc?oc=5",
-  "publicado": "2026-12-09T01:41:42+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "anunciado festival São Paulo line-up",
-  "detectadoEm": "2026-12-09T01:50:52.117355+00:00",
-  "linkReal": "https://igormiranda.com.br/2026/12/the-town-2027-anuncia-bandas-rock-dia-slipknot/",
-  "tags": [
-   "rock",
-   "the-town",
-   "f-anuncio"
-  ],
-  "enviado": true
- },
- {
   "id": "xuxa atribui a etarismo criticas ao figurino de sua turne",
   "titulo": "Xuxa atribui a etarismo críticas ao figurino de sua turnê",
   "fonte": "GazetaWeb",
@@ -28022,6 +28003,24 @@
    "natal",
    "energia",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "estudante de medicina de jundiai e escolhida para apresentar pesquisa em congres",
+  "titulo": "Estudante de medicina de Jundiaí é escolhida para apresentar pesquisa em congresso nos EUA",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQandjN09CZlhHUl9PSF9ZQjdCNnlSYUlaZ2NmVEg1bDBJLXVSeHZsbkZqV2dzYUh1cjRnLVdtZU5ueVltR2ZrOC1COHlEV1NORDBJS1ptQmd6NDgwWU04cXNrcWpTZk5pNDROeHQ5dFpHcWV5MVZDbUdtdXBzTUZabkticDlodGtsblk3RlVsRHlkbkRNblhOVFl2Z0Z3dGJaTlRMNjU3WkRRbHZyUXJmMl9DV2dlVlVvbGFReGRDY0x4R0tJWUNpVjdlblNaOFlnSl9lbVpnTnJEM2FEdTktNHBUS1VUd1BnNm1fQtIB-wFBVV95cUxORk51NVQzQjNsZl9ycWFxbWxXaGx6U3drQ0poUWxJOW5zUTZYQ0tKLVBtckQ0MS1EZGdxRXpUZnAxZGthMFRRN1IzNVU0aEN1Z2Y4SHJMV2dueU1fOXZIV25NM0RTaEpZeTlldkI2bkZ6b2hZcS1rNms3WjVDSWc3eGZ0RTRmZm1BXy1ITXEyMk1xUzZISmNOcWI0SzNKcTJfZ1BjeWFPUWJycHNsakkxQkk0c0tnYTBRX1NVMldlV0ZCWkNjdVhFSmM1b194a3ZvYjNtZzdaWjVWM0lmZXhKVFlfb0tLcXBJTGg1QUYtOWVEMWNfVmdwODF2TQ?oc=5",
+  "publicado": "2026-12-26T11:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "congresso internacional São Paulo 2027",
+  "detectadoEm": "2026-12-26T11:31:08.902393+00:00",
+  "tags": [
+   "congresso",
+   "saude",
+   "l-interior"
   ],
   "enviado": false
  }
