@@ -1,23 +1,5 @@
 [
  {
-  "id": "chico aafa em sao paulo para show gratuito com o violonista felipe valoz e socor",
-  "titulo": "Chico Aafa em São Paulo para show gratuito com o violonista Felipe Valoz e Socorro Lira",
-  "fonte": "Gazeta da Semana",
-  "fonteUrl": "https://gazetadasemana.com.br",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT2pnNG1kbk9IV090M0pULVVoQmdFUFFiNFhpdEpoTTdUdF9RN1gxQmM0YS1mZzNEQnAzaER1OTgtcVU1cm5OT29LWFhaeUtCRTl3N2R3RXFRaUhGOF82UmoyVEJ4SkFUUjB3N2pSN0swWnpLdER6VmdwMHFiVVNIcUkwdk5aVkxvOU40Y0NvY1l4QjI3V3k5LTRzV2FhazczTzN6SS0yamFGMUdkemYtT2RVX2lJZHJpSGlYdi1yak5IUnI2bzBwSkJHUGY?oc=5",
-  "publicado": "2026-12-08T13:54:43+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gratuito Avenida Paulista",
-  "detectadoEm": "2026-12-09T01:30:29.285172+00:00",
-  "tags": [
-   "show-gratis",
-   "gratuito",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "the town 2027 as duas bandas de rock anunciadas para o dia do slipknot",
   "titulo": "The Town 2027: as duas bandas de rock anunciadas para o dia do Slipknot",
   "fonte": "Igor Miranda",
@@ -28020,6 +28002,25 @@
   "tags": [
    "show-gratis",
    "carnaval",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "apagao de natal enel ainda registra mais de 400 ocorrencias de falta de luz em s",
+  "titulo": "Apagão de Natal: Enel ainda registra mais de 400 ocorrências de falta de luz em SP",
+  "fonte": "Revista Fórum",
+  "fonteUrl": "https://revistaforum.com.br",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzUXVvY3lSdW9fNnVVQUVrN0kzeEhCNUgzRUs3VXplVmVRVFV6Q0VfUkNjVTcxbklocGVKNTRwNjJXVWI2dS1qWEVPd1JJMHZxbmR4ZktYVWhvc05yLTBFY2dva1pWYXFDUG4tbUVvVVVEV1NpZzEwV0VaNGw?oc=5",
+  "publicado": "2026-12-26T11:11:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-26T11:21:15.857069+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "natal",
+   "energia",
    "l-capital"
   ],
   "enviado": false
