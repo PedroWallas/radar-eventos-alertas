@@ -1,29 +1,5 @@
 [
  {
-  "id": "adiado por chuvas fortes santos sunset ganha nova data com shows gratuitos e sai",
-  "titulo": "Adiado por chuvas fortes, Santos Sunset ganha nova data com shows gratuitos e saída de navios da MSC",
-  "fonte": "Portal World Cruises",
-  "fonteUrl": "https://portalworldcruises.com",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQzl1UWJQaGY1WC1jZ3hFcDAtNTVrQy1WeHgtNFpNMXNONXQ4alVhQWEySFFOR29xTjQzSjVrWHBkcHRSd3M0STM4TV9QMUxVRGYyRUY2aG1WQTYtengwd0ZqTExNZ01JeDhzQWxLSVlCazZEZC1TTHVIUmxGaUNlN0dGZVc?oc=5",
-  "publicado": "2026-12-08T20:03:26+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "show Santos 2027",
-  "detectadoEm": "2026-12-09T04:01:20.713138+00:00",
-  "tipoAlerta": "mudanca-data",
-  "tags": [
-   "show-gratis",
-   "noite",
-   "gratuito",
-   "cruzeiros",
-   "chuva",
-   "f-extra",
-   "f-cancel",
-   "l-santos"
-  ],
-  "enviado": true
- },
- {
   "id": "sandy e junior ampliam residencia e terao 4 shows no morumbis em 2027",
   "titulo": "Sandy e Junior ampliam residência e terão 4 shows no MorumBIS em 2027",
   "fonte": "Portal iG",
@@ -28022,6 +27998,23 @@
    "gratuito",
    "reveillon",
    "l-paulista"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "por que e dificil saber quanto os megashows rendem a sp",
+  "titulo": "Por que é difícil saber quanto os megashows rendem a SP",
+  "fonte": "TV Sim Brasil",
+  "fonteUrl": "https://tvsimbrasil.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaHhZbkQtX2RWZ25KVXJFZHhvSFVMemZTcXVpMVZFVVJTdWhKS19HbWFkYXJYY25KQWI0RlMyRk5VZm5FeXdYbUR0OG1URGhIS2lpakswMUZzZEZCQVA2RG9zVnUteERwdnBLcnE2OEpZeXpnOVpWVHlKT1hxeEpNdzY0azVLMTJhNmRyb2ZNOGQxQWE5STJaU3doc181WmpnN3ZtODFFd000c29NTjBvWHV6QUpwRk9oZVMxZUVqSTdYOTlk?oc=5",
+  "publicado": "2026-12-26T15:34:04+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-26T15:40:50.902021+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
