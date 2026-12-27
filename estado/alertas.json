@@ -1,25 +1,5 @@
 [
  {
-  "id": "artista de atibaia jun aoyama esgota ingressos de show em sao paulo em 48 horas",
-  "titulo": "Artista de Atibaia, Jun Aoyama esgota ingressos de show em São Paulo em 48 horas",
-  "fonte": "Atibaia.com.br",
-  "fonteUrl": "https://www.atibaia.com.br",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOFJ3Qm9xMjFNYWJYd3V2enlYUndiSkl6Yjh4bnlfQ0FRbkFTb3VHTXY0U2dBWVFOa3M4Zm1BQWFJMWZhS1QwaldNbUkteFVfN29YR2FfWVR4TWcxUFpFeEpJc3pvcUdTSDVRdzhBNy05NnhhZHN4VXJIYi1hN3R4dkx3a3hqYWUzMmhYall3NUFWNERDaUEyMVdvaVdLcWduUHJLeG8zN0dDRWgtd25lM045YW4?oc=5",
-  "publicado": "2026-12-08T21:30:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "ingressos à venda show São Paulo",
-  "detectadoEm": "2026-12-09T11:51:21.649931+00:00",
-  "anuncio": true,
-  "tags": [
-   "f-venda",
-   "f-esgotado",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "tudo o que sabemos sobre o the town 2027 atracoes ingressos e novidades",
   "titulo": "Tudo o que sabemos sobre o The Town 2027: atrações, ingressos e novidades",
   "fonte": "Exame",
@@ -28023,6 +28003,25 @@
    "f-extra",
    "l-santos",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "pinacoteca de sao paulo ingresso e roteiro de sabado",
+  "titulo": "Pinacoteca de São Paulo, ingresso e roteiro de sábado",
+  "fonte": "deeparrival.com",
+  "fonteUrl": "https://deeparrival.com",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb0xQUnU4YVlNUlF5UGFpQUVQWGlwblNzSUVfWlItbWFaUnpCVVc1d3JMT2NpdGpQYk1pWWhXSUV0X3R3ZUF4eUlwVUJUelJtdktKaFctN1JkSUxsQzVkVWt5RGVQdmwtUzJuVmZXeXdLaUZRYWxmOW96Z1ltZWxXU2liS1U?oc=5",
+  "publicado": "2026-12-26T07:59:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-27T08:11:37.698969+00:00",
+  "tags": [
+   "exposicao",
+   "passeios",
+   "f-venda",
+   "l-capital"
   ],
   "enviado": false
  }
