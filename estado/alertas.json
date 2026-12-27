@@ -1,25 +1,5 @@
 [
  {
-  "id": "ivete sangalo encerra turne de samba em campinas com participacao de diogo nogue",
-  "titulo": "Ivete Sangalo encerra turnê de samba em Campinas com participação de Diogo Nogueira",
-  "fonte": "R7 Entretenimento",
-  "fonteUrl": "https://entretenimento.r7.com",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLWRxeUE5clRDVkxlZUZTcXFFOGxGaE00a2U5NVRJek8zeGF4d29aUGplblRfbFZ1blBvWXRCMHEzNTl0RHVzTUp2T3YtZE5DYWVqVVpwRHMzQzZ1RzNfbFhkRDhFN09JNmxxRVdKTXV2V2NTTkhMdXZRUEFaYXpXM1RqcUNuZ2R3MWI3NDJVQUVvS21zNVZUcFg2UEVjYzZMcGs4S2VNWHN0NEJNX21jMnZfdzZETC1ad01KMGhTNGpiTVl1T0tvbHN3WGtGa0hvaUln?oc=5",
-  "publicado": "2026-12-09T14:14:20+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Ivete Sangalo\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-09T14:22:13.259582+00:00",
-  "artista": "Ivete Sangalo",
-  "tags": [
-   "pop-br",
-   "samba",
-   "f-balanco",
-   "l-interior"
-  ],
-  "enviado": true
- },
- {
   "id": "thiaguinho celebra 25 anos com show especial no pacaembu",
   "titulo": "Thiaguinho celebra 25 anos com show especial no Pacaembu",
   "fonte": "Billboard Brasil",
@@ -28015,6 +27995,22 @@
   "detectadoEm": "2026-12-27T17:52:49.813744+00:00",
   "tags": [
    "congresso"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "united cup 2027 calendario grupos jogos e resultados",
+  "titulo": "United Cup 2027: calendário, grupos, jogos e resultados",
+  "fonte": "Olimpíada Todo Dia",
+  "fonteUrl": "https://www.olimpiadatododia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xX18zS3dxWk12OXg5UnQ0MVdBQ01pX2VLMm5iaURCbkRROVZ6emJhUzJjUFlGVnNwYXZXVGxpTXhLbzZYVXJ6V3BpZEt3ZTk1N0xhcEE1N1BWQXE2UGlhOWh2WkxMWW5PLWoySDBxaUhrVTQ?oc=5",
+  "publicado": "2026-12-26T22:57:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "tênis torneio São Paulo 2027",
+  "detectadoEm": "2026-12-27T18:02:46.618153+00:00",
+  "tags": [
+   "esporte-outros"
   ],
   "enviado": false
  }
