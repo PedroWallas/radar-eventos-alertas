@@ -1,45 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:karol-g-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Karol G (12/02) · Mercado Livre Arena Pacaembu",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/karol-g-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "Karol G",
-   "inicio": "2027-02-12",
-   "fim": "2027-02-12",
-   "local": "Mercado Livre Arena Pacaembu",
-   "tipo": "Show",
-   "participantes": 27093
-  },
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:foo-fighters-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Foo Fighters (20/02) · Estádio do MorumBis",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/foo-fighters-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "Foo Fighters",
-   "inicio": "2027-02-20",
-   "fim": "2027-02-20",
-   "local": "Estádio do MorumBis",
-   "tipo": "Show",
-   "participantes": 68312
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:six-invitational-2027-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Six Invitational 2027 (12/02 a 14/02) · Suhai Music Hall",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28003,6 +27963,44 @@
   "tags": [
    "l-pacaembu",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chuva e alagamentos regioes de sp tem alerta e entram em estado de atencao",
+  "titulo": "Chuva e alagamentos: regiões de SP têm alerta e entram em estado de atenção",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZkN6dVFSU1Fta0RfVVZfdHFLUU43VzROQjJGSGRCNE5aZ3JOeThoQXM3bnRxT0YyZF9rY3JtU0RsYW5yRUp0VGU2eHgtUFk1SE00VVNaTU1kYVJFeU52RnhGZlVZejVuS19oZW9UYkpzX0IzTklQRmpVbWtTTEw2SUYtSTctUmF3U2dFN3JrTmlwRm5tN2h2VWNYUm5HcWs3SjBHMnc2Y0xtc0c0WEpjMg?oc=5",
+  "publicado": "2026-12-27T23:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-27T23:10:57.796654+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/chuva-e-alagamentos-regioes-de-sp-tem-alerta-e-entram-em-estado-de-atencao",
+  "tags": [
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "justica mantem suspensao do reveillon araxas em sao sebastiao festa previa ingre",
+  "titulo": "Justiça mantém suspensão do Réveillon Araxás em São Sebastião; festa previa ingressos de até R$ 3 mil",
+  "fonte": "T7news",
+  "fonteUrl": "https://t7news.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeGxFaHUxNldFWlRsRXc3QngxYkk0WkQzZ0c3WmNkZ2JISUFRcVpNQ0V2Qk40MzBCTmNqdWtvbEVUaU9nY052OTI1em41VnEta2tiNXdwMlJ1c0Q2RExUbzNHbW53V3Baa3h0ZGpQRkRXVXhlSFRZb1h6R2RpV1VkS19zOEVJbDdYYlNhMGFrVEVlQWJheHdLcm1qRGwwLTVBZC1QZUlkSGxFbDNuWnJxZVhFRjhOc0JFeDNCTjVxUnBZczd6SVJDWA?oc=5",
+  "publicado": "2026-12-27T22:40:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-27T23:11:25.483450+00:00",
+  "anuncio": true,
+  "tags": [
+   "reveillon",
+   "f-venda",
+   "f-cancel"
   ],
   "enviado": false
  }
