@@ -1,22 +1,5 @@
 [
  {
-  "id": "a prefeitura de ribeirao pires publicou uma nova nota oficial nesta segunda feir",
-  "titulo": "⚠️A Prefeitura de Ribeirão Pires publicou uma nova nota oficial nesta segunda-feira (7) com atualização sobre a falta de energia elétrica que atinge o município desde a madrugada. Segundo a Administração Municipal, a subestação de energia de Capuava",
-  "fonte": "Instagram",
-  "fonteUrl": "https://www.instagram.com",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sci1RWEFFUjVzNkNWRzdVN3FfQTRVQ203b1lqUzNKaXpNcWtQMnpRSFQycWphQzFlMjU2UUdVWk1lRnZsd1RDbG9jdjZhdWY1bC1yd21B?oc=5",
-  "publicado": "2026-12-07T14:23:26+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "apagão falta de energia São Paulo",
-  "detectadoEm": "2026-12-09T13:01:03.831924+00:00",
-  "tags": [
-   "energia",
-   "prefeitura"
-  ],
-  "enviado": true
- },
- {
   "id": "apagao no aeroporto de congonhas atrasa voos e deixa terminal as escuras",
   "titulo": "Apagão No Aeroporto De Congonhas Atrasa Voos E Deixa Terminal às Escuras",
   "fonte": "Portal & TV Gurupi",
@@ -28016,6 +27999,23 @@
   "artista": "Rush",
   "tags": [
    "rock"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "jogo das estrelas de zico volta a sao paulo e tem duas opcoes para assistir ao v",
+  "titulo": "Jogo das Estrelas de Zico volta a São Paulo e tem duas opções para assistir ao vivo",
+  "fonte": "www.brasileirao.com.br",
+  "fonteUrl": "https://www.brasileirao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YZGhyWTBqa1Q1TmlrQUNkQ1kyR0hFTENWY2dEWWVCTFJnVlNjQk5rR2g3Sno0VHhlYjBSN0FSOXBRUmJHSmFCejJUVENtTmJEeEs5RHJPNVlBNWc5NzZOWld2MVp6azRacjNvSWdXV2g?oc=5",
+  "publicado": "2026-12-27T12:54:32+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-27T13:11:56.755265+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
