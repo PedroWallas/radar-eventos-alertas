@@ -1,21 +1,5 @@
 [
  {
-  "id": "vestibular 2027 fatec divulga locais de prova nesta quarta feira 9",
-  "titulo": "VESTIBULAR 2027: Fatec divulga locais de prova nesta quarta-feira (9)",
-  "fonte": "CBN São José dos Campos e Vale",
-  "fonteUrl": "https://www.cbnvale.com.br",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYmtHaUtLQTZoN2U1TUZjNm9HbldNRmloWF9rc3FLLTJnRnRZc1k5V0NkdXV0d1JQbjg2bzlHRkY1WXhZaXBKbi1NcXVqdmVUUUMyY3RPa3NESkQ0cXViSTVWdHlsRnNTMldURGZSVV9pVkI5T09XR1BpZll6cjE5and5ZGl3LXpJeTNTZmRoZHhwcmpnV0Z5d0R3?oc=5",
-  "publicado": "2026-12-09T11:09:19+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show São José dos Campos 2027",
-  "detectadoEm": "2026-12-09T11:31:20.058681+00:00",
-  "tags": [
-   "prova"
-  ],
-  "enviado": true
- },
- {
   "id": "artista de atibaia jun aoyama esgota ingressos de show em sao paulo em 48 horas",
   "titulo": "Artista de Atibaia, Jun Aoyama esgota ingressos de show em São Paulo em 48 horas",
   "fonte": "Atibaia.com.br",
@@ -28017,6 +28001,28 @@
    "f-anuncio",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "macae show de elymar santos no viva 60 ganha nova data e local sabado 9 1 as 19h",
+  "titulo": "Macaé: show de Elymar Santos no Viva 60+ ganha nova data e local, sábado (9/1), às 19h, na Praia de Cavaleiros - ABIH-RJ",
+  "fonte": "ABIH-RJ",
+  "fonteUrl": "https://abihrj.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmo1RVl0NndPY2pFUHgwcTJtWW5DZ0xaMTVzNU9CRTVIZk8tZGVtc29ZVmdmcDVBS0E5ZFJMdWUxWEp3TjdqNEp5bWpXMHU3VGtaLWQyUWwzanN0ZlRvRTRlVkFCdWtkNFRLN2JQaXpvZ3NHTzFGTnBLN2lUekhwTTFsTkpEdEU4LURNbUFnOWFQNHBYSFo4Nk9weDJ4Y1dla2c?oc=5",
+  "publicado": "2026-12-27T07:28:53+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-27T07:52:06.178610+00:00",
+  "tipoAlerta": "mudanca-data",
+  "anuncio": true,
+  "linkReal": "https://abihrj.com.br/noticias/macae-viva-60-elymar-santos-nova-data-9-janeiro-2027-praia-cavaleiros",
+  "tags": [
+   "ocupacao",
+   "f-extra",
+   "l-santos",
+   "show-outros"
   ],
   "enviado": false
  }
