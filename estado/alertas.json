@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:expo-revestir-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Expo Revestir* (22/02 a 26/02) · São Paulo Expo Exhibition & Convention Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/expo-revestir-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "Expo Revestir*",
-   "inicio": "2027-02-22",
-   "fim": "2027-02-26",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:karol-g-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Karol G (12/02) · Mercado Livre Arena Pacaembu",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28005,6 +27986,23 @@
    "f-guia",
    "l-santos",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "zico hoje jogo das estrelas sai do rio e agita pacaembu hoje",
+  "titulo": "Zico hoje: Jogo das Estrelas sai do Rio e agita Pacaembu hoje",
+  "fonte": "NCNews",
+  "fonteUrl": "https://ncnews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kOWU0TS1RdGZwUTVWeE8zalc5T0NUTEFkbnotdnFlNFhkUEFJS252ZmJldWV6cjQ1Vnl5MGRFcW81THVZNkNQUFJUMXM3R3VrVzg1Sld2b1hOd2ozMm5XckFEV0pwUFV2Z3ExUnpIcTNJbE4zOGxseDdlOA?oc=5",
+  "publicado": "2026-12-27T22:22:41+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival sertanejo São Paulo 2027",
+  "detectadoEm": "2026-12-27T23:03:08.692240+00:00",
+  "tags": [
+   "l-pacaembu",
+   "outros"
   ],
   "enviado": false
  }
