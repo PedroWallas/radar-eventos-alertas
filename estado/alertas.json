@@ -1,25 +1,5 @@
 [
  {
-  "id": "luan santana e projeto com nattan e ze vaqueiro confirmados no verao da ilha eco",
-  "titulo": "Luan Santana e projeto com Nattan e Zé Vaqueiro confirmados no verão da Ilha Ecomax; ingressos à venda",
-  "fonte": "Blog do Gustavo Negreiros",
-  "fonteUrl": "https://gustavonegreiros.com.br",
-  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcWw3R2tRV3VtRGE2UnQzbnB1Z1ZOU0ZuOFlqejZsSEZjaTIxb3RSUjgwbl9MXzdLNUIzcXpQUHl6OHhFeGI4QVl0ZEthN21PcUZNWDdsZ0tlemtyM2hXZ0hBREx0WG9ZaldMZFBjd0F3X0w4LWJUUlZyejlzSi0td3oxek92MHpvbjlUdmw0eUhvcUhjNTVRbVVld1FubWFFSWZTczlITGs0SWhsdHBuSkpxdGU4Z1JocjlMVVF2NFN2Nmc5d253WWFqVzIwUkc4RUxVMVc0OGFlUHdRR2ZNdG9hWmM?oc=5",
-  "publicado": "2026-12-09T08:42:24+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Luan Santana\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-09T09:22:46.917920+00:00",
-  "artista": "Luan Santana",
-  "tags": [
-   "sertanejo",
-   "nordeste",
-   "f-anuncio",
-   "f-venda"
-  ],
-  "enviado": true
- },
- {
   "id": "fim de ano em ubatuba cidade tera shows de djavu sampa crew e artistas locais",
   "titulo": "Fim de ano em Ubatuba: Cidade terá shows de Djavú, Sampa Crew e artistas locais",
   "fonte": "Prefeitura de Ubatuba",
@@ -28015,6 +27995,26 @@
    "teatro",
    "danca",
    "gratuito"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "brasil festival cardume 2027 leva samba e axe ao carnaval de ilhabela entre 6 e ",
+  "titulo": "Brasil: Festival Cardume 2027 leva samba e axé ao Carnaval de Ilhabela entre 6 e 8 de fevereiro",
+  "fonte": "Prensa Mercosur",
+  "fonteUrl": "https://prensamercosur.org",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMFk1aHNaa0RsWlRiOHg0X2FRZFU3MkxibkxRNWp4MGFxakZiME5CajduMC1LRk5tTE9OUTJ2cVFPUjRTbGxkeG56RkpfOVRkcHR1V3RmUGZrY3dnOG5QRWYyMWtIX09lVzduaGswQjdBS1VCbklQREFHRGU3SVRzM2hsWlVKQ19NOUZQZWRHV2JrQVJpdnBtZGMzM1FtVDdCcUxwZmJKT05kU3NLVENoYVlkTng5eV80Y2tPRjBER2NxYnAzUnNocVVyUm9vdw?oc=5",
+  "publicado": "2026-12-26T23:53:06+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Carnaval 2027 interior de São Paulo",
+  "detectadoEm": "2026-12-27T00:22:28.967199+00:00",
+  "tags": [
+   "samba",
+   "nordeste",
+   "carnaval",
+   "l-santos",
+   "festival-outros"
   ],
   "enviado": false
  }
