@@ -52,19 +52,20 @@ class Resp(io.BytesIO):
 
 
 def rede(req, timeout=0):
-    chamadas.append((req.full_url.split("/")[-2], req.data))
+    chamadas.append((req.full_url.split("/")[-2], req.data, req.host))
     if "sendFileByUpload" in req.full_url and falha:
         raise OSError("sem rede")
     return Resp(b'{"idMessage":"1"}')
 
 
 m.urllib.request.urlopen, real, gerar = rede, m.urllib.request.urlopen, imagem.gerar
-os.environ.update(GREENAPI_URL="https://x.test", GREENAPI_INSTANCE="1", GREENAPI_TOKEN="t")
+os.environ.update(GREENAPI_URL="https://7103.api.greenapi.com", GREENAPI_INSTANCE="1", GREENAPI_TOKEN="t")
 imagem.gerar = lambda q: b"\x89PNGfoto"
 for modo, chat, espera in (("", "5511@c.us", ["sendMessage"]), ("eu", "5511@c.us", ["sendFileByUpload"]), ("eu", "1@g.us", ["sendMessage"]), ("todos", "1@g.us", ["sendFileByUpload"])):
     os.environ["IMAGEM_WHATSAPP"] = modo
     chamadas.clear()
     assert m._greenapi_enviar(chat, curto) and [c[0] for c in chamadas] == espera, (modo, chat, chamadas)
+assert chamadas[0][2] == "7103.media.greenapi.com"
 assert "Banda A".encode() in chamadas[0][1] and b"\x89PNGfoto" in chamadas[0][1] and b'name="caption"' in chamadas[0][1]
 falha.append(1)
 chamadas.clear()
