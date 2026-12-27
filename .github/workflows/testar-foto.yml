@@ -1,0 +1,31 @@
+name: Testar foto no WhatsApp
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  testar:
+    # roda no PC de Pedro (runner "faro"): o repositório é privado e os minutos grátis do GitHub não cobrem o monitor.
+    # Para voltar ao GitHub: runs-on: ubuntu-latest (o resto do arquivo funciona nos dois).
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash   # no Windows, o Git Bash (o .path do runner põe ele na frente)
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # o estado mais novo: rodada que esperou na fila começava com o estado velho e repetia aviso (BUDAH, 16/12/2026)
+      - uses: actions/setup-python@v5
+        if: runner.environment == 'github-hosted'   # no PC, usa o Python instalado (o monitor só usa a biblioteca padrão)
+        with:
+          python-version: "3.12"
+      - env:
+          GREENAPI_URL: ${{ secrets.GREENAPI_URL }}
+          GREENAPI_INSTANCE: ${{ secrets.GREENAPI_INSTANCE }}
+          GREENAPI_TOKEN: ${{ secrets.GREENAPI_TOKEN }}
+          WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
+        run: python ferramentas/teste_foto.py

@@ -50,6 +50,6 @@ tipo = lambda m: "grupo" if str(m.get("chatId", "")).endswith("@g.us") else "pes
 print("mensagens:", len(msgs), dict(collections.Counter(f"{tipo(m)}/{m.get('statusMessage')}/{'api' if m.get('sendByApi') else 'celular'}" for m in msgs)))
 alvo = os.environ.get("PROCURAR", "").lower()
 for m in sorted(msgs, key=lambda m: m.get("timestamp", 0)):
-    txt = str(m.get("textMessage") or (m.get("extendedTextMessage") or {}).get("text") or "").lower()
+    txt = str(m.get("textMessage") or (m.get("extendedTextMessage") or {}).get("text") or m.get("caption") or "").lower()
     if m.get("sendByApi") and alvo and alvo in txt:
-        print(datetime.fromtimestamp(m["timestamp"], SP).strftime("%d/%m %H:%M"), tipo(m), m.get("statusMessage"))
+        print(datetime.fromtimestamp(m["timestamp"], SP).strftime("%d/%m %H:%M"), tipo(m), m.get("typeMessage"), m.get("statusMessage"))
