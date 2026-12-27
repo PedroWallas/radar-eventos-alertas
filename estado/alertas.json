@@ -1,24 +1,5 @@
 [
  {
-  "id": "white lion turne de 40 anos de pride comeca em sao paulo em 2027",
-  "titulo": "White Lion: turnê de 40 anos de 'Pride' começa em São Paulo em 2027",
-  "fonte": "89 A Rádio Rock",
-  "fonteUrl": "https://www.radiorock.com.br",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vanBhTUVoRklUZ1JENE1GdUMtQjBVQTBVemtCYndha2s0N2pReVFnT3hBV1MzUmF2RHVUcTZsMk1yUjJGb2Y3OFJTTXpPc1BNZlJiU3ZsbFFnejlHV1lUcGZHOHpKaVVNa05QTEEyQ2JOTl9PS2RV?oc=5",
-  "publicado": "2026-12-09T12:00:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Ribeirão Preto 2027",
-  "detectadoEm": "2026-12-09T12:21:15.432429+00:00",
-  "anuncio": true,
-  "tags": [
-   "lgbt",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "the town 2027 anuncia novas atracoes e fecha line up do palco principal no prime",
   "titulo": "The Town 2027 anuncia novas atrações e fecha line-up do palco principal no primeiro dia; veja os shows confirmados",
   "fonte": "ncnews.com.br",
@@ -28020,6 +28001,24 @@
   "tags": [
    "samba",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon tera mais de 10 horas de shows na litoranea e dois dias de festa na pr",
+  "titulo": "Réveillon terá mais de 10 horas de shows na Litorânea e dois dias de festa na Praia Grande",
+  "fonte": "Jornal Pequeno",
+  "fonteUrl": "https://jornalpequeno.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeTlUNS04Y0hLRE55QnRnU3k3a3l3b1kwSllTWDBHMEllYnRxWTlOM052UEtTV2JvMHlqN1pwblNEQlY0ZTVaVnF6T29tQ05wdk83Q1Uwd0hqMXJKZUZyVXd0TXlOZGFqc2h2UVhNSTdlSGN1UElZWFVwUndvNEtaM2NPT3NlcFVEOVItai0yMS1GY2taM0VBWVM1ZUFFellKVXhpdGd0d082OFUwUW9QdFBTbElHMTNmd1ZmbU45QlZaeTRGZ29SZnVqZw?oc=5",
+  "publicado": "2026-12-27T08:00:28+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "aniversário da cidade shows 2027 prefeitura SP",
+  "detectadoEm": "2026-12-27T12:03:38.758452+00:00",
+  "tags": [
+   "reveillon",
+   "l-santos",
+   "show-outros"
   ],
   "enviado": false
  }
