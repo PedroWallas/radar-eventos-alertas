@@ -22,6 +22,8 @@ h1{font-weight:600;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
 .lin{display:grid;grid-template-columns:190px 1fr;gap:28px;padding:26px 0;border-bottom:2px solid #d9d3ce}.lin b{font-size:46px;font-weight:600;letter-spacing:-.02em;color:#005fcc;line-height:1.05}
 .lin strong{font-size:40px;font-weight:600;line-height:1.12;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}.lin small{display:block;font-size:32px;color:#5c5c5a;margin-top:6px}
 .lin>div:only-child{grid-column:1/-1}
+/* até duas novidades: letra maior, para não sobrar meia página vazia */
+.resumo:not(:has(.lin:nth-child(3))) .lin{padding:40px 0}.resumo:not(:has(.lin:nth-child(3))) .lin strong{font-size:58px;letter-spacing:-.02em;line-height:1.08;-webkit-line-clamp:3}.resumo:not(:has(.lin:nth-child(3))) .lin small{font-size:38px;margin-top:12px}
 .mais{font-size:36px;font-weight:500;padding-top:24px}.resumo .pe{margin-top:auto;padding-top:24px}
 </style><body>__QUADRO__
 <script>
