@@ -1,25 +1,5 @@
 [
  {
-  "id": "sandy e junior anunciam seis shows extras em sao paulo saiba como comprar ingres",
-  "titulo": "Sandy e Junior anunciam seis shows extras em São Paulo; saiba como comprar ingresso",
-  "fonte": "VEJA SÃO PAULO",
-  "fonteUrl": "https://vejasp.abril.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb1NRN0h2NnFLbmY3Y1dNMG03eHZ4aEs3alp0S2xNWV91NDhLWkVBUXJrTEplMXNhMVNUTWtFMHpTUmx2c2tBWEhTVUJtWW1vQ2M2QktMYnZtMUxfZU5paU9iMXg0Ql80dkFnYUk2M00ydmZkYmtfWklvUzlaY24zNTE1SHhOYjl4RE9wODg4Q2xiTVAyTkZ3cm1qdXhkNzZyVXNrR3V5ZHVmTUZUamhUcndWSHZGTmV6S0JnY1Y2OE5fXzQ?oc=5",
-  "publicado": "2026-12-09T14:17:15+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "show MorumBIS 2027",
-  "detectadoEm": "2026-12-09T14:21:02.273956+00:00",
-  "anuncio": true,
-  "tags": [
-   "pop-br",
-   "f-anuncio",
-   "f-venda",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "ivete sangalo encerra turne de samba em campinas com participacao de diogo nogue",
   "titulo": "Ivete Sangalo encerra turnê de samba em Campinas com participação de Diogo Nogueira",
   "fonte": "R7 Entretenimento",
@@ -28019,6 +27999,22 @@
    "show-gratis",
    "sesc",
    "gratuito"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "pl enfrenta disputa pelo comando do congresso em 2027",
+  "titulo": "PL enfrenta disputa pelo comando do Congresso em 2027",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://www.abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeHlCcDI1a0dxblpseWp3ZzhoOXNZc3Q4cE91bzB0bkZoR3pmODlGbjJTQ0c5TW00TUZ1VDljbWpRSkMxbWVFR3pabzRvLWlZLUtyZHlaWlZOZlMtVkJWdlQ3ak5LeWJmeGJvTDE4U0NlVHRwZzlZRG94Zk9qcGtYQ2pR?oc=5",
+  "publicado": "2026-12-27T11:44:26+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "congresso Ribeirão Preto 2027",
+  "detectadoEm": "2026-12-27T17:52:49.813744+00:00",
+  "tags": [
+   "congresso"
   ],
   "enviado": false
  }
