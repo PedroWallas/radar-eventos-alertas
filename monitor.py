@@ -527,8 +527,7 @@ def _greenapi_foto(chat_id, texto, png):
     campo = lambda nome, v: f'--{lim}\r\nContent-Disposition: form-data; name="{nome}"\r\n\r\n{v}\r\n'.encode("utf-8")  # noqa: E731
     corpo = (campo("chatId", chat_id) + campo("fileName", "faro.png") + campo("caption", leg)
              + f'--{lim}\r\nContent-Disposition: form-data; name="file"; filename="faro.png"\r\nContent-Type: image/png\r\n\r\n'.encode() + png + f"\r\n--{lim}--\r\n".encode())
-    # foto vai pelo endereço "media" da própria instância: 7103.api.greenapi.com -> 7103.media.greenapi.com (o geral não respondeu, 26/12/2026)
-    base = re.sub(r"(?<=[/.])api\.", "media.", os.environ["GREENAPI_URL"].strip().rstrip("/"), count=1)
+    base = os.environ["GREENAPI_URL"].strip().rstrip("/")  # o mesmo do texto: o endereço "media" da documentação não responde nesta conta (26/12/2026)
     req = urllib.request.Request(f"{base}/waInstance{os.environ['GREENAPI_INSTANCE'].strip()}/sendFileByUpload/{os.environ['GREENAPI_TOKEN'].strip()}", data=corpo,
                                  headers={"User-Agent": UA, "Content-Type": f"multipart/form-data; boundary={lim}"})
     try:

@@ -65,7 +65,7 @@ for modo, chat, espera in (("", "5511@c.us", ["sendMessage"]), ("eu", "5511@c.us
     os.environ["IMAGEM_WHATSAPP"] = modo
     chamadas.clear()
     assert m._greenapi_enviar(chat, curto) and [c[0] for c in chamadas] == espera, (modo, chat, chamadas)
-assert chamadas[0][2] == "7103.media.greenapi.com"
+assert chamadas[0][2] == "7103.api.greenapi.com"
 assert "Banda A".encode() in chamadas[0][1] and b"\x89PNGfoto" in chamadas[0][1] and b'name="caption"' in chamadas[0][1]
 falha.append(1)
 chamadas.clear()
