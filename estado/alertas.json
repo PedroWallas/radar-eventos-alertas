@@ -1,22 +1,5 @@
 [
  {
-  "id": "fim de ano em ubatuba cidade tera shows de djavu sampa crew e artistas locais",
-  "titulo": "Fim de ano em Ubatuba: Cidade terá shows de Djavú, Sampa Crew e artistas locais",
-  "fonte": "Prefeitura de Ubatuba",
-  "fonteUrl": "https://www.ubatuba.sp.gov.br",
-  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ReHpLYVV3Um9MTnd0MnE1cy1VcW5POFJIVjFNLUZSU3d5dXZWSC1VTUZ5NWhhc3VlNEZaQlM4QmhpNlVGU3drc0ZZZGhtWXlPck5ZOXNmZEFoYWxuYkIwSVdJTQ?oc=5",
-  "publicado": "2026-12-08T17:13:49+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "aniversário da cidade shows 2027 prefeitura SP",
-  "detectadoEm": "2026-12-09T09:51:46.641230+00:00",
-  "tags": [
-   "l-santos",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "vestibular 2027 fatec divulga locais de prova nesta quarta feira 9",
   "titulo": "VESTIBULAR 2027: Fatec divulga locais de prova nesta quarta-feira (9)",
   "fonte": "CBN São José dos Campos e Vale",
@@ -28015,6 +27998,25 @@
    "carnaval",
    "l-santos",
    "festival-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "alanis morissette retorna ao brasil com show exclusivo em sao paulo em 2027",
+  "titulo": "– Alanis Morissette retorna ao Brasil com show exclusivo em São Paulo em 2027.",
+  "fonte": "DISCUTINDO CONTEMPORANEIDADES",
+  "fonteUrl": "https://professorrafaelporcari.com",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS1hVbFVxYWYxdER4bmhRZzJrVnR4c3N2dFNaU09CREp0VnlhRmZ4eVFjY0NtcWpQQzMxZC1pbC1rdW9YTHJOWkxDLWhnREkyQTZjeGk4YTRuVjJreTdMLXMxaDZHQ3pHTVlnbk80YUQwa3RvQUZkelBkRVc0dDhMQVVac2VaN1lUdGxOdVNvUG95RUg4d1NERERXQl9rWEZlTGVmelRpWnJ4bXFNaGI0ZXNmUjFuRnBSNmpRajVqVQ?oc=5",
+  "publicado": "2026-12-27T04:00:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "evento católico São Paulo 2027",
+  "detectadoEm": "2026-12-27T04:42:04.482347+00:00",
+  "linkReal": "https://professorrafaelporcari.com/2026/12/27/alanis-morissette-retorna-ao-brasil-com-show-exclusivo-em-sao-paulo-em-2027/",
+  "tags": [
+   "f-anuncio",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
