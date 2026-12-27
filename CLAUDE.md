@@ -89,6 +89,10 @@ de um evento existente normalmente pede **card novo**, não edição do card ant
 **Canais de envio**: WhatsApp via Green-API (principal) e ntfy. Green-API é
 **send-only** — manda, não recebe.
 
+**Imagem na mensagem** (pasta `imagem/`): o Google Chrome do servidor vira a página `modelo.html` em PNG e a
+mensagem vai na legenda da foto. A variável do repositório `IMAGEM_WHATSAPP` liga: vazia = só texto, `eu` = só o
+número de Pedro, `todos` = também o grupo. Se a imagem falhar, sai o texto. Teste: `python ferramentas/testar_imagem.py`.
+
 **Secrets usados** (nomes; valores em GitHub Secrets): `GREENAPI_URL`,
 `GREENAPI_INSTANCE`, `GREENAPI_TOKEN`, `WHATSAPP_TO`, `NTFY_TOPIC`,
 `CALLMEBOT_PHONE`, `CALLMEBOT_APIKEY`.
