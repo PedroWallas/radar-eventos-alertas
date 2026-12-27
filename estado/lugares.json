@@ -2859,6 +2859,11 @@
 "lat":-23.57551,
 "lng":-46.64722
 },
+"espaco mind|sao paulo":{
+"b":"Paraíso",
+"lat":-23.57551,
+"lng":-46.64722
+},
 "espaco moss|sao paulo":{
 "b":"Vila Olímpia",
 "lat":-23.58878,
@@ -3796,6 +3801,11 @@
 "b":"Vila Buarque",
 "lat":-23.54961,
 "lng":-46.6454
+},
+"grand cru|sao paulo":{
+"b":"Cerqueira César",
+"lat":-23.56109,
+"lng":-46.66666
 },
 "grand hyatt sao paulo|sao paulo":{
 "b":"Chácara Santo Antônio",
@@ -4960,6 +4970,10 @@
 "b":"Vila Olímpia",
 "lat":-23.59017,
 "lng":-46.6821
+},
+"local a confirmar divulgado as participantes confirmadas|sao paulo":{
+"v":2,
+"x":"2026-12-27"
 },
 "local a confirmar no site oficial|sao paulo":{
 "v":2,
