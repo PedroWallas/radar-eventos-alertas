@@ -1,22 +1,5 @@
 [
  {
-  "id": "sao paulo recebera show dos 25 anos de thiaguinho",
-  "titulo": "São Paulo receberá show dos 25 anos de Thiaguinho",
-  "fonte": "Brasilturis",
-  "fonteUrl": "https://brasilturis.com.br",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX1FCLUx3LUhmUnJkcXNvWHlrY2VRMW9OQ2QtX25lbUlpYmh6dnRfeHQzd2tpMVZiblB3RGdSbGtqb0lCaTBCWVNzTGM5WkhPN1MwMUdTUXliT1ZDSzdXdXlXS1R1N0Y3Smg1c3B0eFlXWXIwXzhoN2k4Nkc2MmNBbURuMlJMUW82a0o0NEw2NTFZZw?oc=5",
-  "publicado": "2026-12-09T13:23:31+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival gastronômico São Paulo 2027",
-  "detectadoEm": "2026-12-09T14:11:42.097605+00:00",
-  "tags": [
-   "samba",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "prontuario unico de saude proposta de gambale para conectar sus e rede particula",
   "titulo": "Prontuário Único de Saúde: proposta de Gambale para conectar SUS e rede particular avança no Congresso",
   "fonte": "Diário de Suzano",
@@ -28017,6 +28000,23 @@
    "gratuito",
    "reveillon",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "copacabana sob disputa e morumbis acima de wembley o contraste dos shows em 2026",
+  "titulo": "Copacabana sob disputa e MorumBIS acima de Wembley: o contraste dos shows em 2026",
+  "fonte": "www.band.com.br",
+  "fonteUrl": "https://www.band.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUtwU3pfakR3M2JJcTJwZVVnSUM3OW1XSXY1ZDJPRWJQUUJPT2N2UzF5Yl8wSFktTFBFa1ZRdVA4MU9vY0pydXQ3bkJZdmtadGhOblE4c2JULXZ6WFlCc2N6eExhaXB6N05HcGZNc2RmbFB3U2o4b040azB6dnROS0lrTVBLMTNUblZqajR0eXY1Y2FRT1d6a2FudERXOG44aVFFT0xHbnhWVEp0UHdCZDdrN0U1SFVVdVVySTdrcVlmMDdR?oc=5",
+  "publicado": "2026-12-27T17:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Prefeitura de São Paulo show internacional gratuito",
+  "detectadoEm": "2026-12-27T17:11:05.965663+00:00",
+  "tags": [
+   "l-morumbis",
+   "show-outros"
   ],
   "enviado": false
  }
