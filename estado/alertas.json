@@ -1,22 +1,5 @@
 [
  {
-  "id": "thiaguinho celebra 25 anos com show especial no pacaembu",
-  "titulo": "Thiaguinho celebra 25 anos com show especial no Pacaembu",
-  "fonte": "Billboard Brasil",
-  "fonteUrl": "https://billboard.com.br",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42MFU2V3EwZTU2a3IzMTlBaW5GSzZGWnZHZktrTV9DeFRTckF3YlBydHRNTnhMQlpsNmpRU081dEd2c0MtU3N4VjlLYURadE1qYXBiWlZqckl3dk1pT0p6MUJwZFlmQWNRbHg1MlkwWERQeENCdzR1SA?oc=5",
-  "publicado": "2026-12-09T14:46:01+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show gospel São Paulo 2027",
-  "detectadoEm": "2026-12-09T15:01:34.218870+00:00",
-  "tags": [
-   "samba",
-   "l-pacaembu"
-  ],
-  "enviado": true
- },
- {
   "id": "fonte:visitesp:abup-show-home-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Abup Show Home (14/02 a 17/02) · Distrito Anhembi",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28011,6 +27994,23 @@
   "detectadoEm": "2026-12-27T18:02:46.618153+00:00",
   "tags": [
    "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "elymar santos faz show em macae em 9 de janeiro",
+  "titulo": "Elymar Santos faz show em Macaé em 9 de janeiro",
+  "fonte": "O Fluminense",
+  "fonteUrl": "https://ofluminense.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMlFaX1pNMGNzbXBaS25BVXVfaVRiWF9RR2tiMzJLd1ZjNTBxTmp6Z0dRdFNCckhrY1R6T3RkRExSQWgwZFNmZGNoUGxRampGMldrWVA1Sm9mUERDenV6N1FMbHRNejBGYmNoZF8xcHFqaFZCRFk5UFRiNjlLQlBvdUVwOTVES0pxcjh5X0UtVDg?oc=5",
+  "publicado": "2026-12-27T18:12:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-27T18:42:24.409611+00:00",
+  "tags": [
+   "l-santos",
+   "show-outros"
   ],
   "enviado": false
  }
