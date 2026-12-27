@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:abcasa-fair-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): ABCasa Fair (14/02 a 17/02) · Expo Center Norte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/abcasa-fair-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "ABCasa Fair",
-   "inicio": "2027-02-14",
-   "fim": "2027-02-17",
-   "local": "Expo Center Norte",
-   "tipo": "Feira",
-   "participantes": 45000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:p3c-ppps-e-concessoes-2027-2027",
   "titulo": "Visite São Paulo (calendário de eventos): P3C | PPPs e Concessões 2027 (16/02 a 17/02) · Centro de Convenções Frei Caneca",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28007,6 +27987,25 @@
    "teatro",
    "l-santos",
    "festival-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon 2027 em santos veja horarios dos shows tendas de verao e queima de fog",
+  "titulo": "Réveillon 2027 em Santos: veja horários dos shows, tendas de verão e queima de fogos",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlpvY2IyYjh6NTJBSmo0N2h1QWtmWXdScFRyLVBHYi0tNWRFREhTQmpYOFc2WDVwbWdhT2F1R0poN01ISU1FMWljWUFvT2t1bnpFZ0JMRjRBY0tVbVRLcXhJX2haVl9BbUpKMTZUOERXazZjTDlHSUZBbGcxcDdtLTdaeFA3LXBfRzNtajY4ZDBQSFpidUhkTUp6SUhFZ1o2MmlxU0RrdVRnY0E?oc=5",
+  "publicado": "2026-12-27T19:34:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival gastronômico São Paulo 2027",
+  "detectadoEm": "2026-12-27T19:41:41.993484+00:00",
+  "tags": [
+   "reveillon",
+   "f-guia",
+   "l-santos",
+   "show-outros"
   ],
   "enviado": false
  }
