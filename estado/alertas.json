@@ -1,24 +1,5 @@
 [
  {
-  "id": "apagao no aeroporto de congonhas atrasa voos e deixa terminal as escuras",
-  "titulo": "Apagão No Aeroporto De Congonhas Atrasa Voos E Deixa Terminal às Escuras",
-  "fonte": "Portal & TV Gurupi",
-  "fonteUrl": "https://portalgurupi.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcFNROG1CTnFybGlIWDZhcU4tVHNVLVludjMwRmJRSmhwNGRKczV1UWY2NDBUSEpDMGh2QjN4MEdvZnZKQ1VqcjZzQ0puR256bU91UnVmbDZQS3pKRi15cXlLTmg0bHZFNWx6SnZNZk8xWlpoYzhxbXdCMld2TlQzei1zWHUyWVpPbkVkSU1jOUdyUUJhbFhPUjZKTDJ2NEhYNUVr?oc=5",
-  "publicado": "2026-12-07T18:42:18+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "⚠️ Ruptura em SP",
-  "busca": "apagão falta de energia São Paulo",
-  "detectadoEm": "2026-12-09T13:21:01.701463+00:00",
-  "tipoAlerta": "ruptura",
-  "linkReal": "https://www.noticiasaominuto.com.br/brasil/2434913/apagao-no-aeroporto-de-congonhas-atrasa-voos-e-deixa-saguao-as-escuras",
-  "tags": [
-   "aeroporto",
-   "energia"
-  ],
-  "enviado": true
- },
- {
   "id": "fim de ano em ubatuba shows gratuitos e reveillon 2027",
   "titulo": "Fim de ano em Ubatuba: shows gratuitos e Réveillon 2027",
   "fonte": "PortalR3",
@@ -28016,6 +27997,25 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "lion s law nome do oi frances faz show unico em sao paulo no dia 31 de janeiro",
+  "titulo": "Lion's Law, nome do Oi! francês, faz show único em São Paulo no dia 31 de janeiro",
+  "fonte": "Rato de Show",
+  "fonteUrl": "https://www.ratodeshow.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNanUzZHNtUU5Ta1NSUWFYbFFlc0h6RklpR1ZlbVI1c1gtQld5QzFnQmVYTzRLNndIX1FQSW5jUk9ieFBEeWNVMkdndC11NFZEQ25WMFBvLWQxTUVCRFRNVXZ3Z0JFZ3NScFJJbEJ6LXlseXdtazZyOW4zaGJkSVBTYldzaGRzZy10RE5MNjFDNEh3d1VWbkJ4SEJtcW9FSnlmS1ZKTUpRN0p1dFVT?oc=5",
+  "publicado": "2026-12-27T15:55:26+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-27T16:10:48.693622+00:00",
+  "anuncio": true,
+  "linkReal": "https://ratodeshow.com.br/lion-s-law-nome-do-oi-frances-faz-show-unico-em-sao-paulo-no-dia-31-de-janeiro",
+  "tags": [
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
