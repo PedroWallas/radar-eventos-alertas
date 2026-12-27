@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:haus-decor-show-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Haus Decor Show* (22/02 a 26/02) · São Paulo Expo Exhibition & Convention Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/haus-decor-show-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "Haus Decor Show*",
-   "inicio": "2027-02-22",
-   "fim": "2027-02-26",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 75000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:abcasa-fair-2027",
   "titulo": "Visite São Paulo (calendário de eventos): ABCasa Fair (14/02 a 17/02) · Expo Center Norte",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28009,6 +27989,24 @@
    "chuva",
    "calor-frio",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "grupo teatral freamundense promove iii festival de teatro fernando santos eduris",
+  "titulo": "Grupo Teatral Freamundense promove III Festival de Teatro Fernando Santos, Edurisa Filho",
+  "fonte": "A Verdade",
+  "fonteUrl": "https://averdade.com",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSkwxMUtzTmY3cXUzWlFkY2d4NFhiS09ZX1djQXpyVUN3ZVNLdnBPQms5Zi1WZGNvSUNoejJCdGFjSE55UEJGOGkyeWlmTDZZMmlYd3dNNTJKSW1XaUttSUNpdDBOVUdKTEJLaXdEbUxtdWh6Y3V5NVl3Ym1ZcnNCdE5yTkRadlQ2ZVlUa0VOcC1lZkJtTGM3TjFOV2dwRDBBem9ibUEya1NiYXYzaXFReWlhUTBjblgyMkNMbQ?oc=5",
+  "publicado": "2026-12-27T16:55:24+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-27T19:32:27.621999+00:00",
+  "tags": [
+   "teatro",
+   "l-santos",
+   "festival-outros"
   ],
   "enviado": false
  }
