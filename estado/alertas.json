@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:p3c-ppps-e-concessoes-2027-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): P3C | PPPs e Concessões 2027 (16/02 a 17/02) · Centro de Convenções Frei Caneca",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/p3c-ppps-e-concessoes-2027-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "P3C | PPPs e Concessões 2027",
-   "inicio": "2027-02-16",
-   "fim": "2027-02-17",
-   "local": "Centro de Convenções Frei Caneca",
-   "tipo": "Conferência",
-   "participantes": 3000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:congresso-da-oftalmo-da-escola-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Congresso da Oftalmo da Escola (24/02 a 27/02) · Centro de Convenções Frei Caneca",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28006,6 +27986,26 @@
    "f-guia",
    "l-santos",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon no litoral de sp com ingressos que chegam a r 3 mil e suspenso pela ju",
+  "titulo": "Réveillon no litoral de SP, com ingressos que chegam a R$ 3 mil, é suspenso pela Justiça",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSi01aW12RmRjUUpadlEyRS1DMjJlbUE5Z3hSS1R3SkJERW5lM1N4MVhRcDFKUjFIaElKQTBlQWpRZVZMSld6blNWUlo0akRqVVl3a0R2eVBZNnJLeVp3SllnWDJ2LU5zdzA1RVNoZE8xVm1Uc0dPVlk5WWVEbVdhR0lSUTh2am1KRDZldF9YZEcxS1pQbnZ3bVp3VjMySzkxcjJIcnA3b2k4N0pRbnNaam0xWWxDcS1CWE9Yb0d3WXNVZllyajh2MnlwQ1JTdFRDb1M4LWtwaWZkcm5MdXcwM2JoclMxZHJVanB3ajZR0gH8AUFVX3lxTE94V1VMNWtaZDU1d2I2YjU1YjU4dGg1bVU2QXNvWVU0VmptcWo2VXJCS0JoTUs4dTBvazlHdXJoNzF5OS1zcW5yeU9waHk1bFV3UjNxRW9aSV9mdGNYUTJFN1VmYzdBOGJ3X2RtQ0gyc1BKTl83cjRjamZoYXAyR2k0aTJST0FVLU9LRHFQenF5VHVwSXZCVXJ5NFVfSmM5NkxWYldNaUl1XzdSQ3VxaTNzOGk1Q2xURXU2X1JJd0ZrQm1iWkRiLWNmSVFfcnNzYy1rMHFBZ2lqY1Q2QkpQU1hIMFJkSGN5R19MRWFHandSZTcyOHV2Qmw3WkFKVA?oc=5",
+  "publicado": "2026-12-27T20:32:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-27T20:41:48.244536+00:00",
+  "anuncio": true,
+  "tags": [
+   "reveillon",
+   "f-venda",
+   "f-cancel",
+   "l-santos"
   ],
   "enviado": false
  }
