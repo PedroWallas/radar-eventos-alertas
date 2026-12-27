@@ -1,43 +1,5 @@
 [
  {
-  "id": "fim de ano em ubatuba shows gratuitos e reveillon 2027",
-  "titulo": "Fim de ano em Ubatuba: shows gratuitos e Réveillon 2027",
-  "fonte": "PortalR3",
-  "fonteUrl": "https://www.portalr3.com.br",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdW5tZ3M5RjByYzRuWlIzV2ZUaTFPU1hQcVdzaldtWnp6UDIwSFg4SEtpS2V1Ymx2bDQ5UkpPM1pWcGRZRUdKQmZReTFGYnJYOFp2dnFqZVFQQ1haTFRuUl9adUJvMkwwYmVhY1JJeU1oSjdGVkJ0ZUVKSmRMYUVMQmQ4enhtTTN3TERlVGRQYlJqc2hvTVk0aw?oc=5",
-  "publicado": "2026-12-09T12:39:36+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "evento de turismo São Paulo 2027",
-  "detectadoEm": "2026-12-09T13:51:10.870402+00:00",
-  "tags": [
-   "show-gratis",
-   "gratuito",
-   "reveillon",
-   "l-santos"
-  ],
-  "enviado": true
- },
- {
-  "id": "the human league volta ao brasil com shows em sp e no rio",
-  "titulo": "The Human League volta ao Brasil com shows em SP e no Rio",
-  "fonte": "89 A Rádio Rock",
-  "fonteUrl": "https://www.radiorock.com.br",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbENjQWI4eEVwRGt0NGVtY2NMbmtYYzloa2N2MS1ULUJ4cVh2dG1vaVRNUUQyWkkyMDNmQXZaNGtsaVdSSWNPVlJLRklSUVgyWUdzYml1R0xNX0kwMG1TSFJwd1ZZdlhCeG9xSExPTWJwRUdkYmlMY1RtT3BQbW5xOTdXSE9ydWhqMDl3cmhYUQ?oc=5",
-  "publicado": "2026-12-09T13:09:51+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-12-09T14:10:46.593056+00:00",
-  "anuncio": true,
-  "tags": [
-   "f-anuncio",
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "mata mata do mundial de cs2 comeca nesta quinta feira diario do grande abc notic",
   "titulo": "Mata-mata do Mundial de CS2 começa nesta quinta-feira | Diário do Grande ABC - Notícias e informações",
   "fonte": "Diário do Grande ABC",
@@ -28016,6 +27978,43 @@
   "tags": [
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chuva deixa zona norte de sp em estado de atencao para alagamentos",
+  "titulo": "Chuva deixa zona norte de SP em estado de atenção para alagamentos",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaXNNMTQ0UmQ2RFByMjJjOWRkZUp0NHlYdGhhb2lmRHdIWDBHZF9xTFVpSERwTkdibHQ1UVlUaUVTWmFuSjNBcUZoOHlNYTAtVVh2Z1FMVFJ0S0JIRDlNYXJkb2pScWR2dDdyVGhWcktqNmdHSGt2cy1FS2VaSGJELV9fbHlEU2FBWkJOUm84ZldjNTk4TzZDOGNXbTJpVVppanRucXFR?oc=5",
+  "publicado": "2026-12-27T16:11:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-27T16:21:23.833030+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/chuva-deixa-zona-norte-de-sp-em-estado-de-atencao-para-alagamentos",
+  "tags": [
+   "chuva",
+   "l-norte"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "supercopa 2027 veja os detalhes da venda de ingressos",
+  "titulo": "Supercopa 2027: Veja os detalhes da venda de ingressos",
+  "fonte": "Tribuna de Jundiaí",
+  "fonteUrl": "https://tribunadejundiai.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVnpKOGNUakFWdE9ib0stV2RicTgzZm9TdkN5MUZSbEd4dExiaGxGeWVkVjZPSVdMbThoMm1Yblk4cEt6NXNrWHJQV0xPVm1uZExFRTBuTDRuZVRTb2ljQnZPYXpuRkRYX2xGWGE1Ukx1SmNqYVhZcGtlTDhsaUVEM0REOGZFbFZQNGdSclVtakQwcHotbjU4dWxQanFjUTJDVUE?oc=5",
+  "publicado": "2026-12-27T15:59:17+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "final campeonato São Paulo 2027 ingressos",
+  "detectadoEm": "2026-12-27T16:21:59.091468+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "outros"
   ],
   "enviado": false
  }
