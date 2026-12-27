@@ -1,45 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:congresso-da-oftalmo-da-escola-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso da Oftalmo da Escola (24/02 a 27/02) · Centro de Convenções Frei Caneca",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-da-oftalmo-da-escola-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "Congresso da Oftalmo da Escola",
-   "inicio": "2027-02-24",
-   "fim": "2027-02-27",
-   "local": "Centro de Convenções Frei Caneca",
-   "tipo": "Congresso",
-   "participantes": 2500
-  },
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:congressoimersao-full-business-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso/imersão – Full Business (19/02 a 20/02) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congressoimersao-full-business-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "Congresso/imersão – Full Business",
-   "inicio": "2027-02-19",
-   "fim": "2027-02-20",
-   "local": "Distrito Anhembi",
-   "tipo": "Congresso",
-   "participantes": 1000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:expo-revestir-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Expo Revestir* (22/02 a 26/02) · São Paulo Expo Exhibition & Convention Center",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28006,6 +27966,45 @@
    "f-venda",
    "f-cancel",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "show de elymar santos adiado em novembro tem nova data e local em macae",
+  "titulo": "Show de Elymar Santos adiado em novembro tem nova data e local em Macaé",
+  "fonte": "O Fluminense",
+  "fonteUrl": "https://ofluminense.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMlFaX1pNMGNzbXBaS25BVXVfaVRiWF9RR2tiMzJLd1ZjNTBxTmp6Z0dRdFNCckhrY1R6T3RkRExSQWgwZFNmZGNoUGxRampGMldrWVA1Sm9mUERDenV6N1FMbHRNejBGYmNoZF8xcHFqaFZCRFk5UFRiNjlLQlBvdUVwOTVES0pxcjh5X0UtVDg?oc=5",
+  "publicado": "2026-12-27T18:12:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-27T22:52:05.116371+00:00",
+  "tipoAlerta": "mudanca-data",
+  "tags": [
+   "f-extra",
+   "f-cancel",
+   "l-santos",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon em ilhabela confira programacao com shows e queima de fogos em quatro ",
+  "titulo": "Réveillon em Ilhabela: confira programação com shows e queima de fogos em quatro pontos da cidade",
+  "fonte": "Tamoios News",
+  "fonteUrl": "https://tamoiosnews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMkIwOVFVZ0NhZndJclI0bmlrZ1JvYUtHT0FNQU90a01jYy1QSVRwUDlTOTN3NzBjck1qcUdHUjJvVV9kLUhRRnNkNlAyRld6Ym1QbWxTQWRjZjYyT3E5SlkzQjVfS0UtVkFtcUtVRms2UmtQNldEOWhTa21xQWdpcm1pTGwyX3RmT09lYUw5RHVNTFdCMmZBUFJLcXByLS1lTVdmVm5UWndhdjR3VHE4ZE9md0dfR3lKc0ZQakNCWjNsdw?oc=5",
+  "publicado": "2026-12-27T16:00:02+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival Ilhabela São Sebastião 2027",
+  "detectadoEm": "2026-12-27T22:52:30.211230+00:00",
+  "tags": [
+   "reveillon",
+   "f-guia",
+   "l-santos",
+   "show-outros"
   ],
   "enviado": false
  }
