@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:abup-show-home-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Abup Show Home (14/02 a 17/02) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/abup-show-home-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "Abup Show Home",
-   "inicio": "2027-02-14",
-   "fim": "2027-02-17",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira",
-   "participantes": 35000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:haus-decor-show-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Haus Decor Show* (22/02 a 26/02) · São Paulo Expo Exhibition & Convention Center",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -28011,6 +27991,24 @@
   "tags": [
    "l-santos",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "calor de ate 42c e temporais atingem sp ate quinta feira",
+  "titulo": "Calor de até 42°C e temporais atingem SP até quinta-feira",
+  "fonte": "SpaceMoney",
+  "fonteUrl": "https://www.spacemoney.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWlBSRUduc1NvanNJLVR0LUdnWEhPMUV5a3I4NVg3ZXZDZnpHZ2t2RDY0S3lkeEJvWWV6YXFSb2RZZ2Rsc283OFRLdjVUQkdDSGhfbjQ5a0VqeDV6SHk3cHkyTkV5azd3YXRYVXllUGdPVUM3RGlucE8yY0pNenloYk9MVUpmSFc5U1dPTGpvZ2xRdw?oc=5",
+  "publicado": "2026-12-27T12:26:58+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2026-12-27T19:11:29.638030+00:00",
+  "tags": [
+   "chuva",
+   "calor-frio",
+   "l-capital"
   ],
   "enviado": false
  }
