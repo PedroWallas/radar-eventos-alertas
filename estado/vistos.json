@@ -1,17 +1,5 @@
 {
  "chaves": [
-  "regras de emissoes de carros novos vao ficar mais rigorosas no brasil",
-  "chega botando banca o suv t roc sera produzido na fabrica anchieta em sao paulo e inaugurara um novo segmento no brasil",
-  "crb anuncia reforcos volante breno e atacante caio matheus chegam para fortalecer a equipe em 2027",
-  "pato futsal chega a cinco reforcos e 12 renovacoes",
-  "teatros de campinas entram em recesso de fim de ano para reorganizacao interna",
-  "caraguatatuba celebra chegada de 2027 com queima de fogos em cinco pontos da cidade",
-  "movimentacao nas rodovias de sp durante festas de fim de ano",
-  "ataque cibernetico afeta equipamento de radioterapia no caism da unicamp",
-  "policia investiga denuncia de trabalho analogo a escravidao em alto paraiso",
-  "homem e preso por espancar ameacar e manter mulher presa dentro de casa em cariacica",
-  "sessenta onibus novos comecam a circular em campinas a partir de janeiro 2027",
-  "sao paulo tera novo sistema de monitoramento de praias com satelites e inteligencia artificial entenda",
   "lula anuncia camilo santana na casa civil e chega a 18 ministros confirmados para 2027",
   "em primeira mao onibus de sao paulo poderao rodar sem cobradores aos domingos aos sabados medida e facultativa com obrigacao em corredores s",
   "lisa no brasil estrela da musica japonesa e a grande atracao do anime friends 2027",
@@ -4999,10 +4987,22 @@
   "sebrae sp homenageia empreendedoras do alto tiete reconhecidas em premiacao",
   "violencia no broa desentendimento entre familiares acaba em agressao hospital e prisao",
   "bebe internado podera ampliar periodo de afastamento do pai a partir de janeiro",
-  "governador jeronimo rodrigues anuncia os primeiros nomes do novo secretariado"
+  "governador jeronimo rodrigues anuncia os primeiros nomes do novo secretariado",
+  "roupa nova anuncia aposentadoria dos palcos apos 46 anos e surpreende fas em todo o brasil",
+  "itanhaem reajusta taxa para entrada de onibus e vans de turismo em 2027",
+  "prazo para participar da 7a pesquisa de percepcao do turismo se encerra em janeiro",
+  "campo de marte volta a ter voo comercial apos 90 anos com a azul",
+  "mega da virada 2026 pode pagar mais de r 1 bilhao veja regras",
+  "tiago leifert comanda retrospectiva 2026 no sbt nesta segunda 28 com tudo o que parou o esporte",
+  "guia do reveillon veja onde celebrar a chegada de 2027 em natal",
+  "ninguem luta sozinho lutas arcanas",
+  "teatro amazonas presepios e espetaculo natalino marcam o domingo cultural em manaus",
+  "gestao inovadora para criar incentivos a criatividade cultural e artistica",
+  "onda de calor deve durar ate o ano novo veja quando as temperaturas caem",
+  "fortaleza e athleta acordo de cinco anos comeca na copinha"
  ],
  "iniciado": true,
- "ultimaExecucao": "2026-12-27T10:51:56.457683+00:00",
+ "ultimaExecucao": "2026-12-27T11:03:38.754567+00:00",
  "agendaAte": "2026-12-26T04:23:58+00:00",
  "cidadeAte": "2026-12-27T10:23:35",
  "avisados": {
@@ -5351,5 +5351,5 @@
   }
  },
  "avisadosSemeado": true,
- "resumoEm": "2026-12-26T17:00:00-03:00"
+ "resumoEm": "2026-12-27T08:00:00-03:00"
 }
