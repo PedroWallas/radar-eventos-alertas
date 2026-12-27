@@ -40,6 +40,7 @@ jobs:
           GREENAPI_TOKEN: ${{ secrets.GREENAPI_TOKEN }}
           WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
           GREENAPI_GRUPO_APE: ${{ secrets.GREENAPI_GRUPO_APE }}
+          IMAGEM_WHATSAPP: ${{ vars.IMAGEM_WHATSAPP }}
         run: python reenviar.py --max ${{ inputs.max }}
       - name: Salvar estado atualizado
         run: |

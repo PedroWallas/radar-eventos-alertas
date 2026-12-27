@@ -37,6 +37,7 @@ from email.utils import parsedate_to_datetime
 from buscas import (ARTISTAS, VENDA, BUSCAS, COMERCIAL, CRITICO, EVENTO, EXCLUIR, PAVILHOES, EVENTOS_SP, DEMANDA, OUTRO_LUGAR, NOVIDADE,
                     GRANDES_LOCAIS, HOTELARIA, SAO_PAULO, INTERIOR, GRANDE_INTERIOR, GUIA, ANUNCIO, ANUNCIO_FORTE, GENERICAS, RUPTURA_FATO, RUPTURA_ALVO, RUPTURA_ALVO_SP, RUPTURA_RUIDO)
 
+import imagem
 import tags as tags_mod
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -226,7 +227,13 @@ ANUNCIO_CRITICO = ANUNCIO_FORTE + ["tera ", "vai ter", "fara ", "recebe ", "conf
 NAO_CRITICO = ["pesquisa", "datafolha", "aprova", "gastar", "gasto", "custo", "estudo", "levantamento", "balanco", "prepara", "natal", "relembr", "aniversario de"]
 
 
+# "Lençóis Paulista terá show gratuito" saiu como crítico em 21/12/2026: "Paulista" de cidade, bairro ou região não é a avenida.
+OUTRA_PAULISTA = re.compile(r"\b(braganca|cabralia|cachoeira|campo limpo|campos novos|cristais|euclides da cunha|florida|inubia|itaim|itapirapua|jardim|laranjal|lencois|maraba|monte azul|nazare|neves|nova canaa"
+                            r"|palmares|paraguacu|patrocinio|pedrinhas|tupi|uniao|vargem grande|varzea|interior|litoral|oeste|campeonato) paulista\b")
+
+
 def critico_de_verdade(t):
+    t = OUTRA_PAULISTA.sub(" ", t)
     return tem(t, ["paulista", "interlagos"]) and tem(t, ANUNCIO_CRITICO) and not tem(t, NAO_CRITICO)
 
 
@@ -489,12 +496,58 @@ def _whatsapp(texto):
     return st == 200 and "error" not in corpo.lower()[:300]
 
 
+LEGENDA_MAX = 1024  # limite da legenda de foto na Green-API
+
+
+def tamanho(t):
+    return len(t.encode("utf-16-le")) // 2  # emoji conta dois, como no WhatsApp
+
+
+def legenda(texto):
+    """O texto que cabe embaixo da foto. Passou do limite: tira itens inteiros do fim e diz quantos ficaram no Faro. None se nem o primeiro couber."""
+    if tamanho(texto) <= LEGENDA_MAX:
+        return texto
+    cab, *itens = re.split(r"\n(?=• )", texto)
+    for n in range(len(itens) - 1, 0, -1):
+        linhas = "\n".join([cab] + itens[:n]).rstrip().split("\n")
+        while linhas and (not linhas[-1].strip() or re.match(rf"({'|'.join(ICONE_PRI.values())}) \*", linhas[-1])):
+            linhas.pop()  # título de grupo que ficou sem item
+        t = "\n".join(linhas) + f"\n\ne mais {len(itens) - n} no Faro: {FARO}"
+        if tamanho(t) <= LEGENDA_MAX:
+            return t
+    return None
+
+
+def _greenapi_foto(chat_id, texto, png):
+    """Foto com a mensagem na legenda. False quando não deu: quem chama manda só o texto."""
+    leg = legenda(texto)
+    if not leg:
+        return False
+    lim = "faro" + os.urandom(12).hex()
+    campo = lambda nome, v: f'--{lim}\r\nContent-Disposition: form-data; name="{nome}"\r\n\r\n{v}\r\n'.encode("utf-8")  # noqa: E731
+    corpo = (campo("chatId", chat_id) + campo("fileName", "faro.png") + campo("caption", leg)
+             + f'--{lim}\r\nContent-Disposition: form-data; name="file"; filename="faro.png"\r\nContent-Type: image/png\r\n\r\n'.encode() + png + f"\r\n--{lim}--\r\n".encode())
+    req = urllib.request.Request(f"https://media.green-api.com/waInstance{os.environ['GREENAPI_INSTANCE'].strip()}/sendFileByUpload/{os.environ['GREENAPI_TOKEN'].strip()}", data=corpo,
+                                 headers={"User-Agent": UA, "Content-Type": f"multipart/form-data; boundary={lim}"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return r.status == 200 and "idMessage" in r.read().decode("utf-8", "ignore")
+    except Exception as erro:  # noqa: BLE001
+        print(f"Foto não aceita ({getattr(erro, 'code', type(erro).__name__)}): vai só o texto.")
+        return False
+
+
 def _greenapi_enviar(chat_id, texto):
     base = os.environ.get("GREENAPI_URL", "").strip().rstrip("/")
     inst = os.environ.get("GREENAPI_INSTANCE", "").strip()
     tok = os.environ.get("GREENAPI_TOKEN", "").strip()
     if not base or not inst or not tok or not chat_id:
         return None
+    # IMAGEM_WHATSAPP (variável do GitHub): vazio = só texto; "eu" = foto só para o número de Pedro; "todos" = também no grupo
+    if getattr(texto, "quadro", None) and os.environ.get("IMAGEM_WHATSAPP", "").strip() in (("todos",) if chat_id.endswith("@g.us") else ("eu", "todos")):
+        png = texto.png()
+        if png and _greenapi_foto(chat_id, texto, png):
+            return True
     corpo = json.dumps({"chatId": chat_id, "message": texto, "linkPreview": False}).encode("utf-8")
     req = urllib.request.Request(f"{base}/waInstance{inst}/sendMessage/{tok}", data=corpo,
                                  headers={"User-Agent": UA, "Content-Type": "application/json"})
@@ -689,6 +742,43 @@ def avisar(novos, vistos, alertas, agora_sp=None):
     return ok
 
 
+class Mensagem(str):
+    """O texto de sempre, com o quadro (HTML) da imagem que vai junto. Continua sendo str: os outros canais nem percebem."""
+    quadro = None
+    _png = None
+
+    def png(self):
+        if self.quadro:
+            self._png = self._png or imagem.gerar(self.quadro)
+        return self._png
+
+
+def com_quadro(texto, fazer):
+    """A mensagem com a imagem. Data ou card estranho derruba só a imagem, nunca o aviso."""
+    m = Mensagem(texto)
+    try:
+        m.quadro = fazer()
+    except Exception as erro:  # noqa: BLE001
+        print(f"Imagem: quadro não montado ({type(erro).__name__}).")
+    return m
+
+
+def dados_do_item(g):
+    """Nome, data, local e porte para a imagem: do card do Faro; sem card, do título da agenda ("Nome · 10/01/2027 · Local")."""
+    n = g[0]
+    d = {"nome": n["titulo"], "manchete": n["titulo"], "fonte": n["fonte"], "rotulo": re.sub(r"^\W+", "", n["rotulo"]), "n": len(g)}
+    card = card_de(n["titulo"])[1]
+    if card:
+        return dict(d, nome=re.split(r"\s[·:|–—]\s", card["nome"])[0], inicio=card.get("inicio"), fim=card.get("fim"), local=card.get("local"), porte=card.get("porte"))
+    p = n["titulo"].split(" · ")
+    dias = re.findall(r"(\d\d)/(\d\d)(?:/(\d{4}))?", p[1]) if len(p) > 2 else []
+    if not dias or not dias[-1][2]:
+        return d
+    ano = int(dias[-1][2])
+    iso = lambda x: f"{x[2] or ano - (x[1] > dias[-1][1])}-{x[1]}-{x[0]}"  # noqa: E731
+    return dict(d, nome=p[0], manchete=p[0], inicio=iso(dias[0]), fim=iso(dias[-1]), local=p[2].removesuffix(", São Paulo"))
+
+
 def montar_mensagens(novos, agora_dt=None):
     agora_dt = agora_dt or datetime.now(SP_TZ)
     agora, periodo = agora_dt.strftime("%d/%m %H:%M"), periodo_do_voo(agora_dt.hour)
@@ -696,8 +786,8 @@ def montar_mensagens(novos, agora_dt=None):
     msgs = []
     for n in [x for x in novos if x["prioridade"] == "CRITICO"]:
         info, link = sobre_card(n)
-        msgs.append(f"🚨 {chamada([n])}\n*Faro · ALERTA CRÍTICO* · {agora}\n\nNo meu voo da {periodo} vi algo urgente.\n{n['fonte']}\n{info + chr(10) if info else ''}{link}\n\n"
-                    "Se houver data: criar regra de proteção no Climber agora.")
+        msgs.append(com_quadro(f"🚨 {chamada([n])}\n*Faro · ALERTA CRÍTICO* · {agora}\n\nNo meu voo da {periodo} vi algo urgente.\n{n['fonte']}\n{info + chr(10) if info else ''}{link}\n\n"
+                    "Se houver data: criar regra de proteção no Climber agora.", lambda: imagem.quadro_critico(dados_do_item([n]), agora)))  # noqa: B023
     resto = [x for x in novos if x["prioridade"] not in ("CRITICO", "REGISTRO")]
     resto.sort(key=lambda x: ORDEM.index(x["prioridade"]))
     grupos = agrupar(resto)
@@ -714,7 +804,9 @@ def montar_mensagens(novos, agora_dt=None):
                 rotulo = n["rotulo"]
                 linhas.append(f"\n{ICONE_PRI.get(n['prioridade'], '•')} *{n['rotulo'].lstrip('🎫🎤🏨💼🆕🏷️ ')}*")
             linhas.append(item_do_resumo(g))
-        msgs.append("\n".join(linhas))
+        itens = lambda: [dados_do_item(g) for g in bloco]  # noqa: B023,E731
+        msgs.append(com_quadro("\n".join(linhas), lambda: imagem.quadro_unica(itens()[0], agora) if len(bloco) == 1  # noqa: B023
+                               else imagem.quadro_resumo(itens(), sum(map(len, bloco)), periodo, agora, agora_dt.date())))  # noqa: B023
     return msgs
 
 
