@@ -1,24 +1,5 @@
 [
  {
-  "id": "tudo o que sabemos sobre o the town 2027 atracoes ingressos e novidades",
-  "titulo": "Tudo o que sabemos sobre o The Town 2027: atrações, ingressos e novidades",
-  "fonte": "Exame",
-  "fonteUrl": "https://exame.com",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYXFaNmNaanJlOUlOWmhhbFNUUVJEaU5zQ1JsRjg0SUxDOGxkSkQxZVFfQXpCX3RheDJKOU1DV1hxQkd1Q3VkOVNVa3BTVi1FeGo3OUNfVUREeDkyVlBubzZlZDJQN3ItZ09YNFp5TVlHalNRZ3JKU0pRc0lEMTVOdWZkTk44M1J0VWtfb25LVzg2ZHVuX0k1YXJR?oc=5",
-  "publicado": "2026-12-09T12:02:22+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "calendário de eventos São Paulo 2027",
-  "detectadoEm": "2026-12-09T12:11:24.399933+00:00",
-  "anuncio": true,
-  "tags": [
-   "the-town",
-   "f-venda",
-   "f-atracoes"
-  ],
-  "enviado": true
- },
- {
   "id": "white lion turne de 40 anos de pride comeca em sao paulo em 2027",
   "titulo": "White Lion: turnê de 40 anos de 'Pride' começa em São Paulo em 2027",
   "fonte": "89 A Rádio Rock",
@@ -28022,6 +28003,23 @@
    "passeios",
    "f-venda",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "domingo cultural show feira e samba em araraquara",
+  "titulo": "Domingo cultural: show, feira e samba em Araraquara",
+  "fonte": "Araraquara News",
+  "fonteUrl": "https://www.araraquaranews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY3NMb2NUTXdKVFd0M1VERzZaUXp3RE9aZjhuamlYc0xwaGpKd2pRSy1RVHVqTFFhSks5ZTRvUmhiNGN0cC1BTzR2MlJpaE9nX0lYOGFuc20xTm5pcmtsMjRLeGh6VVdweGZUNzU2TG82Yl9UM1UxYldTQTFPcm9OeTg3aV9jVTkzZmZ5VVYzZG5WWkRldnc?oc=5",
+  "publicado": "2026-12-27T10:25:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival sertanejo São Paulo 2027",
+  "detectadoEm": "2026-12-27T10:33:00.124784+00:00",
+  "tags": [
+   "samba",
+   "l-interior"
   ],
   "enviado": false
  }
