@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:semana-de-design-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Semana de Design (18/02 a 28/02) · Diversos locais da cidade",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/semana-de-design-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "Semana de Design",
-   "inicio": "2027-02-18",
-   "fim": "2027-02-28",
-   "local": "Diversos locais da cidade",
-   "tipo": "Semana",
-   "participantes": 100000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:carnaval-de-rua-de-sao-paulo-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Carnaval de Rua de São Paulo (06/02 a 09/02) · Diversos Locais",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27995,6 +27975,25 @@
   "tags": [
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "u2 rush foo fighters e titas encontro veja os grandes shows de rock confirmados ",
+  "titulo": "U2, Rush, Foo Fighters e Titãs Encontro: veja os grandes shows de rock confirmados no Brasil em 2027",
+  "fonte": "R7 Entretenimento",
+  "fonteUrl": "https://entretenimento.r7.com",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaHdnVEstbVFqN1pkMnhQOHZ2UGFvVnJ0NF9QTXdDVThEQ0JTNUl0SUMtUHMzekZXQ2lWaGdUTXN3QTY1UE93TDBVSzA1eDA3bm4teUNtWXc3aHd0aGNwN2JPTDM5cVEwck1MazR4cVAtUEsyc3VNZFBHYTN5SWtObGFYdTFKd1BrX011cGhjc05UaU5zM3M3bmV2LTNxSC1NU2NLMHUtWGZwbGVPSDBocUdaRHVxaFpHQUJ5R0FtLUtrYTgxV2gzNUZBbEV4a0IxQ1BZNzNUbHF2X1lFYm1wRXl4ZU5GbTA?oc=5",
+  "publicado": "2026-12-28T05:00:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "calendário de eventos São Paulo 2027",
+  "detectadoEm": "2026-12-28T05:21:59.468713+00:00",
+  "anuncio": true,
+  "linkReal": "https://entretenimento.r7.com/prisma/musikorama/u2-rush-foo-fighters-e-simple-plan-veja-os-grandes-shows-de-rock-confirmados-no-brasil-em-2027-28122026/",
+  "tags": [
+   "rock",
+   "f-anuncio"
   ],
   "enviado": false
  }
