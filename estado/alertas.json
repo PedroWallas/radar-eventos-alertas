@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:aircon-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Aircon * (21/06 a 24/06) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/aircon-2027/",
-  "publicado": "2026-12-09T15:31:38.477502+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:31:38.477502+00:00",
-  "evento": {
-   "nome": "Aircon *",
-   "inicio": "2027-06-21",
-   "fim": "2027-06-24",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:congresso-internacional-de-compliance-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Congresso Internacional de Compliance (22/06 a 24/06) · PRO MAGNO Centro de Eventos",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27941,6 +27922,23 @@
   "detectadoEm": "2026-12-28T22:12:04.259846+00:00",
   "tags": [
    "nordeste"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "anika nilles apresenta a modern drummer seu drum kit da turne do rush",
+  "titulo": "Anika Nilles apresenta à Modern Drummer seu drum kit da turnê do Rush",
+  "fonte": "Rock Brigade",
+  "fonteUrl": "https://rockbrigade.com.br",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc252eVU4RWxXam1GUWJHZkQ3WFJnTWU0eXBWVFd6bnE2SlBDT2FvZkdwNGI2ZmdwYWZYTkVNVDV4b1J0WllBdGMtQ3FHa2p3U0ZjNThLYm96NldPTXltSmk1R3drcU1tZWdGRUp6cnNIUTNoZzR5YV93SllKQ1VKZEk3RmtYcW11STNKZngxUm5xZkNFYl91NU1vLVZzZw?oc=5",
+  "publicado": "2026-12-28T20:04:50+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Rush\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-28T22:33:23.574163+00:00",
+  "artista": "Rush",
+  "tags": [
+   "rock"
   ],
   "enviado": false
  }
