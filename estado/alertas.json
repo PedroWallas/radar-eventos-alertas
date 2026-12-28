@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:ia-laser-congress-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): IA Laser Congress (29/01 a 30/01) · Sheraton São Paulo WTC Hotel",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/ia-laser-congress-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "IA Laser Congress",
-   "inicio": "2027-01-29",
-   "fim": "2027-01-30",
-   "local": "Sheraton São Paulo WTC Hotel",
-   "tipo": "Congresso",
-   "participantes": 800
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:ney-matogrosso-tour-85-anos-de-ousadia-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Ney Matogrosso: Tour 85 anos de Ousadia (30/01) · Nubank Parque",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27988,6 +27968,24 @@
   "detectadoEm": "2026-12-28T10:01:27.100939+00:00",
   "tags": [
    "l-santos",
+   "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xv de piracicaba estreia contra o osasco sporting na serie a2 de 2027 confira os",
+  "titulo": "XV de Piracicaba estreia contra o Osasco Sporting na Série A2 de 2027; confira os jogos no Barão",
+  "fonte": "Portal Veloz",
+  "fonteUrl": "https://portalveloz.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU2ROZ1ZKYXVvQXVFUGYtODZIOW1udGZMT1BvQ2VRaE85cUJGWENCdnVBc3FLRjM1VVR5TXFUZjZvajR2S1BvTHhLY25DNlg2V2xjX08yV29GSTlPRHZtYWwySnRUWUxNQ0ZhTmJPMTYwWC0zdGtmdFlvMWU5ZjVqZUtoRzRjQWNZQWRqcE9wNzJ3Sl9TUkx5VURNXzZjcUlGQ3lnUVVLM05MYnVsa19LVHJHLXNIVWctOFpMUGQ4ZEw?oc=5",
+  "publicado": "2026-12-28T11:10:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José dos Campos 2027",
+  "detectadoEm": "2026-12-28T11:22:07.045794+00:00",
+  "tags": [
+   "l-grandesp",
+   "l-interior",
    "esporte-outros"
   ],
   "enviado": false
