@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:international-conference-of-nutritional-oncology-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): International Conference of Nutritional Oncology* (09/06 a 11/06) · Centro de Convenções Frei Caneca",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/international-conference-of-nutritional-oncology-2027/",
-  "publicado": "2026-12-09T15:31:38.477502+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:31:38.477502+00:00",
-  "evento": {
-   "nome": "International Conference of Nutritional Oncology*",
-   "inicio": "2027-06-09",
-   "fim": "2027-06-11",
-   "local": "Centro de Convenções Frei Caneca",
-   "tipo": "Conferência"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:congresso-internacional-de-nutricao-exercicio-e-saude-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Congresso Internacional de Nutrição, Exercício e Saúde* (09/06 a 11/06) · Centro de Convenções Frei Caneca",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27958,6 +27939,24 @@
    "restaurantes",
    "reveillon",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "batalhao da pm na freguesia do o alaga durante forte chuva em sao paulo veja vid",
+  "titulo": "Batalhão da PM na Freguesia do Ó alaga durante forte chuva em São Paulo Veja vídeo",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNVc0WmNxUnhDeHhqTzdEY1FySnFjc2pYV0FCMGRrNTB6V1BjWk9yY1RleGtoNGNXVmZjTUJpZnVyc3BQQWx0QW5oWWhzLTJmTUc0cDIwczFvRUstbHQwNHI0dFlkN3c4V0QzQnkyakpGQ3gwS0ZpSHZVcnh0d3hCSGp3Nm0tUGZBQ3dLdTFNUHNwMzNDb1JmQlNyX1F6VDQyZTBhUko5S2dTR0Jm?oc=5",
+  "publicado": "2026-12-28T19:10:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-28T19:20:59.714563+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "chuva",
+   "l-capital"
   ],
   "enviado": false
  }
