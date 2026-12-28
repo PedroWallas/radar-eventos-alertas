@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:expo-evtol-2026-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Expo eVTOL 2026* (15/06 a 17/06) · Expo Center Norte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/expo-evtol-2026-2027/",
-  "publicado": "2026-12-09T15:31:38.477502+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:31:38.477502+00:00",
-  "evento": {
-   "nome": "Expo eVTOL 2026*",
-   "inicio": "2027-06-15",
-   "fim": "2027-06-17",
-   "local": "Expo Center Norte",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:aesthetic-anti-aging-medicine-world-congress-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Aesthetic & Anti-Aging Medicine World Congress (17/06 a 19/06) · Centro de Convenções Frei Caneca",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27948,6 +27929,25 @@
   "tags": [
    "funk",
    "f-cancel"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chuck ragan volta ao brasil para tres shows acusticos em janeiro",
+  "titulo": "Chuck Ragan volta ao Brasil para três shows acústicos em janeiro",
+  "fonte": "onstage.mus.br",
+  "fonteUrl": "https://onstage.mus.br",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd25vbXpmRWhXdENjbjVaWVh3Vm9UOWNQb21TdGw5ZkctZ0VVZ0gxQ014TDJjVlAwMXRFQWFod3VLQjNVVmY2d1dtbWFEUEZHeG5lbUNaQmdXMjNwbm1yMGpFUUZCSVJJTENEcVIteXpvMC1xel9tOWxydFBIY3JJSHEtX2tMdUFIQnRQZGpLVnh6bEJJS0FaazFqeUg?oc=5",
+  "publicado": "2026-12-28T20:37:15+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "Brasil Game Show 2027",
+  "detectadoEm": "2026-12-28T21:01:55.032549+00:00",
+  "anuncio": true,
+  "linkReal": "https://culturaempeso.com/chuck-ragan-volta-ao-brasil-para-shows-acusticos-em-janeiro/",
+  "tags": [
+   "f-anuncio",
+   "show-outros"
   ],
   "enviado": false
  }
