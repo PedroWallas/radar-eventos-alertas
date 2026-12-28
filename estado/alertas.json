@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feira-nacional-da-industria-de-joias-relogios-e-afins-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira Nacional da Indústria De Joias, Relógios e Afins (15/02 a 18/02) · Transamerica Expo Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-nacional-da-industria-de-joias-relogios-e-afins-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "Feira Nacional da Indústria De Joias, Relógios e Afins",
-   "inicio": "2027-02-15",
-   "fim": "2027-02-18",
-   "local": "Transamerica Expo Center",
-   "tipo": "Feira",
-   "participantes": 14000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:feira-de-calcados-de-nova-serrana-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Feira de Calçados de Nova Serrana (16/02 a 17/02) · Centro de Convenções Frei Caneca",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27997,6 +27977,26 @@
    "natal",
    "l-grandesp",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "marina sena promove festa de verao em sao paulo saiba como comprar ingressos",
+  "titulo": "Marina Sena promove festa de verão em São Paulo; saiba como comprar ingressos",
+  "fonte": "Guia Folha",
+  "fonteUrl": "https://guia.folha.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTEEyV212b3J0LWVvQlVFam5mc2ZJNXh3alNmQ0Jpd2Nfb3E5TVZEZ1IzdnRON0NMX3NyNmFCbFk4b2FhbzlmUS1ibzlOSC02djZfS2hxOXV2Q1Zyb3VKdWdKRllMY3doc0RPY2JKaFpDZzl6TWIwUjRMbnd4RDNCeHROQzRqRzRBeFl2SWhTdmU5cFhXXzZscWdkRkZldzh1QWxwU0VBWjZDV2FxdlZ1OE5ZSlViNTVtZ3RjcTVTeXVzaUh0?oc=5",
+  "publicado": "2026-12-28T02:00:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "musical estreia São Paulo 2027",
+  "detectadoEm": "2026-12-28T02:21:48.987749+00:00",
+  "anuncio": true,
+  "linkReal": "https://guia.folha.uol.com.br/shows/2026/12/marina-sena-promove-festa-de-verao-em-sao-paulo-saiba-como-comprar-ingressos.shtml",
+  "tags": [
+   "f-venda",
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
