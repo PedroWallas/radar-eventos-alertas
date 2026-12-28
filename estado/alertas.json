@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:eletrolar-show-all-connected-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Eletrolar Show All Connected* (21/06 a 24/06) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/eletrolar-show-all-connected-2027/",
-  "publicado": "2026-12-09T15:31:38.477502+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:31:38.477502+00:00",
-  "evento": {
-   "nome": "Eletrolar Show All Connected*",
-   "inicio": "2027-06-21",
-   "fim": "2027-06-24",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira",
-   "participantes": 48000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:interior-lifestyle-south-america-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Interior Lifestyle South America* (21/06 a 24/06) · Distrito Anhembi",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27947,6 +27927,24 @@
    "reveillon",
    "f-venda",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "calor e apagao moradores de itaipuacu reclamam da enel",
+  "titulo": "Calor e apagão: moradores de Itaipuaçu reclamam da Enel",
+  "fonte": "LSM Notícias",
+  "fonteUrl": "https://lsmnoticias.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbmgtMFg4R1NIMU15M04yUDRTNk5CQzIyZlotQmRWdVFqWTVNRkNDYVlaMk51cGFFSGE4Q2d3dmNZeGZXN21Nb1h5eHJ3RW0tNW1WcElfcmVqNU9XOXhQdmZpeHIyNnRFeHZOanRsdXc1ZW9CZEMzOTZfby1mbjBfTzJ1aU5GVW5BZkFGWEFpNFdMTzR0X3EtT3J4WHZKa2N1T2pwd2p5WHNVRFBxb01LOWF6Yw?oc=5",
+  "publicado": "2026-12-28T14:07:28+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-28T21:30:59.542352+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "calor-frio",
+   "energia"
   ],
   "enviado": false
  }
