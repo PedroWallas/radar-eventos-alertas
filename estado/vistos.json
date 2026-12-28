@@ -1,15 +1,5 @@
 {
  "chaves": [
-  "botafogo anuncia contratacao de tecnico paulo pezzolano",
-  "ovale sao sebastiao anuncia programacao de verao com alok e ze felipe",
-  "melhores desempenhos defensivos do timao por temporada",
-  "jornal midiamax duas barragens de usina hidreletrica em ponta pora municipio a 351 km de campo grande romperam parcialmente nesta semana apo",
-  "chuva atinge capital paulista e deixa municipio sob estado de atencao para alagamentos nesta terca feira 22",
-  "botafogo sp anuncia rescisao de contrato com volante matheus sales",
-  "desconto no ipva 2027 veja os beneficios da nota fiscal goiana",
-  "ana castela e confirmada no rodeio show 2027 de pedro leopoldo",
-  "homem e preso no sao jose operario por descumprir medida protetiva contra a propria mae em manaus",
-  "sarampo chega a 48 casos no alto solimoes e atinge santo antonio do ica",
   "prefeitura de borba cancela show de r 800 mil no reveillon",
   "neymar renova com o santos e fica ate 2027",
   "pre contrato chega para ser titular santos fecha acordo com jogador da europa",
@@ -4999,10 +4989,20 @@
   "homem morre apos ser atingido por dois carros na rodovia ayrton senna",
   "homem morre apos ser arrastado por enxurrada e ficar preso sob carro na zona norte de sao paulo",
   "idoso e preso por suspeita de receptacao e pm recupera equipamento agricola furtado em durande",
-  "festival de verao saquarema 2027"
+  "festival de verao saquarema 2027",
+  "palmeiras bate o martelo e anuncia 5 saidas para 2027",
+  "homem morre apos ser arrastado por enxurrada e ficar preso sob carro na zona norte de sp",
+  "eventos de negocios movimentam r 14 7 bilhoes em sao paulo e batem recorde em 2026",
+  "salario minimo 2027 e de r 1 743 decreto fixa valor por dia e por hora veja o que muda",
+  "mercados nesta segunda futuros em ny caem apos ataque dos eua a cuba e noticias de empresas",
+  "fachin preve decisao do stf ate marco sobre investigar ministros citados no caso master",
+  "wiston gomes indica r 7 1 milhoes ao fundo das emendas pix e r 3 9 milhoes a saude em 2027",
+  "retrospectiva por juliana petermann",
+  "policia militar de goias prende homem apos agredir esposa com paulada",
+  "lebron lembra ultima vez que jogou contra o filho quebrei o vidro da tabela"
  ],
  "iniciado": true,
- "ultimaExecucao": "2026-12-28T10:55:19.448841+00:00",
+ "ultimaExecucao": "2026-12-28T11:03:41.853856+00:00",
  "agendaAte": "2026-12-26T04:23:58+00:00",
  "cidadeAte": "2026-12-28T10:13:16",
  "avisados": {
@@ -5351,5 +5351,5 @@
   }
  },
  "avisadosSemeado": true,
- "resumoEm": "2026-12-27T17:00:00-03:00"
+ "resumoEm": "2026-12-28T08:00:00-03:00"
 }
