@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:aniversario-da-cidade-de-sao-paulo-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Aniversário da Cidade De São Paulo (25/01) · Diversos locais",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/aniversario-da-cidade-de-sao-paulo-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "Aniversário da Cidade De São Paulo",
-   "inicio": "2027-01-25",
-   "fim": "2027-01-25",
-   "local": "Diversos locais",
-   "tipo": "Comemorações, Eventos e Festas Populares",
-   "participantes": 150000
-  },
-  "enviado": false
- },
- {
   "id": "slowdive anuncia show unico no brasil em 2027",
   "titulo": "Slowdive anuncia show único no Brasil em 2027",
   "fonte": "Moodgate",
@@ -27978,6 +27958,23 @@
   "tags": [
    "f-anuncio",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "matao tera show da virada com djs sertanejo e banda",
+  "titulo": "Matão terá show da virada com DJs, sertanejo e banda",
+  "fonte": "Araraquara News",
+  "fonteUrl": "https://www.araraquaranews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcFhWNll3R0hhVU8wS3gydFBnU1c5SDI2U1NYbGdfc0FJbUNrZ1JiYnI4M2h5RmRRTjBadlN2dUdNOGk2UldxdU5OTFZ2YW5JaG1NWmdEZnVqZGN3OXZfQkd2RFZIR0xyU3lNRmlROVhpQ0JyU0pSSVFJYlA1dGQtcTdoTms0V25kRTRqTDRxZkVnSGxuOUV3ZA?oc=5",
+  "publicado": "2026-12-28T12:51:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival música eletrônica São Paulo 2027",
+  "detectadoEm": "2026-12-28T14:53:05.670715+00:00",
+  "tags": [
+   "sertanejo",
+   "f-anuncio"
   ],
   "enviado": false
  }
