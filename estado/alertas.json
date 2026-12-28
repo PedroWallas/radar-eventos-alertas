@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:congresso-internacional-de-nutricao-exercicio-e-saude-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso Internacional de Nutrição, Exercício e Saúde* (09/06 a 11/06) · Centro de Convenções Frei Caneca",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-internacional-de-nutricao-exercicio-e-saude-2027/",
-  "publicado": "2026-12-09T15:31:38.477502+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:31:38.477502+00:00",
-  "evento": {
-   "nome": "Congresso Internacional de Nutrição, Exercício e Saúde*",
-   "inicio": "2027-06-09",
-   "fim": "2027-06-11",
-   "local": "Centro de Convenções Frei Caneca",
-   "tipo": "Congresso"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:congresso-ganepao-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Congresso Ganepão* (09/06 a 11/06) · Centro de Convenções Frei Caneca",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27957,6 +27938,23 @@
   "tags": [
    "chuva",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "calendario e resultados do rio preto jogos da temporada 2027",
+  "titulo": "Calendário e Resultados do Rio Preto – Jogos da Temporada 2027",
+  "fonte": "zerozero.pt",
+  "fonteUrl": "https://www.zerozero.pt",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUdFTWRGM18wVmRZV1lEd1pKbW44amRFQjVOVG96NU0waE1BSVFRYWk3Sk5MbzFXZ3piT2hzLWhZR1pOR3c0bGRKVXBMM2N3V3dMSzBtUTRIdE90UXQ5MnBQSjBSWUg1MWZjdmdra0RPWHlVenQtUnE2anRzal9PU3VkcmZLVjdCRnpCMnVNVGNid1NlYk5RUTZBWTVHZGJUZndKYlk4UGpmczhuc3pRdVJGb3cxdWctblFOeFF6VmYzSDRSVDNhaFVDcW0?oc=5",
+  "publicado": "2026-12-28T17:09:51+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José do Rio Preto 2027",
+  "detectadoEm": "2026-12-28T19:41:51.538037+00:00",
+  "tags": [
+   "l-interior",
+   "esporte-outros"
   ],
   "enviado": false
  }
