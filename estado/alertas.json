@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:carnaval-de-rua-de-sao-paulo-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Carnaval de Rua de São Paulo (06/02 a 09/02) · Diversos Locais",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/carnaval-de-rua-de-sao-paulo-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "Carnaval de Rua de São Paulo",
-   "inicio": "2027-02-06",
-   "fim": "2027-02-09",
-   "local": "Diversos Locais",
-   "tipo": "Comemorações, Eventos e Festas Populares",
-   "participantes": 17000000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:congresso-internacional-de-odontologia-de-sao-paulo-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Congresso Internacional de Odontologia de São Paulo (27/01 a 30/01) · Expo Center Norte",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27993,6 +27973,24 @@
   "linkReal": "https://entretenimento.r7.com/prisma/musikorama/u2-rush-foo-fighters-e-simple-plan-veja-os-grandes-shows-de-rock-confirmados-no-brasil-em-2027-28122026/",
   "tags": [
    "rock",
+   "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "jack johnson anuncia shows no brasil em janeiro de 2023",
+  "titulo": "Jack Johnson anuncia shows no Brasil em janeiro de 2023",
+  "fonte": "www.portalviu.com.br",
+  "fonteUrl": "https://www.portalviu.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXl3Wi1SMlRGSnZCdzduOThnM1ZxcVVXZ2pIVTlZUkl0Q000aDJRUjdqTmVjX09yVDM1cEFKTExLLTRibXpxVFJqT2lWNlZhZmZJXzV1dnF5ckNNTEktQXBob0pQN2dDM0diZy1odDhnU1hvMk14VmVYLXZnVnM4RE4tTE9jUDNQRThPVlRKXzUxUWliWENyTThobkw4c1gyb0RBRV9VQW9qbEk?oc=5",
+  "publicado": "2026-12-28T06:27:39+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-28T06:31:27.426925+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-inter",
    "f-anuncio"
   ],
   "enviado": false
