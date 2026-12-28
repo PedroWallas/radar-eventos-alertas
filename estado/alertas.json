@@ -1,23 +1,5 @@
 [
  {
-  "id": "slowdive anuncia show unico no brasil em 2027",
-  "titulo": "Slowdive anuncia show único no Brasil em 2027",
-  "fonte": "Moodgate",
-  "fonteUrl": "https://moodgate.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWmhtSG9DSWl1eGJ4RU1sSy1mUVhxWnlqUEhUaWJmZXZEQmM4SkxQR3l5MTZUbTJnS3VHNzF0V2dja25MT0NQYUlER29iUS1ETkUwdjhoR3l4Zk5jMHlSa21Nc2Q2YnRXN2ppNnVUSF9iZERuMFlKVnRxR3QwVnQzRkJYOTRBbU9T?oc=5",
-  "publicado": "2026-12-09T15:16:30+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🌎 Show no Brasil (confira a cidade)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-09T15:20:46.961910+00:00",
-  "anuncio": true,
-  "tags": [
-   "f-anuncio",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "fonte:visitesp:the-latam-finance-forum-2027-2027",
   "titulo": "Visite São Paulo (calendário de eventos): The LATAM Finance Forum 2027 (15/07) · Palácio Tangará",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27975,6 +27957,26 @@
   "tags": [
    "sertanejo",
    "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "matanza ritual muda shows de santo andre e campinas para o fim de fevereiro com ",
+  "titulo": "Matanza Ritual muda shows de Santo André e Campinas para o fim de fevereiro, com ingressos válidos",
+  "fonte": "Rato de Show",
+  "fonteUrl": "https://www.ratodeshow.com.br",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM1VHM1ozUG1pdkY0TVFUUjVMQi1JcDlzQ1A5UFdCWlB3X1d5eDA3Y3V4Z0ZEYmhObEpKaVhfV1BIOTV2cHFRdDFsRU5FclZOSDRzeVk5dUZCdWVVQUY0RWNNSm9yXzFrcHQ3Ym1CNGZrbUI5TUtrRnJZcDFicGhxNEFXa1hUc2t5dFVCZExicGE5U1BNczhMc1FmS05OckIycm5ReHo0UEJodFlYRV96d0ZqZjh4cXJXMlZyekdrcUtxZHRFbWMxUlNrQng?oc=5",
+  "publicado": "2026-12-28T14:11:48+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-28T15:02:18.794505+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "l-grandesp",
+   "l-interior",
+   "show-outros"
   ],
   "enviado": false
  }
