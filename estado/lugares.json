@@ -134,6 +134,10 @@
 "lat":-23.54729,
 "lng":-46.6334
 },
+"acs|santos":{
+"v":2,
+"x":"2026-12-28"
+},
 "ad bras sumare|sumare":{
 "b":"Altos de Sumaré",
 "lat":-22.81729,
@@ -3688,6 +3692,11 @@
 "lat":-23.53051,
 "lng":-46.64978
 },
+"galpao qa|sao paulo":{
+"b":"Vila Guilhermina",
+"lat":-23.53714,
+"lng":-46.51902
+},
 "galpao quina|sao paulo":{
 "b":"Campos Elísios",
 "lat":-23.5279,
@@ -5184,6 +5193,11 @@
 "b":"Sumaré",
 "lat":-23.54328,
 "lng":-46.66571
+},
+"mercado livre arena pacaembu praca charles miller|sao paulo":{
+"b":"Pacaembu",
+"lat":-23.5461,
+"lng":-46.66461
 },
 "mercado livre arena pacaembu sao paulo sp|sao paulo":{
 "b":"Sumaré",
@@ -6903,6 +6917,11 @@
 "lng":-46.64082
 },
 "sao paulo expo exhibition convention center|sao paulo":{
+"b":"Cidade Vargas",
+"lat":-23.64396,
+"lng":-46.62962
+},
+"sao paulo expo rodovia dos imigrantes|sao paulo":{
 "b":"Cidade Vargas",
 "lat":-23.64396,
 "lng":-46.62962

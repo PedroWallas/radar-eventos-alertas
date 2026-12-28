@@ -5782,5 +5782,50 @@
 "m":"3550308",
 "nome":"Camarote Fiel Torcedor Corinthians x Grêmio Novorizontino",
 "url":"https://www.ticket360.com.br/evento/34758/ingressos-para-camarote-fiel-torcedor-corinthians-x-gremio-novorizontino"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-28T18:04:35+00:00",
+"fim":"2027-01-21",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"pink-floyd-dream-2027-01-21-3550308",
+"inicio":"2027-01-21",
+"local":"The Cavern Club",
+"m":"3550308",
+"nome":"Pink Floyd Dream",
+"url":"https://www.ticketmaster.com.br/event/pink-floyd-dream-the-cavern-club-2027"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-28T18:04:35+00:00",
+"fim":"2027-01-30",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"sao-paulo-na-broadway-showtime-2027-01-30-3550308",
+"inicio":"2027-01-30",
+"local":"Teatro Ruth Escobar",
+"m":"3550308",
+"nome":"São Paulo na Broadway Showtime",
+"url":"https://www.ticketmaster.com.br/event/sao-paulo-na-broadway-teatro-ruth-escobar"
+},
+{
+"cidade":"São Paulo",
+"em":"2026-12-28T18:04:35+00:00",
+"fim":"2027-01-30",
+"fonteNome":"Ticketmaster",
+"fontes":[
+"ticketmaster"
+],
+"id":"double-you-the-cavern-club-2027-01-30-3550308",
+"inicio":"2027-01-30",
+"local":"The Cavern Club",
+"m":"3550308",
+"nome":"Double You | The Cavern Club",
+"url":"https://www.ticketmaster.com.br/event/double-you-the-cavern-club-2027"
 }
 ]
