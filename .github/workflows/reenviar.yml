@@ -41,6 +41,7 @@ jobs:
           WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
           GREENAPI_GRUPO_APE: ${{ secrets.GREENAPI_GRUPO_APE }}
           IMAGEM_WHATSAPP: ${{ vars.IMAGEM_WHATSAPP }}
+          LINK_CURTO: ${{ vars.LINK_CURTO }}   # "1" = as mensagens levam farodemanda.com.br/n/...; vazio = link da matéria
         run: python reenviar.py --max ${{ inputs.max }}
       - name: Salvar estado atualizado
         run: |

@@ -20,16 +20,20 @@ Opcionais:
   MODO_TESTE=1      não envia nada, só imprime
   GRUPO=a|b|c|d|e   força um grupo de buscas (padrão: reveza pelo minuto)
 """
+import base64
+import hashlib
 import html as html_mod
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
+import urllib.robotparser
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -178,6 +182,42 @@ def resolver_link(titulo):
     except Exception as e:  # noqa: BLE001
         print(f"Link real indisponível: {e}")
         return {}
+
+
+def link_no_site(titulo, site):
+    """Plano B do link real: a busca aberta (WordPress) do próprio jornal, quando o robots.txt dele deixa. {} se não achar."""
+    site = (site or "").rstrip("/")
+    if not re.match(r"https?://[^/]+$", site) or re.search(r"instagram|facebook|youtube|tiktok|//t\.co$|//x\.com$|eventim", site) or time.time() - PAUSA["inicio"] > TETO_REPETIR:
+        return {}
+    url = f"{site}/wp-json/wp/v2/posts?" + urllib.parse.urlencode({"search": titulo, "per_page": 5, "_fields": "link,title"})
+    abre = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=6)  # noqa: E731
+    try:
+        robots = urllib.robotparser.RobotFileParser()
+        try:
+            with abre(site + "/robots.txt") as r:
+                robots.parse(r.read(200_000).decode("utf-8", "replace").splitlines())
+        except urllib.error.HTTPError as e:
+            if e.code != 404:  # sem robots.txt pode; recusado, não
+                return {}
+            robots.parse([])
+        if not robots.can_fetch(UA, url):
+            return {}
+        with abre(url) as r:
+            return escolher_no_site(titulo, site, json.loads(r.read(600_000)))
+    except Exception:  # noqa: BLE001  (site sem essa busca é o normal)
+        return {}
+
+
+def escolher_no_site(titulo, site, posts):
+    """Dos resultados do jornal, o de título mais parecido (>= 60% das palavras) e no mesmo site."""
+    dono = lambda u: re.sub(r"^www\.", "", urllib.parse.urlparse(u).hostname or "")  # noqa: E731
+    alvo, melhor = palavras(titulo), (0, "")
+    for p in posts:
+        outro, link = palavras(html_mod.unescape(re.sub(r"<[^>]+>", "", p["title"]["rendered"]))), p["link"]
+        nota = len(alvo & outro) / max(1, len(alvo | outro))
+        if nota >= 0.6 and nota > melhor[0] and re.match(r"https?://", link) and dono(link) == dono(site):
+            melhor = (nota, link)
+    return {"linkReal": melhor[1]} if melhor[1] else {}
 
 
 def palavras(titulo):
@@ -663,12 +703,67 @@ def card_de(titulo):
     return ev, ev and (CARDS_FARO.get(ev) or next((c for k, c in CARDS_FARO.items() if k.startswith(ev + " ")), None))  # "lollapalooza" -> card "Lollapalooza Brasil 2027"
 
 
+LINKS = os.path.join(ESTADO, "links")  # um arquivo por link curto: o nome é o código, dentro vai o endereço da matéria
+CURTOS = {}  # endereço da matéria -> link curto do Faro já publicado
+
+
+def codigo_curto(link, tamanho=6):
+    return base64.b32encode(hashlib.sha1(link.encode("utf-8")).digest()).decode().lower()[:tamanho]
+
+
+def publicar_links():
+    """Sobe os links curtos antes da mensagem, para o toque funcionar assim que ela chegar. False = não subiu."""
+    git = lambda *a: subprocess.run(["git", "-c", "user.name=radar-bot", "-c", "user.email=radar-bot@users.noreply.github.com", *a],  # noqa: E731
+                                    cwd=AQUI, capture_output=True, text=True, timeout=25).returncode == 0
+    git("add", "estado/links")
+    if not git("diff", "--cached", "--quiet", "--", "estado/links"):
+        git("commit", "-m", "radar: links curtos", "--", "estado/links")
+    for _ in range(2):
+        if git("diff", "--quiet", "@{u}", "--", "estado/links"):  # o GitHub já tem todos
+            return True
+        if not (git("pull", "--rebase", "--autostash") and git("push")):
+            git("rebase", "--abort")
+            time.sleep(3)
+    return git("diff", "--quiet", "@{u}", "--", "estado/links")
+
+
+def encurtar(itens):
+    """Troca o link das matérias pelo curto do Faro (Pedro, 28/12/2026). Se não der para publicar, a mensagem sai com o link de sempre."""
+    if os.environ.get("LINK_CURTO", "").strip() != "1" or TESTE:
+        return
+    prontos = {}
+    try:
+        os.makedirs(LINKS, exist_ok=True)
+        for link in {n.get("linkReal") or n.get("link") for n in itens} - {None, ""} - set(CURTOS):
+            for tam in (6, 9, 12):  # código já usado por outro endereço: usa um maior
+                cod = codigo_curto(link, tam)
+                arq = os.path.join(LINKS, cod)
+                if not os.path.exists(arq):
+                    with open(arq, "w", encoding="utf-8", newline="\n") as f:
+                        f.write(link + "\n")
+                with open(arq, encoding="utf-8") as f:
+                    if f.read().strip() == link:
+                        prontos[link] = f"{FARO}/n/{cod}"
+                        break
+        if not prontos or publicar_links():
+            CURTOS.update(prontos)
+        else:
+            print("Link curto: não publicou; a mensagem vai com o link da matéria.")
+    except Exception as e:  # noqa: BLE001
+        print(f"Link curto: falhou ({type(e).__name__}); a mensagem vai com o link da matéria.")
+
+
+def link_da_materia(n):
+    link = n.get("linkReal") or n["link"]
+    return CURTOS.get(link, link)
+
+
 def sobre_card(n):
     """Linhas do item: data, local e porte do card do Faro, e o link do card no lugar do link enorme do Google (Pedro, 16/12/2026).
     Sem card, vai o link real da matéria quando o monitor achou; senão o do Google."""
     card = card_de(n["titulo"])[1]
     if not card:
-        return "", n.get("linkReal") or n["link"]
+        return "", link_da_materia(n)
     ini, fim = card.get("inicio"), card.get("fim")
     data = "data a definir" if not ini else dia_br(ini) if not fim or fim == ini else f"{dia_br(ini)[:5]} a {dia_br(fim)}"
     info = " · ".join(x for x in ["📅 " + data, card.get("local"), card.get("porte") and "porte " + card["porte"]] if x)
@@ -697,7 +792,7 @@ def item_do_resumo(g, max_manchetes=5):
     nome = re.split(r"\s[·:|–—]\s", card["nome"])[0] if card else ev.title()
     linhas = [f"• *{nome}* · {len(g)} notícias"]
     for n in g[:max_manchetes]:  # com card, um link só (o do card); sem card, cada manchete leva o seu
-        linhas.append(f"  – {n['titulo']}" + ("" if card else f"\n    {n.get('linkReal') or n['link']}"))
+        linhas.append(f"  – {n['titulo']}" + ("" if card else f"\n    {link_da_materia(n)}"))
     if len(g) > max_manchetes:
         linhas.append(f"  – e mais {len(g) - max_manchetes} no Faro")
     return "\n".join(linhas + ([f"  {info}"] if info else []) + ([f"  {link}"] if card else []))
@@ -784,6 +879,7 @@ def montar_mensagens(novos, agora_dt=None):
     agora_dt = agora_dt or datetime.now(SP_TZ)
     agora, periodo = agora_dt.strftime("%d/%m %H:%M"), periodo_do_voo(agora_dt.hour)
     novos = [x for x in novos if not x.get("silenciada") and not x.get("repetida") and x["prioridade"] in AVISA_CELULAR]  # tag desligada; repetida na apuração; pequeno fica só no Faro
+    encurtar([n for n in novos if not card_de(n["titulo"])[1]])  # com card, o link já é o do Faro
     msgs = []
     for n in [x for x in novos if x["prioridade"] == "CRITICO"]:
         info, link = sobre_card(n)
@@ -908,7 +1004,7 @@ def main():
             # Imagem da matéria: só para o que importa e no máximo MAX_LINKS_REAIS por execução (1 consulta cada)
             if (cl[0] != "REGISTRO" or reg.get("tipoAlerta") == "ruptura") and buscas_link < MAX_LINKS_REAIS:
                 buscas_link += 1
-                reg.update(resolver_link(reg["titulo"]))
+                reg.update(resolver_link(reg["titulo"]) or link_no_site(reg["titulo"], reg["fonteUrl"]))
                 time.sleep(1)
             novos.append(reg)
         time.sleep(PAUSA["s"])
