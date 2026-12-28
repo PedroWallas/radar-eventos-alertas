@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:dreamshine-con-back-to-forks-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Dreamshine Con: Back to Forks (23/01) · WTC Events Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/dreamshine-con-back-to-forks-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "Dreamshine Con: Back to Forks",
-   "inicio": "2027-01-23",
-   "fim": "2027-01-23",
-   "local": "WTC Events Center",
-   "tipo": "Convenção",
-   "participantes": 1000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:feira-brasileira-de-moveis-e-acessorios-de-alta-decoracao-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Feira Brasileira de Móveis e Acessórios de Alta Decoração (26/01 a 29/01) · São Paulo Expo Exhibition & Convention Center",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27982,6 +27962,25 @@
   "tags": [
    "futebol",
    "f-venda",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "soul asylum retorna a sao paulo para show unico em 2027",
+  "titulo": "Soul Asylum retorna a São Paulo para show único em 2027",
+  "fonte": "concertsinbrazil.com",
+  "fonteUrl": "https://concertsinbrazil.com",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRkhZTGRsdkFaaXloXzJlRkJGdmNkampSNFNPeXRfVFFnUl93cHhMNGVVTHlocmtVRjBiNGh1b24yWUZ5enpLYkRTVFZUNEhfeTkyUXRmblZKby1Ba3Q4V2x0c3c2TV9rcVB6UEFzeHkzcTNrdWdBcHlBYWdUbW9XM19ERC0xa0txTjRvcE1IMEx6WWRCOEdKclVaV2I?oc=5",
+  "publicado": "2026-12-28T12:49:41+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-28T13:02:08.090862+00:00",
+  "anuncio": true,
+  "linkReal": "https://concertsinbrazil.com/2026/12/28/soul-asylum-retorna-a-sao-paulo-para-show-unico-em-2027/",
+  "tags": [
+   "jazz",
    "l-capital"
   ],
   "enviado": false
