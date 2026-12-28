@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:droneshow-robotics-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): DroneShow Robotics* (15/06 a 17/06) · Expo Center Norte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/droneshow-robotics-2027/",
-  "publicado": "2026-12-09T15:31:38.477502+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:31:38.477502+00:00",
-  "evento": {
-   "nome": "DroneShow Robotics*",
-   "inicio": "2027-06-15",
-   "fim": "2027-06-17",
-   "local": "Expo Center Norte",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:feira-industrial-espacial-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Feira Industrial Espacial* (15/06 a 17/06) · Expo Center Norte",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27951,6 +27932,23 @@
    "f-anuncio",
    "f-guia",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "santos proibe estacionamento na orla da praia a partir das 9h de quinta feira 31",
+  "titulo": "Santos proíbe estacionamento na orla da praia a partir das 9h de quinta-feira (31)",
+  "fonte": "Costa Norte",
+  "fonteUrl": "https://costanorte.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa3BldFRvaTBXZFpQNElhUXZqNTRpbVVpaVhXSnlYcXRzZWZ6QkdBb2JFMXNBZ3BISEdhcGZLSEhFNlNzeEJ3a0VTanE4ajctZnZ2UDhNZ0FXUHNZeF9CUTVoQnVSZFprbDRyVGtfcHZ6WnRzQ3pXRFdQVUJVYzZRRmR4SnNZVFhGcHpoeUJ2TkdGQmdOZVRZb0g5VVBBTEt6cS1aYUxxOWRqNXRMNmRmTFctQUFlS0N4VXVoUHlFUWlwV1FS0gHKAUFVX3lxTFBzTHZJc3loX1NhQmt0R0MweFU3MW1qb2FwWmJFTDJpM2Z0T1VySW9rNVBGLUQxM09IVGs5SDgya2R3UHBaZHNoUXcxSmdsUkpHNVZhMTZjejd1NUpSZ25pdWdZNWM1dGpJd1o1Y1hOTnM4R1l4MnQ1ZnF0QklLc2t0b0hSbUJSM2E5ZmNhZXdVeDdMZXIxYTVVVi1qdUlrSUpLSlBKV19SVmFwNnlaNEVWUVh1T0V0WE5PQ2QybTh2R3FvTnBtczFQd2c?oc=5",
+  "publicado": "2026-12-28T19:19:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Réveillon litoral paulista shows",
+  "detectadoEm": "2026-12-28T20:33:20.436534+00:00",
+  "tags": [
+   "l-santos",
+   "outros"
   ],
   "enviado": false
  }
