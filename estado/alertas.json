@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feira-brasileira-de-moveis-e-acessorios-de-alta-decoracao-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira Brasileira de Móveis e Acessórios de Alta Decoração (26/01 a 29/01) · São Paulo Expo Exhibition & Convention Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-brasileira-de-moveis-e-acessorios-de-alta-decoracao-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "Feira Brasileira de Móveis e Acessórios de Alta Decoração",
-   "inicio": "2027-01-26",
-   "fim": "2027-01-29",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 23000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:grande-premio-cidade-de-sao-paulo-1000-milhas-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Grande Prêmio Cidade de São Paulo 1000 Milhas (23/01 a 24/01) · Autódromo de Interlagos",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27982,6 +27962,25 @@
   "tags": [
    "jazz",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "thrice referencia do post hardcore volta ao brasil para dois shows em 2027",
+  "titulo": "Thrice, referência do post-hardcore, volta ao Brasil para dois shows em 2027",
+  "fonte": "concertsinbrazil.com",
+  "fonteUrl": "https://concertsinbrazil.com",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ1J5eTJIWTZVNTJQTHlYbGItSlFERV9OVWZ0S2gwaHdGdlczWW5KWU1KdDR2NXh2ZGs0WUxHcFFlOWZwcWRQT1g0Q1BFc2g5Z2dVc1lGNFpTcW1pcFpmdm15REJ3YnRXckJpaVpoVzlzNGZ0SkpxRDFsRk9RZlJyZG5qbmpBNFZpUFVQZlBGalVYN2gta0J0RkRsdG9xS0hKRU1ocGxHR1Rmd2JsMl9XM1J3SEotUQ?oc=5",
+  "publicado": "2026-12-28T12:50:15+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "festival São Paulo 2027",
+  "detectadoEm": "2026-12-28T13:21:42.420755+00:00",
+  "anuncio": true,
+  "linkReal": "https://concertsinbrazil.com/2026/12/28/thrice-referencia-do-post-hardcore-volta-ao-brasil-para-dois-shows-em-2027/",
+  "tags": [
+   "rock",
+   "f-anuncio"
   ],
   "enviado": false
  }
