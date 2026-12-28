@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:desfiles-das-escolas-de-samba-de-sao-paulo-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Desfiles das Escolas de Samba de São Paulo (05/02 a 07/02) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/desfiles-das-escolas-de-samba-de-sao-paulo-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "Desfiles das Escolas de Samba de São Paulo",
-   "inicio": "2027-02-05",
-   "fim": "2027-02-07",
-   "local": "Distrito Anhembi",
-   "tipo": "Desfile",
-   "participantes": 223000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:feira-nacional-da-industria-de-joias-relogios-e-afins-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Feira Nacional da Indústria De Joias, Relógios e Afins (15/02 a 18/02) · Transamerica Expo Center",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27997,6 +27977,25 @@
   "tags": [
    "f-anuncio",
    "l-norte",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "natal no paco de sao bernardo continua neste sabado e domingo com papai noel e s",
+  "titulo": "NATAL NO PAÇO DE SÃO BERNARDO CONTINUA NESTE SÁBADO E DOMINGO COM PAPAI NOEL E SHOWS",
+  "fonte": "TV São Bernardo",
+  "fonteUrl": "https://tvsaobernardo.com",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZGpuWTNvY1VXWUpBbWotUm1IbWM0dnk1UjlZTFNweXZ1VVlSYkhYQVhTTlFJSHNObmxRUTNqTWdGQ1ZtLVdlc1VDSEpKaDJ3QmhvT2M2S1BRWG1FdllCbWx0ZUs5MDR4YkxRbGZwc1ptc21JT2tSZGRZdi1aQ2dJZEhrOU16cXpSMWNtS2lGbVg4aUVlLWp4Y1N0b05qT0tzQmxwWG9mRWZlVDlwRk4teQ?oc=5",
+  "publicado": "2026-12-28T01:05:34+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2026-12-28T01:22:18.058154+00:00",
+  "tags": [
+   "infantil",
+   "natal",
+   "l-grandesp",
    "show-outros"
   ],
   "enviado": false
