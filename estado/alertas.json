@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:antitrust-in-the-americas-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Antitrust in the Americas (18/02 a 19/02) · Tivoli Mofarrej - São Paulo",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/antitrust-in-the-americas-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "Antitrust in the Americas",
-   "inicio": "2027-02-18",
-   "fim": "2027-02-19",
-   "local": "Tivoli Mofarrej - São Paulo",
-   "tipo": "Conferência",
-   "participantes": 150
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:semana-de-design-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Semana de Design (18/02 a 28/02) · Diversos locais da cidade",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27998,6 +27978,23 @@
    "l-paulista",
    "l-grandesp",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "marcelo de nobrega aposta em show em sp apos demissao do sbt",
+  "titulo": "Marcelo de Nóbrega aposta em show em SP após demissão do SBT",
+  "fonte": "NCNews",
+  "fonteUrl": "https://ncnews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tZkN4SzczOVpKU0M5cFJGa19Ib2xTV3BRNkpWN2JrQTBxVWpaU1Q2S3VQNmJXdk5LMmNWcGVPZ1hIVnpLZjhoRDB6ejhDTlFWa05MVUdvTzhIRkVyZm5CSEU3VjBlXzl1ZWkwWklBV25Zay1hZEE?oc=5",
+  "publicado": "2026-12-27T19:14:17+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival sertanejo São Paulo 2027",
+  "detectadoEm": "2026-12-28T04:03:35.550898+00:00",
+  "tags": [
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
