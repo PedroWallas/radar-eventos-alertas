@@ -5750,6 +5750,11 @@
 "lat":-23.59064,
 "lng":-46.65169
 },
+"parque max feffer|suzano":{
+"b":"Jardim Imperador",
+"lat":-23.53237,
+"lng":-46.32395
+},
 "parque mirante allianz parque|sao paulo":{
 "b":"Barra Funda",
 "lat":-23.52667,
@@ -6543,6 +6548,10 @@
 "rotary club de salto estaiada|salto":{
 "v":2,
 "x":"2026-12-07"
+},
+"rotary clube ferraz de vasconcelos|ferraz de vasconcelos":{
+"v":2,
+"x":"2026-12-28"
 },
 "rotas beach|sao paulo":{
 "b":"Fazenda Nossa Senhora do Carmo",
