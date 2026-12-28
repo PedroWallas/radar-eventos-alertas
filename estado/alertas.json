@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feira-de-calcados-de-nova-serrana-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira de Calçados de Nova Serrana (16/02 a 17/02) · Centro de Convenções Frei Caneca",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-de-calcados-de-nova-serrana-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "Feira de Calçados de Nova Serrana",
-   "inicio": "2027-02-16",
-   "fim": "2027-02-17",
-   "local": "Centro de Convenções Frei Caneca",
-   "tipo": "Feira",
-   "participantes": 700
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:antitrust-in-the-americas-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Antitrust in the Americas (18/02 a 19/02) · Tivoli Mofarrej - São Paulo",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27997,6 +27977,27 @@
    "f-venda",
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon na paulista 2027 shows metro trem e como ir e voltar de maua e do gran",
+  "titulo": "Réveillon na Paulista 2027: shows, metrô, trem e como ir e voltar de Mauá e do Grande ABC",
+  "fonte": "ABCD NEWS",
+  "fonteUrl": "https://www.abcdnews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbWpzdlRLVkRYaGRJanVVXzdYaHhfMHhick1peGVubE4xVjk3N2xxVW5iLUVrdFptMXBaMVY2dXg3MzZLSE9TcURrUlZMRzdEb0VvM1hjRFRRWTZNQkw0M0tjbm9uLTNnQldlZURYcVhkU1ZmU3V4ajF3a25wQXgtVF95YjNlbjVJcHN6TjNETUZvZ2U0T29oaUphWlFsLVctVmU2RFppT3AxaTNuUEhqLWE3OTVDaWVhdVZjMHloQQ?oc=5",
+  "publicado": "2026-12-27T00:27:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santo André 2027",
+  "detectadoEm": "2026-12-28T03:52:21.906825+00:00",
+  "tags": [
+   "reveillon",
+   "metro",
+   "trem",
+   "l-paulista",
+   "l-grandesp",
+   "show-outros"
   ],
   "enviado": false
  }
