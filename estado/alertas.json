@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:congresso-internacional-de-odontologia-de-sao-paulo-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso Internacional de Odontologia de São Paulo (27/01 a 30/01) · Expo Center Norte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-internacional-de-odontologia-de-sao-paulo-2027/",
-  "publicado": "2026-12-09T15:21:34.409233+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:21:34.409233+00:00",
-  "evento": {
-   "nome": "Congresso Internacional de Odontologia de São Paulo",
-   "inicio": "2027-01-27",
-   "fim": "2027-01-30",
-   "local": "Expo Center Norte",
-   "tipo": "Congresso",
-   "participantes": 80000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:ia-laser-congress-2027",
   "titulo": "Visite São Paulo (calendário de eventos): IA Laser Congress (29/01 a 30/01) · Sheraton São Paulo WTC Hotel",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27992,6 +27972,23 @@
   "tags": [
    "pop-inter",
    "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "santos mandara pelo menos cinco jogos fora da vila belmiro no inicio de 2027",
+  "titulo": "Santos mandará pelo menos cinco jogos fora da Vila Belmiro no início de 2027",
+  "fonte": "A Tribuna",
+  "fonteUrl": "https://www.atribuna.com.br",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObmFkYUZFc0lMSHlfTWYxYnZmSlVLclBtS3dkRnBld3dua1pXNkFkcm1pczFucmlZaW9tWFZzSlJ1M3F3SU8zb29NWFM4X28xb1hNUEI4MUt0Yl9LclNxZnZyM0NkMTVUREw3R2l0eS05YUtncHR6Y05hTktvVnBsS1BCdGtMeHh5dUlXYzd0cUJnMEZxdENSTFBTdzRqWHJYQlVpX1FBZGFtd003amFmSmlDV0tiR3JvVzAtNThNQ0hNVjlyM2tPU19taG8?oc=5",
+  "publicado": "2026-12-28T09:51:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Neo Química Arena 2027",
+  "detectadoEm": "2026-12-28T10:01:27.100939+00:00",
+  "tags": [
+   "l-santos",
+   "esporte-outros"
   ],
   "enviado": false
  }
