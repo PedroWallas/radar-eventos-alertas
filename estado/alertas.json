@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feira-industrial-espacial-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira Industrial Espacial* (15/06 a 17/06) · Expo Center Norte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-industrial-espacial-2027/",
-  "publicado": "2026-12-09T15:31:38.477502+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:31:38.477502+00:00",
-  "evento": {
-   "nome": "Feira Industrial Espacial*",
-   "inicio": "2027-06-15",
-   "fim": "2027-06-17",
-   "local": "Expo Center Norte",
-   "tipo": "Feira e Congresso"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:expo-evtol-2026-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Expo eVTOL 2026* (15/06 a 17/06) · Expo Center Norte",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27949,6 +27930,24 @@
   "tags": [
    "l-santos",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "shows de mc livinho em foz e cascavel sao cancelados por quebra de contrato",
+  "titulo": "Shows de MC Livinho em Foz e Cascavel são cancelados por quebra de contrato",
+  "fonte": "Clickfoz",
+  "fonteUrl": "https://clickfozdoiguacu.com.br",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PWFYwTFdWSmp5Z1d0cEtlZUQ5U0lBdUdONEwyYnZyTmN2WDA4dUg1SWdLeTZxeVVHb3JkWkpOUHNEbDVXUEYzNHdFNFBRNENuMmU4ZVFGc1g5RzRuZXBOaVBhU1ZGaG1vbk5aVG1qOE1rbjRLc1pvTlhFanZCQQ?oc=5",
+  "publicado": "2026-12-28T16:54:10+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Livinho\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-28T20:53:18.028804+00:00",
+  "artista": "Livinho",
+  "tags": [
+   "funk",
+   "f-cancel"
   ],
   "enviado": false
  }
