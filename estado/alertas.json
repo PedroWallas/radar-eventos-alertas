@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feira-de-tecnologias-de-impressao-para-os-mercados-de-serigrafia-comunicacao-visual-e-textil-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira de Tecnologias de Impressão para os Mercados de Serigrafia, Comunicação Visual e Têxtil (13/07 a 16/07) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-de-tecnologias-de-impressao-para-os-mercados-de-serigrafia-comunicacao-visual-e-textil-2027/",
-  "publicado": "2026-12-09T15:31:38.477502+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:31:38.477502+00:00",
-  "evento": {
-   "nome": "Feira de Tecnologias de Impressão para os Mercados de Serigrafia, Comunicação Visual e Têxtil",
-   "inicio": "2027-07-13",
-   "fim": "2027-07-16",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira",
-   "participantes": 45000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:fia-wec-rolex-6-horas-de-sao-paulo-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Fia Wec – Rolex 6 Horas de São Paulo (09/07 a 11/07) · Autódromo de Interlagos",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27975,5 +27955,24 @@
    "l-capital"
   ],
   "enviado": false
+ },
+ {
+  "id": "djavan leva cinco decadas de sucessos ao pacaembu na turne djavanear",
+  "titulo": "Djavan leva cinco décadas de sucessos ao Pacaembu na turnê Djavanear",
+  "fonte": "escutai",
+  "fonteUrl": "https://escutai.com",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1aTVQZks3VWNqWGU5ZmstdWoxNW1fNTZJSzh6WnhIRXlWdkZPMUlqNmFMM1lZbEdrTHB2Yi1NT2FsYlVrWWlCc2h0Q3JQWVRGb2p1U0tnZHlTblY4bWN0WXBqU04tY0I1N2ktSm1QejQ?oc=5",
+  "publicado": "2026-12-28T16:29:07+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "Primavera Sound São Paulo 2027",
+  "detectadoEm": "2026-12-28T16:42:28.476384+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-br",
+   "l-pacaembu"
+  ],
+  "enviado": false,
+  "naFila": true
  }
 ]
