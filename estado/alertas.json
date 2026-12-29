@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:fispal-sorvetes-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Fispal Sorvetes* (18/05 a 21/05) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/fispal-sorvetes-2027/",
-  "publicado": "2026-12-09T15:31:38.477502+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:31:38.477502+00:00",
-  "evento": {
-   "nome": "Fispal Sorvetes*",
-   "inicio": "2027-05-18",
-   "fim": "2027-05-21",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:bett-brasil-2027-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Bett Brasil 2027 (04/05 a 07/05) · Expo Center Norte",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27912,6 +27893,31 @@
    "reveillon",
    "l-santos"
   ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon da avenida paulista tera 14 horas de shows gratuitos com pericles joel",
+  "titulo": "Réveillon da Avenida Paulista terá 14 horas de shows gratuitos com Péricles, Joelma, Frei Gilson, Alcione e Jão; confira a programação",
+  "fonte": "Taboão em foco",
+  "fonteUrl": "https://taboaoemfoco.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTU50b3M0TGNZeVZxeXVCSXFmWmNfRFQwZE9QRHl3bG9YamkxeERuSllRek5sUVdSNDl4OWpYZGJfTDNveUkyRmNob21hb3hCdVlsd0x5NmkyRnpaZXl3NldtOTRWQmxFM2FfV1FCQjRzVkwtWjU5cWJIc0F4OG9odkNFdkdfaGxMdGxCZHNiUnhQaHBSY05hVmNqQVdzbzNHbmdrWTlfVF9mSF84ZGZrYjFPdFNXX214dEdMYS1pMWdkc0duT2Jpc2w4ZjR0cTY5SzJRcTN6WXlxaldSdjhEak1LMVlNSFlLWDVaNnlOa0E?oc=5",
+  "publicado": "2026-12-29T11:11:38+00:00",
+  "prioridade": "CRITICO",
+  "rotulo": "🚨 MEGASHOW / PAULISTA",
+  "busca": "Prefeitura de São Paulo show internacional gratuito",
+  "detectadoEm": "2026-12-29T11:20:42.476910+00:00",
+  "linkReal": "https://visaooeste.com.br/reveillon-na-avenida-paulista-tera-shows-de-jao-joelma-e-alcione-confira-a-programacao/",
+  "tags": [
+   "pop-br",
+   "samba",
+   "nordeste",
+   "show-gratis",
+   "gratuito",
+   "reveillon",
+   "f-guia",
+   "l-paulista"
+  ],
+  "repetida": true,
   "enviado": false
  }
 ]
