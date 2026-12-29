@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:forum-internacional-de-transplantes-do-aparelho-digestivo-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Fórum Internacional de Transplantes do Aparelho Digestivo* (23/06 a 25/06) · Centro de Convenções Rebouças",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/forum-internacional-de-transplantes-do-aparelho-digestivo-2027/",
-  "publicado": "2026-12-09T15:31:38.477502+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:31:38.477502+00:00",
-  "evento": {
-   "nome": "Fórum Internacional de Transplantes do Aparelho Digestivo*",
-   "inicio": "2027-06-23",
-   "fim": "2027-06-25",
-   "local": "Centro de Convenções Rebouças",
-   "tipo": "Fórum"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:curso-de-atualizacao-em-oncologia-do-aparelho-digestivo-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Curso de Atualização em Oncologia do Aparelho Digestivo* (23/06 a 25/06) · Centro de Convenções Rebouças",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27929,6 +27910,27 @@
   "detectadoEm": "2026-12-29T00:11:21.747387+00:00",
   "tags": [
    "rock",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "festa de reveillon com ingressos de ate r 3 mil em sp e cancelada por decisao ju",
+  "titulo": "Festa de réveillon com ingressos de até R$ 3 mil em SP é cancelada por decisão judicial. Entenda!",
+  "fonte": "Portal Leo Dias",
+  "fonteUrl": "https://portalleodias.com",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeEhUbUN3cDBCZUs0QXpEemNsejZrcVVRQ0NCM09mT2tFVWw5TGlMMDZmd2RwemVJNnkzcUZqTjVrcU5NSGFncjZmZFVUcm5CaklYODBPU0cyU0VVbHBXcHR1cjFTcE9LS3p6cXNXOVNHZlhUTnlNMVhQNTlBaU4wNFZ0NnU2eVM4RzI0Z2Jpem0zQ0pQQUFUQzVmQjRZcjVQUHJRcHRmOFhSQWl4ZDQ4cTBaNXRfY2dvcDV6OUFsQ3l6M1o1bVc4Z9IBzgFBVV95cUxPYmlhdFJaOHlFSnBOSkdGWUNtMmNIcjZIdVRMYmlLQnpJdnZiZm03Q3BsaFpUdXNWSmJWUzl6OTQxcEdYT0FRNVRXZWRpRU9HSHFzRzEzZ0JrQnRyUUh5WC1TZUY0ZHhaNWtQQ1htd1ZkRUZ3REdHZUh0bG1KdHR1YjRON3IxYzJUcGJzR1RwZDQ3MXM3WVpxZjNEQTVCZko3Y1BsSDNrMmNSZWcwalN2LUdFUjdidzFIRy12T05VQk5OZTJHTFR5bHhVbjU2Zw?oc=5",
+  "publicado": "2026-12-29T00:20:36+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-29T01:02:34.082809+00:00",
+  "tipoAlerta": "mudanca-data",
+  "linkReal": "https://portalleodias.com/noticias/festa-de-reveillon-com-ingressos-de-ate-r-3-mil-em-sp-e-cancelada-por-decisao-judicial-entenda",
+  "tags": [
+   "reveillon",
+   "f-venda",
+   "f-cancel",
    "l-capital"
   ],
   "enviado": false
