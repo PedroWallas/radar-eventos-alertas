@@ -4369,6 +4369,11 @@
 "v":2,
 "x":"2026-12-07"
 },
+"impacta faculty of technology|sao paulo":{
+"b":"Paraíso",
+"lat":-23.58046,
+"lng":-46.64162
+},
 "imperio espeto bar|sao paulo":{
 "b":"Jardim Nossa Senhora do Carmo",
 "lat":-23.57976,
@@ -8070,6 +8075,11 @@
 "b":"Rio Comprido",
 "lat":-23.24861,
 "lng":-45.94263
+},
+"toka|sao jose dos campos":{
+"b":"Jardim Pôr do Sol",
+"lat":-23.24529,
+"lng":-45.94057
 },
 "tokio marine hall|sao paulo":{
 "b":"Granja Julieta",
