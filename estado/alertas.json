@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:curso-internacional-de-endoscopia-digestiva-terapeutica-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Curso Internacional de Endoscopia Digestiva Terapêutica* (23/06 a 25/06) · Centro de Convenções Rebouças",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/curso-internacional-de-endoscopia-digestiva-terapeutica-2027/",
-  "publicado": "2026-12-09T15:31:38.477502+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:31:38.477502+00:00",
-  "evento": {
-   "nome": "Curso Internacional de Endoscopia Digestiva Terapêutica*",
-   "inicio": "2027-06-23",
-   "fim": "2027-06-25",
-   "local": "Centro de Convenções Rebouças",
-   "tipo": "Curso"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:forum-internacional-de-transplantes-do-aparelho-digestivo-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Fórum Internacional de Transplantes do Aparelho Digestivo* (23/06 a 25/06) · Centro de Convenções Rebouças",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27932,6 +27913,23 @@
    "show-gratis",
    "gratuito",
    "reveillon"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "shows de rock e metal em sao paulo em janeiro de 2027",
+  "titulo": "Shows de rock e metal em São Paulo em janeiro de 2027",
+  "fonte": "Rato de Show",
+  "fonteUrl": "https://www.ratodeshow.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ2dMZjE0bThlZzUzNzhmTVJYc1BIQ2RxcjAxOW1QdXF2ZmQwZThFT1NsbXIzeXM2Q0xwRC1EOWgtSXM3NkNXWFZuZTVrVEQ5eEpPajhoQW9aUTBvakdUTEs5WHkya0ZzUGlDemNycWhUenAzRHdpdjFVNmxPRkFBTjdKTXZPM1FHcnc?oc=5",
+  "publicado": "2026-12-29T00:07:22+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Allianz Parque 2027",
+  "detectadoEm": "2026-12-29T00:11:21.747387+00:00",
+  "tags": [
+   "rock",
+   "l-capital"
   ],
   "enviado": false
  }
