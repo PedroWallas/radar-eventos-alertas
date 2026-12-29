@@ -1180,6 +1180,11 @@
 "lat":-23.52709,
 "lng":-46.69553
 },
+"bourbon convention hotel santos|santos":{
+"b":"Gonzaga",
+"lat":-23.9671,
+"lng":-46.33431
+},
 "bourbon street music club|sao paulo":{
 "b":"Indianópolis",
 "lat":-23.61265,
@@ -4821,6 +4826,11 @@
 "v":2,
 "x":"2026-12-07"
 },
+"jundiai|jundiai":{
+"b":"",
+"lat":-23.18877,
+"lng":-46.88451
+},
 "justen pereira oliveira talamini advogados|sao paulo":{
 "b":"Vila Olímpia",
 "lat":-23.58443,
@@ -6257,6 +6267,11 @@
 "b":"",
 "lat":-23.54596,
 "lng":-46.64907
+},
+"r dr rubens gomes bueno 395|sao paulo":{
+"b":"Granja Julieta",
+"lat":-23.63936,
+"lng":-46.72143
 },
 "r jose de melo 180|santos":{
 "v":2,

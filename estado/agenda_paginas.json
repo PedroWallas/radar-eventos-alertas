@@ -2303,6 +2303,10 @@
 "e":[],
 "em":"2026-12-18"
 },
+"e3:1-aninho-do-theo-819206":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:1-aninho-do-vitor-814657":{
 "e":[],
 "em":"2026-12-03"
@@ -3205,6 +3209,10 @@
 }
 ],
 "em":"2026-12-03"
+},
+"e3:16-encontro-de-inovacao-e-tecnologia-na-producao-e-reproducao-de-bovinos-819187":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:16-romaria-684961":{
 "e":[],
@@ -5199,6 +5207,10 @@
 "e":[],
 "em":"2026-12-21"
 },
+"e3:IIELITASC-819264":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:III-cima-801721":{
 "e":[],
 "em":"2026-12-03"
@@ -5713,6 +5725,10 @@
 "e3:acampa-ruah-2027-essencia-720461":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:acampaerme-819229":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:acampameno-maanaim-2027-805610":{
 "e":[],
@@ -6676,6 +6692,14 @@
 "e3:amigo-secreto-818951":{
 "e":[],
 "em":"2026-12-24"
+},
+"e3:amigo-secreto-819167":{
+"e":[],
+"em":"2026-12-29"
+},
+"e3:amigo-secreto-819168":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:amigo-secreto-ano-novo-816200":{
 "e":[],
@@ -8031,6 +8055,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:aquarismo-natural-fundamentos-montagem-e-manutencao-de-ecossistemas-aquaticos-819184":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:aquatlo-extremo-804449":{
 "e":[],
 "em":"2026-12-03"
@@ -8687,6 +8715,10 @@
 "e3:avirada-814904":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:aviva-camp-2k27-819205":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:ayla-1-ano-810423":{
 "e":[],
@@ -10360,6 +10392,14 @@
 "e":[],
 "em":"2026-12-24"
 },
+"e3:casamento-819224":{
+"e":[],
+"em":"2026-12-29"
+},
+"e3:casamento-819267":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:casamento-ana-e-victor-817523":{
 "e":[],
 "em":"2026-12-13"
@@ -10807,6 +10847,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:centro-academico-de-biologia-ciclo-20212023-819260":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:centro-academico-dr-ramalho-franco-813641":{
 "e":[],
 "em":"2026-12-03"
@@ -11192,6 +11236,10 @@
 "e":[],
 "em":"2026-12-04"
 },
+"e3:cha-de-casa-nova-819268":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:cha-de-casa-nova-jd-810956":{
 "e":[],
 "em":"2026-12-03"
@@ -11268,6 +11316,10 @@
 "e":[],
 "em":"2026-12-05"
 },
+"e3:cha-de-fraldasbebe-da-cecilia-819221":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:cha-de-frauda-817884":{
 "e":[],
 "em":"2026-12-16"
@@ -11283,6 +11335,10 @@
 "e3:cha-de-mulheres-811418":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:cha-de-mulheres-819239":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:cha-de-mulheres-a-luz-da-palavra-816197":{
 "e":[],
@@ -11316,6 +11372,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:cha-de-panela-g-j-819207":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:cha-de-panela-mb-813322":{
 "e":[],
 "em":"2026-12-03"
@@ -11323,6 +11383,21 @@
 "e3:cha-de-panela-me-805047":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:cha-do-luizinho-819204":{
+"e":[
+{
+"cidade":"São Paulo",
+"fim":"2027-02-28",
+"inicio":"2027-02-28",
+"local":"R. Dr. Rubens Gomes Bueno, 395",
+"nome":"Chá do Luizinho",
+"tipo":"Curso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/cha-do-luizinho-819204/"
+}
+],
+"em":"2026-12-29"
 },
 "e3:cha-do-nicolas-813568":{
 "e":[],
@@ -11440,6 +11515,10 @@
 "e":[],
 "em":"2026-12-14"
 },
+"e3:cha-revelacao-819250":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:cha-revelacao-rafa-deme-812332":{
 "e":[],
 "em":"2026-12-03"
@@ -11547,6 +11626,10 @@
 "e":[],
 "em":"2026-12-18"
 },
+"e3:cicc2027-817080":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:ciclo-01-ato-falho-club-816749":{
 "e":[],
 "em":"2026-12-09"
@@ -11622,6 +11705,10 @@
 "e3:cienciaemfocoLAIFA-815429":{
 "e":[],
 "em":"2026-12-05"
+},
+"e3:cifa-riviera-maya-819169":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:cilca-811841":{
 "e":[],
@@ -12007,6 +12094,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:colina-de-santa-cruz-819240":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:collab-809350":{
 "e":[],
 "em":"2026-12-03"
@@ -12047,9 +12138,17 @@
 "e":[],
 "em":"2026-12-20"
 },
+"e3:colonia-de-ferias-cristina-soares-819188":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:colonia-de-ferias-da-escola-de-robotica-2027-817972":{
 "e":[],
 "em":"2026-12-16"
+},
+"e3:colonia-de-ferias-festejar-819248":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:colonia-de-ferias-garotinho-academy-814803":{
 "e":[],
@@ -12312,6 +12411,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:concertos-de-computadores-e-celular-819228":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:concurso-belezas-do-brasil-814088":{
 "e":[
 {
@@ -12491,6 +12594,10 @@
 "e3:conexao-600-crn-6-recife-817255":{
 "e":[],
 "em":"2026-12-12"
+},
+"e3:conexao-a-dois-819241":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:conexao-contabil-vitoria-da-conquista-813601":{
 "e":[],
@@ -14905,6 +15012,10 @@
 "e":[],
 "em":"2026-12-09"
 },
+"e3:curricularizacao-da-extensao-819210":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:curriculo-integrado-e-o-programa-continuo-de-educacao-ambiental-da-rede-municipal-de-ensino-de-rio-claro-816813":{
 "e":[],
 "em":"2026-12-10"
@@ -15023,6 +15134,10 @@
 "e3:curso-cuidador-de-idosos-3-0-812423":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:curso-cursoteologicoiteadec-819178":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:curso-de-acupuntura-auricular-806846":{
 "e":[],
@@ -15230,6 +15345,10 @@
 "e3:curso-de-ferias-neurociencia-da-formacao-de-habitos-estrategias-baseadas-em-evidencias-para-alta-performance-nos-estudos-818878":{
 "e":[],
 "em":"2026-12-24"
+},
+"e3:curso-de-ferias-online-de-medicina-equina-819173":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:curso-de-ferias-primeiros-socorros-na-pratica-reconhecer-agir-e-salvar-vidas-818897":{
 "e":[],
@@ -15566,6 +15685,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:curso-educacao-inclusiva-formacao-para-profissionais-de-apoio-escolar-694468":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:curso-eres-818751":{
 "e":[],
 "em":"2026-12-23"
@@ -15640,6 +15763,10 @@
 "e3:curso-inseminacao-artificial-em-bovinos-812794":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:curso-intensivo-de-formacao-para-assessores-e-coordenadores-da-pastoral-da-juventude-cifac-819237":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:curso-interpretacao-de-desenhos-infantis-806898":{
 "e":[],
@@ -15939,6 +16066,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:cursosaprovadou-819176":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:da-das-810430":{
 "e":[],
 "em":"2026-12-03"
@@ -16175,6 +16306,10 @@
 "e":[],
 "em":"2026-12-16"
 },
+"e3:desacelera-819218":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:desafio-15-dias-mais-leve-815540":{
 "e":[],
 "em":"2026-12-04"
@@ -16333,6 +16468,10 @@
 "e3:design-do-olhar-816828":{
 "e":[],
 "em":"2026-12-10"
+},
+"e3:design-sistemico-819242":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:designer-de-sobrancelhas-boos-816809":{
 "e":[],
@@ -16768,6 +16907,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:do-0-ao-milhao-819257":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:do-6x1-ao-5x2-como-ajustar-suas-escalas-na-pratica-816504":{
 "e":[],
 "em":"2026-12-08"
@@ -16799,6 +16942,10 @@
 "e3:do-olhar-tecnico-a-pratica-como-realizar-a-vistoria-de-um-imovel-novo-817846":{
 "e":[],
 "em":"2026-12-16"
+},
+"e3:do-rascunho-a-defesa-819263":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:do-silencio-a-plenitude-dos-tempos-812106":{
 "e":[],
@@ -16926,6 +17073,25 @@
 "e3:dramatic-lashes-816360":{
 "e":[],
 "em":"2026-12-08"
+},
+"e3:dtm-e-sono-experience-imersao-multiprofissional-819235":{
+"e":[],
+"em":"2026-12-29"
+},
+"e3:dtm-sono-experience-imersao-multiprofissional-819231":{
+"e":[
+{
+"cidade":"Jundiaí",
+"fim":"2027-05-21",
+"inicio":"2027-05-20",
+"local":"Jundiaí",
+"nome":"DTM & Sono Experience - Imersão multiprofissional",
+"tipo":"Curso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/dtm-sono-experience-imersao-multiprofissional-819231/"
+}
+],
+"em":"2026-12-29"
 },
 "e3:duplas-mistas-816900":{
 "e":[],
@@ -17269,6 +17435,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:el-arte-de-comenzar-conferencia-vivencial-de-psicologia-e-hipnosis-819243":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:el-roi-o-deus-que-me-ve-814290":{
 "e":[
 {
@@ -17596,6 +17766,21 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:encontro-cientifico-da-abor-sp-819238":{
+"e":[
+{
+"cidade":"São Paulo",
+"fim":"2027-04-16",
+"inicio":"2027-04-15",
+"local":"Meliá Ibirapuera",
+"nome":"Encontro Científico da ABOR-SP",
+"tipo":"Congresso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/encontro-cientifico-da-abor-sp-819238/"
+}
+],
+"em":"2026-12-29"
+},
 "e3:encontro-clube-entre-capitulos-e-cafe-812753":{
 "e":[],
 "em":"2026-12-03"
@@ -17869,6 +18054,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:encontro-entre-paginas-todos-os-pecadores-sangram-s-a-cosby-819208":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:encontro-estadual-da-rede-de-atencao-psicossocial-do-ceara-813237":{
 "e":[],
 "em":"2026-12-03"
@@ -17876,6 +18065,10 @@
 "e3:encontro-estadual-de-juventude-sem-terra-de-pernambuco-811857":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:encontro-estadual-dos-bombeiros-civis-819236":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:encontro-formativo-805590":{
 "e":[],
@@ -18643,6 +18836,10 @@
 "e3:even3-809100":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:even3-819211":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:even3-perguntas-pendentes-da-inscricao-814002":{
 "e":[],
@@ -19662,6 +19859,10 @@
 "e3:festa-grupo-ufos-2026-815770":{
 "e":[],
 "em":"2026-12-04"
+},
+"e3:festa-helena-819266":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:festa-masters-uberlandia-2026-814654":{
 "e":[],
@@ -20978,6 +21179,10 @@
 "e":[],
 "em":"2026-12-16"
 },
+"e3:gincana-vila-canaa-819196":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:ginfono-814309":{
 "e":[],
 "em":"2026-12-03"
@@ -21101,6 +21306,10 @@
 "e3:grupo-de-estudos-812369":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:grupo-de-estudos-em-act-819256":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:grupo-de-estudos-leitura-sabado-809003":{
 "e":[],
@@ -21236,6 +21445,10 @@
 "e3:happy-net-813428":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:harmonia-na-pratica-da-formacao-de-acordes-a-transposicao-tonal-819247":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:harmonie-813955":{
 "e":[],
@@ -22032,6 +22245,10 @@
 "e3:i-mostra-de-acoes-em-saude-do-trabalhador-e-da-trabalhadora-812013":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:i-mostra-de-arte-e-cultura-automotiva-819265":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:i-mostra-de-arte-e-cultura-do-campus-rio-pomba-809194":{
 "e":[],
@@ -23305,6 +23522,10 @@
 "e":[],
 "em":"2026-12-26"
 },
+"e3:iii-congreso-de-economia-para-todos-ed-bicentenario-819269":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:iii-congresso-brasileiro-da-modalidade-eletrica-813783":{
 "e":[],
 "em":"2026-12-03"
@@ -23575,6 +23796,10 @@
 "e3:iii-workshop-de-lideres-engemec-815965":{
 "e":[],
 "em":"2026-12-05"
+},
+"e3:iii-workshop-internacional-de-seguranca-publica-iii-wisp-2027-819170":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:iii-workshop-multidisciplinar-sobre-autismo-da-ufersa-810875":{
 "e":[],
@@ -24004,6 +24229,10 @@
 ],
 "em":"2026-12-03"
 },
+"e3:inauguracao-clinica-amu-819246":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:inauguracao-clinica-nutricional-813552":{
 "e":[],
 "em":"2026-12-03"
@@ -24256,6 +24485,10 @@
 "e3:inscricao-temporada-2027-818352":{
 "e":[],
 "em":"2026-12-18"
+},
+"e3:inscricao3cicloturismodeabaira-819186":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:inscricoes-curso-de-libras-frb-01semestre-2027-817052":{
 "e":[],
@@ -24519,6 +24752,10 @@
 "e":[],
 "em":"2026-12-04"
 },
+"e3:introducao-a-analise-de-dados-de-inventario-florestal-819253":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:introducao-a-analise-de-plancton-813913":{
 "e":[],
 "em":"2026-12-03"
@@ -24538,6 +24775,14 @@
 "e3:introducao-ao-estudo-de-desenvolvimento-de-tecnologias-810250":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:introducao-ao-licenciamento-ambiental-819181":{
+"e":[],
+"em":"2026-12-29"
+},
+"e3:introducao-ao-licenciamento-ambiental-819252":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:introducao-ao-materialismo-historico-dialetico-809268":{
 "e":[],
@@ -25853,6 +26098,21 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:liderancaeperfomance-819192":{
+"e":[
+{
+"cidade":"Santos",
+"fim":"2027-04-03",
+"inicio":"2027-04-03",
+"local":"Bourbon Convention Hotel Santos",
+"nome":"SUMMIT LIDERANÇA & PERFOMANCE - EDIÇÃO SANTOS/SP",
+"tipo":"Curso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/liderancaeperfomance-819192/"
+}
+],
+"em":"2026-12-29"
+},
 "e3:lidere-se-816827":{
 "e":[],
 "em":"2026-12-10"
@@ -26012,6 +26272,10 @@
 "e3:logistica-portuaria-operacoes-e-servicos-parte-2-814349":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:longao-saude-sem-limite-serra-pelada-819179":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:longevidad-811404":{
 "e":[],
@@ -26564,6 +26828,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:memoria-carioca-workshop-producao-cultural-acessivel-planejando-eventos-para-todos-819185":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:mendigos-do-ano-817704":{
 "e":[],
 "em":"2026-12-15"
@@ -26599,6 +26867,10 @@
 "e3:mentoria-em-orientacao-profissional-805703":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:mentoria-especialidade-coffito-819214":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:mentoria-online-818035":{
 "e":[],
@@ -27387,6 +27659,10 @@
 "e":[],
 "em":"2026-12-04"
 },
+"e3:mulheres-de-proposito-819220":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:mulheres-de-salto-817446":{
 "e":[],
 "em":"2026-12-13"
@@ -27466,6 +27742,10 @@
 "e":[],
 "em":"2026-12-05"
 },
+"e3:murph-hyrox-819216":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:murph-sussuarana-cross-789860":{
 "e":[],
 "em":"2026-12-03"
@@ -27541,6 +27821,10 @@
 "e3:nao-sei-817580":{
 "e":[],
 "em":"2026-12-14"
+},
+"e3:nao-sei-819182":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:nao-sou-racista-mas-como-algo-inventado-ha-500-anos-chega-ao-consultorio-hoje-808971":{
 "e":[],
@@ -27841,6 +28125,10 @@
 "e3:nivea-santos-musica-ciencia-e-desenvolvimento-humano-813500":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:niver-819262":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:niver-anthony-4-anos-813130":{
 "e":[],
@@ -28417,6 +28705,10 @@
 "e3:oficina-da-escuta-a-prescricao-818181":{
 "e":[],
 "em":"2026-12-17"
+},
+"e3:oficina-de-aderecos-transformando-materiais-em-arte-819254":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:oficina-de-anatomia-sistema-respiratorio-811566":{
 "e":[],
@@ -29008,6 +29300,10 @@
 "e3:pagu-versos-cronicas-e-rupturas-813226":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:painel-de-abertura-os-desafios-para-o-desenvolvimento-municipal-no-cariri-cearense-crato-em-perspectiva-ampliada-819209":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:paintball-816560":{
 "e":[],
@@ -29725,6 +30021,10 @@
 "e3:piseiro-do-sinal-a-festa-dos-crias-aniversario-de-kaell-menozin-dancarino-803200":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:pitch-day-gestao-inteligencia-e-seguranca-819193":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:pitch-on-line-817154":{
 "e":[],
@@ -31171,6 +31471,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:resenha-do-del-819212":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:resenha-do-pobremao-convidados-ate-17-00--817339":{
 "e":[],
 "em":"2026-12-12"
@@ -31733,6 +32037,10 @@
 "e":[],
 "em":"2026-12-11"
 },
+"e3:reveillon-chacara-andorinhas-819245":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:reveillon-da-familia-2027-818006":{
 "e":[],
 "em":"2026-12-16"
@@ -31752,6 +32060,10 @@
 "e3:reveillon-obr-djalma-816755":{
 "e":[],
 "em":"2026-12-09"
+},
+"e3:reveillon-origens-819259":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:reveillon-perugino-gastronomia-810425":{
 "e":[],
@@ -31816,6 +32128,10 @@
 "e3:rh-x-dp-na-pratica-817499":{
 "e":[],
 "em":"2026-12-13"
+},
+"e3:richard-graziela-819251":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:rifa-de-1-par-de-pneus-novos-812874":{
 "e":[],
@@ -32457,6 +32773,10 @@
 "e3:seguranca-do-paciente-816303":{
 "e":[],
 "em":"2026-12-07"
+},
+"e3:seguranca-do-trabalho-819244":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:seguranca-do-trabalho-na-era-da-inovacao-digital-816105":{
 "e":[],
@@ -33493,6 +33813,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:simposio-de-cirurgia-e-anestesiologia-de-animais-silvestres-819203":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:simposio-de-estetica-e-cosmetologia-805934":{
 "e":[],
 "em":"2026-12-03"
@@ -33508,6 +33832,10 @@
 "e3:simposio-de-lesao-por-pressao-806590":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:simposio-de-medicina-felina-819219":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:simposio-de-neurocirurgia-806904":{
 "e":[
@@ -34017,6 +34345,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:supervisao-hospitalar-2026-819172":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:suporte-avancado-811718":{
 "e":[],
 "em":"2026-12-03"
@@ -34358,6 +34690,10 @@
 "e3:terreiro-de-samba-802971":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:territorio-em-analise-organizacao-do-cuidado-e-avaliacao-das-acoes-de-saude-na-usf-819227":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:territorios-em-emergencia-orientacoes-tecnicas-para-a-protecao-social-805719":{
 "e":[],
@@ -35026,6 +35362,10 @@
 "e3:torneio-fim-de-ano-812465":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:torneio-fut-7-819174":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:torneio-garde-mt-816907":{
 "e":[
@@ -37658,6 +37998,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:xi-international-crustacean-congress-icc-2027-818930":{
+"e":[],
+"em":"2026-12-29"
+},
 "e3:xi-mostra-ciencias-na-cidade-817455":{
 "e":[],
 "em":"2026-12-13"
@@ -38126,6 +38470,10 @@
 "e3:xxxi-seminario-latinoamericano-de-educacion-musical-2027-817817":{
 "e":[],
 "em":"2026-12-15"
+},
+"e3:xxxii-simpep-plataforma-de-eventos-feb-unesp-819249":{
+"e":[],
+"em":"2026-12-29"
 },
 "e3:xxxisldem-817465":{
 "e":[],
