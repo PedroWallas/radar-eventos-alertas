@@ -5370,6 +5370,11 @@
 "lat":-23.54394,
 "lng":-46.63436
 },
+"motiro bar|sao paulo":{
+"b":"Vila Olímpia",
+"lat":-23.58971,
+"lng":-46.67996
+},
 "mp eventos|jaguariuna":{
 "b":"Santo Antônio",
 "lat":-22.68077,
@@ -5668,6 +5673,11 @@
 "b":"Bixiga",
 "lat":-23.55742,
 "lng":-46.64679
+},
+"paroquia nossa senhora da paz|ferraz de vasconcelos":{
+"b":"Centro",
+"lat":-23.54357,
+"lng":-46.36686
 },
 "paroquia santo antonio de padua|mirassol":{
 "v":2,
