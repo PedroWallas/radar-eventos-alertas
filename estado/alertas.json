@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feira-internacional-de-produtos-organicos-e-agroecologia-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira Internacional de Produtos Orgânicos e Agroecologia * (09/06 a 12/06) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-produtos-organicos-e-agroecologia-2027/",
-  "publicado": "2026-12-09T15:31:38.477502+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:31:38.477502+00:00",
-  "evento": {
-   "nome": "Feira Internacional de Produtos Orgânicos e Agroecologia *",
-   "inicio": "2027-06-09",
-   "fim": "2027-06-12",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:trends-brasilmusic-conference-2027-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Trends Brasil.music Conference 2027 (22/06 a 23/06) · Novotel São Paulo Center Norte",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27923,6 +27904,23 @@
   "tags": [
    "l-santos",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "monopoly experience transforma classico jogo de tabuleiro em aventura imersiva e",
+  "titulo": "MONOPOLY EXPERIENCE transforma clássico jogo de tabuleiro em aventura imersiva em São Paulo",
+  "fonte": "ON Pop Life",
+  "fonteUrl": "https://onpoplife.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkx0QlpESDFsU25IOEgtbnRyMThpcEN4SGFvX2xLa2hEWV82dUdYYjI0RjNGN2xFcGljN294YkRRX2FTbkFuM2luZ2RScFB2ZWFkaTRCOVE3Rmw5Y0JTSE14S3BxZ3RhUENLUmpzeVRlcHNEcXAwRWU1dmFjdWoyNnpURlZkUXdPZy0yaWNBRm9IWmZjWFJ5UjcwMnJDencwOV9FVUVZQW5tZ2swVzhzRjRGY0s0alhi?oc=5",
+  "publicado": "2026-12-29T03:51:47+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-29T06:02:20.168462+00:00",
+  "tags": [
+   "exposicao",
+   "l-capital"
   ],
   "enviado": false
  }
