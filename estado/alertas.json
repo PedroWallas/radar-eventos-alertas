@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:curso-de-atualizacao-em-oncologia-do-aparelho-digestivo-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Curso de Atualização em Oncologia do Aparelho Digestivo* (23/06 a 25/06) · Centro de Convenções Rebouças",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/curso-de-atualizacao-em-oncologia-do-aparelho-digestivo-2027/",
-  "publicado": "2026-12-09T15:31:38.477502+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:31:38.477502+00:00",
-  "evento": {
-   "nome": "Curso de Atualização em Oncologia do Aparelho Digestivo*",
-   "inicio": "2027-06-23",
-   "fim": "2027-06-25",
-   "local": "Centro de Convenções Rebouças",
-   "tipo": "Curso"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:abf-franchising-expo-2027",
   "titulo": "Visite São Paulo (calendário de eventos): ABF Franchising Expo (30/06 a 03/07) · Expo Center Norte",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27932,6 +27913,23 @@
    "f-venda",
    "f-cancel",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "shows internacionais no brasil em 2027 tem u2 e shakira",
+  "titulo": "Shows internacionais no Brasil em 2027 têm U2 e Shakira",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mZUJJd1Z0d2p4ZlExS1JDdU9PN3ZGbDFuaU1EZGYwRUdCa3FObEJyYnRFczRjMFNmMnBia2lJQVJ1OHN2YW00bWgyNjRoWHlwS1ZBSDkwbGF0UmpIU0hoNGVSZ3JGWVpyUG5yNGNwLTdsTzFxblNTZGxGYw?oc=5",
+  "publicado": "2026-12-29T01:12:57+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "confirma show São Paulo 2027",
+  "detectadoEm": "2026-12-29T01:20:50.704389+00:00",
+  "tags": [
+   "rock",
+   "pop-inter"
   ],
   "enviado": false
  }
