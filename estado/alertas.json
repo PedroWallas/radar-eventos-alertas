@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:congresso-brasileiro-da-cannabis-medicinal-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso Brasileiro da Cannabis Medicinal * (20/05 a 22/05) · Transamerica Expo Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-brasileiro-da-cannabis-medicinal-2027/",
-  "publicado": "2026-12-09T15:31:38.477502+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:31:38.477502+00:00",
-  "evento": {
-   "nome": "Congresso Brasileiro da Cannabis Medicinal *",
-   "inicio": "2027-05-20",
-   "fim": "2027-05-22",
-   "local": "Transamerica Expo Center",
-   "tipo": "Congresso"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:medical-cannabis-fair-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Medical Cannabis Fair * (20/05 a 22/05) · Transamerica Expo Center",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27865,6 +27846,24 @@
    "f-guia",
    "l-interior",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon 2027 de piratuba tera dois shows nacionais e uma programacao especial ",
+  "titulo": "RÉVEILLON 2027 de Piratuba terá dois shows nacionais e uma programação especial para celebrar a chegada do Ano Novo - Jbarretos-eventos",
+  "fonte": "Jbarretos-eventos",
+  "fonteUrl": "https://www.jbarretoseventos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQS1ZBTENsY1FqQjgwWnJCR0dRZko2S3hmLVhFSEl5VS0yS2EzeU1mWkotYmtyajdpNHE4RkN3dTNrMWJUcm9Wd29IRWlmTmZ3RGp0UFlkOUFaME5aa29peHQ5MDNna0tmQndCNVVuUVl6V2pBR25hNlJIeHQwcEQ0Z1VLSEZYbXFoVEhUQXdpMUdGcVVfdTBqeDV0NXBMckhXdGJBRFpjWXZzTHJQcGk4RXNhVklsTzBCakRYLUxweFd1UUFycldNbElRVnhiLXBxVVlUTDNwSTZVVFJiWEJRRzhSQWI5ZTVMTGc?oc=5",
+  "publicado": "2026-12-29T20:22:36+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Sorocaba 2027",
+  "detectadoEm": "2026-12-29T20:42:01.095433+00:00",
+  "tags": [
+   "reveillon",
+   "f-guia",
+   "show-outros"
   ],
   "enviado": false
  }
