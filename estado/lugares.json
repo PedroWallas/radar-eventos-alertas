@@ -4125,6 +4125,10 @@
 "lat":-23.54049,
 "lng":-46.63674
 },
+"hotel estancia atibainha resort convention|nazare paulista":{
+"v":2,
+"x":"2026-12-30"
+},
 "hotel estancia nazare paulista sp|nazare paulista":{
 "b":"",
 "lat":-23.2399,
@@ -8001,6 +8005,11 @@
 "templo restaurar|birigui":{
 "v":2,
 "x":"2026-12-07"
+},
+"tempo by porsche|sao paulo":{
+"b":"",
+"lat":-23.56925,
+"lng":-46.68837
 },
 "tenis clube sbc|sao bernardo do campo":{
 "x":"2026-12-03"
