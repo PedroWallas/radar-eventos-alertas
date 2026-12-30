@@ -1,55 +1,5 @@
 [
  {
-  "id": "agenda:expo-revestir-2027-02-22-3550308",
-  "titulo": "Expo Revestir* · 22/02/2027 a 26/02/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/expo-revestir-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Evento novo na agenda",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.758983+00:00",
-  "evento": {
-   "nome": "Expo Revestir*",
-   "inicio": "2027-02-22",
-   "fim": "2027-02-26",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira"
-  },
-  "tags": [
-   "feira",
-   "construcao",
-   "l-spexpo"
-  ],
-  "enviado": true
- },
- {
-  "id": "agenda:xuxa-o-ultimo-voo-da-nave-2027-02-27-3550308",
-  "titulo": "Xuxa- O Último Voo da Nave · 27/02/2027 a 28/02/2027 · Nubank Parque, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/xuxa-o-ultimo-voo-da-nave-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Evento novo na agenda",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.767703+00:00",
-  "evento": {
-   "nome": "Xuxa- O Último Voo da Nave",
-   "inicio": "2027-02-27",
-   "fim": "2027-02-28",
-   "local": "Nubank Parque",
-   "tipo": "Show",
-   "participantes": 100000
-  },
-  "tags": [
-   "pop-br",
-   "parques",
-   "aeroporto",
-   "l-allianz"
-  ],
-  "enviado": true
- },
- {
   "id": "fonte:visitesp:congresso-nacional-das-mulheres-do-agronegocio-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Congresso Nacional das Mulheres do Agronegócio (17/11 a 18/11) · Transamerica Expo Center",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27789,6 +27739,45 @@
    "rock",
    "f-anuncio",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "com show de pitty confirmado para 27 de fevereiro e atracao gratuita com formiga",
+  "titulo": "Com show de Pitty confirmado para 27 de fevereiro e atração gratuita com Formiga, São José dos Campos inicia 2027 com programação de esporte, cultura e lazer",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQMzVKQ1JiZm5LN18xcmVsd3J1b0FqSWNCbHJZbzhhd2RwZXE2LWk3bDA5RkNZYkVjVXFmeTNaY1pURW9OU2p4VFNFTTV3aENNTk5xdDBqSEFIQlcxWFNTWmU3RmpfYTZJbWdGLVc5TW5PUHBibmIwVVRUVlo3WHlublVKYVFzTmI5WTJsRTkycmFUQjFpcF9EdHRaMHRHaWN4NzdTMC1tWE5TVDVJbERFN09fdVZzMDJadm80YVk0dHF1TzhIWEo2N09BX0Vndjhab19lVVBXUlBtaWxEUTZqcGFYMjdPVV9OeFM4ZU53REJEbV9Ba3RibWctYUxyeE5oWUdxU1RndjBMd3IycHdmLTdoVlBXOHlmdDhsYXQtdlJVeUhlS2VBX2xFdVpuZ0Z6?oc=5",
+  "publicado": "2026-12-30T16:24:18+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "show São José dos Campos 2027",
+  "detectadoEm": "2026-12-30T16:41:26.670577+00:00",
+  "anuncio": true,
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "f-anuncio",
+   "f-guia",
+   "l-interior",
+   "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "gabigol pode custar r 30 milhoes ao santos se atingir meta de jogos em 2027",
+  "titulo": "Gabigol pode custar R$ 30 milhões ao Santos se atingir meta de jogos em 2027",
+  "fonte": "LANCE!",
+  "fonteUrl": "https://www.lance.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeEhSMVR4UW1IMkotSXptX1l1eGQ3QXdCVlVoRE96VnFPOUxXRjI5dkdzWFdHejl0OXhXSl9BTmVCa0JJZWM1Y0dOV0g0ZWRUTG5leWlyTGdLalN4cHVaNXVySFhaVmpfdHd2VFlNTlhGRm9McTBCNmJFb1pSWEkwSlN3eXBESjZaQ2JwZzMwNXZUSXBrRS1iS0RkMWNSWUhEYzlhcmxaWTJpa2UwVUFvVVFn?oc=5",
+  "publicado": "2026-12-29T20:32:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José dos Campos 2027",
+  "detectadoEm": "2026-12-30T16:41:34.141402+00:00",
+  "tags": [
+   "l-santos",
+   "esporte-outros"
   ],
   "enviado": false
  }
