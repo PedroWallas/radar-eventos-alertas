@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feira-internacional-da-industria-eletrica-eletronica-energia-e-automacao-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira Internacional da Indústria Elétrica, Eletrônica, Energia e Automação* (14/09 a 17/09) · São Paulo Expo Exhibition & Convention Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-da-industria-eletrica-eletronica-energia-e-automacao-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Feira Internacional da Indústria Elétrica, Eletrônica, Energia e Automação*",
-   "inicio": "2027-09-14",
-   "fim": "2027-09-17",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 52000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:feira-internacional-de-tecnologia-e-design-em-vidro-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Feira Internacional de Tecnologia E Design Em Vidro* (08/09 a 11/09) · Distrito Anhembi",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27756,6 +27736,24 @@
    "f-venda",
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "praia de peruibe tera shows e fogos de baixo ruido no reveillon 2027",
+  "titulo": "Praia de Peruíbe terá shows e fogos de baixo ruído no Réveillon 2027",
+  "fonte": "Costa Norte",
+  "fonteUrl": "https://costanorte.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS2FPSnk1R0ZFYXJYODNQZ1dsVE9hMUZhb08wVHRLU0YwUENTTEhMVm9rd214bWRWMG9aV0ZRU2JQbWlmUGhpbjE3azlUYWU1OFFuMTZpbXk2QUg3RXI1SjZ3TW9odVRxb3FwTUE0MU54Ym54MFZrWnFuSlNqVUVkSGRQdTRiNFdZNVdJR09yWFhMa0JuSVRLSFcwLXFPR3F3TE54QzVuQURtU0pURWhqNUtUcW9hQdIBuwFBVV95cUxPUEt4ajlMRzlWRHoxSnNGZXZkd3VZekNnc2VReW5TeEh0OTljT3dqeEdPNHBlbDIyclozcjc1b3JQRmNGa0RCeXlSRV9JdjZJWjZQSVdpWW1ycHI0NXNWTFIxdFNNTjNHVVowMlBuM01VNFplczVRMG85WnpGQ0FwX0dQWnhmNGNJTkl6R28xSDJfN29MQnV3aEVoSm5Gbjc2UkdlUWVnbU1mMzVoRFkxa2dMZ1g1RldHNWtR?oc=5",
+  "publicado": "2026-12-30T20:37:43+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "📍 Evento no interior e litoral",
+  "busca": "Réveillon litoral paulista shows",
+  "detectadoEm": "2026-12-30T22:33:05.017464+00:00",
+  "linkReal": "https://costanorte.com.br/cidades/peruibe/praia-de-peruibe-tera-shows-e-fogos-de-baixo-ruido-no-reveillon-2027.html",
+  "tags": [
+   "reveillon",
+   "show-outros"
   ],
   "enviado": false
  }
