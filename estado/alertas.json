@@ -1,25 +1,5 @@
 [
  {
-  "id": "the town 2027 pre venda comeca nesta quinta feira confira atracoes confirmadas d",
-  "titulo": "The Town 2027 | Pré-venda começa nesta quinta-feira, confira atrações confirmadas, datas e preços",
-  "fonte": "jwave.com.br",
-  "fonteUrl": "https://www.jwave.com.br",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMUtGRnhzUTc2U2lrU3pRSHJMTkJ6bjBNYnllNXFpaW1vdG1najMzbTZLMmRIYWtPLUlCV2w3SkpXcWdPam9RdkZQM2VYb2s4Z3AyV3l6VjRmLTFBMDdmd19XMUl6RnFNRHVUM21ONV84MjhEQVNvZ1BRajliZUpMMmg5ck9pOWk4dDloSUxhY1hJNnQ4eEJYWFVNSG5Sc2JlVmlCTWlYU3NRbHprRFZ3SU4yTjNuTUZqTzRjQnNoUkhWWjVJeHc?oc=5",
-  "publicado": "2026-12-09T10:16:49+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "Festival do Japão 2027",
-  "detectadoEm": "2026-12-09T15:31:34.209035+00:00",
-  "anuncio": true,
-  "tags": [
-   "the-town",
-   "f-anuncio",
-   "f-venda",
-   "f-atracoes"
-  ],
-  "enviado": true
- },
- {
   "id": "agenda:fresno-2027-01-16-3550308",
   "titulo": "Fresno · 16/01/2027 · Terra SP, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27837,6 +27817,25 @@
   "artista": "Livinho",
   "tags": [
    "funk"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "lollapalooza brasil 2027 anuncia travis scott charli xcx the killers e mais de 7",
+  "titulo": "Lollapalooza Brasil 2027 anuncia Travis Scott, Charli xcx, The Killers e mais de 70 artistas",
+  "fonte": "Portal Rap Dab",
+  "fonteUrl": "https://www.rapdab.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTl9nSkpDbm1aY1VwSDN6d0paMXEteFNQaEtocGFiTk9GRHhjNVBOVVNfRzJ0ekFRUG1hM1FGbVdqYm0wUjhEYURzLWZQNF9LT0pNOTFWMTVTS2lkbzktVDZjc3VBZFoyOVJhUVlVNmpMX3JLWlBDUFNZTC1CamthVVhmVEFNZm0tcFBj0gGLAUFVX3lxTE1OX2dKSkNubVpjVXBIM3p3SloxcS14U1BoS2hwYWJOT0ZEeGM1UE5VU19HMnR6QVFQbWEzUUZtV2pibTBSOERhRHMtZlA0X0tPSk05MVYxNVNLaWRvOS1UNmNzdUFkWjI5UmFRWVU2akxfcktaUENQU1lMLUJqa2FVWGZUQU1mbS1wUGM?oc=5",
+  "publicado": "2026-12-30T08:52:40+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "anuncia show no Brasil 2027",
+  "detectadoEm": "2026-12-30T10:11:30.292324+00:00",
+  "linkReal": "https://www.panrotas.com.br/destinos/entretenimento/2026/10/lollapalooza-brasil-2027-anuncia-line-up-com-travis-scott-the-killers-charli-xcx-e-mais_232754.html",
+  "tags": [
+   "rap",
+   "lolla",
+   "f-anuncio"
   ],
   "enviado": false
  }
