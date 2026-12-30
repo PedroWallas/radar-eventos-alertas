@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feira-internacional-para-lavanderias-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira Internacional Para Lavanderias* (05/10 a 07/10) · São Paulo Expo Exhibition & Convention Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-para-lavanderias-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Feira Internacional Para Lavanderias*",
-   "inicio": "2027-10-05",
-   "fim": "2027-10-07",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 9200
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:congresso-nacional-de-lavanderias-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Congresso Nacional de Lavanderias* (05/10 a 07/10) · São Paulo Expo Exhibition & Convention Center",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27766,6 +27746,23 @@
    "vinho-cerveja",
    "l-santos",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "em primeira mao aumento de tarifa de onibus em sao paulo nova reuniao do cmtt va",
+  "titulo": "EM PRIMEIRA MÃO: Aumento de tarifa de ônibus em São Paulo: nova reunião do CMTT vai discutir custos na segunda-feira, 04 de janeiro de 2027",
+  "fonte": "Diário do Transporte",
+  "fonteUrl": "https://diariodotransporte.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOc211SjBjVHVjR1dheVB1QzVNNHFWYndlSmRfakdyVExXTkp3S2lhRGQzRjE0VDlRZGtxMXY1SjdMWlpyanFHX0Z1TE1CMWgtYUc3eG1Vb0YzZ1JhYV9ja29jMjVWN1puR0NBVXZScnRDUnBpQ1pmZnZqWENRQVhYUjM1aF9CRHFobEZxWnBFT2lIemhJOC1KVmxJbWdRRUJZNHoyaXdsLU55QnpTYW9USnhETjNRZTRDc2k4enJYTUVacmVVQTFSaWlfSGJHRzBrS1hpMGNrQkpnN1l0MEVkeklmYTRubDBXTE01RVUwMlB3T3J5LVJkV09OTmpMX2R6SUV4ZEYtc3FOeGtBOXdZ0gGUAkFVX3lxTFAzaGVpTTFpLVA0VzNhRGNPdFNZandYVWxQWmV2Y3AzR2FUYmVWZ2dDN194cDhReE9MTXFJQkJ2V2tiTk5VVmhPVUFyelVrTGpReE9kbjRwclFicm5MVGkzYTUzZmR5c0VfSFliWmxVOWRpZjAtYlZaaFZCeFFIM2pTUXcwQ3RjQko4eEFkRzVMOW05U3hvQldfT1B5UE9fSlR2RTRvbW1SNnZGcUZ6WjI0Z3FkbGpaRlFZTFBfRldaUTR0WUVQVVdUZUl6UTZIOHc1cUlnSmJURnhzOE1EME1WOVJXalZzYzl5ZjNjbko1bDZSR2ZVa1ZPTktkd2wyQS1jdE5vTlFWcUloR1hpZmlRSmlKdQ?oc=5",
+  "publicado": "2026-12-30T20:24:08+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2026-12-30T21:21:13.696768+00:00",
+  "tags": [
+   "onibus",
+   "l-capital"
   ],
   "enviado": false
  }
