@@ -1,64 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:congresso-nacional-de-lavanderias-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso Nacional de Lavanderias* (05/10 a 07/10) · São Paulo Expo Exhibition & Convention Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-nacional-de-lavanderias-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Congresso Nacional de Lavanderias*",
-   "inicio": "2027-10-05",
-   "fim": "2027-10-07",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Congresso"
-  },
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:feira-internacional-de-tecnologia-para-laboratorios-analises-biotecnologia-e-controle-de-qualidade-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira Internacional de Tecnologia para Laboratórios, Análises, Biotecnologia e Controle de Qualidade* (28/09 a 30/09) · São Paulo Expo Exhib",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-tecnologia-para-laboratorios-analises-biotecnologia-e-controle-de-qualidade-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Feira Internacional de Tecnologia para Laboratórios, Análises, Biotecnologia e Controle de Qualidade*",
-   "inicio": "2027-09-28",
-   "fim": "2027-09-30",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 10500
-  },
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:feira-internacional-de-refrigeracao-ar-condicionado-ventilacao-aquecimento-e-tratamento-do-ar-e-de-aguas-",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira Internacional de Refrigeração, AR Condicionado, Ventilação, Aquecimento e Tratamento do AR e de Águas* (14/09 a 17/09) · São Paulo Exp",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-refrigeracao-ar-condicionado-ventilacao-aquecimento-e-tratamento-do-ar-e-de-aguas-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Feira Internacional de Refrigeração, AR Condicionado, Ventilação, Aquecimento e Tratamento do AR e de Águas*",
-   "inicio": "2027-09-14",
-   "fim": "2027-09-17",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 20000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:exposicao-internacional-de-fornecedores-para-tintas-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Exposição Internacional de Fornecedores Para Tintas* (28/09 a 30/09) · São Paulo Expo Exhibition & Convention Center",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27763,6 +27704,59 @@
   "tags": [
    "onibus",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "falecimentos em assis nesta quarta feira 30 de dezembro",
+  "titulo": "Falecimentos em Assis nesta quarta-feira, 30 de dezembro",
+  "fonte": "Assiscity",
+  "fonteUrl": "https://www.assiscity.com",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjb0d2YnJkaWJVc21tM3JwaVc2aGQwMnBsX08tcmY1VnYwOWhWOWhSMXFSVE1pSjZtRWRsRmwyRTRtZTRGMVlsR2NuS2VqZ3FNVTlmTkNZNnlXV1I2SldWeElDczZTLXpY?oc=5",
+  "publicado": "2026-12-30T11:51:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festa do peão 2027 shows anuncia",
+  "detectadoEm": "2026-12-30T21:41:48.331310+00:00",
+  "tags": [
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "copinha 2027 forte calor em sp muda horario de jogos na primeira fase",
+  "titulo": "Copinha 2027: forte calor em SP muda horário de jogos na primeira fase",
+  "fonte": "ge",
+  "fonteUrl": "https://ge.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMEVQeFoyVDRXNl9KblJBbTd6RUtwcTRkOTQzb1Q1VVYwZzhUSkVkSUxCR0ctVlhiUEFOOHN6enUxMjRFcUM0Z050ek84cWctWlFEUXR3aFZhaURTNG1BZUd5Z2k5dm5Gd2lWeGZHUzlSZVU4M1hweG1saXA4bVhsOElrN0NlUURTdlljNTNWNUFEelBQbHZoNVFaV0dtcjIzWGdETVJKeEFTSVFyUmNGaTNwcm5Wb2NQOU52d2gzOG1udUtrZmhVcmQyY3BxVFdGTmNJM09lbzA0TUZWV0RLdTZKdlEzb09SZXA1Z2tQTDFFWEhNLXh1elVmRU12WkZ5TFRQQUhuRdIBlgJBVV95cUxQdS1IdW1MZTQ0VWg0UEpBeUtQaHJaemxoMUlNVHFkTVlhQnRNYTJXNkJzSEcxb0duYWpaU0FDcFRpb25hMWRlSVczT05lN1RrcS1nYVpXWnZJWEdweFU4TmI3SENPT1plVjVXdndLdS1XVzMzMEVZNDgyUExlckxqbl93MXNsekNhMkFvbjVnNFhrZWp0ZHZLYXkzWkZBTHNBZThsSjg2a3BSWmVxVjdrMXhnMzUxQ0xEU0szNEhOb2xUUVR2M3RRNGRWMG1jSUVnNklxMmp5RG5tcW1DWG5abUx5MDRKaHNhV000RVEyZXJEcWgwcjQwS2pCRl83OWxsdGlBaTRZR2lfaUdQNFJkMW1kN1dqQQ?oc=5",
+  "publicado": "2026-12-30T21:10:47+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Ribeirão Preto 2027",
+  "detectadoEm": "2026-12-30T21:42:12.159162+00:00",
+  "tags": [
+   "calor-frio",
+   "esporte-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "santos sunset volta a ponta da praia no primeiro sabado de 2027 com shows gratui",
+  "titulo": "Santos Sunset volta à Ponta da Praia no primeiro sábado de 2027 com shows gratuitos e feira criativa",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcmxnSm9XVlpybGE5bkJCekdpSzNxYnlaRnJZd0ZDU2I0YzNhTlJ3anJNaVp5akR6dnp0MTFsbVdKaWtVQk90bUVldmtadjk5d2tFRzE5YzRYUnRnQy1VSzNONkRsRE9aRUdCMUNTMEo0cTZPSGcwbjBvYldRYmloZ1J2dlJnNEdoejNid2ZCa1hJdl9GenhqbE9KamZLXzJtMVI1UWJqMUxFV2lGTl9pYllIeWI5d0FzT0hjSXNDQXJ5amM?oc=5",
+  "publicado": "2026-12-30T21:36:45+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-30T21:42:23.156590+00:00",
+  "tags": [
+   "show-gratis",
+   "noite",
+   "gratuito",
+   "l-santos"
   ],
   "enviado": false
  }
