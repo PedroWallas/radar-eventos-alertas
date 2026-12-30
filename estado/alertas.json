@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:congresso-imersao-full-business-2027-02-19-3550308",
-  "titulo": "Congresso/imersão – Full Business · 19/02/2027 a 20/02/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/congressoimersao-full-business-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.730465+00:00",
-  "evento": {
-   "nome": "Congresso/imersão – Full Business",
-   "inicio": "2027-02-19",
-   "fim": "2027-02-20",
-   "local": "Distrito Anhembi",
-   "tipo": "Congresso",
-   "participantes": 1000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:foo-fighters-2027-02-20-3550308",
   "titulo": "Foo Fighters · 20/02/2027 · Estádio do MorumBis, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27842,6 +27822,25 @@
   "tipoAlerta": "ruptura",
   "tags": [
    "chuva"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "cinema em sao paulo cine segall exibe minotauro e victor como hugo hoje com ingr",
+  "titulo": "Cinema em São Paulo: Cine Segall exibe Minotauro e Victor como Hugo hoje com ingressos a R$ 12,50",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcTlGYjU5c0g0SldlcnJENkY4N1hGZjMxbnUyd2laTFZmNXJNcm5mUjNEYXR3eDRpR0RJVDNweWs5cjRLSmt2TDJKUEw5MFdJOVBsb1lSUVR3cElEWjZmTjdxRE5GT094ZE9GdDc0UFRxWEQ1cHM3aHBBQU5CSFVERE41YVUwcHZlemZ5eFQxUEFFN2w2YTBCNEZncFZvMGRGZUhlY09QY0EtSVVGcExNS3d2VFNvQ3hSZDM3N1Fn?oc=5",
+  "publicado": "2026-12-30T03:08:46+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-30T07:02:28.042779+00:00",
+  "anuncio": true,
+  "tags": [
+   "cinema",
+   "f-venda",
+   "l-capital"
   ],
   "enviado": false
  }
