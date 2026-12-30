@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:abcasa-fair-2027-02-14-3550308",
-  "titulo": "ABCasa Fair · 14/02/2027 a 17/02/2027 · Expo Center Norte, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/abcasa-fair-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.699063+00:00",
-  "evento": {
-   "nome": "ABCasa Fair",
-   "inicio": "2027-02-14",
-   "fim": "2027-02-17",
-   "local": "Expo Center Norte",
-   "tipo": "Feira",
-   "participantes": 45000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-nacional-da-industria-de-joias-relogios-e-afins-2027-02-15-3550308",
   "titulo": "Feira Nacional da Indústria De Joias, Relógios e Afins · 15/02/2027 a 18/02/2027 · Transamerica Expo Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27847,6 +27827,25 @@
    "reveillon",
    "religioso",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "avenida paulista e fechada a partir das 20h desta quarta para o reveillon",
+  "titulo": "Avenida Paulista é fechada a partir das 20h desta quarta para o Réveillon",
+  "fonte": "Portal do Holanda",
+  "fonteUrl": "https://www.portaldoholanda.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONDZiMUZISVFSOU5POXkzOWhsdWJqSlp3dlYzUGdacVJRVzdiRWlkcENQeUpxMVdjTkQydUdjeS1mTDNHN0tDYjJsam5fY1lZUXdISWJ2cmF1Wkt6b18yMWxwb0czY3FNMjl5QVBMNFp6Tms5RWIxWHVXX2c0MmRRY2c3V1RRdVhaNWVIc0dnamtEbExoQlp3d253dnZ0MEZzVWswSm9peHQ3ZjhFZGVobVUwM3c5Rk1NTFE?oc=5",
+  "publicado": "2026-12-30T01:16:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "Avenida Paulista evento 2027",
+  "detectadoEm": "2026-12-30T05:41:23.810865+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.portaldoholanda.com.br/sao-paulo/avenida-paulista-e-fechada-a-partir-das-20h-desta-quarta-para-o-reveillon",
+  "tags": [
+   "reveillon",
+   "l-paulista"
   ],
   "enviado": false
  }
