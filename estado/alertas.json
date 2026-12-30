@@ -1,45 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:congresso-internacional-de-enfermagem-regenerativa-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso Internacional de Enfermagem Regenerativa (18/11 a 19/11) · InterContinental São Paulo",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-internacional-de-enfermagem-regenerativa-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Congresso Internacional de Enfermagem Regenerativa",
-   "inicio": "2027-11-18",
-   "fim": "2027-11-19",
-   "local": "InterContinental São Paulo",
-   "tipo": "Congresso",
-   "participantes": 400
-  },
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:congresso-brasileiro-de-fisioterapia-neurofuncional-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso Brasileiro de Fisioterapia Neurofuncional (13/11 a 15/11) · Centro de Convenções Frei Caneca",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-brasileiro-de-fisioterapia-neurofuncional-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Congresso Brasileiro de Fisioterapia Neurofuncional",
-   "inicio": "2027-11-13",
-   "fim": "2027-11-15",
-   "local": "Centro de Convenções Frei Caneca",
-   "tipo": "Congresso",
-   "participantes": 1700
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:nt-expo-2027",
   "titulo": "Visite São Paulo (calendário de eventos): NT Expo (19/10 a 21/10) · Distrito Anhembi",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27776,6 +27736,43 @@
    "reveillon",
    "chuva",
    "l-paulista"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "retrospectiva os marcos que movimentaram o turismo no brasil e em sao paulo",
+  "titulo": "RETROSPECTIVA: Os marcos que movimentaram o Turismo no Brasil e em São Paulo",
+  "fonte": "REVISTA39",
+  "fonteUrl": "https://revista39.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZDJjUHF5dzRJOFk1TFR3T1FGVzh5eGFoeTNNUUt5VGNydkNVUGlXaFVveXJZaS11dlhvTDE4eW96RWQ0UFNCZ0p1c3lyS3Y0QWhocTN3cFlGNFhoVWVIWDVrdkp4ekZFNmxBWE5iaFhqVXM5aHMxMWlPNzQ1SFZVbk9jVG9Say1xLUNEOElfZVNWbWdlVS00ZHIxblZCSUx5R2x1eEt4Q2R1X2tSZm96bVV1T18?oc=5",
+  "publicado": "2026-12-29T19:39:05+00:00",
+  "prioridade": "COMERCIAL+",
+  "rotulo": "🏨 Hotelaria em SP: ocupação e demanda",
+  "busca": "WTM Latin America 2027",
+  "detectadoEm": "2026-12-30T18:11:09.623275+00:00",
+  "tags": [
+   "hotel-outros",
+   "l-capital"
+  ],
+  "enviado": false,
+  "naFila": true
+ },
+ {
+  "id": "duda beat abre 2027 com tres shows acusticos em sao paulo veja datas e ingressos",
+  "titulo": "Duda Beat abre 2027 com três shows acústicos em São Paulo; veja datas e ingressos",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMngxTEZEWW50QS0tdzRWMGxPTlVKbE4yR3ZETV9sa2JLd1I2R1BKY055X2VfVF8yUUp4LUlmZGdtdGwxNWtYd05jdlF3aUs1dm5CRGw2RXNZbHg2aFVYMl9tTnI1THhTOWdqT3FTWHNuMnZEdXZmUXlkZ1Rma2ZiWkFSSnVCdVFhTlNVTUIzZEJidkh6eWZJc0lJQnBOYTNGbzFIa01CUW0?oc=5",
+  "publicado": "2026-12-30T17:58:24+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "Parada LGBT São Paulo 2027",
+  "detectadoEm": "2026-12-30T18:11:33.979078+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
