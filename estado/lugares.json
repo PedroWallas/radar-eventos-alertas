@@ -1324,6 +1324,11 @@
 "lat":-23.61028,
 "lng":-46.66381
 },
+"camara municipal de mogi das cruzes|mogi das cruzes":{
+"b":"Centro Cívico",
+"lat":-23.51914,
+"lng":-46.1855
+},
 "camara municipal de sao paulo palacio anchieta|sao paulo":{
 "b":"República",
 "lat":-23.55064,
@@ -1978,6 +1983,10 @@
 "ceu juscelino kubitschek|sao paulo":{
 "v":2,
 "x":"2026-12-10"
+},
+"cevisa centro de vida e saude|engenheiro coelho":{
+"v":2,
+"x":"2026-12-30"
 },
 "chacara 3 irmaos|diadema":{
 "b":"Centro",
