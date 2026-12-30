@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:foo-fighters-2027-02-20-3550308",
-  "titulo": "Foo Fighters · 20/02/2027 · Estádio do MorumBis, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/foo-fighters-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.735686+00:00",
-  "evento": {
-   "nome": "Foo Fighters",
-   "inicio": "2027-02-20",
-   "fim": "2027-02-20",
-   "local": "Estádio do MorumBis",
-   "tipo": "Show",
-   "participantes": 68312
-  },
-  "enviado": false
- },
- {
   "id": "agenda:haus-decor-show-2027-02-22-3550308",
   "titulo": "Haus Decor Show* · 22/02/2027 a 26/02/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27841,6 +27821,25 @@
    "cinema",
    "f-venda",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "prefeitura de caraguatatuba reforca chamamento para food trucks atuarem durante ",
+  "titulo": "Prefeitura de Caraguatatuba reforça chamamento para food trucks atuarem durante shows de verão",
+  "fonte": "Prefeitura de Caraguatatuba",
+  "fonteUrl": "https://www.caraguatatuba.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObWpDaUVOYXhieTY5ZDgwUlN5YlNwX0d4c3FWMGV0S3RhR3lxZHZEQTlfSnN3N1JVUFRCdE9hZFFwTWVkRmZyenBGOFdJWDNBNnRBWjNkYXI2TXc3aV8zSW1JOC1ENHdHclJ2LUNuUkNPTHE2RWlDaTdKamE4NjBxOU0tNjhwZk0ySzBRbnQ2dWhqTVJ4X1hucEtxQXdFWGVaMjYxbkRpRGhxWUFrb2RqZkFMTy1tbDdtZFBhZ2s5RVpDZkplMm1qdFUtclRydThzb0taRVI0QVdPejg?oc=5",
+  "publicado": "2026-12-29T20:27:23+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "aniversário da cidade shows 2027 prefeitura SP",
+  "detectadoEm": "2026-12-30T09:13:01.875511+00:00",
+  "tags": [
+   "festival-comida",
+   "prefeitura",
+   "l-santos",
+   "show-outros"
   ],
   "enviado": false
  }
