@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:haus-decor-show-2027-02-22-3550308",
-  "titulo": "Haus Decor Show* · 22/02/2027 a 26/02/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/haus-decor-show-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.752799+00:00",
-  "evento": {
-   "nome": "Haus Decor Show*",
-   "inicio": "2027-02-22",
-   "fim": "2027-02-26",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 75000
-  },
-  "enviado": false
- },
- {
   "id": "the town 2027 pre venda comeca nesta quinta feira confira atracoes confirmadas d",
   "titulo": "The Town 2027 | Pré-venda começa nesta quinta-feira, confira atrações confirmadas, datas e preços",
   "fonte": "jwave.com.br",
@@ -27840,6 +27820,23 @@
    "prefeitura",
    "l-santos",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "prosex leva fas ao ultimo show da turne de mc livinho",
+  "titulo": "Prosex leva fãs ao último show da turnê de MC Livinho",
+  "fonte": "Academia Brasileira de Marketing",
+  "fonteUrl": "https://abramark.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVFUd3E5clBydjhYSHpjZENnYzB1ZU9kVzlRQnNTdUVBYmtoSWZydE9ZaGkyOXpnbVZoUU1wRTgxQlphSlN6bjVUeThaZFZibURiYmJ3Sm51REdmeEdTaFNyeDNzY1pOb1VjREV4Vi1QTF8xQlRUV3ZKYnBUZXg2R1c4YjlRY3B1eHpqa1ExMVZWZ2h1T3ZQVndpRnZISFVXdWc?oc=5",
+  "publicado": "2026-12-29T20:50:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Livinho\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-30T09:32:52.107267+00:00",
+  "artista": "Livinho",
+  "tags": [
+   "funk"
   ],
   "enviado": false
  }
