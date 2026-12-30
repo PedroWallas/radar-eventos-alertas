@@ -1,29 +1,5 @@
 [
  {
-  "id": "agenda:israel-e-rodolffo-2027-01-29-3550308",
-  "titulo": "Israel e Rodolffo · 29/01/2027 · Terra SP, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/israel-e-rodolffo-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Evento novo na agenda",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.661588+00:00",
-  "evento": {
-   "nome": "Israel e Rodolffo",
-   "inicio": "2027-01-29",
-   "fim": "2027-01-29",
-   "local": "Terra SP",
-   "tipo": "Show",
-   "participantes": 4000
-  },
-  "tags": [
-   "l-capital",
-   "outros"
-  ],
-  "enviado": true
- },
- {
   "id": "agenda:ney-matogrosso-tour-85-anos-de-ousadia-2027-01-30-3550308",
   "titulo": "Ney Matogrosso: Tour 85 anos de Ousadia · 30/01/2027 · Nubank Parque, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27825,6 +27801,27 @@
   "detectadoEm": "2026-12-30T12:41:30.751642+00:00",
   "tags": [
    "futebol",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "babymonster em sao paulo veja precos da data extra e quando a bilheteria reabre",
+  "titulo": "BABYMONSTER em São Paulo: veja preços da data extra e quando a bilheteria reabre",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVW5FQ3o1T2xuWWRieWdvOUlpMjVnVFllby1tVGlzWFdaTVpwS1RMMWVENFZtQm1EQ183RUVDUjFPZkpET1V4MVRIbFhRUU5wSVZzc0JvRE1KN2dURk9VcDZhcHdsZ1JrcnQ5NUpiMTl1VFJHbTRfR2N6SlVXdklEczJveHFOSzZIQ3BvTVhEQjBUTFlyajBtaVR6NEJ4a2tVY244RW5kaw?oc=5",
+  "publicado": "2026-12-30T12:24:24+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
+  "busca": "data extra show São Paulo",
+  "detectadoEm": "2026-12-30T12:51:45.755069+00:00",
+  "tipoAlerta": "mudanca-data",
+  "anuncio": true,
+  "tags": [
+   "kpop",
+   "f-extra",
+   "inauguracao",
    "l-capital"
   ],
   "enviado": false
