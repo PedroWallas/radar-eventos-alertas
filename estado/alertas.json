@@ -1,45 +1,5 @@
 [
  {
-  "id": "agenda:grande-premio-cidade-de-sao-paulo-1000-milhas-2027-01-23-3550308",
-  "titulo": "Grande Prêmio Cidade de São Paulo 1000 Milhas · 23/01/2027 a 24/01/2027 · Autódromo de Interlagos, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/grande-premio-cidade-de-sao-paulo-1000-milhas-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.623616+00:00",
-  "evento": {
-   "nome": "Grande Prêmio Cidade de São Paulo 1000 Milhas",
-   "inicio": "2027-01-23",
-   "fim": "2027-01-24",
-   "local": "Autódromo de Interlagos",
-   "tipo": "Corrida (Automobilismo)",
-   "participantes": 15000
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:aniversario-da-cidade-de-sao-paulo-2027-01-25-3550308",
-  "titulo": "Aniversário da Cidade De São Paulo · 25/01/2027 · Diversos locais, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/aniversario-da-cidade-de-sao-paulo-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.635826+00:00",
-  "evento": {
-   "nome": "Aniversário da Cidade De São Paulo",
-   "inicio": "2027-01-25",
-   "fim": "2027-01-25",
-   "local": "Diversos locais",
-   "tipo": "Comemorações, Eventos e Festas Populares",
-   "participantes": 150000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-brasileira-de-moveis-e-acessorios-de-alta-decoracao-2027-01-26-3550308",
   "titulo": "Feira Brasileira de Móveis e Acessórios de Alta Decoração · 26/01/2027 a 29/01/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27855,6 +27815,45 @@
    "religioso",
    "f-guia",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "so track boa 2027 em sao paulo ingressos e line up",
+  "titulo": "Só Track Boa 2027 em São Paulo: ingressos e line-up",
+  "fonte": "topingressos.com.br",
+  "fonteUrl": "https://topingressos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5leE1ReW52aUgzMUJudHRkeHBvVkhnS1dXX1M2QkF0QTZDN1VabXlLNXZETzFOVXltWTFrS04zTlAwUHg1ZEc0bENPbHgzd0RZTkZOdDRKMmR1T3pBRG5oQ29NdmdDSGc?oc=5",
+  "publicado": "2026-12-29T21:53:51+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2026-12-30T01:11:06.748499+00:00",
+  "anuncio": true,
+  "linkReal": "https://topingressos.com.br/so-track-boa-2027-sao-paulo/",
+  "tags": [
+   "eletronica",
+   "festival-musica",
+   "f-venda",
+   "f-atracoes",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "k pop k drama e bls cultura asiatica em sao paulo em 2027",
+  "titulo": "K-pop, k-drama e BLs: cultura asiática em São Paulo em 2027",
+  "fonte": "topingressos.com.br",
+  "fonteUrl": "https://topingressos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wZF84aUFJS01SeVNtRU9fQ1FZREpLNGU5RDdYZVRkdHpSMFgtSVY2WTdwSF96TmVPRXAwZk5HUFhUM2lTdjZ2bFdCanpUWDVxblBrWWRqbG1FbExBWWdYNkNod19oX1VTRHhQcw?oc=5",
+  "publicado": "2026-12-29T21:54:09+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Suhai Music Hall",
+  "detectadoEm": "2026-12-30T01:12:03.335753+00:00",
+  "tags": [
+   "kpop",
+   "l-capital"
   ],
   "enviado": false
  }
