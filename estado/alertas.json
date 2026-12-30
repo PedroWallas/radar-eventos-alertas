@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:exposicao-internacional-de-fornecedores-para-tintas-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Exposição Internacional de Fornecedores Para Tintas* (28/09 a 30/09) · São Paulo Expo Exhibition & Convention Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/exposicao-internacional-de-fornecedores-para-tintas-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Exposição Internacional de Fornecedores Para Tintas*",
-   "inicio": "2027-09-28",
-   "fim": "2027-09-30",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Exposição",
-   "participantes": 12000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:feira-internacional-da-industria-eletrica-eletronica-energia-e-automacao-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Feira Internacional da Indústria Elétrica, Eletrônica, Energia e Automação* (14/09 a 17/09) · São Paulo Expo Exhibition & Convention Center",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27757,6 +27737,25 @@
    "noite",
    "gratuito",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "zoo sao paulo e simba safari tem ingressos a r 49 90 no ano",
+  "titulo": "Zoo São Paulo e Simba Safari têm ingressos a R$ 49,90 no Ano",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://www.abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JRkZScW1OZ2tNXzZjZmxzSFR2dmlnSVFUeTNiNU5QY0JRZGUzMXgxR0ZhSm1MdXZtYVp3d21FbzNjV25VTE1uSElXNGxaMWk0WGhlcUVMZmtiSjhVVFJYNXhWN1JRZ3dkRk9TN0xPRktNcnhxSTl5MWlyVQ?oc=5",
+  "publicado": "2026-12-30T21:38:02+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-30T22:02:23.374848+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
