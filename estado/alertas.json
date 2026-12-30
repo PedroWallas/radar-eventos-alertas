@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:abup-show-home-2027-02-14-3550308",
-  "titulo": "Abup Show Home · 14/02/2027 a 17/02/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/abup-show-home-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.694029+00:00",
-  "evento": {
-   "nome": "Abup Show Home",
-   "inicio": "2027-02-14",
-   "fim": "2027-02-17",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira",
-   "participantes": 35000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:abcasa-fair-2027-02-14-3550308",
   "titulo": "ABCasa Fair · 14/02/2027 a 17/02/2027 · Expo Center Norte, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27847,6 +27827,26 @@
   "tags": [
    "agua",
    "f-esgotado"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "acampamento catolico gratuito espera 30 mil pessoas com missa da virada e shows ",
+  "titulo": "Acampamento católico gratuito espera 30 mil pessoas com missa da virada e shows no Ano Novo no interior de SP",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOa0F4WTFRVkp0YnBfaGFqZnZsblhZNlhmUnlaWDBNWkthNjdFeTk2ckJXWjI1bVdPTWtJZTZlRy1ubTdzNzQtelA2TWV1Q2dDLXd5MllxVllRcjlRdXNxZGx1LXpEWnlLa2JOS25TOTJjVENOVXhoMkFUM2N6bTVRbElQdkpYa3QwUnVhUmFpQlFCU25XSW5EeWJTejFpd3M0QTYwMzVYQ3BHczJZeVlEZTQxSW9sTW93LWhYMl9CWUhQM205TEtCUGNOQ1lrdWlmeURLMFRuM0RPaGlJUHVUQjFxajkwUERMOVhWQXNxNmY2eWg1RzZLTjFyeGxMbHM0LVkxWjZVblRyUWpDekHSAZwCQVVfeXFMTTROeTBsSW1ZZjJPSUV0WWRQbjVuWkVrQ2wxc2VEMGxuNUFLOG53WWpoZnpaOC1TNGJNbmxhRDU4NnN6VjVfM3Z2Y1lmR1RkR201RjdVMURXQ1pySUZvT1VNV3RBclNrWFhfUW1EVzQ1SUV1U3RmOHdSSTZOaDRLdVlIRmFsNXdZcjZwWlJHRVRNWHV5NmZfcE5LZDlUSzNSajZ0Ym0yam5kOXdQbTkxRVhpNzMyUzJ2MEpEY19tYWtNNGhTX2V5TWlqN3UyQlF3WkQ3akZHdUZhRURqa3pmcFVXWkRFRFlid29LWnZrZUNlbjZhdEF2eG1IQUlNblZEZWxuczg4LTRGZGoyaVZkLWJiNzkzOWViSUNjOG0?oc=5",
+  "publicado": "2026-12-30T05:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-30T05:10:40.244443+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "reveillon",
+   "religioso",
+   "l-interior"
   ],
   "enviado": false
  }
