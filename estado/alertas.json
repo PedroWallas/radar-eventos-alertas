@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feira-internacional-de-tecnologia-e-design-em-vidro-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira Internacional de Tecnologia E Design Em Vidro* (08/09 a 11/09) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-tecnologia-e-design-em-vidro-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Feira Internacional de Tecnologia E Design Em Vidro*",
-   "inicio": "2027-09-08",
-   "fim": "2027-09-11",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira",
-   "participantes": 16000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:e-squadria-show-2027",
   "titulo": "Visite São Paulo (calendário de eventos): E-squadria Show* (08/09 a 11/09) · Distrito Anhembi",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27754,6 +27734,23 @@
   "tags": [
    "reveillon",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "feira de artes manuais indigenas entrada gratuita em sao paulo",
+  "titulo": "Feira de Artes Manuais Indígenas: entrada gratuita em São Paulo",
+  "fonte": "Espaço do Povo",
+  "fonteUrl": "https://espacodopovo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUHFTdFhYQ212WjBFREdoX2JBSEl2Vk9MdjVUeGtnVkRqZk1lM3hDN3V4bHdJSFU3eVJyZTRMMmh6aWFHeVBXdXJBdWcxd2luYjRsdnhIdlkxSnM3VVF6YUNQdl9pbzJKNTZHMVRTa2lYOGRNbFRPeGR6VGwwb2hvV3kwWkg0WTlsZWJaOS12d2txOVBtV2V0YXVJQW15am44THc?oc=5",
+  "publicado": "2026-12-30T22:53:14+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "calendário de eventos São Paulo 2027",
+  "detectadoEm": "2026-12-30T23:11:32.010132+00:00",
+  "tags": [
+   "gratuito",
+   "l-capital"
   ],
   "enviado": false
  }
