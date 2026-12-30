@@ -1,29 +1,5 @@
 [
  {
-  "id": "agenda:fresno-2027-01-16-3550308",
-  "titulo": "Fresno · 16/01/2027 · Terra SP, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/fresno-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Evento novo na agenda",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.614105+00:00",
-  "evento": {
-   "nome": "Fresno",
-   "inicio": "2027-01-16",
-   "fim": "2027-01-16",
-   "local": "Terra SP",
-   "tipo": "Show",
-   "participantes": 4000
-  },
-  "tags": [
-   "l-capital",
-   "outros"
-  ],
-  "enviado": true
- },
- {
   "id": "agenda:veigh-e-hariel-2027-01-23-3550308",
   "titulo": "Veigh e Hariel · 23/01/2027 · Terra SP, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27836,6 +27812,27 @@
    "rap",
    "lolla",
    "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "chuva e falha de sinalizacao afetam quatro linhas de trem na grande sp",
+  "titulo": "Chuva e falha de sinalização afetam quatro linhas de trem na Grande SP",
+  "fonte": "O Cafezinho",
+  "fonteUrl": "https://www.ocafezinho.com",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdHMzbWdraFFTSTREODh5dG92T3BJT0VWdm9BUm1BZWx2SzZVNGI0Z0tkZEI0Nk9abHRhM2lseEhzNExXRnd3V0pnZHlDSUk4WExFemp1YmxKMUg1ck9XY3hSb0RLbFQ1OFM0QmpNSE03VUlsLTI2ZzJtV1lNMDFwY2pQNkd2eHRucDZqMmtNSTliMDhtSEJmaG12X25NRWVUaWpqWlpjcThZRHU0b1HSAbMBQVVfeXFMT2l5ZFk2TVpzR2ZHLWV3eDJ2OXNHQ2NEOV9RRnBPOEVaNUExUUhjbG9zWkE5TVVOd3BNemxkMkxGbVBvcU9lcnBkSFZfeUJRZ2lPa2JfdGtBV0xWV2FLSWZnTC1IdVZFZ3BZei1QYnNTd1RacGtzaEZOcVpzUGJrRGtncHM2QnpkQ050TFFqeGpKdmRCSTBZeFJmU3Bpd2dxa2pNVFp3Y1BhUXU1UF8yVUhiTW8?oc=5",
+  "publicado": "2026-12-29T01:40:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2026-12-30T11:50:59.616962+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.ocafezinho.com/2026-12-28/chuva-e-falha-de-sinalizacao-afetam-quatro-linhas-de-trem-na-grande-sp/",
+  "tags": [
+   "trem",
+   "falha",
+   "chuva",
+   "l-grandesp"
   ],
   "enviado": false
  }
