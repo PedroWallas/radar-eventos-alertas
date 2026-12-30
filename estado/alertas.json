@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:p3c-ppps-e-concessoes-2027-2027-02-16-3550308",
-  "titulo": "P3C | PPPs e Concessões 2027 · 16/02/2027 a 17/02/2027 · Centro de Convenções Frei Caneca, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/p3c-ppps-e-concessoes-2027-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.716722+00:00",
-  "evento": {
-   "nome": "P3C | PPPs e Concessões 2027",
-   "inicio": "2027-02-16",
-   "fim": "2027-02-17",
-   "local": "Centro de Convenções Frei Caneca",
-   "tipo": "Conferência",
-   "participantes": 3000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:congresso-imersao-full-business-2027-02-19-3550308",
   "titulo": "Congresso/imersão – Full Business · 19/02/2027 a 20/02/2027 · Distrito Anhembi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27845,6 +27825,23 @@
    "funk",
    "f-anuncio",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "itaquaquecetuba isenta iptu de familias atingidas por enchentes em 2027",
+  "titulo": "Itaquaquecetuba isenta IPTU de famílias atingidas por enchentes em 2027",
+  "fonte": "Guarulhos Online",
+  "fonteUrl": "https://www.guarulhosonline.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYmRUVGdIM0pVVDBBdHlmNFVuanY1TnRTN05iQ2k1NThOdkcxTHRMREwxaTJVcGxZLTVncVM4QkVJWGw4b0EzSHJ6aVp6bl9oMzRkM1pBaEY0OGM3aVZyd3lFZlAxQnVYSHhfMXBGNWJ3Y24ycm1zVVBJRjFIeVE3Vi1LcDdSQVZ6ZnFMQUVBbk82bnFSSkE00gGcAUFVX3lxTFBsUlVXajlHMU5Kb1hJeWVGSTF1WjFTSDIzLVlmNTNnZmFZMEpCQ05sZjVZcnljZEczazByZ193dGl1UmNDekQxUWJTdVFkRTlWdm5hRXh4UEF1N0dFakE3QlN5V3V4a25fNUhCNDBSZGd6ME9MYWhxY295UUZUYldBRWttNzIwYWlleWJHN0NMTHRpTlFPYzJyM0RoYQ?oc=5",
+  "publicado": "2026-12-29T14:59:15+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "show Guarulhos 2027",
+  "detectadoEm": "2026-12-30T06:42:13.148102+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "chuva"
   ],
   "enviado": false
  }
