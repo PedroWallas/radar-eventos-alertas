@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:six-invitational-2027-2027-02-12-3550308",
-  "titulo": "Six Invitational 2027 · 12/02/2027 a 14/02/2027 · Suhai Music Hall, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/six-invitational-2027-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.688645+00:00",
-  "evento": {
-   "nome": "Six Invitational 2027",
-   "inicio": "2027-02-12",
-   "fim": "2027-02-14",
-   "local": "Suhai Music Hall",
-   "tipo": "Campeonato",
-   "participantes": 8000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:abup-show-home-2027-02-14-3550308",
   "titulo": "Abup Show Home · 14/02/2027 a 17/02/2027 · Distrito Anhembi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27850,6 +27830,23 @@
    "infantil",
    "f-venda",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "itanhaem multa sabesp em r 2 25 milhoes por esgoto em cinco praias",
+  "titulo": "Itanhaém multa Sabesp em R$ 2,25 milhões por esgoto em cinco praias",
+  "fonte": "Espaço do Povo",
+  "fonteUrl": "https://espacodopovo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HZVN5VG5EMEtKM0NTeWV6b1o3VzJCRmZYZVA2N25lbWU3cl9vS0ZaYlhzeU5oSkZkcUdHaDVLY0lUNzRidWgweHRPZXQyeGVXSEpfV3ExaWJ3bmY1WjZmOVZhcFVyRGs5SXBkUmxBclZYT1F6U3Z3cFFR?oc=5",
+  "publicado": "2026-12-30T03:08:16+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2026-12-30T03:51:33.144505+00:00",
+  "tags": [
+   "agua",
+   "f-esgotado"
   ],
   "enviado": false
  }
