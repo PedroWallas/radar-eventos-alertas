@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:feira-brasileira-de-moveis-e-acessorios-de-alta-decoracao-2027-01-26-3550308",
-  "titulo": "Feira Brasileira de Móveis e Acessórios de Alta Decoração · 26/01/2027 a 29/01/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-brasileira-de-moveis-e-acessorios-de-alta-decoracao-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.646206+00:00",
-  "evento": {
-   "nome": "Feira Brasileira de Móveis e Acessórios de Alta Decoração",
-   "inicio": "2027-01-26",
-   "fim": "2027-01-29",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 23000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:congresso-internacional-de-odontologia-de-sao-paulo-2027-01-27-3550308",
   "titulo": "Congresso Internacional de Odontologia de São Paulo · 27/01/2027 a 30/01/2027 · Expo Center Norte, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27853,6 +27833,24 @@
   "detectadoEm": "2026-12-30T01:12:03.335753+00:00",
   "tags": [
    "kpop",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon do amago rave on nos palacetes da se em sao paulo",
+  "titulo": "Réveillon do Âmago: Rave On nos Palacetes da Sé em São Paulo",
+  "fonte": "topingressos.com.br",
+  "fonteUrl": "https://topingressos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JaHAzaE9YaFVHLXFYdk9RX0FPOWw1TFI2dzhXWDgtZV9yWDA3OW9rd1MwYmp0bERwX0dqdlpkOEdwZGIzZlhxLTJqUk9BLWQ2U3NJTDh2RHhVZ0RzTFdiR05SUXNPTFJQUmJj?oc=5",
+  "publicado": "2026-12-30T01:09:33+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival música eletrônica São Paulo 2027",
+  "detectadoEm": "2026-12-30T01:53:09.644089+00:00",
+  "tags": [
+   "eletronica",
+   "reveillon",
    "l-capital"
   ],
   "enviado": false
