@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:nt-expo-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): NT Expo (19/10 a 21/10) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/nt-expo-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "NT Expo",
-   "inicio": "2027-10-19",
-   "fim": "2027-10-21",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira",
-   "participantes": 5000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:salao-internacional-do-automovel-de-sao-paulo-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Salão Internacional do Automóvel de São Paulo (30/10 a 07/11) · Distrito Anhembi",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27773,6 +27753,26 @@
    "f-venda",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "edi rock no sesc guarulhos data e ingressos",
+  "titulo": "Edi Rock no Sesc Guarulhos: data e ingressos",
+  "fonte": "Rap Mídia",
+  "fonteUrl": "https://rapmidia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nekEzaU1VLWNuVEVfWE1fU3R6Yk5IaEdONjhBS25ybGRVaDRzOUU5RFVLZERTOG81YWsxRVBodjBIOXlqd3RRc1JMQXBDNS01cVBjb1RxUEM3SURzUHdFMFE5RFJqWlVLTG5vUWln?oc=5",
+  "publicado": "2026-12-30T18:58:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Virada Cultural 2027",
+  "detectadoEm": "2026-12-30T19:02:17.179290+00:00",
+  "anuncio": true,
+  "tags": [
+   "rock",
+   "sesc",
+   "f-venda",
+   "l-grandesp"
   ],
   "enviado": false
  }
