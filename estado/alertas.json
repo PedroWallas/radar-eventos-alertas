@@ -1,30 +1,5 @@
 [
  {
-  "id": "agenda:ney-matogrosso-tour-85-anos-de-ousadia-2027-01-30-3550308",
-  "titulo": "Ney Matogrosso: Tour 85 anos de Ousadia · 30/01/2027 · Nubank Parque, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/ney-matogrosso-tour-85-anos-de-ousadia-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Evento novo na agenda",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.670203+00:00",
-  "evento": {
-   "nome": "Ney Matogrosso: Tour 85 anos de Ousadia",
-   "inicio": "2027-01-30",
-   "fim": "2027-01-30",
-   "local": "Nubank Parque",
-   "tipo": "Show",
-   "participantes": 50000
-  },
-  "tags": [
-   "pop-br",
-   "parques",
-   "l-allianz"
-  ],
-  "enviado": true
- },
- {
   "id": "agenda:karol-g-2027-02-12-3550308",
   "titulo": "Karol G · 12/02/2027 · Mercado Livre Arena Pacaembu, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27823,6 +27798,23 @@
    "f-extra",
    "inauguracao",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "programa silvio santos abre 2027 relembrando especial de 50 anos do qual e a mus",
+  "titulo": "Programa Silvio Santos abre 2027 relembrando especial de 50 anos do “Qual é a Música” e Luiza Brunet e Laura Muller no “Jogo das 3 Pistas”",
+  "fonte": "Howl.Link",
+  "fonteUrl": "https://t.co",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE80bm9TbEhqOHJCemNkZXRfZVFVR05OcGk5ZnNiMjFNdVhnSUZLMjRNYXJZQThLSkU3Ynlj?oc=5",
+  "publicado": "2026-12-30T14:01:22+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-30T14:12:44.431494+00:00",
+  "tags": [
+   "l-santos",
+   "outros"
   ],
   "enviado": false
  }
