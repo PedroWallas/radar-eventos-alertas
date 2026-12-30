@@ -1,29 +1,5 @@
 [
  {
-  "id": "agenda:veigh-e-hariel-2027-01-23-3550308",
-  "titulo": "Veigh e Hariel · 23/01/2027 · Terra SP, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/veigh-e-hariel-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Evento novo na agenda",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.629557+00:00",
-  "evento": {
-   "nome": "Veigh e Hariel",
-   "inicio": "2027-01-23",
-   "fim": "2027-01-23",
-   "local": "Terra SP",
-   "tipo": "Show",
-   "participantes": 4000
-  },
-  "tags": [
-   "rap",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "agenda:israel-e-rodolffo-2027-01-29-3550308",
   "titulo": "Israel e Rodolffo · 29/01/2027 · Terra SP, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27833,6 +27809,23 @@
    "falha",
    "chuva",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "flamengo estreia na copa sao paulo de futebol junior na proxima segunda feira",
+  "titulo": "Flamengo estreia na Copa São Paulo de Futebol Júnior na próxima segunda-feira",
+  "fonte": "Guarulhos em Destaque",
+  "fonteUrl": "https://guarulhosemdestaque.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWkg5NWJfV1prbEtZYzFZU0NpS0lfeVFGRkpkSHlkRjA0UGI3QTcyc0ZDNTlhR3ljcE8zWVVsbjBjQXB3aWR4emRUY25Rbi0tSkpDMFVhQkY3amlZUTFZRmZreE5HQnJhaURQVV9aNHZGSS1oTGRyeWhtQ3F5UmdreC1naGJndnFmNmVCRDU5RF9kbHl1QWhJOWFva1hyemRzV3VVMHVpVHAwZVcxb1Q0ZlhuNzF0aVdhanl3dWpxOV9YQQ?oc=5",
+  "publicado": "2026-12-30T12:36:19+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2026-12-30T12:41:30.751642+00:00",
+  "tags": [
+   "futebol",
+   "l-capital"
   ],
   "enviado": false
  }
