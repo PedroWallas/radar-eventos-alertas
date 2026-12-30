@@ -1,44 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:e-squadria-show-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): E-squadria Show* (08/09 a 11/09) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/e-squadria-show-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "E-squadria Show*",
-   "inicio": "2027-09-08",
-   "fim": "2027-09-11",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:victam-latam-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): VICTAM LatAm* (14/09 a 16/09) · Expo Center Norte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/victam-latam-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "VICTAM LatAm*",
-   "inicio": "2027-09-14",
-   "fim": "2027-09-16",
-   "local": "Expo Center Norte",
-   "tipo": "Feira",
-   "participantes": 5000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:grapas-latam-2027",
   "titulo": "Visite São Paulo (calendário de eventos): GRAPAS LatAm * (14/09 a 16/09) · Expo Center Norte",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27751,6 +27712,41 @@
   "tags": [
    "gratuito",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "natal autoriza r 25 mil em tres shows para a festa de santos reis de 2027",
+  "titulo": "Natal autoriza R$ 25 mil em três shows para a Festa de Santos Reis de 2027",
+  "fonte": "Portal N10",
+  "fonteUrl": "https://portaln10.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUkd5S1M5NEZsVzlLS2hvR0dnS3ZRV2JSMnc5bTJmNkdtaGhvNjV2VDdYczNnZE9yck9IZEhfZ3A2YnpUZlJ3TmEwZU9yenJrd1d0NE4tellOVEhsVEhsdEtnNllYaV90NDhaX3BZNmdvYUFEQTU0VFVDQllxTGhRYng0LWp5NEMwUV9oZ0xScllKZw?oc=5",
+  "publicado": "2026-12-30T22:40:24+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-30T23:21:33.834706+00:00",
+  "tags": [
+   "natal",
+   "l-santos",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "braganca paulista promove reveillon 2027 com shows de samba e pagode",
+  "titulo": "Bragança Paulista promove Réveillon 2027 com shows de samba e pagode",
+  "fonte": "Guarulhos Online",
+  "fonteUrl": "https://www.guarulhosonline.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTi1rVDJtSW1yVlM3N25kekFGVTQ1QkJiNDRRWHB6LVJDa2Q2LXU4Zzg1Z0FvdllsQS1Tb1p4dTNBNzdfOUZFZ0VRUGdQMy1qTTRyTWN0WE0wMjc5ei1zRGNHWUNSc3JWZHFJVV9SdEdDZFlhWmNMR2M2NFFQUDFKQzNnaWotQ25peGRfUkJ3RDU2VFdYYXBZZ2hZWHdkdDhNcS1HTGhvZ9IBrAFBVV95cUxOUmI4bUcxbk52V3VsWHdoZURtaWpScEx5RUlkbUVkX2N0dTU1cG9kbkE2Q1pEQzFpTFhzZWxQdXA1UkIwWS1fTGhCUF9qd2dIaUZEUFVFeHBuXzZvbWFjd291ZXd6R1N4SGJzRFpvVGtobG5zbHZqdnA4N1ZmS1M3Z3RhUXRBSlIzVkw5NUVlcTNGTTNnWXA4YmE4LTlSUEJQenFld2F6RFlvVDBB?oc=5",
+  "publicado": "2026-12-30T21:56:20+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Guarulhos 2027",
+  "detectadoEm": "2026-12-30T23:21:40.357677+00:00",
+  "tags": [
+   "samba",
+   "reveillon"
   ],
   "enviado": false
  }
