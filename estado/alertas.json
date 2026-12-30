@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:grapas-latam-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): GRAPAS LatAm * (14/09 a 16/09) · Expo Center Norte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/grapas-latam-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "GRAPAS LatAm *",
-   "inicio": "2027-09-14",
-   "fim": "2027-09-16",
-   "local": "Expo Center Norte",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:feed-formulation-latin-america-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Feed Formulation Latin America* (14/09 a 16/09) · Expo Center Norte",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27747,6 +27728,24 @@
   "tags": [
    "samba",
    "reveillon"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "xuxa leva nave voadora a fonte nova em 2027 veja valores dos ingressos para salv",
+  "titulo": "Xuxa leva nave voadora à Fonte Nova em 2027; veja valores dos ingressos para Salvador",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc09yb1YyRUtkX3hYYm9FRi14MG9LTDJOdjJGeGk0U3YwdXpFYkdCVzFvc2JOZER5M1ZuSXRHelpjQzg4TjIzdnNkMEFOTGJ0Z0hDWVBrWFJoR2hYdWN1UU9sTWJpaDB0ZTNLT3NkVzBOUXA4VUl1OEdoX3RpSmxyelFOelg5bHFuZUc1SllOdUZTTzVRM1dkZENaQktScmo4bVlZWVc2NG8wUl9OOVE?oc=5",
+  "publicado": "2026-12-30T23:21:43+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-30T23:43:45.202363+00:00",
+  "artista": "Xuxa",
+  "tags": [
+   "pop-br",
+   "f-venda"
   ],
   "enviado": false
  }
