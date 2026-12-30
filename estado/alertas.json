@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:feira-nacional-da-industria-de-joias-relogios-e-afins-2027-02-15-3550308",
-  "titulo": "Feira Nacional da Indústria De Joias, Relógios e Afins · 15/02/2027 a 18/02/2027 · Transamerica Expo Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-nacional-da-industria-de-joias-relogios-e-afins-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.709234+00:00",
-  "evento": {
-   "nome": "Feira Nacional da Indústria De Joias, Relógios e Afins",
-   "inicio": "2027-02-15",
-   "fim": "2027-02-18",
-   "local": "Transamerica Expo Center",
-   "tipo": "Feira",
-   "participantes": 14000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:p3c-ppps-e-concessoes-2027-2027-02-16-3550308",
   "titulo": "P3C | PPPs e Concessões 2027 · 16/02/2027 a 17/02/2027 · Centro de Convenções Frei Caneca, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27846,6 +27826,25 @@
   "tags": [
    "reveillon",
    "l-paulista"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "o 01 do funk vem ai bombar anuncia show de ryan sp em sao carlos sao carlos no t",
+  "titulo": "O 01 DO FUNK VEM AÍ: Bombar anuncia show de Ryan SP em São Carlos - São Carlos no Toque",
+  "fonte": "São Carlos no Toque",
+  "fonteUrl": "https://saocarlosnotoque.com",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbVBWQmdsRldnd2I1VVo2WUEyZWhkN0EtdnphUENhVHp0dXNMNlFyTldoT1lFT1hDMDlseUdWZm5ONnZPYTNqWnNEOVl1UGNMNGhDdExtVHpNOTZPZjBoSXhsWk92VDVNZUJtTmZ2NkRoLTZQR2pwQkM2SEx1U2tPYXRXem5VQjRscnpZWjEyeWp2TWtSVFlZM2RR0gGfAUFVX3lxTE14UTQ3MXluZ0JEeVctRllvbVFLcTRPUlduUWFFUUxrdGxWdEJWYnNRRXlwWExkWlp0ZGdGa09ybGNpOXRKZFVTS0VNSUJqTlZmR3R3djFjU3ZPUXVvZTdaLV9QOUp2Zmo3YjlGY2YtaHo0WUliWmxmTjJSY01YRFJhTVdQanFObllneWxkY194cDVydGduN3ViZS0tSzlhTQ?oc=5",
+  "publicado": "2026-12-30T00:38:57+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "anuncia show em São Paulo",
+  "detectadoEm": "2026-12-30T05:50:58.494238+00:00",
+  "anuncio": true,
+  "tags": [
+   "funk",
+   "f-anuncio",
+   "l-capital"
   ],
   "enviado": false
  }
