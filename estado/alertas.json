@@ -1,29 +1,5 @@
 [
  {
-  "id": "agenda:karol-g-2027-02-12-3550308",
-  "titulo": "Karol G · 12/02/2027 · Mercado Livre Arena Pacaembu, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/karol-g-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Evento novo na agenda",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.682647+00:00",
-  "evento": {
-   "nome": "Karol G",
-   "inicio": "2027-02-12",
-   "fim": "2027-02-12",
-   "local": "Mercado Livre Arena Pacaembu",
-   "tipo": "Show",
-   "participantes": 27093
-  },
-  "tags": [
-   "pop-inter",
-   "l-pacaembu"
-  ],
-  "enviado": true
- },
- {
   "id": "agenda:semana-de-design-2027-02-18-3550308",
   "titulo": "Semana de Design · 18/02/2027 a 28/02/2027 · Diversos locais da cidade, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27815,6 +27791,24 @@
   "tags": [
    "l-santos",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "claudia leitte recebe carlinhos brown e tomate em ensaio de verao em salvador ve",
+  "titulo": "Claudia Leitte recebe Carlinhos Brown e Tomate em ensaio de verão em Salvador; veja data e ingressos",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaHNucGFxa2xHTlZEWno1Z0szTWFZc1F3bVYwSnJ3YWNYcFN0bGtFMHdoR1JnbEVUZU5BbmlFREtEa08waWRzMkY0cTlic3Y0cFRuYXpfY180S1lCVklscjhpY054aHdzQjFabHhmMkhmbkZOa05xRHJ0amRiV1hnNDhrNGxBMllTS3FyV2U3Sy1ZUlVSbmk1NG1tb1c1ZTVRWUZndDB2UGJrOFdlX2Z0WVRTeXA5aGdGeG5JelZmM0xjQQ?oc=5",
+  "publicado": "2026-12-30T14:55:27+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Claudia Leitte\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-30T15:23:10.634591+00:00",
+  "artista": "Claudia Leitte",
+  "tags": [
+   "nordeste",
+   "f-venda"
   ],
   "enviado": false
  }
