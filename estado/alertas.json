@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:congresso-internacional-de-odontologia-de-sao-paulo-2027-01-27-3550308",
-  "titulo": "Congresso Internacional de Odontologia de São Paulo · 27/01/2027 a 30/01/2027 · Expo Center Norte, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/congresso-internacional-de-odontologia-de-sao-paulo-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.655408+00:00",
-  "evento": {
-   "nome": "Congresso Internacional de Odontologia de São Paulo",
-   "inicio": "2027-01-27",
-   "fim": "2027-01-30",
-   "local": "Expo Center Norte",
-   "tipo": "Congresso",
-   "participantes": 80000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:desfiles-das-escolas-de-samba-de-sao-paulo-2027-02-05-3550308",
   "titulo": "Desfiles das Escolas de Samba de São Paulo · 05/02/2027 a 07/02/2027 · Distrito Anhembi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27852,6 +27832,23 @@
    "eletronica",
    "reveillon",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "peixonauta tem exibicao gratuita em biblioteca de sorocaba nesta quarta feira po",
+  "titulo": "'Peixonauta' tem exibição gratuita em biblioteca de Sorocaba nesta quarta-feira - PORQUE - O Jornalismo que faltava",
+  "fonte": "portalporque.com.br",
+  "fonteUrl": "https://www.portalporque.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzl0cGI5Zk41ZEhzeEZNRHZsbm1vMnl4SnQ1Z09tVUdBX1NfeFVocmY1Qjh1bE9sWWFVbjVUN08tRGtGRjRmT09OQm9wMnVsU2MzdXpJbUs3c3BKNTk0bTI4NC1MSmVXZmRfRV9VeUoyY09GVVpzR1I4bE4xS3U1UW4tUVVBbWpORU4zdTNxcklyMTFDSDJWam5Qa19BWmdEaGNIQ205ZjZrTldIc3lDZk1KMWIzSVQzVmc?oc=5",
+  "publicado": "2026-12-29T22:45:45+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-30T02:40:40.650723+00:00",
+  "tags": [
+   "gratuito",
+   "l-interior"
   ],
   "enviado": false
  }
