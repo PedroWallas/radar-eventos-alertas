@@ -1,53 +1,5 @@
 [
  {
-  "id": "agenda:semana-de-design-2027-02-18-3550308",
-  "titulo": "Semana de Design · 18/02/2027 a 28/02/2027 · Diversos locais da cidade, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/semana-de-design-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Evento novo na agenda",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.722998+00:00",
-  "evento": {
-   "nome": "Semana de Design",
-   "inicio": "2027-02-18",
-   "fim": "2027-02-28",
-   "local": "Diversos locais da cidade",
-   "tipo": "Semana",
-   "participantes": 100000
-  },
-  "tags": [
-   "l-capital",
-   "outros"
-  ],
-  "enviado": true
- },
- {
-  "id": "agenda:placebo-2027-02-20-3550308",
-  "titulo": "Placebo · 20/02/2027 · Suhai Music Hall, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/placebo-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Evento novo na agenda",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.740723+00:00",
-  "evento": {
-   "nome": "Placebo",
-   "inicio": "2027-02-20",
-   "fim": "2027-02-20",
-   "local": "Suhai Music Hall",
-   "tipo": "Show",
-   "participantes": 9000
-  },
-  "tags": [
-   "rock",
-   "l-suhai"
-  ],
-  "enviado": true
- },
- {
   "id": "agenda:stranger-con-3-2027-02-21-3550308",
   "titulo": "Stranger Con 3 · 21/02/2027 · Holiday Inn Parque Anhembi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27809,6 +27761,39 @@
   "tags": [
    "nordeste",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "festa da uva tera shows de drones brindes ao por do sol e ate cortejo das mascar",
+  "titulo": "Festa da Uva terá shows de drones, brindes ao pôr do sol e até cortejo das máscaras na programação cultural",
+  "fonte": "Prefeitura de Jundiaí",
+  "fonteUrl": "https://jundiai.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdWktNjVSeXE1aU1LTGVsTFItYTRyQWJBeUIxZkp3WThGYV9VU1JzQ1hjMmtQdmpaWFBEY2lzN3hUSUtBLWhUY2NSaVR6OUo0VFp4NVdkNWV1ZVpCMG5EZWxkZDI3dmpUMTQ5ZWJqRm5zemk4NmltbUxyRmk0YWk3UGQ2UFRuZ0ctMFVTb2F6ZmZUNXhhLU4za2M1Y05WNlltejBzemdOVWRkWF8yU21fdHZOd0pNRHBERzM4dnd1ZGZvd3JpVG4xUVhnQVNudUdUbUE1dzF2VWlMOFFfdjdwNmJlT2xaX0kw?oc=5",
+  "publicado": "2026-12-30T14:14:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Jundiaí 2027",
+  "detectadoEm": "2026-12-30T15:51:35.172270+00:00",
+  "tags": [
+   "f-guia",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "abono salarial prazo para saque termina nesta quarta feira",
+  "titulo": "Abono salarial: prazo para saque termina nesta quarta-feira",
+  "fonte": "Hora Campinas",
+  "fonteUrl": "https://horacampinas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMkx1R2pidFgyM3RfSnZjOU0wTXk5cmpILUpxcXR5bExTMFk2N3RUeEdsV2hBUHVNQWJIbmROaEZ2QlBIXzU0UXhNSGwyZmdVWF9YRnJxbnRYN29fV0dhYkR1VGhWcXlENVp3UUNtOGIyWW1BT1hIVkJRaWZpZnhwdUlwRS1WdnJLODZTbXpFNzY?oc=5",
+  "publicado": "2026-12-30T14:15:22+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios Campinas 2027",
+  "detectadoEm": "2026-12-30T15:51:53.937839+00:00",
+  "tags": [
+   "outros"
   ],
   "enviado": false
  }
