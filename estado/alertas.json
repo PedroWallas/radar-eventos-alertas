@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:desfiles-das-escolas-de-samba-de-sao-paulo-2027-02-05-3550308",
-  "titulo": "Desfiles das Escolas de Samba de São Paulo · 05/02/2027 a 07/02/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/desfiles-das-escolas-de-samba-de-sao-paulo-2027/",
-  "publicado": "2026-12-09T15:22:13+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T15:32:01.677367+00:00",
-  "evento": {
-   "nome": "Desfiles das Escolas de Samba de São Paulo",
-   "inicio": "2027-02-05",
-   "fim": "2027-02-07",
-   "local": "Distrito Anhembi",
-   "tipo": "Desfile",
-   "participantes": 223000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:six-invitational-2027-2027-02-12-3550308",
   "titulo": "Six Invitational 2027 · 12/02/2027 a 14/02/2027 · Suhai Music Hall, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27849,6 +27829,27 @@
   "tags": [
    "gratuito",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "espetaculo de bluey volta a sao paulo em janeiro saiba como comprar ingressos",
+  "titulo": "Espetáculo de 'Bluey' volta a São Paulo em janeiro; saiba como comprar ingressos",
+  "fonte": "Guia Folha",
+  "fonteUrl": "https://guia.folha.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdVJpazlEZHg1Y2R5Q1hHQ01RRmVUeHkxTWVreXkzTUpuS1RVV1dGWUJ3Z3V4Q3NGZ3duRlAzT3U0YWVzQlpDTW41YnRBSG11aFhWTXQ1ek5XRV80U0xia0VtUjQwRFBFQlBtS1dwdFpMU3plN2gzcE43UkhmYmtMaWktV2lTQ1NHZFhOT1R0TXk1alhWQTJVYi1Qd1pCV25RN2xpVmVPS25ZeWNLWENxdl96LTFad1k0WXZJcFlldjN4czFGVFZUYQ?oc=5",
+  "publicado": "2026-12-30T02:00:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-30T02:51:56.141265+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.reporterpb.com.br/noticia-extra/2026/12/29/espetaculo-de-bluey-volta-a-sao-paulo-em-janeiro-saiba-como-comprar-ingressos/154544.html",
+  "tags": [
+   "teatro",
+   "infantil",
+   "f-venda",
+   "l-capital"
   ],
   "enviado": false
  }
