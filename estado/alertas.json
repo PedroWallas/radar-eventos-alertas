@@ -1,24 +1,5 @@
 [
  {
-  "id": "xuxa desembarca turne o ultimo voo da nave em salvador",
-  "titulo": "Xuxa desembarca turnê “O Último Voo da Nave” em Salvador",
-  "fonte": "A TARDE",
-  "fonteUrl": "https://atarde.com.br",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWVoydUx1dFdCekxIWjkwQTA1OEw4WmctU1ZGZzB2MlRTYkFlaTRmaTFfVmE2bHVuOHNERFdNS0dZWDFQaVZaUmpvODBUcG9JSE9NT25ZWnZMcDhJT3ZHb2lRYXlSNmdwYWZSbG9ocmxIeXNrS1BMbDJnNG9jVHVhTUhUeVVpM3hZU2ZlZUlsMnJ2cVhjTnfSAZ4BQVVfeXFMTmg5Qzd5TWlVY09DZDVBclJsUFRpNGxPSTdvREw1QjQ3bEE4aU16R2dSSTlJQi1xSHBuekpBSnRSQUtQVnNjQ1VUalRLWU4xYkJtNWZpUU13TFFiaENlcHFIMHVab25kWUVTWmhLRG0yUFVJcW1panUxVGZqN05zSW1lTFFQdTFPd19COWhpNW1yN2U4TW04ZW5SOHdJSVE?oc=5",
-  "publicado": "2026-12-09T16:00:07+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-09T16:52:18.669958+00:00",
-  "artista": "Xuxa",
-  "tags": [
-   "pop-br",
-   "aeroporto",
-   "f-anuncio"
-  ],
-  "enviado": true
- },
- {
   "id": "e falso que shows de sandy junior foram cancelados por falta de publico lupa",
   "titulo": "É falso que shows de Sandy & Junior foram cancelados por falta de público • Lupa",
   "fonte": "Agência Lupa",
@@ -27723,6 +27704,23 @@
    "classica",
    "f-anuncio",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo tera alivio do calor no primeiro dia de 2027 veja a previsao do tempo ",
+  "titulo": "São Paulo terá alívio do calor no primeiro dia de 2027; veja a previsão do tempo para esta sexta-feira",
+  "fonte": "VEJA",
+  "fonteUrl": "https://veja.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUl80ZkVfS3Q1T1JTdTM4VDlpRjhpajJNQlB5QmExU1RpNzl5OHBMU3RsdTJENVdLRXBRVlI1MFdHZmxTZ2xybVM5cjZ2cDFNMUlTUFliQVFaeXNUSmJtUlo3bF9qWkJCNzlQMmE2M2tWRzZXSDQ3a2cyT0JsUGlzWUZ6Rm9lekt2T3gwR3VCNElWTTRFRkliWUJqNldzTjNNUnE3QUJ6QlNFWkdqaGxuTzNvaGYwRnBveTRHX3NMQ0ROWVdNWHFmaUdIU2dFakQwQkM0c19aV2c?oc=5",
+  "publicado": "2026-12-31T19:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "calendário de eventos São Paulo 2027",
+  "detectadoEm": "2026-12-31T19:11:46.753591+00:00",
+  "tags": [
+   "calor-frio",
+   "l-capital"
   ],
   "enviado": false
  }
