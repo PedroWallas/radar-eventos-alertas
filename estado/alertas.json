@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feira-e-congresso-internacional-focado-em-embalagens-industriais-etiquetas-e-rastreamento-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira e Congresso Internacional Focado em Embalagens Industriais, Etiquetas e Rastreamento* (28/09 a 30/09) · Expo Center Norte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-e-congresso-internacional-focado-em-embalagens-industriais-etiquetas-e-rastreamento-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Feira e Congresso Internacional Focado em Embalagens Industriais, Etiquetas e Rastreamento*",
-   "inicio": "2027-09-28",
-   "fim": "2027-09-30",
-   "local": "Expo Center Norte",
-   "tipo": "Exposição"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:yakult-international-symposium-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Yakult International Symposium (02/09 a 03/09) · InterContinental São Paulo",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27748,6 +27729,23 @@
    "f-venda",
    "f-guia",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "musica a beira mar festival sol som anima dois finais de semana em ilhabela",
+  "titulo": "Música à beira-mar: Festival Sol & Som anima dois finais de semana em Ilhabela",
+  "fonte": "Tamoios News",
+  "fonteUrl": "https://tamoiosnews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzNQc1d4QUhySVJ3M3VIel9pODk1NXNWZUlxS3h4eWU3X3p5cElEWE1zQ2JQSTl3clNyZEl6SzJPNVBGRmE3ZTdMNy1yQnh0N0Q1ck41dmR2V0tnZzBzdkY1b0JpdlgzMkpwOExJd25IT3FzWXotQWxRX1hPcGJGajFXMkJGYUU4SjJULUJMVGVnRzcwZEhzbnJFUmNwYTRGdngzN3h3?oc=5",
+  "publicado": "2026-12-30T16:00:47+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival Ilhabela São Sebastião 2027",
+  "detectadoEm": "2026-12-31T01:52:15.988021+00:00",
+  "tags": [
+   "festival-musica",
+   "l-santos"
   ],
   "enviado": false
  }
