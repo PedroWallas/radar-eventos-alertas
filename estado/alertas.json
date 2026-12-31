@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:lean-summit-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Lean Summit (28/09 a 29/09) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/lean-summit-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Lean Summit",
-   "inicio": "2027-09-28",
-   "fim": "2027-09-29",
-   "local": "Distrito Anhembi",
-   "tipo": "Congresso",
-   "participantes": 2000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:encontro-internacional-textil-de-moda-e-negocios-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Encontro Internacional Têxtil, de Moda e Negócios (21/09 a 23/09) · Expo Center Norte",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27726,8 +27706,7 @@
    "pop-br",
    "the-town"
   ],
-  "enviado": false,
-  "naFila": true
+  "enviado": true
  },
  {
   "id": "shows gratis na praia ilhabela recebe 1o festival sol e som em janeiro",
@@ -27744,6 +27723,25 @@
    "show-gratis",
    "festival-musica",
    "gratuito",
+   "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "verao 360 caraguatatuba 2027 shows gratis e programacao",
+  "titulo": "Verão 360 Caraguatatuba 2027: shows grátis e programação",
+  "fonte": "Metrovale Notícias",
+  "fonteUrl": "https://metrovalenoticias.com.br",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZEZYaDB1UjN6bkU2T3JDYzBwME5sN2MtMUQ3R3dmcEp3cEZkeFZ5cnAwcllaLXQ4NmdWa0lIQkp5X3pZMnFrcFNtT1YtWVRkLTJMZ2FpMXNpUVFWelhoUnMtQWFWOEw3dEw2RnZLQ2JGQUVrV0sycFVFNDBaeWNZZjcxZEI3RGdpdktOc3FabWpZSlFVdnJCYjhabjQ1VHp2TGtaUVVpdzVoRW02NjdDQzNB?oc=5",
+  "publicado": "2026-12-31T10:23:45+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São José dos Campos 2027",
+  "detectadoEm": "2026-12-31T11:02:26.493935+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "f-guia",
    "l-santos"
   ],
   "enviado": false
