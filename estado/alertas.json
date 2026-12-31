@@ -1,45 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:concrete-show-south-america-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Concrete Show South America (17/08 a 19/08) · São Paulo Expo Exhibition & Convention Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/concrete-show-south-america-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Concrete Show South America",
-   "inicio": "2027-08-17",
-   "fim": "2027-08-19",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira e Congresso",
-   "participantes": 26000
-  },
-  "enviado": false
- },
- {
-  "id": "fonte:visitesp:intersolar-south-america-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Intersolar South America* (24/08 a 26/08) · Expo Center Norte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/intersolar-south-america-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Intersolar South America*",
-   "inicio": "2027-08-24",
-   "fim": "2027-08-26",
-   "local": "Expo Center Norte",
-   "tipo": "Feira e Congresso",
-   "participantes": 58000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:congresso-andav-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Congresso ANDAV (03/08 a 05/08) · Transamerica Expo Center",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27732,6 +27692,44 @@
    "f-guia",
    "show-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "shows imperdiveis confirmados para 2027 no brasil",
+  "titulo": "Shows imperdíveis confirmados para 2027 no Brasil",
+  "fonte": "Estadão",
+  "fonteUrl": "https://www.estadao.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSlhicW1NQVptTllvT1YyanVLQnZtLWkzODV5U0RNVjFETl9KY3VVNFpwLS1nTzh1UmxiSl9jOWotUUhmWVZNbXFhWkhxbmxzRVgzWU5DUU1yNC1VNURRTThHd1J5TDRrdWJOOVZId2J3TWZ4SVVRNUJRS2FWQ1BZWHN1WXpmRkVPTXM3NnRGWHFjR3kwcU5Ta0dqYzRpNlRwQ3htVHZzTklRT3docmp4bVg5bS13cDhMdVc0RUNXNlhzSldJWHlhYWphUHVSQlFGdjRr?oc=5",
+  "publicado": "2026-12-31T13:15:59+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "show MorumBIS 2027",
+  "detectadoEm": "2026-12-31T13:51:19.831372+00:00",
+  "anuncio": true,
+  "linkReal": "https://www.estadao.com.br/cultura/musica/bon-jovi-u2-sandy-e-junior-e-mais-os-shows-imperdiveis-confirmados-para-2027-no-brasil/",
+  "tags": [
+   "f-anuncio",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "agenda viva sp supera 780 mil acessos e oferece ingressos",
+  "titulo": "Agenda Viva SP supera 780 mil acessos e oferece ingressos",
+  "fonte": "Portal ABC do ABC",
+  "fonteUrl": "https://www.abcdoabc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LNlpnZHdRSk81TzVocUNYX1hpZDVaUk0yaW1YRzR3b3QwZklXcEk3WENrMVZUYXVMTWJvcTVwNXZyOXFEQXZSanNPNTM3MWVjX2VpWUtGcjktbmdwNGJ2LUZKUDhsanhESlFTVGpPdWpPTVhjR09QSw?oc=5",
+  "publicado": "2026-12-31T12:50:46+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-31T13:52:08.712633+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
