@@ -1,22 +1,5 @@
 [
  {
-  "id": "shows e festas para curtir em sao paulo de 11 a 13 de dezembro",
-  "titulo": "Shows e festas para curtir em São Paulo de 11 a 13 de dezembro",
-  "fonte": "Viva a Cidade",
-  "fonteUrl": "https://vivaacidadenews.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHFIN2l0WFVLU25iRHJYcHJXTXNZaW9nS09SazZhLWV0N3M5dktEeGxEZTRtNWxmdHVUWUpxaHczVW9MZmpoUkhiRkM4UnZ0Q0ZLVEtpLURKdi1XMGVKQWQ5VlpKSUVfbHRxUmg4R0tqdTN2NC1CcUV1RTVWX2NMR3ZKSjlMakNwZWJ3QlAydUJuSThLNUZjSEhOdG9FTnZsSmZ3TXVScHBXTS1CMWNVWmxvX1RaZndoeTFzZDIyUQ?oc=5",
-  "publicado": "2026-12-09T14:05:30+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show São Bernardo do Campo 2027",
-  "detectadoEm": "2026-12-09T16:31:27.211332+00:00",
-  "tags": [
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "sandy e junior batem recorde historico e esgotam oito shows em sao paulo veja on",
   "titulo": "Sandy e Junior batem recorde histórico e esgotam oito shows em São Paulo: veja onde ainda há ingressos",
   "fonte": "Banda B",
@@ -27726,6 +27709,23 @@
    "reveillon",
    "l-interior",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "run nicolas run nove dias apos se tornar pai pela primeira vez nicolas prattes c",
+  "titulo": "Run, Nicolas, Run! 🏃🏻 Nove dias após se tornar pai pela primeira vez, Nicolas Prattes completou sua primeira Corrida Internacional de São Silvestre, nesta quinta-feira (31), em São Paulo. Praticante de corridas de rua, o ator, de 29 anos, encarou o calorzão",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13ellMRzJTX0FvVlNLM3puM0VqUHhiNWNlX2h3ZXNMb0cwQTVXLWNXSXJfQzZLaUMtcXNmTUt4QzdGRmJmeHljbl9Pd1FkamlqcUZvZUZR?oc=5",
+  "publicado": "2026-12-31T16:49:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "maratona São Paulo 2027",
+  "detectadoEm": "2026-12-31T17:02:30.434649+00:00",
+  "tags": [
+   "corrida",
+   "l-capital"
   ],
   "enviado": false
  }
