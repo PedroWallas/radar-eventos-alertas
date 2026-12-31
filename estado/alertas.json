@@ -1,23 +1,5 @@
 [
  {
-  "id": "xuxa confirma show em salvador na turne de despedida da nave veja data e vendas",
-  "titulo": "Xuxa confirma show em Salvador na turnê de despedida da nave; veja data e vendas",
-  "fonte": "Jornal Correio",
-  "fonteUrl": "https://www.correio24horas.com.br",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ2tVaEZyQ3ZHTW44LUNqZmNLRjFJWDU4QVBuNkNZUmprLUhQREppQ05DQzAweEZ1c3VSMVQzcmJuWW1MSjhaRW1JeFd4aHNXVmtJaUdwa2RaT1ZHcGZPWl8yZnlzS1N1T204NWs4VWhoNlR6dm1vZnZzYzJOVl9SZC0xSkgxcFUydTByZWFjYmlSVFFYblF0OUdFVUxBVmJxWUlsMHhyUU1SQ29wTzl5OEZnb0lFLVo2eENCZlFSS0g4VnFZ?oc=5",
-  "publicado": "2026-12-09T16:19:15+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-09T16:52:18.669292+00:00",
-  "artista": "Xuxa",
-  "tags": [
-   "pop-br",
-   "f-anuncio"
-  ],
-  "enviado": true
- },
- {
   "id": "xuxa anuncia show da turne de despedida em salvador saiba como comprar ingressos",
   "titulo": "Xuxa anuncia show da turnê de despedida em Salvador; saiba como comprar ingressos",
   "fonte": "Aratu On",
@@ -27722,6 +27704,25 @@
   "tags": [
    "tributo",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sem show da virada promovido pela prefeitura aparecida do taboado tera opcoes de",
+  "titulo": "Sem show da virada promovido pela Prefeitura, Aparecida do Taboado terá opções de lazer, música e gastronomia no Réveillon e primeiro fim de semana de 2027",
+  "fonte": "Costa Leste News",
+  "fonteUrl": "https://costalestenews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPRkt2bUluU0FBQWhjZWd4bmNkYW9LX1JRNVA0Y0w5WU5ONmp6Q1QyLVhtZVpzZ1BQVVNmX0VKU0ZOUFpJWVl5bU5iY2ViZmNmYVdPTWJUVkpfWnRWNTY4QVVwZXg5ZXczd2dGdlhYeTMzOFhmZFNfZU9PYVNWVHNPTjg2MXVIYUl2QS1wUUhXbWpGZFlwUUFTWHBKbjFKMXl4U0dBRGk5azB5NWtiN19NZFFmSHhyQjFTTEhjdlp5VVVFX2pzTmtqaGg1dDVZVllCMWpZamg5MUNFVDVpZGtoYXJ5eVV6UUVQeU1ib3YxNGxJdE15MlFxQ3FxQ28yNGlYSnpKZVF1WWUxOFRCclNERWRn?oc=5",
+  "publicado": "2026-12-31T15:40:06+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "anuncia turnê no Brasil 2027",
+  "detectadoEm": "2026-12-31T18:02:14.923316+00:00",
+  "tags": [
+   "restaurantes",
+   "reveillon",
+   "prefeitura",
+   "show-outros"
   ],
   "enviado": false
  }
