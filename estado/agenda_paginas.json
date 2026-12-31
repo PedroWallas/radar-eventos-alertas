@@ -2494,7 +2494,7 @@
 "url":"https://www.even3.com.br/1-congresso-nacional-de-neurociencia-para-familias-774764/"
 }
 ],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:1-convencao-de-valorizacao-profissional-farmaceutica-e-academica-da-afasp-pa-810948":{
 "e":[],
@@ -2919,7 +2919,7 @@
 },
 "e3:10-encontro-nacional-de-aprendizagem-significativa-a29a0d59-d69c-4bfc-be38-89c0366de080-776104":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:10-jornada-paraibana-de-cirurgia-plastica-812406":{
 "e":[],
@@ -3313,7 +3313,7 @@
 "url":"https://www.even3.com.br/18seminariobiblitecaviva-767255/"
 }
 ],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:19364503089-817583":{
 "e":[],
@@ -4104,7 +4104,7 @@
 },
 "e3:3-congresso-internacional-do-grupo-ellae-760217":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:3-corrida-de-santa-agueda-pesqueira-pe-810439":{
 "e":[],
@@ -4440,7 +4440,7 @@
 },
 "e3:4-encontro-sgg-767243":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:4-festa-de-encerramento-812722":{
 "e":[
@@ -4478,7 +4478,7 @@
 },
 "e3:4-mostra-de-boas-praticas-enade-764800":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:4-promocao-da-saude-sexual-e-prevencao-das-ists-na-comunidade-817182":{
 "e":[],
@@ -4679,7 +4679,7 @@
 "url":"https://www.even3.com.br/5-science-business-connection-761420/"
 }
 ],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:5-simbio-simposio-de-biodiversidade-e-biologia-marinha-814559":{
 "e":[],
@@ -4880,7 +4880,7 @@
 },
 "e3:7evfgnosia-767738":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:7sediar-745020":{
 "e":[],
@@ -5014,15 +5014,26 @@
 },
 "e3:AcampaFreedom-775472":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:Alem-dos-baloes-819411":{
 "e":[],
 "em":"2026-12-31"
 },
 "e3:Aprenda-Tech-Metal-2027-776131":{
-"e":[],
-"em":"2026-12-03"
+"e":[
+{
+"cidade":"Vinhedo",
+"fim":"2027-08-19",
+"inicio":"2027-08-17",
+"local":"Vinhedo Plaza Hotel",
+"nome":"Aprenda TECH & METAL 2027",
+"tipo":"Curso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/Aprenda-Tech-Metal-2027-776131/"
+}
+],
+"em":"2026-12-31"
 },
 "e3:BLEST_2050-226706":{
 "e":[
@@ -5103,7 +5114,7 @@
 },
 "e3:ENASEX-770734":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:ENPI2027-750361":{
 "e":[
@@ -5153,7 +5164,7 @@
 "url":"https://www.even3.com.br/FrutificarKids-770088/"
 }
 ],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:GLOBAL-EMPATHY-IN-HEALTHCARE-NETWORK-SYMPOSIUM-2027-814911":{
 "e":[
@@ -5172,7 +5183,7 @@
 },
 "e3:GeTestIrado-759798":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:Gestao--818325":{
 "e":[],
@@ -5220,11 +5231,11 @@
 },
 "e3:ICTIC6-771658":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:IEA-768186":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:II-COBHAM-780866":{
 "e":[],
@@ -5406,7 +5417,7 @@
 },
 "e3:XII-jeasc-771261":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:XIIjornada-academica-em-ecologia-aquatica-e-pesca-811812":{
 "e":[],
@@ -5957,7 +5968,7 @@
 },
 "e3:acurio-760932":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:adelie-clinic-807508":{
 "e":[],
@@ -5965,7 +5976,7 @@
 },
 "e3:adescoberta7x3-767304":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:adi-simulada-814222":{
 "e":[],
@@ -7549,7 +7560,7 @@
 },
 "e3:aniversario-de-1-aninho-da-maria-764977":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:aniversario-de-1-ano-814365":{
 "e":[],
@@ -7915,7 +7926,7 @@
 },
 "e3:aniversario-rodrigo-carmo-2027-764271":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:aniversario-sarah-811262":{
 "e":[],
@@ -9127,7 +9138,7 @@
 },
 "e3:bbb-27--762095":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:bday-excursao-lagoa-de-arituba-785294":{
 "e":[],
@@ -9347,7 +9358,7 @@
 },
 "e3:bodasotavianoemaria-762631":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:boi-de-paneiro-2027-806330":{
 "e":[],
@@ -12010,7 +12021,7 @@
 "url":"https://www.even3.com.br/cinpar2027-772089/"
 }
 ],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:cinturao-league-816180":{
 "e":[],
@@ -12225,7 +12236,7 @@
 },
 "e3:cobicet2027-773404":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:coemi-se-2027-756470":{
 "e":[],
@@ -12538,7 +12549,7 @@
 },
 "e3:conaecos2026-771315":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:conaeia2026-804416":{
 "e":[],
@@ -12629,7 +12640,7 @@
 },
 "e3:concurso-de-design-indumoveis-766057":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:concurso-de-fotografia-e-desenho-807902":{
 "e":[],
@@ -13878,7 +13889,7 @@
 "url":"https://www.even3.com.br/congreso-iberoamericano-sobre-conocimiento-especializado-del-profesor-de-matematicas-viii-cimtsk-776867/"
 }
 ],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:congresso-807473":{
 "e":[],
@@ -13894,7 +13905,7 @@
 },
 "e3:congresso-autismo-em-evidencias-773103":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:congresso-baiano-de-clinica-medica-cbcm-816552":{
 "e":[],
@@ -14026,7 +14037,7 @@
 "url":"https://www.even3.com.br/congresso-impactar-maio-2027-771944/"
 }
 ],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:congresso-internacional-de-amamentacao-ciama-2027-817907":{
 "e":[],
@@ -14082,7 +14093,7 @@
 },
 "e3:congresso-nacional-de-ciencias-animais-integradas-773278":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:congresso-nacional-de-entomologia-bioinovacao-776359":{
 "e":[],
@@ -14102,7 +14113,7 @@
 },
 "e3:congresso-nacional-de-microbiologia-biomedicina-avancada-776362":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:congresso-nacional-de-peritos-independentes-810519":{
 "e":[],
@@ -14114,7 +14125,7 @@
 },
 "e3:congresso-paranaense-de-educacao-em-quimica-776643":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:congresso-regional-de-danca-813374":{
 "e":[],
@@ -14134,7 +14145,7 @@
 },
 "e3:congresso-uejad-776097":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:congresso-unipaulistana-810880":{
 "e":[
@@ -14295,7 +14306,7 @@
 },
 "e3:conteaunilogos2027-764809":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:contege-congresso-online-de-tecnologias-espaco-e-educacao-desafios-e-perspectivas-interdisciplinares-804591":{
 "e":[],
@@ -14589,7 +14600,7 @@
 },
 "e3:corre-gravata-773189":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:corre-guaibim-815633":{
 "e":[],
@@ -16993,7 +17004,7 @@
 },
 "e3:dia-dol-uninassau-teresina-sul-bairro-redencao-762342":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:dia-internacional-das-pessoas-com-deficiencia-alem-das-barreiras-inclusao-acessibilidade-e-enfrentamento-ao-capacitismo-811067":{
 "e":[],
@@ -18046,7 +18057,7 @@
 },
 "e3:encontrao-de-meninas-2027-769658":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:encontro-amigas-santinhas-816116":{
 "e":[],
@@ -18762,7 +18773,7 @@
 },
 "e3:epico2027-769256":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:equine-360-2-edicao-782136":{
 "e":[
@@ -18820,7 +18831,7 @@
 "url":"https://www.even3.com.br/escola-de-missoes-inconformados-770556/"
 }
 ],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:escola-de-profeta-2027-815262":{
 "e":[],
@@ -19133,7 +19144,7 @@
 },
 "e3:evbbufpe2027-771065":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:even3-808976":{
 "e":[],
@@ -19945,7 +19956,7 @@
 },
 "e3:festa-coutry-764891":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:festa-da-firma-3-edicao-810827":{
 "e":[],
@@ -21567,7 +21578,7 @@
 },
 "e3:global-congress-on-forensic-science-and-research-fsr-2027-773604":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:global-edu-leaders-summit-2027-bharat-edition-reimagining-education-2030-817887":{
 "e":[],
@@ -21575,7 +21586,7 @@
 },
 "e3:global-food-feed-experience-2027-764379":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:global-insights-in-microbiome-obesity-nutrition-conference-2027-814631":{
 "e":[],
@@ -21711,7 +21722,7 @@
 },
 "e3:gteste22232-765074":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:guarda-mirim-de-ribeirao-do-largo-810293":{
 "e":[],
@@ -22152,7 +22163,7 @@
 },
 "e3:i-congresso-brasileiro-de-saude-mental-765778":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:i-congresso-brasileiro-interdisciplinar-de-neurociencia-818872":{
 "e":[],
@@ -22160,7 +22171,7 @@
 },
 "e3:i-congresso-de-analises-clinicas-da-universidade-federal-do-piaui-776650":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:i-congresso-de-educacao-fisica-do-instituto-federal-de-brasilia-778792":{
 "e":[],
@@ -22483,7 +22494,7 @@
 },
 "e3:i-encontro-tecnico-cientifico-unileite-ciencia-inovacao-e-negocios-do-leite-776860":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:i-encontro-territorial-de-boas-praticas-alimentares-producao-saude-e-sustentabilidade-no-vale-do-caninde-818682":{
 "e":[],
@@ -22784,7 +22795,7 @@
 },
 "e3:i-seminario-infancias-do-leste-fluminense-em-contextos-de-periferias-773156":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:i-seminario-integrador-de-iesc-e-aie-conectando-saberes-transformando-comunidades-a-integracao-ensino-servico-comunidade-na-construcao-da-atencao-integral-a-saude-807680":{
 "e":[],
@@ -23095,7 +23106,7 @@
 },
 "e3:ia-eng-772598":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:ia-na-pratica-inovacao-e-produtividade-nos-processos-administrativos-817756":{
 "e":[],
@@ -23339,7 +23350,7 @@
 },
 "e3:ii-conbrada-congresso-brasileiro-de-dificuldades-alimentares-772099":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:ii-conect-congresso-nacional-de-estudos-cientificos-e-tecnologicos-787357":{
 "e":[],
@@ -23367,7 +23378,7 @@
 },
 "e3:ii-congresso-gt-aion-psicologia-analitica-e-literatura-palavras-mitos-e-cosmogonias-brasileiras-travessias-da-alma-em-suas-sombras-768097":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:ii-congresso-internacional-da-universidade-braz-cubas-806866":{
 "e":[],
@@ -23391,7 +23402,7 @@
 },
 "e3:ii-enacel-ept-772620":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:ii-enafito-2026-814723":{
 "e":[],
@@ -23766,7 +23777,7 @@
 },
 "e3:ii-senapecisa-seminario-nacional-de-pesquisa-em-ciencias-sociais-aplicadas-773666":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:ii-serpart-seminario-sobre-participacao-social-e-territorialidade-815523":{
 "e":[],
@@ -23918,7 +23929,7 @@
 },
 "e3:iii-congresso-cearense-de-genetica-medica-760397":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:iii-congresso-internacional-de-saude-publica-807066":{
 "e":[],
@@ -23926,7 +23937,7 @@
 },
 "e3:iii-congresso-internacional-rede-brasil-ricoeur-762367":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:iii-congresso-paraense-de-fisioterapia-traumato-ortopedica-copfito-805493":{
 "e":[],
@@ -24448,7 +24459,7 @@
 "url":"https://www.even3.com.br/imersao-teajudo-a-ser-mais-forte-777268/"
 }
 ],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:imersaonopartoemcuritiba-789541":{
 "e":[],
@@ -24966,13 +24977,13 @@
 "fim":"2027-08-26",
 "inicio":"2027-08-25",
 "local":"Avenida Paulista",
-"nome":"Maior encontro de Relacionamento, Conteúdo e Networking, entre Fontes Pagadores e Prestadores do Brasil",
+"nome":"Maior encontro de Relacionamento, Conteúdo e Networking, entre Fontes Pagadoras, Prestadores e Corretoras do Brasil.",
 "tipo":"Congresso",
 "uf":"São Paulo",
 "url":"https://www.even3.com.br/integra-2027-9-meeting-nacional-de-integracao-fontes-pagadoras-prestadores-768376/"
 }
 ],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:integracao-de-condutas-no-manejo-do-paciente-com-cancer-de-cabeca-e-pescoco-813980":{
 "e":[],
@@ -25113,7 +25124,7 @@
 },
 "e3:international-experts-summit-on-biomaterials-and-regenerative-medicine-biomaterials-summit-2027-764636":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:international-experts-summit-on-cardiology-and-cardiovascular-research-799014":{
 "e":[],
@@ -25121,7 +25132,7 @@
 },
 "e3:international-experts-summit-on-gynecology-and-women-health-773632":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:international-experts-summit-on-orthopaedics-and-physiotherapy-757666":{
 "e":[],
@@ -25292,7 +25303,7 @@
 },
 "e3:iv-congresso-juridico-internacional-dialogos-humanistas-775845":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:iv-congresso-nacional-interdisciplinar-de-saude-mental-794748":{
 "e":[],
@@ -25553,7 +25564,7 @@
 },
 "e3:ivforumaptne-776721":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:ivsiit-746879":{
 "e":[],
@@ -25792,7 +25803,7 @@
 },
 "e3:jeptec2027-773669":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:jers-2027-jornada-de-especialidades-radiologicas-do-sertao-787838":{
 "e":[],
@@ -28549,7 +28560,7 @@
 },
 "e3:neurocon-nordeste-769196":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:neurologia-veterinaria-817571":{
 "e":[],
@@ -30325,7 +30336,7 @@
 },
 "e3:pernambucoschoolonneutronscattering-767733":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:perolas-805890":{
 "e":[],
@@ -30750,7 +30761,7 @@
 },
 "e3:praticas-em-psicologia-hospitalar-interface-entre-saude-e-desenvolvimento-772280":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:praticas-integrativas-auriculoterapia-812726":{
 "e":[],
@@ -31645,7 +31656,7 @@
 },
 "e3:rally-da-floresta-765607":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:rally-de-bike-ano-7-809642":{
 "e":[],
@@ -32301,7 +32312,7 @@
 },
 "e3:retiro-jep-camp-joao-camara-2027-764145":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:retiro-ministerial-813407":{
 "e":[],
@@ -34260,7 +34271,7 @@
 },
 "e3:sigla2027-770899":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:siimi-2027-815920":{
 "e":[],
@@ -34474,7 +34485,7 @@
 },
 "e3:simposioassistencialchn2-777094":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:simposiolume2027-785859":{
 "e":[
@@ -34863,7 +34874,7 @@
 },
 "e3:summit-2027-3ed-771392":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:summit-2027-811001":{
 "e":[],
@@ -35209,7 +35220,7 @@
 },
 "e3:temporada2027-761225":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:tendencias-e-tecnologias-na-experiencia-do-colaborador-815149":{
 "e":[],
@@ -35221,7 +35232,7 @@
 },
 "e3:tenis-na-grama-souzas-769607":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:teoria-na-rede-2027-817492":{
 "e":[],
@@ -35281,7 +35292,7 @@
 },
 "e3:testadawelcompanypossubida-213297-770450":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:teste-01-810014":{
 "e":[],
@@ -35329,7 +35340,7 @@
 },
 "e3:teste-768729":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:teste-805096":{
 "e":[],
@@ -35705,7 +35716,7 @@
 },
 "e3:teste-rele-1-765158":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:teste-saber-816366":{
 "e":[],
@@ -35737,7 +35748,7 @@
 },
 "e3:teste-teste-765162":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:teste-teste-817609":{
 "e":[],
@@ -35773,7 +35784,7 @@
 },
 "e3:testemepresa2232-765058":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:testeteste2026-687862":{
 "e":[],
@@ -36514,15 +36525,15 @@
 },
 "e3:trilha-do-trapia-770577":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:trilha-do-trapia-770595":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:trilha-do-trapia-770893":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:trilha-ecologica-809597":{
 "e":[],
@@ -36685,7 +36696,7 @@
 },
 "e3:umadesmat-2k27-772709":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:una-navidad-de-ilusion-812346":{
 "e":[],
@@ -37109,7 +37120,7 @@
 "url":"https://www.even3.com.br/vi-coderm-765754/"
 }
 ],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:vi-conec-congresso-nacional-de-educacao-na-contemporaneidade-797967":{
 "e":[],
@@ -37461,7 +37472,7 @@
 },
 "e3:vii-seminario-urbanistas-e-urbanismo-no-brasil-suub-775942":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:vii-sheb-813971":{
 "e":[],
@@ -37539,7 +37550,7 @@
 "url":"https://www.even3.com.br/viii-escola-brasileira-avancada-de-rmn-764290/"
 }
 ],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:viii-escola-de-verao-de-fisica-de-curitiba-814848":{
 "e":[],
@@ -37574,7 +37585,7 @@
 "url":"https://www.even3.com.br/viii-semana-internacional-de-arqueologia-do-museu-de-arqueologia-e-etnologia-da-usp-770393/"
 }
 ],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:viii-seminario-de-educacao-fiscal-do-cariri-806510":{
 "e":[],
@@ -38109,7 +38120,7 @@
 },
 "e3:workshop-criativos-do-reino-772083":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:workshop-croche-810891":{
 "e":[],
@@ -38453,7 +38464,7 @@
 },
 "e3:world-conference-on-public-health-preventive-medicine-wcphpm-2027-773625":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:world-conference-on-quantum-computing-and-applications-804596":{
 "e":[],
@@ -38732,7 +38743,7 @@
 "url":"https://www.even3.com.br/xiii-encontro-de-pesquisa-em-educacao-ambiental-epea-771125/"
 }
 ],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:xiii-mostra-de-estagio-em-nutricao-815813":{
 "e":[],
@@ -38776,7 +38787,7 @@
 },
 "e3:xiv-encontro-nacional-de-pesquisadores-em-gestao-social-enapegs-761960":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:xiv-simposio-sul-brasileiro-de-geologia-807673":{
 "e":[],
@@ -38836,7 +38847,7 @@
 },
 "e3:xv-congresso-da-associacao-internacional-de-lusitanistas-775895":{
 "e":[],
-"em":"2026-12-03"
+"em":"2026-12-31"
 },
 "e3:xv-da-ana-julia-818421":{
 "e":[],
