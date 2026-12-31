@@ -1,16 +1,5 @@
 {
  "chaves": [
-  "gremio anuncia joao klauss ex los angeles galaxy como reforco para 2027",
-  "banco do nordeste confirma concurso para 2027 e presidente fala em 744 vagas",
-  "navio do zeze anuncia line up com ze neto cristiano alexandre pires cesar menotti fabiano e mais",
-  "nany people apresenta a comedia segunda chance no teatro",
-  "carros e motos com escapamento adulterado sao alvo de reclamacoes em ribeirao preto sp",
-  "sao silvestrinha reune 1 2 mil pessoas e arrecada 956 kg de alimentos",
-  "estado de sao paulo abre 5 mil vagas para professores",
-  "vanunu e totoii a revolta das aguas",
-  "semana do ano novo tem obras e pausas na washington luis entre mirassol e rio preto portal da cidade",
-  "doacao de orgaos de moradora de andradina apos acidente de moto pode ajudar ate 38 pacientes",
-  "prefeitura de sorocaba abre concurso publico para vagas com salarios de ate r 9 8 mil",
   "iptu 2027 moradores de sao jose dos campos tem ate quinta feira 31 para aderir ao formato digital",
   "homem e preso por trafico de drogas proximo a escola na zona leste de sao jose",
   "coutinho pede contrato de um ano para renovar com o santos",
@@ -4999,12 +4988,23 @@
   "camarote paulista promete virada premium com vista privilegiada para o palco da avenida paulista",
   "sao carlos tera feriadoes em 2027 confira o calendario",
   "quanto ganham os vencedores da sao silvestre veja a premiacao de 2026",
-  "qual e a premiacao da sao silvestre 2026 veja os valores"
+  "qual e a premiacao da sao silvestre 2026 veja os valores",
+  "restaurantes e bares opiniao e avaliacoes paladar",
+  "hard rock cafe de itapema tera 15 minutos de fogos na virada para 2027",
+  "estampido zero guarda municipal realiza nova operacao de fiscalizacao de fogos de artificio",
+  "simples nacional mudancas da reforma so em marco de 2027",
+  "musicos de sorocaba equilibram repertorio entre classicos e cancoes autorais",
+  "procon movel sp atende consumidores de caraguatatuba de 4 a 8 de janeiro veja os locais",
+  "ge propoe quiz sobre a temporada 2026 do flamengo",
+  "palmeiras sub 20 vence dois jogos no mesmo dia antes da estreia na copinha",
+  "vai passar a virada em campos do jordao previsao indica noite sem chuva",
+  "reveillon no litoral paulista mais de 80 das praias do litoral norte estao proprias para banho",
+  "feriados prolongados de 2027 veja datas para folgas e viagens"
  ],
  "iniciado": true,
- "ultimaExecucao": "2026-12-31T09:13:19.535163+00:00",
+ "ultimaExecucao": "2026-12-31T09:23:05.562918+00:00",
  "agendaAte": "2026-12-28T18:04:35+00:00",
- "cidadeAte": "2026-12-31T08:12:47",
+ "cidadeAte": "2026-12-31T09:13:50",
  "avisados": {
   "primavera sound": {
    "a:conheca": "2026-12-03T16:41:34.405536+00:00",
