@@ -1,6 +1,5 @@
 {
  "chaves": [
-  "engenheiro beltrao prefeitura anuncia show da virada com a cantora monica peres",
   "feirinha do sao jose tem edicao extra de fim de ano",
   "icee a raspadinha dos cinemas dos eua prepara estreia no brasil",
   "venda de ingressos na black friday 84 foi para eventos de 2026",
@@ -4999,10 +4998,11 @@
   "lawson apoia mudancas no regulamento da f1 para 2027",
   "ano do sol cristina tolentino revela cores da virada e preve revolucao nos relacionamentos em 2027",
   "raposo shopping abre 2027 com musica ao vivo e programacao gratuita para animar as noites de janeiro",
-  "luisa sonza testa hits para a resenha das amigas e pede opiniao dos fas"
+  "luisa sonza testa hits para a resenha das amigas e pede opiniao dos fas",
+  "novo ano traz turnes e festivais ao brasil com sandy e junior e the town"
  ],
  "iniciado": true,
- "ultimaExecucao": "2026-12-31T07:04:04.498619+00:00",
+ "ultimaExecucao": "2026-12-31T07:15:49.020600+00:00",
  "agendaAte": "2026-12-28T18:04:35+00:00",
  "cidadeAte": "2026-12-31T06:53:58",
  "avisados": {
@@ -5028,7 +5028,9 @@
    "a:calvin": "2026-12-11T00:40:51.716982+00:00",
    "a:harris": "2026-12-11T00:40:51.716982+00:00",
    "a:skyline": "2026-12-11T00:40:51.716982+00:00",
-   "esgotou": "2026-12-15T16:30:53.905889+00:00"
+   "esgotou": "2026-12-15T16:30:53.905889+00:00",
+   "a:sandy": "2026-12-31T07:15:49.018998+00:00",
+   "a:junior": "2026-12-31T07:15:49.018998+00:00"
   },
   "menos e mais": {
    "a:espaco": "2026-12-03T23:02:37.374302+00:00",

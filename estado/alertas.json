@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:yakult-international-symposium-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Yakult International Symposium (02/09 a 03/09) · InterContinental São Paulo",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/yakult-international-symposium-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Yakult International Symposium",
-   "inicio": "2027-09-02",
-   "fim": "2027-09-03",
-   "local": "InterContinental São Paulo",
-   "tipo": "Simpósio",
-   "participantes": 400
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:congresso-brasileiro-de-refrigeracao-ar-condicionado-ventilacao-aquecimento-tratamento-de-ar-e-aguas-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Congresso Brasileiro de Refrigeração, Ar Condicionado, Ventilação, Aquecimento, Tratamento de Ar e Águas* (15/09 a 17/09) · São Paulo Expo E",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27748,5 +27728,24 @@
    "l-santos"
   ],
   "enviado": false
+ },
+ {
+  "id": "novo ano traz turnes e festivais ao brasil com sandy e junior e the town",
+  "titulo": "Novo ano traz turnês e festivais ao Brasil, com Sandy e Junior e The Town",
+  "fonte": "Folha de S.Paulo",
+  "fonteUrl": "https://www1.folha.uol.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY21aUHV6eEZqSjhXYlU0c29CSEs0Vk1TWFVOY25BMTlMcGY3bnRnUlZSY2xQbVFyTFBlMFd4Qm4tVXo2VHR4emFDbVJVam9JQWFvMWJiWVg2OEdiMXVXNHJZcmJPM3JwVlA5Sk5JbXdGOTdKS0RZZTFET2hYXzdIT2s2VEZrbWNYc1lWWEZjWHVQZTZhUEZXWTV5NkFWVm5ZX3lhZUlBaFVUSWNrRmRqRVVRcGNJb3Y1azIzeUxaQ19TU1ow?oc=5",
+  "publicado": "2026-12-31T07:00:00+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "show Nubank Parque",
+  "detectadoEm": "2026-12-31T07:11:22.800831+00:00",
+  "anuncio": true,
+  "tags": [
+   "pop-br",
+   "the-town"
+  ],
+  "enviado": false,
+  "naFila": true
  }
 ]
