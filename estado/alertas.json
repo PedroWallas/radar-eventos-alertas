@@ -1,23 +1,5 @@
 [
  {
-  "id": "chelsea wolfe anuncia primeiro show no brasil com turne de the dark em 2027",
-  "titulo": "Chelsea Wolfe anuncia primeiro show no Brasil com turnê de “The Dark” em 2027",
-  "fonte": "Caderno Pop",
-  "fonteUrl": "https://cadernopop.com.br",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWGc3UkY3M2FmQUFjTDRSeXV1bjMtYmk2a0lpVENuLVdqMjVSVFZFX0Jld0wzT3IzbUFSall5WHI1NGd2aU4xUjRyeGpURmxiUnk5V29XcUFkcFU0Y1lPYkV2N3h4OXhGaUtiN240WGpnbm1GQTN0bG9Id2p0aTJ1c0pyemFqeWlwbTA3b0ZWLVFwQWN5cExpSlJOMGxQVkE2UTg5ZQ?oc=5",
-  "publicado": "2026-12-09T15:37:55+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🌎 Show no Brasil (confira a cidade)",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-09T15:40:47.151127+00:00",
-  "anuncio": true,
-  "tags": [
-   "f-anuncio",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "avatar abre votacao para escolher grupo de abertura em show de sao paulo",
   "titulo": "Avatar abre votação para escolher grupo de abertura em show de São Paulo",
   "fonte": "89 A Rádio Rock",
@@ -27722,6 +27704,28 @@
    "onibus",
    "l-paulista",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon na paulista veja horarios do metro e bloqueios no transito em sao paul",
+  "titulo": "Réveillon na Paulista: veja horários do metrô e bloqueios no trânsito em São Paulo",
+  "fonte": "Diário de São Paulo",
+  "fonteUrl": "https://spdiario.com.br",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONGw2R3pUWEdvblRCV3VZOXlJdThmQVVjMGJ2aHNWX1NsOUl4SDROTU1DUjhJMmdvZTNKQS03SGlQZ0pxQVMwbUIySXliNnZjRk4zWkt3UGEzN0t2Q1d0UE5QR2Fwa0VGUE42MVowNVlvaDdNSDNmVjQweU16cnhkei1GUzBiOTQxek9HOXBySjlZMmtVMUR2eFAxc2JacGxSNmtsWHk4eU1DNzZucHcyVkFxR1Bld1dLY3pTSVJaMzQtSUNDMFlDTWdnQ3gxZU3SAdQBQVVfeXFMTzBkcm1randJQU41WGowSjlpNmtISE9abURXZUhXTGtjREtnb1hjMy1qVzJIdmR6ZHNXLTV0Nmo1TWVPSDRfWlJCcUxXMlo4UTB5NHFobWZzWXVhMHZWQUl2aE9DZmtBT0dlZzJ6eGV4UmNBZGFqMmpiaW5vcUpqU2xfUjgxWFpMcUJnckVHOGRqbE52OG5pUXdHUE82d2xHVmVZVk5iYmprTUZPZVlrNTJlY3JtMmlQTjByVG1rM1lOS2JRa25lQktkSk9tWElDNUpKcWQ?oc=5",
+  "publicado": "2026-12-31T12:14:41+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "Réveillon Avenida Paulista 2027",
+  "detectadoEm": "2026-12-31T15:02:59.130212+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "reveillon",
+   "metro",
+   "transito",
+   "interdicao",
+   "f-guia",
+   "l-paulista"
   ],
   "enviado": false
  }
