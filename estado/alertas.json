@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feira-de-resgate-atendimento-pre-hospitalar-combate-a-incendio-e-emergencias-quimicas-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira de Resgate, Atendimento Pré-Hospitalar Combate a Incêndio e Emergências Químicas* (24/08 a 26/08) · São Paulo Expo Exhibition & Conven",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-de-resgate-atendimento-pre-hospitalar-combate-a-incendio-e-emergencias-quimicas-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Feira de Resgate, Atendimento Pré-Hospitalar Combate a Incêndio e Emergências Químicas*",
-   "inicio": "2027-08-24",
-   "fim": "2027-08-26",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:feira-brasileira-de-solucoes-contra-incendio-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Feira Brasileira de Soluções Contra Incêndio* (24/08 a 26/08) · São Paulo Expo Exhibition & Convention Center",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27737,6 +27718,23 @@
   "tags": [
    "l-grandesp",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "joelma recebera r 900 mil para show no reveillon da paulista 2027",
+  "titulo": "Joelma receberá R$ 900 mil para show no Réveillon da Paulista 2027",
+  "fonte": "BNews SP",
+  "fonteUrl": "https://www.bnewssaopaulo.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRjc2T0E3U3NLcDNtdjBuZHlEY1JtYmpjc2xCdkVFN2xMNzRIUHJUQ2VrcjNseWZwZGxVc2FGS3NNZWxCdElSNUlVZkFaVk9TcHBxU0M1QVBnTUxlZml4OXd1WlViOUgzSXFsLW55ZFltZUpFUlROZG5DRE9DSFpiOGpzOUs5N2RweXowc3owelBJNXVSZ0VTT2dMZk1sNEs5c3cxcEpSbFJlVUlsLUlRNkVDV0J0cTBNN2UzbTZESjQtYVVJbWfSAcsBQVVfeXFMTkJZNElEck1wZkd5OFlqYWpkcUhwTk94NHJ6T3ppTjc5ekV5blR1c2VjNmlWR29Fa3VmRWJNRmhWdGh1cmVGZFpkcHMyRy1SdDRyS0NEcjVMTWI3eWFTakVfWE5mU2hwdlJaalBTTF9ERlZoME1IV3ZuZEZnVUtQS25keExXRnA4clBMcUUwaXlFcXpfNDF0bnl3SVpUTy1ya3hKdVdfYV9PemV3ZHRmWTktSE9zR21BYUw1UHFRZWNKeHdIM3hCQ1F3ZzA?oc=5",
+  "publicado": "2026-12-31T12:11:59+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "musical estreia São Paulo 2027",
+  "detectadoEm": "2026-12-31T12:51:28.680569+00:00",
+  "tags": [
+   "nordeste",
+   "reveillon"
   ],
   "enviado": false
  }
