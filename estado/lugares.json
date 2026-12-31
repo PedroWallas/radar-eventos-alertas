@@ -751,6 +751,11 @@
 "v":2,
 "x":"2026-12-08"
 },
+"av nove de dezembro 460|indaiatuba":{
+"b":"Jardim Marina",
+"lat":-23.09372,
+"lng":-47.20905
+},
 "av nove de julho 4364|sao paulo":{
 "b":"Jardins",
 "lat":-23.57476,
@@ -6176,6 +6181,11 @@
 "lat":-23.59613,
 "lng":-46.68659
 },
+"pullman vila olimpia|sao paulo":{
+"b":"Vila Olímpia",
+"lat":-23.59591,
+"lng":-46.68435
+},
 "qa sala|sao paulo":{
 "v":2,
 "x":"2026-12-27"
@@ -8661,6 +8671,10 @@
 "b":"Indianópolis",
 "lat":-23.60888,
 "lng":-46.66642
+},
+"workcafe santander workcafe unicamp|campinas":{
+"v":2,
+"x":"2026-12-31"
 },
 "wtc events center|sao paulo":{
 "b":"Chácara Santo Antônio",
