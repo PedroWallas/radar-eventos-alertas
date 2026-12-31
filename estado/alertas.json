@@ -1,24 +1,5 @@
 [
  {
-  "id": "djavan lota pacaembu no sabado e ainda tem ingressos para domingo",
-  "titulo": "Djavan lota Pacaembu no sábado e ainda tem ingressos para domingo",
-  "fonte": "tmc.com.br",
-  "fonteUrl": "https://tmc.com.br",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOekZvd0dSMWsxck5mZnV0TzZ2dGE2RzFmSjFRZVJ5V3hZMXZvNEJ0WGVWTzNQXzJ2SXVNSmFPck9ZdjNLdHM3ZFprT3BtREFXelM2dDZqT01DQzIzNjY0eDRUSjFKUTV3bl9aUExSeGRmYjM5N2tBYk10RURQN0daODdlMXFtXzlwaEx3M2hTLVBySzA?oc=5",
-  "publicado": "2026-12-09T14:28:23+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Djavan\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-09T16:02:39.285976+00:00",
-  "artista": "Djavan",
-  "tags": [
-   "pop-br",
-   "f-venda",
-   "l-pacaembu"
-  ],
-  "enviado": true
- },
- {
   "id": "casa de shows vibra sao paulo vira zurich hall apos acordo com seguradora",
   "titulo": "Casa de shows Vibra São Paulo vira Zurich Hall após acordo com seguradora",
   "fonte": "InfoMoney",
@@ -27724,6 +27705,23 @@
   "tags": [
    "l-santos",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "extra corrida sao silvestre concordia 2027",
+  "titulo": "EXTRA: Corrida São Silvestre Concórdia 2027",
+  "fonte": "Rádio Rural",
+  "fonteUrl": "https://www.radiorural.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNHBGNndEdnBjQ25RMkVYcG5xamp5MUFUX0xaTU1lUFRGMzkzZ3Jla2xSSlNvMTFNNjEzX25OaHlhNlNYVnc5TDBQM0tmdF93eUd1bEx1V0NEZ1A5V3RCaFJNMXhLVmRZNmZNU0E3bmczZkx4VWJXbGRrNlgzRXRCejRoeml6UWEwQThKbVhB?oc=5",
+  "publicado": "2026-12-31T15:48:50+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "São Silvestre 2027",
+  "detectadoEm": "2026-12-31T15:52:43.685167+00:00",
+  "linkReal": "https://www.radiorural.com.br/galerias/530-extra-corrida-sao-silvestre-concordia-2027",
+  "tags": [
+   "corrida"
   ],
   "enviado": false
  }
