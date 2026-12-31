@@ -1,23 +1,5 @@
 [
  {
-  "id": "e falso que shows de sandy junior foram cancelados por falta de publico lupa",
-  "titulo": "É falso que shows de Sandy & Junior foram cancelados por falta de público • Lupa",
-  "fonte": "Agência Lupa",
-  "fonteUrl": "https://www.agencialupa.org",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGl6b1A2TUtuUzNRdVdCdGNTRzhTb3J5SzhGT1RjS3Q4YkI2NlRMTjVsYjczdDFaeGYyUGp1SkRFVzFsWGlKblJ4c1oxNm1NUE96Y3lnWkxheGhUdHBuU05uX2lULVVFY1hlc3o0eXBkNl9rSGdvMERwVFRsdmRNQTRLdjRpQmR4UVNmV1gtMjZteGtGdnY4VzRDanNucW9TVHhYQnM0ZVRxOEVhak9CdWFPdThiV01menBVU29sbw?oc=5",
-  "publicado": "2026-12-09T15:34:24+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Sandy e Junior\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-09T16:52:42.422778+00:00",
-  "artista": "Sandy e Junior",
-  "tags": [
-   "pop-br",
-   "f-cancel"
-  ],
-  "enviado": true
- },
- {
   "id": "lollapalooza brasil 2027 anuncia cinco sideshows by flying fish",
   "titulo": "Lollapalooza Brasil 2027 anuncia cinco Sideshows by Flying Fish",
   "fonte": "djsound.com.br",
@@ -27721,6 +27703,23 @@
   "tags": [
    "calor-frio",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "influenciador do interior de sp viraliza com metas que vai evitar em 2027",
+  "titulo": "Influenciador do interior de SP viraliza com metas que vai evitar em 2027",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbHFEUjZaS0VhVlBWc3FEQUxNSW9sLWNDTmpkc0NHcWRDMlZzQTZpTkdFdWNwdU5TeVhXcDktVjkxTk5MdE1aQkxpZkdNNncwTWpWdXFnRHBWTmxtRTNzV0xTZ3lQMG5WMHhoVHZGQjBPZUVRUnNvRGE1THBtMm5VLXhOTEM2THRNTFV5Q3BxSDI4YzB4dnY0TXpUOTRxbGo2TUV4REJ4NEExY3ZCRmhma0VCMFhWNU5YVlBRWDJRSW44TTVCdmllZjdIc2hEeXd20gHfAUFVX3lxTE5DWlgyOHowT3BTLTVzNFowaHFUWVpaWTNRU2dDYkJndWdraEg0OVZOZk02ZFhFbWw3XzF5UzNxMWQxWFNsS2xtOEdXZjhHRktaTEQ0V1F6TkF3UGZxNHRHa2locHdZWG5FVVZxZlY5Mk92MkVLQ3hRbmZHZkRiMFZrbGZZWkNEZGpmbUxvRGRKUE9ubkVrMnZkYUtxN2liSWtTZkt5SnljWXZjVnFkU2x6aUJtY0tEa0k3dGw3VF9scElLaVR3RzZTeXpwSjhGN1BDTjBSVXRST1R1R3NWNlE?oc=5",
+  "publicado": "2026-12-31T18:14:21+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Sorocaba 2027",
+  "detectadoEm": "2026-12-31T19:21:33.688750+00:00",
+  "tags": [
+   "marketing",
+   "l-interior"
   ],
   "enviado": false
  }
