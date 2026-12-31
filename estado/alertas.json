@@ -1,21 +1,5 @@
 [
  {
-  "id": "fonte:expocenternorte.com.br/eventos/13a-expocatadores",
-  "titulo": "Expo Center Norte: 13ª EXPOCATADORES A ExpoCatadores, o maior encontro de catadores e catadoras de materiais…",
-  "fonte": "Expo Center Norte",
-  "link": "https://www.expocenternorte.com.br/eventos/13a-expocatadores",
-  "publicado": "2026-12-09T18:01:44.255566+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: expocenternorte",
-  "detectadoEm": "2026-12-09T18:01:44.255566+00:00",
-  "tags": [
-   "l-centernorte",
-   "outros"
-  ],
-  "enviado": true
- },
- {
   "id": "fonte:expocenternorte.com.br/eventos/bett-brasil",
   "titulo": "Expo Center Norte: Bett Brasil Maior evento de inovação e tecnologia educacional da América Latina, que…",
   "fonte": "Expo Center Norte",
@@ -27712,6 +27696,22 @@
   "rotulo": "Registro (sem aviso)",
   "busca": "show Santo André 2027",
   "detectadoEm": "2026-12-31T23:33:03.650911+00:00",
+  "tags": [
+   "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "central de badminton e parabadminton jogos e resultados",
+  "titulo": "Central de badminton e parabadminton: jogos e resultados",
+  "fonte": "Olimpíada Todo Dia",
+  "fonteUrl": "https://www.olimpiadatododia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zTXRFcUxUWkxkS3R1OE1KdzY5MzBOQmhOT1JadEdZU3B4WlVaMkREM3oyamthWWhXNkpIX291V1dNVHlZMWFVLWpHMzRkTG5zRXV1YVVPYmduZ0ZpZUltd1IxQWE?oc=5",
+  "publicado": "2026-12-31T00:09:42+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "tênis torneio São Paulo 2027",
+  "detectadoEm": "2026-12-31T23:41:32.025842+00:00",
   "tags": [
    "esporte-outros"
   ],
