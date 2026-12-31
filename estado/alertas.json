@@ -1,23 +1,5 @@
 [
  {
-  "id": "casa de shows vibra sao paulo vira zurich hall apos acordo com seguradora",
-  "titulo": "Casa de shows Vibra São Paulo vira Zurich Hall após acordo com seguradora",
-  "fonte": "InfoMoney",
-  "fonteUrl": "https://www.infomoney.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNalQxQTBNTVpKWTcwZC1lTHdjRjR0VWNfUFR6X2x3cVRQZmR4bXlRV1pOZ1pxcjRKc3RjbEpwRjNqZVM0X3p3M0ZlODBPZ0RDQmJualFxMDNkZURRQ0RhTC0zVkNkYjhGU0hVMVlwSHJxTVl0dmxPN1hhUzZzOThraXM5ZWNDS3lzbEJDcWlubExBU1ZOTVNLNy1VMEJIMXZQWkl4WWh3VzFrOVV4Ny11OXRwUzFxWElNV0VB0gHAAUFVX3lxTFBuX1FiR2hWVmRrZHZRTEg5dXZ1S1hjeW5od2hTWGY5WXN4NFRMUFVNTm85dmxMX1hWcUVuWHRsejh0dWY2QTRMalNNTkhNUGxCLTFCbTJ5WktKS2VzX3RBTDQwNEJ6Y0Y1dE1CaHRQWW9ocGdIN1ZyaldWT0FpaHZGT2RPeFI4MVFOcEhob0NCVDFMbnN6aTlsUEdlSklqMEdBQVpnVGcyS1lDUEFFZG9acFdBZmVRMktOaE5qWklQYQ?oc=5",
-  "publicado": "2026-12-09T15:30:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agências de viagem evento São Paulo",
-  "detectadoEm": "2026-12-09T16:21:22.539464+00:00",
-  "tags": [
-   "casa-show",
-   "l-vibra",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "defesa civil emite alerta de chuvas fortes em sp ate quinta feira 10",
   "titulo": "Defesa Civil emite alerta de chuvas fortes em SP até quinta-feira (10)",
   "fonte": "MAUÁ AGORA!",
@@ -27722,6 +27704,26 @@
   "linkReal": "https://www.radiorural.com.br/galerias/530-extra-corrida-sao-silvestre-concordia-2027",
   "tags": [
    "corrida"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "apagao no vale do anhangabau atinge sede do smart sampa e deixa 5 mil imoveis se",
+  "titulo": "Apagão no Vale do Anhangabaú atinge sede do Smart Sampa e deixa 5 mil imóveis sem luz",
+  "fonte": "Diário de São Paulo",
+  "fonteUrl": "https://spdiario.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUE9meGIzTDB0TWtuVHhsNHlaaEZKMG5SaGR5ckN0SG5OQW5MQ0dUWktHY1FabW4wRGJhRlpaU3QtdmRTakJGcVlKNV83UUh1SkFVdjhUMEtPRGJybmlmQ0JZYmU4Rllyd0sxaE1jaFljaTRrZ1p6R2xIZnJreGItT0lvRzlsTF9aMXd2dmZ3NXdvMENMeUpRT3UxeUlQRVMydDN4YVJtWTVvUXRJdzQ2dHlDQVJZWnZscTlFbk9TcGxGU2s3MWlIWmxRSHBybkt4Y21WetIB2gFBVV95cUxQSHNhZUFrZGl4NTM5V3FqbWdlMllQU1ktcGp2SGd2Q21mVFpQa1lCcndsUWtzM2VESXpjLU8tS21pV2FwcERmYlhUNnp4WUp1V0pvYnVGUTVtenVuaHBZRUhZcFFBUlJLNmV3a01HZ3lJdHV0alRTdmpSYUR4Sl83U1g2cVNRSDZQSDZBUWJ1aDdTX2F4MExSVWhIcUttMWhJMlRJVndkdnF0R29ZY0d5QUptYlhCbFRSMjZaVU90YWZSbG1GTHpQenl5MS1USEhMMUdQUmxEdjFPUQ?oc=5",
+  "publicado": "2026-12-31T15:56:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2026-12-31T16:31:07.422501+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/apagao-no-vale-do-anhangabau-atinge-sede-do-smart-sampa",
+  "tags": [
+   "construcao",
+   "energia",
+   "l-centro"
   ],
   "enviado": false
  }
