@@ -1,22 +1,5 @@
 [
  {
-  "id": "defesa civil emite alerta de chuvas fortes em sp ate quinta feira 10",
-  "titulo": "Defesa Civil emite alerta de chuvas fortes em SP até quinta-feira (10)",
-  "fonte": "MAUÁ AGORA!",
-  "fonteUrl": "https://mauaagora.com.br",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRkNhQVFCZDNSM29sZXpHTFZCdFJ4SnotVktTZF9qd1NIS05tXzBVaDJqM2RuT1JjSTFPV296ODBWMmc1WHBYcEVfQzZxSHo1YnB4TzhCNTNBVHpnQTQwVHhFalJoNWlSbFBsU1luMEtFdzBBTlM4ZWN5NVdYWnRmTUxTVG1tZzFXOHpDRnVFRU1fTzY2Wi1Dcko1YmFvSlNKODJfWEFfbUE4QXUzZjVldNIBsAFBVV95cUxNRkNhQVFCZDNSM29sZXpHTFZCdFJ4SnotVktTZF9qd1NIS05tXzBVaDJqM2RuT1JjSTFPV296ODBWMmc1WHBYcEVfQzZxSHo1YnB4TzhCNTNBVHpnQTQwVHhFalJoNWlSbFBsU1luMEtFdzBBTlM4ZWN5NVdYWnRmTUxTVG1tZzFXOHpDRnVFRU1fTzY2Wi1Dcko1YmFvSlNKODJfWEFfbUE4QXUzZjVldA?oc=5",
-  "publicado": "2026-12-08T06:06:37+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show São José do Rio Preto 2027",
-  "detectadoEm": "2026-12-09T16:31:17.023014+00:00",
-  "tags": [
-   "chuva",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "shows e festas para curtir em sao paulo de 11 a 13 de dezembro",
   "titulo": "Shows e festas para curtir em São Paulo de 11 a 13 de dezembro",
   "fonte": "Viva a Cidade",
@@ -27724,6 +27707,25 @@
    "construcao",
    "energia",
    "l-centro"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon no festival della pasta tem ceia italiana e musica ao vivo em campos d",
+  "titulo": "Réveillon no Festival Della Pasta tem ceia italiana e música ao vivo em Campos do Jordão",
+  "fonte": "NetCampos",
+  "fonteUrl": "https://www.netcampos.com",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ25ZX1NYRHEtNWQ0NkpYSnVORWw4bHFFSnBXa1hzaUh4aVV1aWY0Z1Z0ZE90b0g0RnZ6ZnowYUg3dWdxd2huc0k0NWs5Q2ROQmw0VWFCdVhBb0QwekJZRzMyakRxcjBYYmU2SEVqWEZGYXN2WEs0S2lheW5oX3ZJaHBUV3dIdnVlOG9LZ0FrUk95V0tiVXRUaXlCRzFoVkZmRWdJd0FONUI?oc=5",
+  "publicado": "2026-12-31T10:52:05+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Campos do Jordão evento 2027",
+  "detectadoEm": "2026-12-31T16:52:54.994178+00:00",
+  "tags": [
+   "festival-musica",
+   "reveillon",
+   "l-interior",
+   "show-outros"
   ],
   "enviado": false
  }
