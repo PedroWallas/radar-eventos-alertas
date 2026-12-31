@@ -1,24 +1,5 @@
 [
  {
-  "id": "lollapalooza brasil 2027 anuncia cinco sideshows by flying fish",
-  "titulo": "Lollapalooza Brasil 2027 anuncia cinco Sideshows by Flying Fish",
-  "fonte": "djsound.com.br",
-  "fonteUrl": "https://djsound.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5pREQ3UXA2Unp1VWgyMloyZUpVclVPcmRHZ1BGZjFOdHJqZ2JXTE5icEZzV0R5M2drc3JiRXAyWVp4bmNxNnc?oc=5",
-  "publicado": "2026-12-07T17:42:00+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "anuncia show no Brasil 2027",
-  "detectadoEm": "2026-12-09T17:10:48.256532+00:00",
-  "anuncio": true,
-  "linkReal": "https://rollingstone.com.br/musica/lollapalooza-brasil-2027-anuncia-cinco-sideshows-em-sao-paulo/",
-  "tags": [
-   "lolla",
-   "f-anuncio"
-  ],
-  "enviado": true
- },
- {
   "id": "festa do figo 2027 em valinhos confira os dias de shows pagos e com pista gratis",
   "titulo": "Festa do Figo 2027 em Valinhos: confira os dias de shows pagos e com pista grátis",
   "fonte": "Passeios.org",
@@ -27720,6 +27701,25 @@
   "tags": [
    "marketing",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon em santos tem fogos de 10 balsas shows no gonzaga e reforco nos onibus",
+  "titulo": "Réveillon em Santos tem fogos de 10 balsas, shows no Gonzaga e reforço nos ônibus",
+  "fonte": "PIRANOT",
+  "fonteUrl": "https://www.piranot.com.br",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeEpkMjhxT3YzdEJ5amhuRnlfMFB2ZGRMN0stTVhZM2dTU0RITHVfbWU4UDdqNnBGWEc4Zmd5R0ZNUHpsVEI0QTNWNXVFazZRWi1GbnRmNklLcVNJV2R2Nk5sNm11S213RHhHZnkxRWJDMVhUZld5T1VpbmJkMEtVR09Fd1FZeHRqdmFkdldyS0VYRUg2bE1ValNxaTVaU3BtbGpDY0Nrd0NxN01jYXVvZ01SZGlSYWkyaEQ1Uk82QkhOZi0t?oc=5",
+  "publicado": "2026-12-31T20:31:12+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-31T21:02:48.745387+00:00",
+  "tags": [
+   "reveillon",
+   "onibus",
+   "l-santos",
+   "show-outros"
   ],
   "enviado": false
  }
