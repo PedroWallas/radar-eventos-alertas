@@ -1,41 +1,5 @@
 [
  {
-  "id": "ccxp27 confirma data em dezembro e anuncia tom taylor como primeiro convidado",
-  "titulo": "CCXP27 confirma data em dezembro e anuncia Tom Taylor como primeiro convidado",
-  "fonte": "Caderno Pop",
-  "fonteUrl": "https://cadernopop.com.br",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObTZQOEY5c2czVk1aTUV0TVRXQTlCc1RuZ3pfX19QcW45NUdyWHVUZGhUbXVQN0Y5bzNiazN5U2lfcmR0Q3hMQzZnQWxhNnNRUWFRcVg4Y004ZE1xQklPam9iVXdzR20xZEFJRUZMeEV0VTRxOFBmR0dnWG03ZlRZNUUwNUc5b0cxUFRNbVdIOUljVEdiczQ2Qk1EM2gtOTZFMTlOQTZkaw?oc=5",
-  "publicado": "2026-12-09T15:57:53+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Evento acompanhado pelo Radar",
-  "busca": "confirma show São Paulo 2027",
-  "detectadoEm": "2026-12-09T16:00:55.466302+00:00",
-  "linkReal": "https://criticalhits.com.br/quadrinhos/ccxp27-anuncia-datas-e-tom-taylor-como-primeiro-convidado/",
-  "tags": [
-   "f-anuncio",
-   "outros"
-  ],
-  "enviado": true
- },
- {
-  "id": "andrea bocelli abre pre venda de ingressos para shows no brasil em 2027",
-  "titulo": "Andrea Bocelli abre pré-venda de ingressos para shows no Brasil em 2027",
-  "fonte": "Roberta Jungmann",
-  "fonteUrl": "https://robertajungmann.com.br",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHpfVTRVeGhUWUx4VXp4RjFaUHBrZWdva0ZRZmdfdGh5OXFkWkRndUd4RGZHaGFVZ2hPV3hNWkhET2xqaWw4VGdPUFFhdFR5NXV2WDVESDdkTVVPeTlVZnU5b21xTzYxWlNmZEg4Z3VrbEVHUTVsTzdURk5ZRldCTHR0bDJPWGEtdXN0SDhaNk1YQ2hOWlg1U2JnMnNyS0FKZS1vbXpVUlk0MER4bUx4X2tKTVc?oc=5",
-  "publicado": "2026-12-09T15:20:58+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Andrea Bocelli\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-09T16:02:26.470005+00:00",
-  "artista": "Andrea Bocelli",
-  "tags": [
-   "classica",
-   "f-venda"
-  ],
-  "enviado": true
- },
- {
   "id": "djavan lota pacaembu no sabado e ainda tem ingressos para domingo",
   "titulo": "Djavan lota Pacaembu no sábado e ainda tem ingressos para domingo",
   "fonte": "tmc.com.br",
@@ -27726,6 +27690,40 @@
   "tags": [
    "gospel-musica",
    "reveillon"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "shows feiras e oficinas animam a baixada santista em janeiro de 2027",
+  "titulo": "Shows, feiras e oficinas animam a Baixada Santista em janeiro de 2027",
+  "fonte": "Costa Norte",
+  "fonteUrl": "https://costanorte.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeGJvTFAtMGlZRjU4cXprSk5RZ1pGRmJoLWpaaFVnUVRxV05xOWVlLUxHZzkzWkxDQWdXQ3pEZ3JjQ2lXSTNiOVNLdmVrTjItLXZIRmpXM2FIQ2JKT2s5eXBnOXZVazZyQTBEa19oc0c2R2w4N0xDc09tUkJTUEIybnlMbFRyRXdDQjlhZGpPX2tBRWZIUjR2TXBjaDJROFRMVldDaGg0VGs2WmFzWGNN0gG0AUFVX3lxTE1adXlHYzJPR195bGpUMGpuc3djaU1IcUtMV1ZCdktKNHpnTGRKZVNhYVpvRFZVVFd0d3IxUXJkMjdjYk1ZX0tKeDN2bWVlcEJEMHpFR2lyU1BoS0wycGNuVDVLamFRei1GSzJhaU1PczB1Yy1iU3lJX0RocTBlZ2VaX1lDeU9JVzYyV1A4VjdYc21lUldOa2R1MlhpSFpmUng2Wk1GM1h4TlY5Q21JaVUyQ0FDaA?oc=5",
+  "publicado": "2026-12-31T15:04:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Expo Center Norte 2027 feira",
+  "detectadoEm": "2026-12-31T15:41:14.225746+00:00",
+  "tags": [
+   "l-santos",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "verao 360o apresenta shows de nomes nacionais e regionais que movimentam caragua",
+  "titulo": "Verão 360º apresenta shows de nomes nacionais e regionais que movimentam Caraguatatuba em janeiro",
+  "fonte": "Prefeitura de Caraguatatuba",
+  "fonteUrl": "https://www.caraguatatuba.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMko2RmN3OW5XdmdjS2tvTDFlWjg4bVZpYk05MVE3NGJ2ancycGFvMTZScXUwSnZGaktGZ04ta212MDZ6Q0FSdG5fY2JUMDdEOXQ3NmMtdXJYZEJfZzZCX3gyT01OUTNtQlI5UVBzRTFDYlZlN0g2TXVBSUZyQnJaZ2ZXVHc3VlFqUlg5bzRlbHBIRjBkdGRtNEVUM0EzcmlnYUFPU1l5d3NPdlh2WTZWeTk4a3Z6SGlqeTR1OFlJek1MLV9pbDVxeDh2ZG01dHM0NDRIazgwRjRPcTl4cmw0?oc=5",
+  "publicado": "2026-12-30T17:31:12+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Expo Center Norte 2027 feira",
+  "detectadoEm": "2026-12-31T15:41:14.226139+00:00",
+  "tags": [
+   "l-santos",
+   "show-outros"
   ],
   "enviado": false
  }
