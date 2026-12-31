@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:drink-technology-brasil-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Drink Technology Brasil (21/09 a 23/09) · Distrito Anhembi",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/drink-technology-brasil-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Drink Technology Brasil",
-   "inicio": "2027-09-21",
-   "fim": "2027-09-23",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:feira-e-forum-internacional-de-intralogistica-e-automacao-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Feira e Fórum Internacional de Intralogística e Automação* (28/09 a 30/09) · Expo Center Norte",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27746,6 +27727,27 @@
    "classica",
    "infantil",
    "f-venda",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "boicucanga sp tera shows gratuitos dos paralamas do sucesso e armandinho",
+  "titulo": "Boiçucanga (SP) terá shows gratuitos dos Paralamas do Sucesso e Armandinho",
+  "fonte": "Viagem e Turismo",
+  "fonteUrl": "https://viagemeturismo.abril.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVXY1WTJTclNwRE1MaHdWZ2h3dE1pbFNMdlpzRVpKMGZjVGVyN0c0LVF3Y3hQb0llay1sS29jcVFzQ01PWWpoTmVVdHItV0JxV040al8xUExsSENRVmZHNUxRRExwOHQ1WUJBTnVJZi0yMk4zVzJBVm5Fd2plQzlWTlM0RS1zV0Z2SUF6X2FTSlFZV0JHUDB0R0ZmOFAxSjl3RXUxLTlEaWxaUHRNTmtFNlFzcXVvOEE?oc=5",
+  "publicado": "2026-12-31T00:48:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "agências de viagem evento São Paulo",
+  "detectadoEm": "2026-12-31T00:51:53.820684+00:00",
+  "linkReal": "https://viagemeturismo.abril.com.br/brasil/boicucanga-sp-tera-shows-gratuitos-dos-paralamas-do-sucesso-e-armandinho/",
+  "tags": [
+   "rock",
+   "reggae",
+   "show-gratis",
+   "gratuito",
    "l-capital"
   ],
   "enviado": false
