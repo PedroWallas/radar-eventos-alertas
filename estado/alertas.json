@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feira-e-forum-internacional-de-intralogistica-e-automacao-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feira e Fórum Internacional de Intralogística e Automação* (28/09 a 30/09) · Expo Center Norte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feira-e-forum-internacional-de-intralogistica-e-automacao-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Feira e Fórum Internacional de Intralogística e Automação*",
-   "inicio": "2027-09-28",
-   "fim": "2027-09-30",
-   "local": "Expo Center Norte",
-   "tipo": "Exposição",
-   "participantes": 8500
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:feira-e-congresso-internacional-focado-em-embalagens-industriais-etiquetas-e-rastreamento-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Feira e Congresso Internacional Focado em Embalagens Industriais, Etiquetas e Rastreamento* (28/09 a 30/09) · Expo Center Norte",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27748,6 +27728,25 @@
    "reggae",
    "show-gratis",
    "gratuito",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "parques aquaticos em sao paulo e interior guia de ingressos",
+  "titulo": "Parques aquáticos em São Paulo e interior: guia de ingressos",
+  "fonte": "AgitoSP",
+  "fonteUrl": "https://agitosp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1May01YjdWbzdzdHBmTEoxZkU5cUFBeWVKQjE2QmRxenBvOElwYWFNLWJ0TW03bmNCSEZadU9VQmpoMmpCUTc0VENPQngxdEc1dnAteDNhNDN4NHR5OENYbw?oc=5",
+  "publicado": "2026-12-31T00:59:36+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-31T01:21:45.588596+00:00",
+  "tags": [
+   "parques",
+   "f-venda",
+   "f-guia",
    "l-capital"
   ],
   "enviado": false
