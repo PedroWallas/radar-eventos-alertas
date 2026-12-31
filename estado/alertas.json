@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:congresso-andav-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso ANDAV (03/08 a 05/08) · Transamerica Expo Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-andav-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Congresso ANDAV",
-   "inicio": "2027-08-03",
-   "fim": "2027-08-05",
-   "local": "Transamerica Expo Center",
-   "tipo": "Congresso",
-   "participantes": 18000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:congresso-nacional-sobre-gestao-de-pessoas-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Congresso Nacional Sobre Gestão de Pessoas (10/08 a 12/08) · São Paulo Expo Exhibition & Convention Center",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27730,6 +27710,23 @@
    "f-venda",
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sp tera reuniao extraordinaria na segunda feira para definir tarifa de onibus em",
+  "titulo": "SP terá reunião extraordinária na segunda-feira para definir tarifa de ônibus em 2027",
+  "fonte": "Jovem Pan",
+  "fonteUrl": "https://jovempan.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVlozdWJMVzlkdFdQRHRuV3h2d2xtazlYVkIzX3NabF9qYWszWnFRZThiU1FZb2pKYVp2aE5feW13RkdEQ0JVcjFlalNydm8wUnpscEtLX0RRdEQxSnY1NWJLd1dNeU8tZW9KWTF1WWMwaTgzMmR6cWFBRjJBVkFWTXFBZmdIVlJuUWpkRVlaWGRwUkxMYUVRQVA4R0wzMDJmUVl1aHpvTjh3a2dkM1c2eDdfY3dDZVpT?oc=5",
+  "publicado": "2026-12-31T11:17:39+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2026-12-31T14:01:43.524119+00:00",
+  "tags": [
+   "onibus",
+   "l-capital"
   ],
   "enviado": false
  }
