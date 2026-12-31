@@ -1,22 +1,5 @@
 [
  {
-  "id": "avatar abre votacao para escolher grupo de abertura em show de sao paulo",
-  "titulo": "Avatar abre votação para escolher grupo de abertura em show de São Paulo",
-  "fonte": "89 A Rádio Rock",
-  "fonteUrl": "https://www.radiorock.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY09OU3hjRUJTTFFNMW9saFlEbkdnWDVRUFRTc0JsbnF1TFZmbkRxTm00QmFzNGFsMjZyQWM4Z0VqNk9XdFJwQ1d6WEc2NW1uYUpZYWhHQktaMUJCa2I2WUJOVFY1SjFOSHRDeG9EU3VFNGMtQk1PN0ttZ1MwVGpKYzVVUXd5anlE?oc=5",
-  "publicado": "2026-12-09T15:30:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show único no Brasil São Paulo",
-  "detectadoEm": "2026-12-09T15:40:51.851164+00:00",
-  "tags": [
-   "show-outros",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "ccxp27 confirma data em dezembro e anuncia tom taylor como primeiro convidado",
   "titulo": "CCXP27 confirma data em dezembro e anuncia Tom Taylor como primeiro convidado",
   "fonte": "Caderno Pop",
@@ -27726,6 +27709,23 @@
    "interdicao",
    "f-guia",
    "l-paulista"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon da gente comeca com show gospel na ponta negra",
+  "titulo": "Réveillon da Gente começa com show gospel na Ponta Negra",
+  "fonte": "Portal do Marcos Santos",
+  "fonteUrl": "https://www.portalmarcossantos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tZkFhSW51bTItaU80QktzbVZRU1NEVkNlYU1wNkY3R3BkZVpEU3dXVUMwQzFKNXgwWTQyRGNQRkFlWExVVVB3UkhISHF5QXV2ekpmR3BYUElndzBsUlRzSy00VEtiMldOTksza1B4dnJPb3JfVHB5bkdOUjNMZw?oc=5",
+  "publicado": "2026-12-31T14:00:23+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2026-12-31T15:11:54.233245+00:00",
+  "tags": [
+   "gospel-musica",
+   "reveillon"
   ],
   "enviado": false
  }
