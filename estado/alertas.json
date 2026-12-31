@@ -1,24 +1,5 @@
 [
  {
-  "id": "xuxa anuncia show da turne de despedida em salvador saiba como comprar ingressos",
-  "titulo": "Xuxa anuncia show da turnê de despedida em Salvador; saiba como comprar ingressos",
-  "fonte": "Aratu On",
-  "fonteUrl": "https://aratuon.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZExhcnFTcDFWaXFybFlndWZHV1FDTWxMX3dYcDZUTmtrajBsSzl2X0JTOVltSTBCb3o2X3NsWUZ3OVBNZUVIanlOMXBBaHg4N2Jubno0d1JWa0hfdjJ3RF8xbExIYW9XSnIzYUJzd3Y2Z0RiYXQwQ0VPSVJfWlV1S2NUUXJORHhZYzl3WTJmYnJoU2U2Uk9DSGVqUE1uRmViRk80cGstLXlaTjNXTTl6Mjl6Q0xoRWdnbnE0?oc=5",
-  "publicado": "2026-12-09T16:46:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Ingressos e turnê",
-  "busca": "\"Xuxa\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
-  "detectadoEm": "2026-12-09T16:52:18.669570+00:00",
-  "artista": "Xuxa",
-  "tags": [
-   "pop-br",
-   "f-anuncio",
-   "f-venda"
-  ],
-  "enviado": true
- },
- {
   "id": "xuxa desembarca turne o ultimo voo da nave em salvador",
   "titulo": "Xuxa desembarca turnê “O Último Voo da Nave” em Salvador",
   "fonte": "A TARDE",
@@ -27723,6 +27704,25 @@
    "reveillon",
    "prefeitura",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "andrea bocelli anuncia turne no brasil com estreia no nordeste veja datas e como",
+  "titulo": "Andrea Bocelli anuncia turnê no Brasil com estreia no Nordeste; veja datas e como comprar",
+  "fonte": "Jornal Correio",
+  "fonteUrl": "https://www.correio24horas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSjFHenRRTXdZbGZrQXBqZEV4cjhicGlSdVluc1d1UnhRUy1ycDBBc0JtTy1lVXl2VGZ1TTdkMHlidFc3U2owYkVNRlNNSlh6RnlLV2VaZ3lMUGZnQnd1RGoyeUt4Ry1tN21oMHB4Z1Z6eVpaaEdKZTFkQ2RFUHhyOHdneW1NVVIxTFdmUXNJczZERGpmQ0EwV3BxUERHcks0QTc0RVNBTnItMENWOWhjOEVTOXNhZmloRV9TYS0ycnNVZFBaR3Z0d2Y5NEFrWmJD?oc=5",
+  "publicado": "2026-12-31T18:00:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "anuncia show no Brasil 2027",
+  "detectadoEm": "2026-12-31T18:21:16.522292+00:00",
+  "anuncio": true,
+  "tags": [
+   "classica",
+   "f-anuncio",
+   "f-venda"
   ],
   "enviado": false
  }
