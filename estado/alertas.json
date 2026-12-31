@@ -1,26 +1,5 @@
 [
  {
-  "id": "anyma anuncia vintage culture volkoder pacs e kaf3r no line up de show em sao pa",
-  "titulo": "Anyma anuncia Vintage Culture, Volkoder, Pacs e Kaf3r no line-up de show em São Paulo",
-  "fonte": "Caderno Pop",
-  "fonteUrl": "https://cadernopop.com.br",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOFdjSFl4ZWdTdkFYYnlaU0VLMUhTenJQYjIwUFlfY1R0UER1bGREX2xQTDA2cHdyMlF0cWdKOERuRGlad0FJSEFLUFVXMUFvazlLZHBiYl9XSV9tRzBwWUJKM2c2RjZ4MDhKaFhDTlZJSG00QzBNbkpVd2R3Y1AzS1dWZWtmRTRMaGxLN2VrWFBoaEF4c2FHT1Rkemt2aDEzWnJTeDRvZDJUOGYydlJZ?oc=5",
-  "publicado": "2026-12-09T15:37:57+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎤 Evento anunciado em SP",
-  "busca": "anuncia show em São Paulo",
-  "detectadoEm": "2026-12-09T15:40:45.924774+00:00",
-  "anuncio": true,
-  "tags": [
-   "eletronica",
-   "festival-musica",
-   "f-anuncio",
-   "f-atracoes",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "chelsea wolfe anuncia primeiro show no brasil com turne de the dark em 2027",
   "titulo": "Chelsea Wolfe anuncia primeiro show no Brasil com turnê de “The Dark” em 2027",
   "fonte": "Caderno Pop",
@@ -27724,6 +27703,25 @@
   "artista": "Ney Matogrosso",
   "tags": [
    "pop-br"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon hoje em sao paulo onibus tem desvios na paulista e mais de 500 veiculo",
+  "titulo": "Réveillon hoje em São Paulo: ônibus têm desvios na Paulista e mais de 500 veículos atendem a área dos shows",
+  "fonte": "São Paulo Secreto",
+  "fonteUrl": "https://saopaulosecreto.com",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KamN4My1oLVRKQzdFa0hKYlQ2UmpEWkRqeTdyX0J0N3hMOWVvSnlCNG1lajFkQzkxd0dCS3BhMFpqUDFjZE1WbVlFaWt4QlVGTlQtRUtabDhiM0xsMjlFSkZtVWRsdWZiaHZ4ejlJclRUZ3pMTUJxMnFBOGk?oc=5",
+  "publicado": "2026-12-31T14:42:05+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira São Paulo Expo 2027",
+  "detectadoEm": "2026-12-31T14:51:35.527790+00:00",
+  "tags": [
+   "reveillon",
+   "onibus",
+   "l-paulista",
+   "show-outros"
   ],
   "enviado": false
  }
