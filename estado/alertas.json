@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:food-ingredients-south-america-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Food Ingredients South America* (03/08 a 05/08) · São Paulo Expo Exhibition & Convention Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/food-ingredients-south-america-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Food Ingredients South America*",
-   "inicio": "2027-08-03",
-   "fim": "2027-08-05",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 12000
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:concrete-show-south-america-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Concrete Show South America (17/08 a 19/08) · São Paulo Expo Exhibition & Convention Center",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27733,6 +27713,25 @@
    "rock",
    "pop-br",
    "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "shows horarios e fogos o que voce precisa saber sobre o reveillon no rio e sp",
+  "titulo": "Shows, horários e fogos: o que você precisa saber sobre o réveillon no Rio e SP",
+  "fonte": "InfoMoney",
+  "fonteUrl": "https://www.infomoney.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcnRfLWNvdGZ0OHdDMy1YX0JlVGc3WThzQU40MjhVMUQtM3V5eExBTWdqVHVaeVZneEk1MnUyUUdaUWVoenZwcDRHVHE1M1VDQW5KWE1KUjk2dUFUSUtZYm1USGJYSExRQVlIZHJCaVJOTk1fNm1NSHM4ZGVoaDMyR3VyUnlMVmFHeHc2bms2YlpVMzQwWm4yeG5ab1F6M0hEMzg4UkQyUzFmTmtNczc5amN2Y0fSAboBQVVfeXFMTVNxank0Y0R4dkhEcFA0VFJwelJFMTFWRDFmRVlQSEVtcV9fOWtjRFhURUtTNFREREFsNDV5MEV6a3I2MUE1OEZPc2VJQUN6ZmtlWmFVZE1EUC1NRHY5eVBNY1I4TGpNb3duaEFxQ1RXSk1WdFhIWlI2NUUxRG01NGh1TFdyUVNyVk5BWlRGWE9GcWhjY0ZWSTFnRU5QdWpOa083TjVqczFickY5UEFhRkVlUmpRbEowNG9B?oc=5",
+  "publicado": "2026-12-31T13:12:43+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2026-12-31T13:20:40.162383+00:00",
+  "tags": [
+   "reveillon",
+   "f-guia",
+   "show-outros",
+   "l-capital"
   ],
   "enviado": false
  }
