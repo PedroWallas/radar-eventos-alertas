@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:congresso-brasileiro-de-refrigeracao-ar-condicionado-ventilacao-aquecimento-tratamento-de-ar-e-aguas-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso Brasileiro de Refrigeração, Ar Condicionado, Ventilação, Aquecimento, Tratamento de Ar e Águas* (15/09 a 17/09) · São Paulo Expo E",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-brasileiro-de-refrigeracao-ar-condicionado-ventilacao-aquecimento-tratamento-de-ar-e-aguas-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Congresso Brasileiro de Refrigeração, Ar Condicionado, Ventilação, Aquecimento, Tratamento de Ar e Águas*",
-   "inicio": "2027-09-15",
-   "fim": "2027-09-17",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Congresso"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:lean-summit-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Lean Summit (28/09 a 29/09) · Distrito Anhembi",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27747,5 +27728,24 @@
   ],
   "enviado": false,
   "naFila": true
+ },
+ {
+  "id": "shows gratis na praia ilhabela recebe 1o festival sol e som em janeiro",
+  "titulo": "Shows grátis na praia: Ilhabela recebe 1º Festival Sol e Som em janeiro",
+  "fonte": "Costa Norte",
+  "fonteUrl": "https://costanorte.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN2VJNUl3QTI3UlVWSVdNWmQwTkFOZkstNjhhY2RsaDh4dDVqTDlvMXRHMWVuZzFobzRUZV9Rc1VCVEU5TDk3VWYycGY3dkh4WDBFT0pmcmZ6ZHRLMEY2cWdMcUtmUTdyNFJBckZhQkNJZ19Wa3ZnTEEwRDdSTWphbm9rT2o1QS0xdWM2a1B6U0RETGRzdnlxUFNFaklrU0ZGTkFrb3JyYzNzV2lBZHdWUW12ZkY1ZDFU0gG-AUFVX3lxTE1BRklJdlpCWHdzUTFhUzBMZnBqOTFWak1pX1dIY19sTGUwRk52V0xGdWpVV1ZVWElvelZfS2NlbkIzWkE2VE1iZTdYekJsMUM2emNra1VXU3hrS3AtNjlMTExBSXQ0WTh0THZpYjEyMDVHWWEwLW1iN0U0N21PeGVYc0pBOW1DVWNDa1hIWG90NFhBN3pYcE1yR2VFMWFzcjJYLWZqUjlybWgyb2xPRnNtRzlrdUV3V1VIbzNGREE?oc=5",
+  "publicado": "2026-12-30T15:29:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival Ilhabela São Sebastião 2027",
+  "detectadoEm": "2026-12-31T08:32:55.422166+00:00",
+  "tags": [
+   "show-gratis",
+   "festival-musica",
+   "gratuito",
+   "l-santos"
+  ],
+  "enviado": false
  }
 ]
