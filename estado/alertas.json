@@ -1,26 +1,5 @@
 [
  {
-  "id": "sandy e junior batem recorde historico e esgotam oito shows em sao paulo veja on",
-  "titulo": "Sandy e Junior batem recorde histórico e esgotam oito shows em São Paulo: veja onde ainda há ingressos",
-  "fonte": "Banda B",
-  "fonteUrl": "https://www.bandab.com.br",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR1FiZUJMMFVEcTNmR2w2eERKN2RGS2ppamtpR3U0LXhHMl9ycUd1NGdncG1lVk1VbWpNdi01Q1MxbExRLU9Temt5TkNXRTZxWXFydS14WXR4SWl2X1BBWTZMcVhBandjLXFHY3QyMmttRnB3cVBMcVpZMG9sSEZXRWxqQ1JOR01zV0owSXFGckctVmNHeVdtN2xDS0pRX210ektJZE0wRFY3UEV0cWx2YW0wUHlWOGV6MEJRdA?oc=5",
-  "publicado": "2026-12-09T16:34:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "festival gastronômico São Paulo 2027",
-  "detectadoEm": "2026-12-09T16:41:39.312165+00:00",
-  "anuncio": true,
-  "tags": [
-   "pop-br",
-   "f-venda",
-   "f-esgotado",
-   "f-balanco",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "xuxa confirma show em salvador na turne de despedida da nave veja data e vendas",
   "titulo": "Xuxa confirma show em Salvador na turnê de despedida da nave; veja data e vendas",
   "fonte": "Jornal Correio",
@@ -27726,6 +27705,23 @@
   "tags": [
    "corrida",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ribeirao preto recebe show em homenagem a michael jackson",
+  "titulo": "Ribeirão Preto recebe show em homenagem a Michael Jackson",
+  "fonte": "ACidade ON",
+  "fonteUrl": "https://www.acidadeon.com",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa09VMXZTMmJIRDRxOTY1Yy1VUklvaFVBODhMemVsTTVGOENJQkRSSmFBYVQ3bXAzeTdFd1laUlItTktDWXFGQkRJdm53UEEyU2dmNk9TQUIyaWl0Y1BEZGNCdzBKMVRzS0VkNDRGVXAwS2xmOTVfRTlURWp1ODJhcXFydHJ0Sks2aUNjQ2xuX0R1dUk0Rk9WUVJoSGU5X2x4WWFWR3ZUb2ZOZTRIYU5vbzUzNEM?oc=5",
+  "publicado": "2026-12-31T17:26:28+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Ribeirão Preto 2027",
+  "detectadoEm": "2026-12-31T17:42:26.051501+00:00",
+  "tags": [
+   "tributo",
+   "l-interior"
   ],
   "enviado": false
  }
