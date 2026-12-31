@@ -2367,6 +2367,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:1-ano-hadassa-819405":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:1-ano-helena-814973":{
 "e":[],
 "em":"2026-12-30"
@@ -3053,7 +3057,7 @@
 },
 "e3:13th-international-meeting-on-photodynamics-and-related-topics-815632":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:14-congresso-anual-do-berkeley-center-on-comparative-equality-and-anti-discrimination-law-810356":{
 "e":[],
@@ -3165,7 +3169,7 @@
 },
 "e3:15-anos-maria-eduarda-815629":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:15-anos-rafaela-santos-816249":{
 "e":[],
@@ -3405,6 +3409,21 @@
 }
 ],
 "em":"2026-12-03"
+},
+"e3:1triagempresencialsp-819427":{
+"e":[
+{
+"cidade":"São Paulo",
+"fim":"2027-01-13",
+"inicio":"2027-01-13",
+"local":"RM CONSULTORIA ESTRATÉGICA - ESCRITÓRIO PAULISTA",
+"nome":"1º Encontro de Triagem Presencial para Conexão com o Mercado de Trabalho",
+"tipo":"Congresso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/1triagempresencialsp-819427/"
+}
+],
+"em":"2026-12-31"
 },
 "e3:1triagemsp-818978":{
 "e":[],
@@ -4810,7 +4829,7 @@
 },
 "e3:7-conferencia-municipal-dos-direitos-da-crianca-e-do-adolescente-815590":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:7-curso-de-injetaveis-sarges-medicor-804909":{
 "e":[],
@@ -4996,6 +5015,10 @@
 "e3:AcampaFreedom-775472":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:Alem-dos-baloes-819411":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:Aprenda-Tech-Metal-2027-776131":{
 "e":[],
@@ -5507,6 +5530,10 @@
 "e3:a-ia-no-mercado-de-trabalho-814608":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:a-importancia-da-conjugacao-das-tecnicas-de-previsao-e-os-disparadores-819414":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:a-importancia-do-diagnostico-precoce-atraves-dos-testes-rapidos-815892":{
 "e":[],
@@ -6114,6 +6141,10 @@
 "e3:aignosis-day-794986":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:ajudando-a-rafa-819430":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:akash-kumar-819343":{
 "e":[],
@@ -6865,6 +6896,21 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:ana-clara-1-ano-819372":{
+"e":[
+{
+"cidade":"São Paulo",
+"fim":"2027-01-16",
+"inicio":"2027-01-16",
+"local":"R. Jorge Pires Ramalho, 359",
+"nome":"Ana Clara 1 ano",
+"tipo":"Curso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/ana-clara-1-ano-819372/"
+}
+],
+"em":"2026-12-31"
+},
 "e3:ana-lara-15-anos-815239":{
 "e":[],
 "em":"2026-12-30"
@@ -6912,6 +6958,10 @@
 "e3:andaluz-divas-a-bordo-816218":{
 "e":[],
 "em":"2026-12-07"
+},
+"e3:angariacao-de-fundo-819399":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:animal-talks-818299":{
 "e":[],
@@ -7227,6 +7277,18 @@
 "e3:aniversario-819282":{
 "e":[],
 "em":"2026-12-30"
+},
+"e3:aniversario-819398":{
+"e":[],
+"em":"2026-12-31"
+},
+"e3:aniversario-819412":{
+"e":[],
+"em":"2026-12-31"
+},
+"e3:aniversario-819429":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:aniversario-alice-2-anos-812399":{
 "e":[],
@@ -7671,7 +7733,7 @@
 },
 "e3:aniversario-do-davi-lucas-815610":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:aniversario-do-detona-816508":{
 "e":[],
@@ -7953,7 +8015,7 @@
 },
 "e3:apoio-tecnico-ao-programa-geracao-consciente-2026-815574":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:apoio-tecnico-regional-campina-grandepb-805274":{
 "e":[],
@@ -8508,6 +8570,10 @@
 "e3:aula-aberta-nexos-como-criaro-seu-curriculo-lattes-815275":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:aula-analise-de-caso-clinico-819362":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:aula-da-saudade-oscar-817620":{
 "e":[],
@@ -9471,7 +9537,7 @@
 },
 "e3:c-3-global-game-jam-2-815618":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:c-athena-815381":{
 "e":[],
@@ -9547,7 +9613,7 @@
 },
 "e3:cafe-da-manha-815607":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:cafe-da-manha-federal-mirante-815467":{
 "e":[],
@@ -9725,7 +9791,7 @@
 },
 "e3:campanha-regional-pe-black-friday-815588":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:campeonato-2x2-812380":{
 "e":[],
@@ -10322,7 +10388,7 @@
 },
 "e3:carlos-815597":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:carmen-806460":{
 "e":[],
@@ -10418,7 +10484,7 @@
 },
 "e3:casamento-815601":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:casamento-815647":{
 "e":[],
@@ -10479,6 +10545,10 @@
 "e3:casamento-819280":{
 "e":[],
 "em":"2026-12-30"
+},
+"e3:casamento-819356":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:casamento-aline-natale-e-eduardo-ladeia-819330":{
 "e":[],
@@ -10782,6 +10852,21 @@
 ],
 "em":"2026-12-03"
 },
+"e3:ccars2027-818356":{
+"e":[
+{
+"cidade":"São José dos Campos",
+"fim":"2027-05-13",
+"inicio":"2027-05-12",
+"local":"PIT - Parque de Inovação Tecnológica São José dos Campos",
+"nome":"I CCARS - Congresso de Cognições Artificiais e Robótica Social",
+"tipo":"Congresso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/ccars2027-818356/"
+}
+],
+"em":"2026-12-31"
+},
 "e3:cedn-810472":{
 "e":[],
 "em":"2026-12-03"
@@ -10875,6 +10960,10 @@
 "e3:celebra-males-2026-817750":{
 "e":[],
 "em":"2026-12-15"
+},
+"e3:celebra-mca-2027-819394":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:celebracao-25-anos-emgea-806373":{
 "e":[],
@@ -11187,7 +11276,7 @@
 },
 "e3:cha-de-bebe-815630":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:cha-de-bebe-815923":{
 "e":[],
@@ -11318,7 +11407,7 @@
 },
 "e3:cha-de-casa-nova-815600":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:cha-de-casa-nova-819268":{
 "e":[],
@@ -11370,7 +11459,7 @@
 },
 "e3:cha-de-fralda-do-samuel-815623":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:cha-de-fralda-e-revelacao-816273":{
 "e":[],
@@ -12258,6 +12347,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:coloquio-de-estagio-3-819432":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:colsulta-de-puericultura-e-os-principais-agravos-na-infancia-809516":{
 "e":[],
 "em":"2026-12-03"
@@ -12273,6 +12366,10 @@
 "e3:comemoracao-ao-dia-do-geografo-centenario-de-milton-santos-a-cidade-o-territorio-e-as-multiplas-formas-de-resistencia-818363":{
 "e":[],
 "em":"2026-12-18"
+},
+"e3:comemorar-meu-aniversario-819438":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:comfirme-a-sua-presenca-818827":{
 "e":[],
@@ -12998,7 +13095,7 @@
 },
 "e3:confra-das-cores-815605":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:confra-das-cores-817213":{
 "e":[],
@@ -13294,7 +13391,7 @@
 },
 "e3:confraternizacao-815624":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:confraternizacao-815674":{
 "e":[],
@@ -13344,6 +13441,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:confraternizacao-adm-819358":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:confraternizacao-agro-f-051226-812752":{
 "e":[],
 "em":"2026-12-03"
@@ -13370,7 +13471,7 @@
 },
 "e3:confraternizacao-bc-815595":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:confraternizacao-bca-adv-813265":{
 "e":[],
@@ -13894,8 +13995,19 @@
 "em":"2026-12-03"
 },
 "e3:congresso-equus-colic-2027-815585":{
-"e":[],
-"em":"2026-12-04"
+"e":[
+{
+"cidade":"Itu",
+"fim":"2027-02-26",
+"inicio":"2027-02-25",
+"local":"Itu",
+"nome":"Congresso Equus Colic 2027",
+"tipo":"Congresso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/congresso-equus-colic-2027-815585/"
+}
+],
+"em":"2026-12-31"
 },
 "e3:congresso-geral-das-mulheres-batistas-de-carajas-734015":{
 "e":[],
@@ -14242,7 +14354,7 @@
 },
 "e3:controle-de-presenca-815576":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:controledehemorragias-818806":{
 "e":[],
@@ -14364,6 +14476,10 @@
 "e":[],
 "em":"2026-12-30"
 },
+"e3:copa-lendarios-819413":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:copa-lions-de-futset-master-812596":{
 "e":[],
 "em":"2026-12-03"
@@ -14466,6 +14582,10 @@
 "e3:corre-com-susy-812370":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:corre-fofo-da-julia-819390":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:corre-gravata-773189":{
 "e":[],
@@ -14624,6 +14744,10 @@
 "e3:corrida-de-rua-816168":{
 "e":[],
 "em":"2026-12-06"
+},
+"e3:corrida-de-verao-819360":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:corrida-dezembro-verde-772993":{
 "e":[],
@@ -15335,7 +15459,7 @@
 },
 "e3:curso-de-brigada-de-incendio-815575":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:curso-de-capacitacao-810672":{
 "e":[],
@@ -15404,6 +15528,10 @@
 "e3:curso-de-encanador-para-mulheres-814768":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:curso-de-escrita-cientifica-on-line-latmi-819375":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:curso-de-especializacao-816275":{
 "e":[],
@@ -15597,6 +15725,21 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:curso-de-massoterapia-819385":{
+"e":[
+{
+"cidade":"São Paulo",
+"fim":"2027-03-30",
+"inicio":"2027-01-30",
+"local":"R. Conceição do Almeida, 170",
+"nome":"Curso de Massoterapia",
+"tipo":"Curso",
+"uf":"São Paulo",
+"url":"https://www.even3.com.br/curso-de-massoterapia-819385/"
+}
+],
+"em":"2026-12-31"
+},
 "e3:curso-de-maxixe-nivel-basico-817240":{
 "e":[],
 "em":"2026-12-12"
@@ -15744,6 +15887,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:curso-de-terapia-intensiva-latmi-quixeramobim-819377":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:curso-de-toxoplasmose-atualizacao-e-abordagens-clinicas-807427":{
 "e":[],
 "em":"2026-12-03"
@@ -15866,6 +16013,10 @@
 "e3:curso-gratuito-novembro-academico-816880":{
 "e":[],
 "em":"2026-12-10"
+},
+"e3:curso-gratuito-senai-819433":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:curso-imersao-em-psicofarmacologia-793325":{
 "e":[],
@@ -16679,6 +16830,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:devocional-2027-819410":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:devocional-criativo-mulheres-659551":{
 "e":[],
 "em":"2026-12-03"
@@ -17132,6 +17287,10 @@
 "e3:docencia-818387":{
 "e":[],
 "em":"2026-12-18"
+},
+"e3:docencia-e-diversidade-na-educacao-basica-819428":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:doenca-e-subjetividade-um-olhar-para-a-corporeidade-804957":{
 "e":[],
@@ -17589,6 +17748,14 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:elaboracao-redacao-e-publicacao-de-artigos-cientificos-819354":{
+"e":[],
+"em":"2026-12-31"
+},
+"e3:elaboracao-redacao-e-publicacao-de-artigos-cientificos-819355":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:elas-em-movimento-817602":{
 "e":[],
 "em":"2026-12-14"
@@ -17667,7 +17834,7 @@
 },
 "e3:elite-run-815579":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:elleve-experience-ii-edicao-818940":{
 "e":[],
@@ -17724,6 +17891,10 @@
 "e3:embryotalk-816437":{
 "e":[],
 "em":"2026-12-08"
+},
+"e3:emergencias-climaticas-contemporaneas-desafios-impactos-na-saude-e-estrategias-de-intervencao-nos-territorios-819359":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:emergencias-medicas-no-consultorio-odontologico-807177":{
 "e":[],
@@ -18835,7 +19006,7 @@
 },
 "e3:estagio-20271-815612":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:estagio-de-sucesso-815424":{
 "e":[],
@@ -19496,7 +19667,7 @@
 },
 "e3:feijuca-do-igor-815627":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:feira-credencial-806624":{
 "e":[],
@@ -19748,6 +19919,10 @@
 "e":[],
 "em":"2026-12-23"
 },
+"e3:festa-819437":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:festa-aniversario-1-aninho-787370":{
 "e":[],
 "em":"2026-12-03"
@@ -19838,7 +20013,7 @@
 },
 "e3:festa-de-15-anos-da-mariana-815587":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:festa-de-15-anos-da-sthefany-813113":{
 "e":[],
@@ -20142,6 +20317,10 @@
 "e":[],
 "em":"2026-12-09"
 },
+"e3:ficha-de-informacoes-alimentares-3d30bfa0-5bd7-402f-83db-cd6b75c8b63d-819403":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:ficha-individual-do-cliente-818938":{
 "e":[],
 "em":"2026-12-24"
@@ -20360,7 +20539,7 @@
 },
 "e3:fora-do-automatico-formacao-criativa-815616":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:fora-do-obvio-oficina-de-customizacao-818456":{
 "e":[],
@@ -20908,6 +21087,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:formulario-de-matricula-para-aulas-de-volei-adaptado-2027-professora-cleitiany-plens-equipe-capela-do-alto-819415":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:formulario-para-certificacao-como-palestrante-da-capacitacao-tecnica-em-gestao-orcamentaria-e-financeira-do-suas-817677":{
 "e":[],
 "em":"2026-12-15"
@@ -21124,7 +21307,7 @@
 },
 "e3:futevolei-natalino-815608":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:futsal-816110":{
 "e":[],
@@ -21300,7 +21483,7 @@
 },
 "e3:gestao-de-frotas-e-transportes-815591":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:gestao-de-jardinagem-para-sindicos-813274":{
 "e":[],
@@ -21637,6 +21820,10 @@
 "e":[],
 "em":"2026-12-07"
 },
+"e3:haus-party-vii-edicao-819423":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:healinglab-ventilacao-mecanica-e-gasometria-na-pratica-intensiva-819347":{
 "e":[],
 "em":"2026-12-30"
@@ -21770,6 +21957,10 @@
 "e3:horizontes-das-literaturas-de-lingua-portuguesa-no-seculo-xxi-dialogos-conflitos-e-tradicoes-814237":{
 "e":[],
 "em":"2026-12-30"
+},
+"e3:horta-vertical-819418":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:hotel-675285":{
 "e":[],
@@ -24612,7 +24803,7 @@
 },
 "e3:inscricao-cordao-do-galo-815622":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:inscricao-curso-de-enfermagem-817155":{
 "e":[],
@@ -24688,6 +24879,10 @@
 "e3:inscricao-qjfm-temporada-2027-804786":{
 "e":[],
 "em":"2026-12-30"
+},
+"e3:inscricao-stankokids-2027-819391":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:inscricao-temporada-2027-818352":{
 "e":[],
@@ -26015,6 +26210,10 @@
 "e":[],
 "em":"2026-12-11"
 },
+"e3:laboratorio-819379":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:laboratorio-de-ia-para-pesquisa-social-da-revisao-de-transcricoes-a-analise-de-entrevistas-e-documentos-817118":{
 "e":[],
 "em":"2026-12-11"
@@ -26197,6 +26396,10 @@
 "e3:lego-677316":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:leitura-aprofundada-do-novo-testamento-hermeneutica-e-linguas-originais-819384":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:leitura-escrita-e-aprendizagem-fortalecendo-saberes-e-praticas-educativas-809508":{
 "e":[],
@@ -26411,6 +26614,10 @@
 "e3:lista-cies-721921":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:lista-de-convidados-819374":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:lista-de-espera-curso-massagem-relaxante-e-ventosaterapia-2027-818217":{
 "e":[],
@@ -26777,6 +26984,10 @@
 "e":[],
 "em":"2026-12-30"
 },
+"e3:maratona-do-exame-de-ordem-819353":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:maratona-infantil-mis-811267":{
 "e":[],
 "em":"2026-12-03"
@@ -26873,7 +27084,7 @@
 },
 "e3:master-class-em-gestao-de-risco-aplicada-815584":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:master-class-estetica-connect-809023":{
 "e":[],
@@ -27105,6 +27316,10 @@
 "e3:mentoria-em-orientacao-profissional-805703":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:mentoria-empresarial-819434":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:mentoria-especialidade-coffito-819214":{
 "e":[],
@@ -27899,7 +28114,7 @@
 },
 "e3:mulheres-de-negocios-empreendedoras-815625":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:mulheres-de-proposito-819220":{
 "e":[],
@@ -28372,6 +28587,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:niver-20-anos-819388":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:niver-819262":{
 "e":[],
 "em":"2026-12-29"
@@ -28522,7 +28741,7 @@
 },
 "e3:nosso-amor-nosso-lar-815620":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:nosso-maior-presente-grand-jete-2026-815236":{
 "e":[],
@@ -29285,6 +29504,14 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:oficina-wellness-819425":{
+"e":[],
+"em":"2026-12-31"
+},
+"e3:oficina-wellness-819426":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:oficinaprodsv-811470":{
 "e":[],
 "em":"2026-12-03"
@@ -29916,6 +30143,10 @@
 "e3:pasantia-pimtci-812422":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:passa-dia-da-familia-819382":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:passagem-de-comando-da-cfaoc-813896":{
 "e":[],
@@ -30577,6 +30808,10 @@
 "e":[],
 "em":"2026-12-10"
 },
+"e3:premio-inspirar-819409":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:premio-serjunior26-816502":{
 "e":[],
 "em":"2026-12-08"
@@ -30779,6 +31014,10 @@
 "e3:professores-extensionista-metro-20262-817670":{
 "e":[],
 "em":"2026-12-15"
+},
+"e3:profissao-lash-819383":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:profissionais-da-limpezarenovadas-para-o-proposito-813593":{
 "e":[],
@@ -31648,6 +31887,14 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:regulacion-de-proteinas-alternativas-819436":{
+"e":[],
+"em":"2026-12-31"
+},
+"e3:regularizacao-fundiaria-privada-819386":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:reinflama-765876":{
 "e":[],
 "em":"2026-12-03"
@@ -31794,6 +32041,10 @@
 "e3:resgate-sua-identidade-818534":{
 "e":[],
 "em":"2026-12-20"
+},
+"e3:residencia2027ito-818934":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:resistencia-aos-antimicrobianos-do-panorama-global-as-acoes-no-sus-807269":{
 "e":[],
@@ -32114,6 +32365,14 @@
 "e3:retiro-unidos-a-cristo-819319":{
 "e":[],
 "em":"2026-12-30"
+},
+"e3:retiro-unidos-a-cristo-819357":{
+"e":[],
+"em":"2026-12-31"
+},
+"e3:retiro-unidos-a-cristo-819361":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:retiro-up-life-743561":{
 "e":[],
@@ -32974,7 +33233,7 @@
 },
 "e3:saude-preventiva-cuidar-hoje-para-viver-melhor-amanha-815626":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:saude-talk-807414":{
 "e":[],
@@ -34181,6 +34440,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:simposio-mulheres-na-cirurgia-latmi-819376":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:simposio-nacional-de-educacao-coletiva-809665":{
 "e":[],
 "em":"2026-12-03"
@@ -34662,6 +34925,10 @@
 "e":[],
 "em":"2026-12-07"
 },
+"e3:suporte-basico-de-vida-em-cardiologia-bls-819419":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:suporte-basico-de-vida-sbv-14122026-817454":{
 "e":[],
 "em":"2026-12-13"
@@ -34688,7 +34955,7 @@
 },
 "e3:sustentabilidade-no-ambiente-de-trabalho-815596":{
 "e":[],
-"em":"2026-12-04"
+"em":"2026-12-31"
 },
 "e3:sustentar-2027-782385":{
 "e":[],
@@ -34895,6 +35162,10 @@
 "e3:tecnicas-radiologicas-de-kv-e-mas-805801":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:tecnico-de-manutencao-de-impressora-3d-819424":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:tecnociencia-situada-realizacoes-nos-encontros-do-tata-814804":{
 "e":[],
@@ -35491,6 +35762,10 @@
 "e3:teste1-818696":{
 "e":[],
 "em":"2026-12-22"
+},
+"e3:teste1-819387":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:testelife-45536":{
 "e":[],
@@ -36990,6 +37265,10 @@
 "e":[],
 "em":"2026-12-03"
 },
+"e3:vi-vigilia-gaj-2027-819380":{
+"e":[],
+"em":"2026-12-31"
+},
 "e3:viagem-a-praia-818529":{
 "e":[],
 "em":"2026-12-20"
@@ -37056,6 +37335,10 @@
 "e3:vigilia-do-azeite-814345":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:vigilia-teste-819422":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:vii-aeaulp-tecendo-a-lusofonia-818613":{
 "e":[],
@@ -37533,6 +37816,10 @@
 "e3:vitor-benedito-guajajara-811523":{
 "e":[],
 "em":"2026-12-03"
+},
+"e3:vitoria-caique-819439":{
+"e":[],
+"em":"2026-12-31"
 },
 "e3:vitrine-exposicao-foco-na-extensao-811765":{
 "e":[],

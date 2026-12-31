@@ -4806,6 +4806,11 @@
 "lat":-22.29167,
 "lng":-47.81367
 },
+"itu|itu":{
+"b":"",
+"lat":-23.29736,
+"lng":-47.28556
+},
 "jacto unidade paulopolis|pompeia":{
 "x":"2026-12-03"
 },
@@ -6296,6 +6301,11 @@
 "v":2,
 "x":"2026-12-08"
 },
+"r conceicao do almeida 170|sao paulo":{
+"b":"Vila Grão Mogol",
+"lat":-23.49155,
+"lng":-46.4208
+},
 "r curumins 11|sao paulo":{
 "x":"2026-12-03"
 },
@@ -6323,6 +6333,11 @@
 "b":"Granja Julieta",
 "lat":-23.63936,
 "lng":-46.72143
+},
+"r jorge pires ramalho 359|sao paulo":{
+"b":"Brasilândia",
+"lat":-23.46045,
+"lng":-46.69819
 },
 "r jose de melo 180|santos":{
 "v":2,
@@ -6576,6 +6591,10 @@
 "b":"Brooklin Novo",
 "lat":-23.61728,
 "lng":-46.69746
+},
+"rm consultoria estrategica escritorio paulista|sao paulo":{
+"v":2,
+"x":"2026-12-31"
 },
 "rock bar rota 270|cotia":{
 "b":"Jardim Rosalina",
