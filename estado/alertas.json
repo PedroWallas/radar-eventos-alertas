@@ -1,23 +1,5 @@
 [
  {
-  "id": "dono do hit always gavin james confirma tres shows no brasil em 2027",
-  "titulo": "Dono do hit \"Always\", Gavin James confirma três shows no Brasil em 2027",
-  "fonte": "Caderno Pop",
-  "fonteUrl": "https://cadernopop.com.br",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNazZfWVR2TjlFNVZWMDFRelJ4a2xaZlprX0RPMWdUOHhIM1hQNnJQNzNaZVJVOFQySTBQYVM5NlBBMmpUVlJ0VjIxN1JHemhWRHFZcmNDdENROXdEVFN4ZXNtczhkT2JhQnZFNHFET1pNbXZxMmtuY3R0cGdqMkJKUXhlRXgxN0tYdWNuSUE3MEhpa19yWTktaWMzTQ?oc=5",
-  "publicado": "2026-12-09T17:12:55+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🌎 Show no Brasil (confira a cidade)",
-  "busca": "confirma show São Paulo 2027",
-  "detectadoEm": "2026-12-09T17:20:51.709892+00:00",
-  "anuncio": true,
-  "tags": [
-   "f-anuncio",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "feira de mulheres empreendedoras tem edicao especial de natal com 80 expositoras",
   "titulo": "“Feira de Mulheres Empreendedoras” tem edição especial de Natal com 80 expositoras na Praça Carlos Gomes",
   "fonte": "Campinas.com.br",
@@ -27721,6 +27703,23 @@
    "f-venda",
    "l-anhembi",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "dre friends 2a edicao no cafe hotel sp",
+  "titulo": "Dre & Friends! 2ª Edição no Café Hotel SP",
+  "fonte": "topingressos.com.br",
+  "fonteUrl": "https://topingressos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVZ0ViU21KQVVrd1NBZmxrM2NxVjdvTUVfcFJYb0ZGdDM4NDJxYXM2aGIwTnkyc3liWmJqQ1FZUnprTFlBNW1OWHBlYXl5a2RFUW04Qi1GdEJFQ0p4VWNGSG9UeHZVaVJVS0pzSGtkbzEzR0E3?oc=5",
+  "publicado": "2026-12-31T14:50:28+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival música eletrônica São Paulo 2027",
+  "detectadoEm": "2026-12-31T22:02:38.418365+00:00",
+  "tags": [
+   "hotel-outros",
+   "l-capital"
   ],
   "enviado": false
  }
