@@ -1,25 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:congresso-nacional-sobre-gestao-de-pessoas-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Congresso Nacional Sobre Gestão de Pessoas (10/08 a 12/08) · São Paulo Expo Exhibition & Convention Center",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/congresso-nacional-sobre-gestao-de-pessoas-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Congresso Nacional Sobre Gestão de Pessoas",
-   "inicio": "2027-08-10",
-   "fim": "2027-08-12",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Congresso",
-   "participantes": 50000
-  },
-  "enviado": false
- },
- {
   "id": "anyma anuncia vintage culture volkoder pacs e kaf3r no line up de show em sao pa",
   "titulo": "Anyma anuncia Vintage Culture, Volkoder, Pacs e Kaf3r no line-up de show em São Paulo",
   "fonte": "Caderno Pop",
@@ -27727,6 +27707,23 @@
   "tags": [
    "onibus",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ney matogrosso traz turne 85 anos de ousadia para porto alegre em 2027",
+  "titulo": "Ney Matogrosso traz turnê \"85 Anos De Ousadia\" para Porto Alegre em 2027",
+  "fonte": "Jornal O Sul",
+  "fonteUrl": "https://www.osul.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeWRhNFRCYnJ3d05kU2pGWjdTWTdkMG01M2g3c3VqVG5iSzZTTEhkLV81OXF0UnRrYUpIY3g0VjBtMnJIRHluU1ByeldOMmlfeWVkQ2tSMDBPTXBkWGVKWVhwWDVDVG5wWFhuVjlNVmUzYUJRTTdkZjdvMFFGUXBmLVFMZmZvdzNEeXVPT2JyenFqYmRkT2w2Z04yTUl0SndQMnA2a0hn?oc=5",
+  "publicado": "2026-12-31T14:09:48+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Ingressos e turnê",
+  "busca": "\"Ney Matogrosso\" (ingressos OR esgotado OR esgotados OR esgotam OR \"data extra\" OR \"pré-venda\" OR turnê)",
+  "detectadoEm": "2026-12-31T14:43:05.470508+00:00",
+  "artista": "Ney Matogrosso",
+  "tags": [
+   "pop-br"
   ],
   "enviado": false
  }
