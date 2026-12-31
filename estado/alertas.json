@@ -1,24 +1,5 @@
 [
  {
-  "id": "fonte:visitesp:feed-formulation-latin-america-2027",
-  "titulo": "Visite São Paulo (calendário de eventos): Feed Formulation Latin America* (14/09 a 16/09) · Expo Center Norte",
-  "fonte": "Visite São Paulo (calendário de eventos)",
-  "link": "https://visitesaopaulo.com/evento/feed-formulation-latin-america-2027/",
-  "publicado": "2026-12-09T15:41:59.096957+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "fonte oficial: visitesp",
-  "detectadoEm": "2026-12-09T15:41:59.096957+00:00",
-  "evento": {
-   "nome": "Feed Formulation Latin America*",
-   "inicio": "2027-09-14",
-   "fim": "2027-09-16",
-   "local": "Expo Center Norte",
-   "tipo": "Conferência"
-  },
-  "enviado": false
- },
- {
   "id": "fonte:visitesp:drink-technology-brasil-2027",
   "titulo": "Visite São Paulo (calendário de eventos): Drink Technology Brasil (21/09 a 23/09) · Distrito Anhembi",
   "fonte": "Visite São Paulo (calendário de eventos)",
@@ -27746,6 +27727,26 @@
   "tags": [
    "pop-br",
    "f-venda"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "candlelight disney em sao paulo datas e ingressos para 2027",
+  "titulo": "Candlelight Disney em São Paulo: datas e ingressos para 2027",
+  "fonte": "Passeios Kids",
+  "fonteUrl": "https://passeioskids.com",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZzdKeHVaank1MzJUdXJqVVVTTVBQZVdjTHJTa0xnNnIzSnU3dDEwaDdCQTN1QkowSEQxcmx4eUpWcUhMOGVLWkZVaWJ4WTV0Ym4xY3RyZ240S29hZHdsYVJYXy0xQVlnRHBlMW91NzY3N2VnWFd6RXJ2bXB2cXhuOU5jbUttUnlsdC0zdDhFX2swUFlwWHpjbElvcmk3aktHckhMbkRaM2ZsZw?oc=5",
+  "publicado": "2026-12-30T14:00:09+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2026-12-31T00:32:46.402447+00:00",
+  "anuncio": true,
+  "tags": [
+   "classica",
+   "infantil",
+   "f-venda",
+   "l-capital"
   ],
   "enviado": false
  }
