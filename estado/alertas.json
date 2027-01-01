@@ -1,45 +1,5 @@
 [
  {
-  "id": "agenda:brazilian-footwear-show-2027-05-31-3550308",
-  "titulo": "Brazilian Footwear Show · 31/05/2027 a 02/06/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/brazilian-footwear-show-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.554318+00:00",
-  "evento": {
-   "nome": "Brazilian Footwear Show",
-   "inicio": "2027-05-31",
-   "fim": "2027-06-02",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira",
-   "participantes": 10000
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:feira-da-industria-e-servicos-de-elevadores-e-escadas-rolantes-2027-06-01-3550308",
-  "titulo": "Feira da Indústria e Serviços de Elevadores e Escadas Rolantes · 01/06/2027 a 03/06/2027 · PRO MAGNO Centro de Eventos, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-da-industria-e-servicos-de-elevadores-e-escadas-rolantes-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.558852+00:00",
-  "evento": {
-   "nome": "Feira da Indústria e Serviços de Elevadores e Escadas Rolantes",
-   "inicio": "2027-06-01",
-   "fim": "2027-06-03",
-   "local": "PRO MAGNO Centro de Eventos",
-   "tipo": "Feira",
-   "participantes": 4000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-internacional-de-seguranca-2027-06-08-3550308",
   "titulo": "Feira Internacional de Segurança* · 08/06/2027 a 10/06/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27663,6 +27623,40 @@
   "detectadoEm": "2027-01-01T15:31:15.653073+00:00",
   "tags": [
    "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "lojas do calcadao da batista de bauru abrem ate as 17h nesta quinta feira 31",
+  "titulo": "Lojas do Calçadão da Batista de Bauru abrem até as 17h nesta quinta-feira (31)",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUHlSeXdqdlVwSTFMOEV5SWJ3ekVmbFBLU0d5R1dDTVgxOVpqZVdsZFBYUVpQMTlWZUVNQUpGVzFvekNsWlduVXhpQWJtX2VSdnRwaXo5aGpWS2ljeEtnbGxPMlJUYjJNaTU5TDhXdHBBYmJSMXhfVm1HNDlvLWtxclJGOVU5S3pOaTNvY29PRWRWNm0zR0lWX2JMY2V1RkJIckUxZm5laXlSZS05MDVENDBMV2VNLU1nZjRxZDBKTjZ0S0JzMm82bGVENW9Qc0JGdHFoWWUxQjRLa1k0SDR6S2lCQzJVcE5VSXpSbzh4YXZEOS1wNFlr0gGGAkFVX3lxTFAwcjB1R2hSUXl6Y1l2d3lHeEJKWV9naWc4UzJTcnNFSW9RNWtPNjFSWUxVNTNEU0JRU29BemRLYlEwVDlQM1NUdThzZGdxUkhoLXNkbVZyMTdaRDNJRERLSnNuZ0hqMEJHU3RaNG14SjNhMm94ZktvbEhYRlZHT2xYRWp1VE9JNFlPSktZMW85X0NPNTdMWVByNklMcGlFZl9RU2wtQ1FQaGd6RG01bVBya3Q2SWV2dFlYZGNmZ3pjdlFfODJCNUlwcXhDenJKM0FzWTB4ZXNPWXlJN3dSSUl3Zk9pN2JyelJyOFp1a29fVTJnb0VJWmM0NGZ6cnBpSVlsQ2ZKeFE?oc=5",
+  "publicado": "2026-12-31T16:42:32+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Bauru 2027",
+  "detectadoEm": "2027-01-01T16:12:11.594068+00:00",
+  "tags": [
+   "l-interior",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "o esgoto planeja passar o reveillon em itanhaem",
+  "titulo": "O esgoto planeja passar o réveillon em Itanhaém...",
+  "fonte": "Agência Cidades",
+  "fonteUrl": "https://www.agenciacidades.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbWdlUGIybUl3eTh2MXE5YVpSZjFNSjEwelY5SVgzZWx5bVVFM2drOG96eGR1eHUtckFhZDN1VjVTbEFwdVNWS2NXTE44dzlzX2RBZzA3WUxZWW1ieVBNRWtFdjNNZ1hsNG9IcHQ1X090RDFUU2JWa3dyNG9zTktoODE1QXVLTDVmRjdHUzFKc1Jvb01lbnhNMUcyTV9QcXNGdC1ST1h2X1NuVWJrRkE?oc=5",
+  "publicado": "2026-12-31T15:46:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Réveillon litoral paulista shows",
+  "detectadoEm": "2027-01-01T16:12:45.024489+00:00",
+  "tags": [
+   "reveillon",
+   "f-esgotado"
   ],
   "enviado": false
  }
