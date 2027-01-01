@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:future-mobility-2027-06-21-3550308",
-  "titulo": "Future Mobility* · 21/06/2027 a 24/06/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/future-mobility-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.622458+00:00",
-  "evento": {
-   "nome": "Future Mobility*",
-   "inicio": "2027-06-21",
-   "fim": "2027-06-24",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "agenda:fispal-tecnologia-2027-06-22-3550308",
   "titulo": "Fispal Tecnologia* · 22/06/2027 a 25/06/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27643,6 +27624,23 @@
   "tags": [
    "chuva",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "incendio atinge apartamento no bairro campinas e mobiliza bombeiros na manha de ",
+  "titulo": "Incêndio atinge apartamento no bairro Campinas, e mobiliza bombeiros na manhã de sexta-feira (1º)",
+  "fonte": "SJ Agora",
+  "fonteUrl": "https://sjagora.com.br",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNE1tNzY1VV9BY29NdEtGN3ZnZzBmMUNMN3ZmVG0yLWVQajRiSGVIUHR2YTBLU1FlU2dFYjhXSXZVbE5wWDlBa0Via1hPS0llYmJtRjNUNVJFdlViN1BvMXptUzU4SThVcmx1UWI3V0tEVHplUzk3SUN0dldEVmFvSUN2OUFoUjRqYXNENWlvb3dnYi1xMk1tcUpYdE05SHFaUkxwQ3Y2dkswUDBiQXp4aVFDaWdWYlczY0FEVk9qUFVqZ1hZUDM3SnBWQnVRZw?oc=5",
+  "publicado": "2027-01-01T11:20:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feira de negócios Campinas 2027",
+  "detectadoEm": "2027-01-01T21:12:03.900689+00:00",
+  "tags": [
+   "l-interior",
+   "outros"
   ],
   "enviado": false
  }
