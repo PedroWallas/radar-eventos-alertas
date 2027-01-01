@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:eletrolar-show-all-connected-2027-06-21-3550308",
-  "titulo": "Eletrolar Show All Connected* · 21/06/2027 a 24/06/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/eletrolar-show-all-connected-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.603906+00:00",
-  "evento": {
-   "nome": "Eletrolar Show All Connected*",
-   "inicio": "2027-06-21",
-   "fim": "2027-06-24",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira",
-   "participantes": 48000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:interior-lifestyle-south-america-2027-06-21-3550308",
   "titulo": "Interior Lifestyle South America* · 21/06/2027 a 24/06/2027 · Distrito Anhembi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27647,6 +27627,24 @@
    "f-anuncio",
    "l-santos",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "orla cheia e shows gratis abrem o verao 2027 em mongagua veja a agenda do fim de",
+  "titulo": "Orla cheia e shows grátis abrem o Verão 2027 em Mongaguá; veja a agenda do fim de semana",
+  "fonte": "Costa Norte",
+  "fonteUrl": "https://costanorte.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbmJldHM1cFN4M1dlaFpla1l4TXhPUS1iTWpHME5NYk5pNHVZZUZVUV9wQkhSSkxURGl2RV9QRlh5MElhcTJabzF4MndzbXFNdy1uV0ROV1A2amtzMENCSG9jdTZBeTZKczZxSG1CMDVCbDdZUFQyNDE1TGVFTUdHN0EtM09RYnFKckRELXVkWnJQcDBhX01Ob2lfU2MtalJodnZPRy1XQVFEZUdYZ3NVVE96SXVpWGtueW9GUVFiMlBtcm9HdDlyNFYtZXNITEh20gHWAUFVX3lxTE9qVTJZRDZkNWM5dm9iMWFETU9pTnFVMVFNVUpwZWZOLWVnb1VRVy1VUXZveV9lSlJGVklXdl9CN3lHTllsNTN5enFzSjI0R3BScGZYRWoxMVVtblBlT0Q1eFdpYU5aRWY1NWJvanJDZUU2d0gzcjdhZk5WTGM5RGpNX3pxekl3N0lKVEFsZGZGQ01POE15aGFTbzZYNUxfQ1BOcmg5QU9oVjV3eHoxeVpHQWFWekVHV3VWM0xNV0s5V3BZT0Y1V0hYNUtPa1JoLTg4LV9qa2c?oc=5",
+  "publicado": "2027-01-01T18:29:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Expo Center Norte 2027 feira",
+  "detectadoEm": "2027-01-01T19:11:16.054774+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "f-guia"
   ],
   "enviado": false
  }
