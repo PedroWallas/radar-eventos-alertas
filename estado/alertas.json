@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:feira-brasileira-de-seguranca-contra-incendio-2027-05-12-3550308",
-  "titulo": "Feira Brasileira de Segurança Contra Incêndio* · 12/05/2027 a 14/05/2027 · Transamerica Expo Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-brasileira-de-seguranca-contra-incendio-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.478155+00:00",
-  "evento": {
-   "nome": "Feira Brasileira de Segurança Contra Incêndio*",
-   "inicio": "2027-05-12",
-   "fim": "2027-05-14",
-   "local": "Transamerica Expo Center",
-   "tipo": "Feira",
-   "participantes": 7500
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-internacional-de-produtos-equipamentos-servicos-e-tecnologia-para-hospitais-laboratorios-farmacias-clini",
   "titulo": "Feira Internacional de Produtos, Equipamentos, Serviços e Tecnologia para Hospitais, Laboratórios, Farmácias, Clínicas e Consultórios* · 18/05/2027 a 21/05/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27691,6 +27671,24 @@
    "f-atracoes",
    "l-santos",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "quando comecam f1 motogp indy formula e wec e stock car em 2027 veja datas",
+  "titulo": "Quando começam F1, MotoGP, Indy, Fórmula E, WEC e Stock Car em 2027? Veja datas",
+  "fonte": "Grande Prêmio",
+  "fonteUrl": "https://grandepremio.com",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaFFlYk4yT0ZoNktURHJxdk9TSFo5NkIzRC1RQTljcmlWUkh4MEtqRjNrSnJORUlJZTNHb3NxM090cVRyNGt5NkY5My1tNU9pZkp6Q2luY3Mwajc3Mmc5Q3E2amxxZjlFSTZhT0FfdnNEWWdZQVRieGFOUG02NF9iWWd4MFdDelRqWWRLMldBYVJGX01BaVBzcG1tV1d3N05hVDhwcU1UNmF0dw?oc=5",
+  "publicado": "2027-01-01T11:00:23+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎫 Evento acompanhado pelo Radar",
+  "busca": "Fórmula E São Paulo 2027",
+  "detectadoEm": "2027-01-01T11:22:10.699033+00:00",
+  "linkReal": "https://grandepremio.com/br/f1/quando-comecam-f1-motogp-indy-formula-e-wec-e-stock-car-em-2027-veja-datas/",
+  "tags": [
+   "f1",
+   "motor"
   ],
   "enviado": false
  }
