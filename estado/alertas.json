@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:medical-cannabis-fair-2027-05-20-3550308",
-  "titulo": "Medical Cannabis Fair * · 20/05/2027 a 22/05/2027 · Transamerica Expo Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/medical-cannabis-fair-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.514081+00:00",
-  "evento": {
-   "nome": "Medical Cannabis Fair *",
-   "inicio": "2027-05-20",
-   "fim": "2027-05-22",
-   "local": "Transamerica Expo Center",
-   "tipo": "Feira",
-   "participantes": 4600
-  },
-  "enviado": false
- },
- {
   "id": "agenda:congresso-brasileiro-da-cannabis-medicinal-2027-05-20-3550308",
   "titulo": "Congresso Brasileiro da Cannabis Medicinal * · 20/05/2027 a 22/05/2027 · Transamerica Expo Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27680,6 +27660,24 @@
   "tags": [
    "futebol",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "mudou o jeito de comprar ingresso para os jogos do sao paulo a partir de agora a",
+  "titulo": "Mudou o jeito de comprar ingresso para os jogos do São Paulo! 🇾🇪 A partir de agora, a compra é feita pela plataforma Quentro, com organização da Ticketmaster. Antes de garantir o seu lugar, você precisa baixar o app, criar sua conta e registrar a biometria",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11WVNfNlhvNWNna2xvNTNqd1RnSmRtOHNTOGNkUVhBWTd5cVR0ZHNiRTJkbVZob2FYS0hXb0puemU2Y3JCWHNJTEl3YjZhOWd4Tmc?oc=5",
+  "publicado": "2026-12-31T13:10:20+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2027-01-01T14:02:21.941518+00:00",
+  "tags": [
+   "f-venda",
+   "esporte-outros",
+   "l-capital"
   ],
   "enviado": false
  }
