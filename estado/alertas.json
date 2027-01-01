@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:celebra-show-2027-05-30-3550308",
-  "titulo": "Celebra Show · 30/05/2027 a 02/06/2027 · Expo Center Norte, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/celebra-show-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.551196+00:00",
-  "evento": {
-   "nome": "Celebra Show",
-   "inicio": "2027-05-30",
-   "fim": "2027-06-02",
-   "local": "Expo Center Norte",
-   "tipo": "Feira",
-   "participantes": 50000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:brazilian-footwear-show-2027-05-31-3550308",
   "titulo": "Brazilian Footwear Show · 31/05/2027 a 02/06/2027 · Distrito Anhembi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27667,6 +27647,22 @@
   "tags": [
    "reveillon",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "acompanhe ao vivo jogos da copinha 2027 deste sabado 2 de janeiro",
+  "titulo": "Acompanhe ao vivo: jogos da Copinha 2027 deste sábado, 2 de janeiro",
+  "fonte": "Olimpíada Todo Dia",
+  "fonteUrl": "https://www.olimpiadatododia.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYmZKSk50a1BaOGkyckwzUkNiMHcySl9Rb1JmZy1fYnRYYjlOS0VBcFAwdWJPd29TMlVPQTIwNTZJNURqZ3publVsQ3ZCR0tNUGs1TzdIdi00VGRKTGwyYVJXdHV1LXRvNXlNa2FFREtMbjBIeHdYNFlGRU1XN0tpdTV0THFRNnpKWm1RRHRWLVNEUQ?oc=5",
+  "publicado": "2027-01-01T15:27:49+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Copa do Mundo Feminina 2027 São Paulo",
+  "detectadoEm": "2027-01-01T15:31:15.653073+00:00",
+  "tags": [
+   "esporte-outros"
   ],
   "enviado": false
  }
