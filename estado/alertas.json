@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:congresso-da-sociedade-de-cardiologia-do-estado-de-sao-paulo-2027-05-27-3550308",
-  "titulo": "Congresso da Sociedade de Cardiologia do Estado de São Paulo · 27/05/2027 a 29/05/2027 · Transamerica Expo Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/congresso-da-sociedade-de-cardiologia-do-estado-de-sao-paulo-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.539520+00:00",
-  "evento": {
-   "nome": "Congresso da Sociedade de Cardiologia do Estado de São Paulo",
-   "inicio": "2027-05-27",
-   "fim": "2027-05-29",
-   "local": "Transamerica Expo Center",
-   "tipo": "Congresso",
-   "participantes": 7500
-  },
-  "enviado": false
- },
- {
   "id": "agenda:celebra-show-2027-05-30-3550308",
   "titulo": "Celebra Show · 30/05/2027 a 02/06/2027 · Expo Center Norte, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27670,6 +27650,23 @@
   "tags": [
    "feriado",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "uma explosao de fogos de artificio matou tres pessoas da mesma familia em sao be",
+  "titulo": "Uma explosão de fogos de artifício matou três pessoas da mesma família em São Bernardo do Campo, na Grande São Paulo, minutos após a virada do ano, na madrugada desta sexta-feira (1º). Outra pessoa que estava próxima ficou ferida com os estilhaços",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWNmJlUHp2TVlCY3JSQmttZVR4RnNjUXRpeGFOZnIyd3MxU1owTUI3TXBSV0pjSFd0UnY5dXk1Rk5wVHpaWEM0TFB4NjN5M01LbkEzTVFB?oc=5",
+  "publicado": "2027-01-01T15:01:18+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2027-01-01T15:22:27.614935+00:00",
+  "tags": [
+   "reveillon",
+   "l-grandesp"
   ],
   "enviado": false
  }
