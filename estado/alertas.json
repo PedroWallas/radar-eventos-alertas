@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:interior-lifestyle-south-america-2027-06-21-3550308",
-  "titulo": "Interior Lifestyle South America* · 21/06/2027 a 24/06/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/interior-lifestyle-south-america-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.620061+00:00",
-  "evento": {
-   "nome": "Interior Lifestyle South America*",
-   "inicio": "2027-06-21",
-   "fim": "2027-06-24",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "agenda:future-mobility-2027-06-21-3550308",
   "titulo": "Future Mobility* · 21/06/2027 a 24/06/2027 · Distrito Anhembi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27645,6 +27626,23 @@
    "show-gratis",
    "gratuito",
    "f-guia"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "defesa civil monitora ocorrencia de raios e pancadas de chuva em diferentes regi",
+  "titulo": "Defesa Civil monitora ocorrência de raios e pancadas de chuva em diferentes regiões do Estado de São Paulo nesta sexta-feira (1)",
+  "fonte": "O Repórter Regional",
+  "fonteUrl": "https://www.oreporterregional.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOdC1ra0hqb0p1NDJZbHJsOWFrOUtlSG5jZDFpRHpZOWM5Ym1sR213bFJ2Nlh2aWFoTkhuQ0ZicW55WndlT3YxV3FyQXZuSjVhNlBMVTcxRHZWRnR6YXdkbU51UFVySEVJY2NaWjBGNF9WenFrcC1tWVBkamxPODFON2ZmMlJ2d2FCbXMzY3JneDlCc2hpQlEyY3owQmtrZlFZUHNDcjgybDNlb29hN2ROM0pJUDVTRVRVVklIVWRpWDUzV0dSSXRyNlZtUU1RZTYzQ1p0S2dUVVI4b0JSTnI2OVRoazRrVUpfbURYNkMzRlBRWXdPUUY0S0RHdXFITkQ4Q0RRZU9sRldtcDA?oc=5",
+  "publicado": "2027-01-01T19:58:06+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "evento de turismo São Paulo 2027",
+  "detectadoEm": "2027-01-01T20:11:26.077028+00:00",
+  "tags": [
+   "chuva",
+   "l-capital"
   ],
   "enviado": false
  }
