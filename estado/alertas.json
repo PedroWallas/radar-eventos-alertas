@@ -1,25 +1,5 @@
 [
  {
-  "id": "show de 50 anos de matogrosso mathias em bauru abre venda de ingressos nesta qua",
-  "titulo": "Show de 50 anos de Matogrosso & Mathias em Bauru abre venda de ingressos nesta quarta-feira (9)",
-  "fonte": "Social Bauru",
-  "fonteUrl": "https://socialbauru.com.br",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhaTAxQ2ZSM2lTMDJRQUpMLVRlQ2lWVGtzS1p2UkRCd0Vxb1BUSlY2SjRYaTMwVW82eWtCNGdtdEMxWmZ5ZHNUd0lHa0tad1gydnRiMml2amdaX2Z0Z191a0JUY1RTV3J6bVJ0Q0JBRGE?oc=5",
-  "publicado": "2026-12-09T17:44:39+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "📍 Evento no interior e litoral",
-  "busca": "show Bauru 2027",
-  "detectadoEm": "2026-12-09T18:11:27.692572+00:00",
-  "anuncio": true,
-  "linkReal": "https://socialbauru.com.br/show-matogrosso-mathias-bauru-venda/",
-  "tags": [
-   "f-venda",
-   "l-interior",
-   "show-outros"
-  ],
-  "enviado": true
- },
- {
   "id": "salao de exposicoes de santo andre recebe mostra romper da carne de thatiana car",
   "titulo": "Salão de Exposições de Santo André recebe mostra Romper da Carne, de Thatiana Cardoso",
   "fonte": "ABC Repórter",
@@ -27710,6 +27690,23 @@
   "tags": [
    "reveillon",
    "l-paulista",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "reveillon em pg tera 10 minutos de fogos e shows musicais na orla",
+  "titulo": "Réveillon em PG terá 10 minutos de fogos e shows musicais na orla",
+  "fonte": "Município de Praia Grande",
+  "fonteUrl": "https://www2.praiagrande.sp.gov.br",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFBYcEZtUXpGZVZvT01kTzdoTkl3cXlWd1ZMQkwzN05TMXpDMEFZUS1sa3lDbC1Yc1dZakJXdnpDRmpEeHZtMXZmNW12SkJMclcxVzI3R09fN1F2MDFNODBnTVJrb2NOaV9PUHRRNG1lLXN1U1ZHb043aG40aDB6ekxTLVBEQ2NfZlNZWk03ZHVIZWFEYmhSMTIzYUhhSUpVNzVmb0F5b3pTVmhJ?oc=5",
+  "publicado": "2026-12-30T19:31:46+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "aniversário da cidade shows 2027 prefeitura SP",
+  "detectadoEm": "2027-01-01T02:03:49.673156+00:00",
+  "tags": [
+   "reveillon",
    "show-outros"
   ],
   "enviado": false
