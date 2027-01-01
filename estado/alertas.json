@@ -1,45 +1,5 @@
 [
  {
-  "id": "agenda:feira-internacional-de-produtos-equipamentos-servicos-e-tecnologia-para-hospitais-laboratorios-farmacias-clini",
-  "titulo": "Feira Internacional de Produtos, Equipamentos, Serviços e Tecnologia para Hospitais, Laboratórios, Farmácias, Clínicas e Consultórios* · 18/05/2027 a 21/05/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-produtos-equipamentos-servicos-e-tecnologia-para-hospitais-laboratorios-farmacias-clinicas-e-consultori",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.493756+00:00",
-  "evento": {
-   "nome": "Feira Internacional de Produtos, Equipamentos, Serviços e Tecnologia para Hospitais, Laboratórios, Farmácias, Clínicas e Consultórios*",
-   "inicio": "2027-05-18",
-   "fim": "2027-05-21",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 85000
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:fispal-food-service-2027-05-18-3550308",
-  "titulo": "Fispal Food Service* · 18/05/2027 a 21/05/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/fispal-food-service-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.496884+00:00",
-  "evento": {
-   "nome": "Fispal Food Service*",
-   "inicio": "2027-05-18",
-   "fim": "2027-05-21",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira",
-   "participantes": 72000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:fispal-sorvetes-2027-05-18-3550308",
   "titulo": "Fispal Sorvetes* · 18/05/2027 a 21/05/2027 · Distrito Anhembi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27689,6 +27649,42 @@
   "tags": [
    "f1",
    "motor"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "lista shows internacionais confirmados no brasil para 2027",
+  "titulo": "Lista: shows internacionais confirmados no Brasil para 2027",
+  "fonte": "Igor Miranda",
+  "fonteUrl": "https://igormiranda.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiTEtXMHZXTHdldGRHdW8zeXp2YjNfRlBpWmtCVS1aS0x0U01WR2V3YS14NTB5elRXbEJpSDRjU0dabkdHeTFNSHJMbTY0b2ExOU9vWWtSeG9GTUxydW1HQUdLYw?oc=5",
+  "publicado": "2027-01-01T12:00:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "show Nubank Parque",
+  "detectadoEm": "2027-01-01T12:21:02.304222+00:00",
+  "anuncio": true,
+  "linkReal": "https://igormiranda.com.br/2027/01/shows-brasil-2027/",
+  "tags": [
+   "f-anuncio",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "santos em 2027 quando time volta e os primeiros jogos da temporada",
+  "titulo": "Santos em 2027: quando time volta e os primeiros jogos da temporada",
+  "fonte": "ESPN Brasil",
+  "fonteUrl": "https://www.espn.com.br",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdE5zY2RNMUM0RkhuLU04Z2QydXFYX2t3Q2Vac2ZsZWhld1RPbmJ0MVJxTUswSG5INDFMM3VLOVI1cGE0Z3NROC12N2RJbTdPelhwWThQVGFpdWQ4Sm5keEFQbHNnMG5jdVNiTHJpbTFXYjBIeUZ1MEJLQXlBOVV5ZzdTdF9pVUxkaWFVeXB1X19JVlBKSnUzcEM0Ukg2RzNnTEhmNW1jZGYzM3BybVZVcUwtR0lIV2h2SWUwS3lB?oc=5",
+  "publicado": "2027-01-01T12:19:46+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Neo Química Arena 2027",
+  "detectadoEm": "2027-01-01T12:21:06.631736+00:00",
+  "tags": [
+   "l-santos",
+   "esporte-outros"
   ],
   "enviado": false
  }
