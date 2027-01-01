@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:mundogeo-connect-2027-06-15-3550308",
-  "titulo": "MundoGEO Connect* · 15/06/2027 a 17/06/2027 · Expo Center Norte, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/mundogeo-connect-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.587449+00:00",
-  "evento": {
-   "nome": "MundoGEO Connect*",
-   "inicio": "2027-06-15",
-   "fim": "2027-06-17",
-   "local": "Expo Center Norte",
-   "tipo": "Feira",
-   "participantes": 12000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:droneshow-robotics-2027-06-15-3550308",
   "titulo": "DroneShow Robotics* · 15/06/2027 a 17/06/2027 · Expo Center Norte, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27646,6 +27626,27 @@
   "detectadoEm": "2027-01-01T18:02:02.120680+00:00",
   "tags": [
    "futebol",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "circo zanni estreia o baile dos tempos em sao paulo com musica ao vivo veja como",
+  "titulo": "Circo Zanni estreia O Baile dos Tempos em São Paulo com música ao vivo; veja como comprar ingressos",
+  "fonte": "Site GLP4",
+  "fonteUrl": "https://glp4.com",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMDMtdlltN1gzM0tTcXJwUW9Zb2JfelBPemstMTJ4Y1NDaXJ0Sy1TYjdNd1NrdzFub2pfN181WnNqZS1ueUlVdkFwcnhwUF9SVkFVS1JEQnotOUpHcFN2SkxGXzhhOUFyNjdmalN0MUN2LTEtclY4MVhhUWh0Ym1JS3RhSEhnUXlnSGhPTTUwOVN5TXlUS1N1MUdaWW5nSldpMDdRbENDRk5TdlBvaWNZeFJMU0F4bm9JZlFtcmhuUzc?oc=5",
+  "publicado": "2027-01-01T17:52:41+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2027-01-01T18:11:22.042079+00:00",
+  "anuncio": true,
+  "tags": [
+   "circo",
+   "noite",
+   "f-venda",
+   "show-outros",
    "l-capital"
   ],
   "enviado": false
