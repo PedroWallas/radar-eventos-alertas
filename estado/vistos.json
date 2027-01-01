@@ -1,7 +1,5 @@
 {
  "chaves": [
-  "papa e comissao tecnica vao ao ninho e dao novos passos para planejamento da temporada do flamengo",
-  "braskem abre vagas de estagio tecnico em camacari veja como participar",
   "santo riso festival em santo andre com humor cristao",
   "alistamento militar 2027 saiba como fazer em barueri",
   "acidente em camaca mata meran vargens professora da ufba atriz e diretora",
@@ -4999,10 +4997,12 @@
   "julio mamute pernambucano de 200 kg completa sao silvestre em sp",
   "manuel homem felicita vencedores da 70 a edicao da sao silvestre",
   "a autonomia estrategica na europa exigiria apenas 50 mil milhoes por ano em esforcos coordenados se ao menos fosse assim tao simples meta de",
-  "jogos ps5 2027 datas de lancamento de janeiro a maio"
+  "jogos ps5 2027 datas de lancamento de janeiro a maio",
+  "festa do peao de barretos 2027 datas shows e ingressos",
+  "primeiro carro eletrico em 2027 o que deve saber sobre o carregamento antes de escolher"
  ],
  "iniciado": true,
- "ultimaExecucao": "2027-01-01T21:52:16.174389+00:00",
+ "ultimaExecucao": "2027-01-01T21:54:11.720647+00:00",
  "agendaAte": "2027-01-01T07:12:27+00:00",
  "cidadeAte": "2027-01-01T21:22:36",
  "avisados": {
@@ -5355,6 +5355,9 @@
    "esgotou": "2026-12-28T18:42:08.002146+00:00",
    "a:globo": "2026-12-29T17:12:49.726178+00:00",
    "anuncio": "2026-12-29T17:12:49.726178+00:00"
+  },
+  "festa do peao de barretos": {
+   "venda": "2027-01-01T21:54:11.719469+00:00"
   }
  },
  "avisadosSemeado": true,

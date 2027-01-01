@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:fispal-tecnologia-2027-06-22-3550308",
-  "titulo": "Fispal Tecnologia* · 22/06/2027 a 25/06/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/fispal-tecnologia-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.630324+00:00",
-  "evento": {
-   "nome": "Fispal Tecnologia*",
-   "inicio": "2027-06-22",
-   "fim": "2027-06-25",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 48000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:abf-franchising-expo-2027-06-30-3550308",
   "titulo": "ABF Franchising Expo · 30/06/2027 a 03/07/2027 · Expo Center Norte, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27643,5 +27623,27 @@
    "outros"
   ],
   "enviado": false
+ },
+ {
+  "id": "festa do peao de barretos 2027 datas shows e ingressos",
+  "titulo": "Festa do Peão de Barretos 2027: datas, shows e ingressos",
+  "fonte": "topingressos.com.br",
+  "fonteUrl": "https://topingressos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84aDM1R2tlcE9kUVNWMEhsVWh5Wk9kQmJTME5wNWxBbWNJdndBeE1JUWdGVzRIVFp3NFVCY3d4eTZmMTJ1dmRGWnBGQ0tMZUdRakRlX2JEbjNvNlM5d09raXlUSS1ubkl3a1Fj?oc=5",
+  "publicado": "2027-01-01T21:51:29+00:00",
+  "prioridade": "ALTO",
+  "rotulo": "🎤 Grande evento anunciado",
+  "busca": "anunciado festival São Paulo line-up",
+  "detectadoEm": "2027-01-01T21:53:18.253128+00:00",
+  "anuncio": true,
+  "linkReal": "https://topingressos.com.br/festa-do-peao-de-barretos-2027/",
+  "tags": [
+   "agro",
+   "f-venda",
+   "l-interior",
+   "show-outros"
+  ],
+  "enviado": false,
+  "naFila": true
  }
 ]
