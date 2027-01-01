@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:congresso-imersao-de-harmonizacao-facial-2027-05-19-3550308",
-  "titulo": "Congresso/Imersão de Harmonização Facial · 19/05/2027 a 22/05/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/congressoimersao-de-harmonizacao-facial-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.510302+00:00",
-  "evento": {
-   "nome": "Congresso/Imersão de Harmonização Facial",
-   "inicio": "2027-05-19",
-   "fim": "2027-05-22",
-   "local": "Distrito Anhembi",
-   "tipo": "Congresso e Simpósio",
-   "participantes": 12000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:medical-cannabis-fair-2027-05-20-3550308",
   "titulo": "Medical Cannabis Fair * · 20/05/2027 a 22/05/2027 · Transamerica Expo Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27683,6 +27663,23 @@
   "tags": [
    "nordeste",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "janeiro cheio para o tricolor sao sete jogos em 21 dias seis pelo paulistao com ",
+  "titulo": "Janeiro cheio para o Tricolor! 🇾🇪 São sete jogos em 21 dias: seis pelo Paulistão, com clássicos contra Corinthians e Santos, e a estreia no Brasileirão contra o Bahia, no dia 27 ou 28. Quantas vitórias o São Paulo consegue em janeiro? Comenta aí! 👇",
+  "fonte": "Instagram",
+  "fonteUrl": "https://www.instagram.com",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hTUE2LXVNcFo4Wl9TWEVkV2M4QmZmUUZueGRWODFhRWREUTJUWjNzRzc4azN2cGdGczE3S2NlS3o5d1BOVlNPTXVKSVd0QzNPNFE?oc=5",
+  "publicado": "2027-01-01T13:00:29+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show MorumBIS 2027",
+  "detectadoEm": "2027-01-01T13:11:04.770439+00:00",
+  "tags": [
+   "futebol",
+   "l-santos"
   ],
   "enviado": false
  }
