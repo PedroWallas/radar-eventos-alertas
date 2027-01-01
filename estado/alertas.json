@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:congresso-brasileiro-de-harmonizacao-facial-2027-03-19-3550308",
-  "titulo": "Congresso Brasileiro de Harmonização Facial · 19/03/2027 a 20/03/2027 · PRO MAGNO Centro de Eventos, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/congresso-brasileiro-de-harmonizacao-facial-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.223290+00:00",
-  "evento": {
-   "nome": "Congresso Brasileiro de Harmonização Facial",
-   "inicio": "2027-03-19",
-   "fim": "2027-03-20",
-   "local": "PRO MAGNO Centro de Eventos",
-   "tipo": "Congresso",
-   "participantes": 4000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:nutri-ingredients-summit-2027-04-14-3550308",
   "titulo": "Nutri Ingredients Summit* · 14/04/2027 a 15/04/2027 · Transamerica Expo Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27711,6 +27691,25 @@
    "greve",
    "prefeitura",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "cidade do litoral de sp abre 8 arenas com shows gratuitos na orla a partir desta",
+  "titulo": "Cidade do litoral de SP abre 8 arenas com shows gratuitos na orla a partir desta quarta; programação vai até domingo na virada",
+  "fonte": "Diário do Litoral",
+  "fonteUrl": "https://www.diariodolitoral.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOOHRWdHdSelJfZ0s1M3UxVll6QldCVWVtYTBHQXZtVUdHejNlZUl2RWU0clgwTDMyTVVlN1lzTGFWbzNibzlqQWgxdXA2YnZ4aHV4N3NtUThlQWVTVklHcW1oTzdmNHM2dVpoNUE2ajNOaVJkSlRwN2ROTVpLZHF5UVlrOGV1aGQtQWNSYkFyN0RjdWZLcWhIcEIxd25oa2hFTDNwNHkwTWRuYWkyMjE1RXB0emFsbi1PdGhFRVBtWjY1Nk83OVJNRjhRWDNvRERkMGhMUVpGRUZndVN1NmdadlBQVHVDMHVKRnJUWlVscVRfdnNsSU9JWC1zRTk?oc=5",
+  "publicado": "2026-12-30T15:02:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show rap trap São Paulo 2027",
+  "detectadoEm": "2027-01-01T03:03:21.850938+00:00",
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "f-guia",
+   "l-santos"
   ],
   "enviado": false
  }
