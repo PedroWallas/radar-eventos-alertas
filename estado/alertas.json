@@ -1,64 +1,5 @@
 [
  {
-  "id": "agenda:feira-internacional-de-autopecas-equipamentos-e-servicos-2027-04-20-3550308",
-  "titulo": "Feira Internacional de Autopeças, Equipamentos e Serviços* · 20/04/2027 a 24/04/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-autopecas-equipamentos-e-servicos-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.388308+00:00",
-  "evento": {
-   "nome": "Feira Internacional de Autopeças, Equipamentos e Serviços*",
-   "inicio": "2027-04-20",
-   "fim": "2027-04-24",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 75000
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:congresso-mundial-de-imagem-toracica-2027-04-29-3550308",
-  "titulo": "Congresso Mundial de Imagem Torácica* · 29/04/2027 a 02/05/2027 · Transamerica Expo Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/congresso-mundial-de-imagem-toracica-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.421056+00:00",
-  "evento": {
-   "nome": "Congresso Mundial de Imagem Torácica*",
-   "inicio": "2027-04-29",
-   "fim": "2027-05-02",
-   "local": "Transamerica Expo Center",
-   "tipo": "Congresso"
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:feira-internacional-de-maquinas-ferramenta-e-automacao-industrial-2027-05-04-3550308",
-  "titulo": "Feira Internacional de Máquinas-ferramenta e Automação Industrial · 04/05/2027 a 08/05/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-maquinas-ferramenta-e-automacao-industrial-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.432465+00:00",
-  "evento": {
-   "nome": "Feira Internacional de Máquinas-ferramenta e Automação Industrial",
-   "inicio": "2027-05-04",
-   "fim": "2027-05-08",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 55000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:rh-summit-2027-05-04-3550308",
   "titulo": "RH Summit · 04/05/2027 a 05/05/2027 · Expo Center Norte, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27707,6 +27648,57 @@
   "tags": [
    "l-capital",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "larissa santos e eva pacheco deixam curvas a mostra em looks no pre reveillon si",
+  "titulo": "Larissa Santos e Eva Pacheco deixam curvas à mostra em looks no Pré-Reveillon: 'Sincronizadas'",
+  "fonte": "Gshow",
+  "fonteUrl": "https://gshow.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRTdObEpULWtmSnlYQWtDbTRuRU5jc21UTk53Ykhhd1VkaElENFVfYzdOYU50WG1kRjRuYUk5dEdObWVERnF6QzEyN2pDM0pQZi05blZzMk9BZ3lSaE8zZ3hETmFlWDM0WEVXRURvU0lrOWxJb01SMzc0QkxQc3lXaTZ5a1cxdU1sNFlZRXRUNllEMnkzSmJDMHVVeXBqUXpYX2JpYnJZaEFSQXR4N0NKMzR0OFBuYVRMRWJXWnpSSlgtMUMxN2g5WVlpWDk5QmhZLWxXREdES1hMemtMRzdGRE4wSE9mMm95YnpJRFR30gH8AUFVX3lxTFBfU1dXVUZmd3NudjdCNkswazNoOF9JUkh3eFRBTnd2VTVfOGRMaC1iYkNoNnJXUU1jR0ZMR2NRb2ZHYzlvT3hTbHphQXEyaWZ6aEQzQTlCSmcyeDZPNDlrNFc3SlBNRGFWd2ZSZXl0Qm1ydU1WdUxSSkZEMWtBRWNyTG1nQWJCc2YycUh1OWY4cHZFcHBoM0U3TlBycEM1TVJWLUplZklQMGxLR2VvMEF0d0dmNmhTZ3FnRUZqNDBGRXoyck9QM1hFYTBsem9LYmlKWmxwbHl1c2hINGJfeE40bzJtU09KNmYxejFXdG9UbncxQUZLRVZNYkJDcA?oc=5",
+  "publicado": "2026-12-31T19:06:56+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2027-01-01T05:21:49.185932+00:00",
+  "tags": [
+   "reveillon",
+   "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "santos cumpre contrato e garante seguro de vida a viuva de diogenes",
+  "titulo": "Santos cumpre contrato e garante seguro de vida a viúva de Diógenes",
+  "fonte": "salvadorshow.com.br",
+  "fonteUrl": "https://www.salvadorshow.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeG1yOXN1bWUteTRaNVY4elhaMmZTcGY2UU44SkdRYmtyVWVJV1Fwel90NkhrN3JFcmFnRVRKeUU3UFMwSUlSU3pPOERrU2YtN2JLa25mS2tycnowVEU3aV9Hb2k3UUYyWnZjUHBSdXBPUTI3Zk1kSm90V1ZYT1ZDdTNfaUpWX1JDVDRqOGRpYVdBSnB5Zmsw?oc=5",
+  "publicado": "2026-12-31T20:35:58+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2027-01-01T05:21:49.186824+00:00",
+  "tags": [
+   "l-santos",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "onibus iluminado faz ultima saida as 22h desta quinta feira em presidente pruden",
+  "titulo": "Ônibus iluminado faz última saída às 22h desta quinta-feira em Presidente Prudente",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQklrSE9oZnB6Uy1UT0I4b2FWck15SFVCNEdXYXl3Qmw2N2lvX1Q0OHFuVEhyd0FNell5cU1xUzBnMkRkdUtQcWxSRU51MDM0S01BenA5eG9VVTN6RElRZ2JPOUpNOEktZFBXMUdINEtnMzNyMFdRZmNYWVpSb28wSkNuVE0yN0JVRWY1elh2SWluQ245MUVneWhrY2RxTWpEcUNkUy13VmxQbXB0VHRBd2NwU05TZ3czRDlrUWJhNnNwamhBck1vd2I4UTdoQ01vbC1YSUozU1VrcVY1ZjNuQ1NDOU9QcXlBS0dOVFVaeTVHLW92NjRoMVJRTy1Ea2PSAY4CQVVfeXFMT0VYaWM4eVBaSF9pd3AxV3ZRTXRtandGQlhWT013Yml6X2hYY201LXNNNUFlOUp1QWRjbHhBS1BlZXh6VUhYbWdreWNhOExrLXUtbTFjMW1odUdXLWxxN0V2NVBXY3VhcUp5ekZrS01feVlIc2VFMklkbjYzekQtOHdfb20wQktjR0h1S2JlOW1FeWZweHJyUWRBZl94UjI5N09FeHVRQUY5dm04T1NYOVE5cW5KczkzX2NGclFQVUZkc3B1bVJkNldZZWxlVlZNY0ROdS1PRFNwbndzbjU1VU1HTnJyS1RyU0R4S21uM2VsN3JBT0dVbXZzU0x2VDJobl9IOEMxanUtRGRzdkJ3?oc=5",
+  "publicado": "2026-12-31T22:59:43+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Bauru 2027",
+  "detectadoEm": "2027-01-01T05:21:51.892402+00:00",
+  "tags": [
+   "onibus",
+   "l-interior"
   ],
   "enviado": false
  }
