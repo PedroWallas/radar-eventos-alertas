@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:fispal-sorvetes-2027-05-18-3550308",
-  "titulo": "Fispal Sorvetes* · 18/05/2027 a 21/05/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/fispal-sorvetes-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.499643+00:00",
-  "evento": {
-   "nome": "Fispal Sorvetes*",
-   "inicio": "2027-05-18",
-   "fim": "2027-05-21",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "agenda:congresso-imersao-de-harmonizacao-facial-2027-05-19-3550308",
   "titulo": "Congresso/Imersão de Harmonização Facial · 19/05/2027 a 22/05/2027 · Distrito Anhembi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27685,6 +27666,23 @@
   "tags": [
    "l-santos",
    "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "joelma aposta em look futuristico para show da virada em sao paulo",
+  "titulo": "Joelma aposta em look 'futurístico' para show da virada em São Paulo",
+  "fonte": "Gshow",
+  "fonteUrl": "https://gshow.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN1BpM0FWeGtYdnlseHBiLUFBMXBGdU11d1NqOVdhMWx3ekJhS1hOS050YnI5MjJuMlg2U1MtbDJHbmtOVy1mYkZSUXBaNXVmQ21pN3o2ZEdxSGZyUHpXZENDQ28wYmkwRUVVOFh3WnI2eU1vVkNMTnliUzBpUUhIeUpaNXdfak5Vdjl3dV8zMTBmOVc1aHdqU0E1RDA0dG5xY1k0M3otcE01dFlKcFNSStIBvwFBVV95cUxPc2wyUkdYLV9pWTNoQjBaYk9ueE8zSXhQbTRfTTYxUk00LWNwVUxBTDZmdTN5UDhIODlQX2VYb0dMYTgtbTZEcEh6ZWNTQl9mcjdZNHNMYVFpRlI4YUlOVkxaSGxTR3JIUmZQMWpiSGxpVmJiaEQ3Q3kzNHpOQk5JSEh3VnQ1WExES1N1VDVhZXhWUV9HbURwTnp1Ty1lR3FKakQ2NTNFZEQ4Z2dVOVdPTkl0NVlhYkNHY0N3NVowVQ?oc=5",
+  "publicado": "2027-01-01T10:34:11+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "k-pop show São Paulo 2027",
+  "detectadoEm": "2027-01-01T13:03:33.711261+00:00",
+  "tags": [
+   "nordeste",
+   "l-capital"
   ],
   "enviado": false
  }
