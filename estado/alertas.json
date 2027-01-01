@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:nutri-ingredients-summit-2027-04-14-3550308",
-  "titulo": "Nutri Ingredients Summit* · 14/04/2027 a 15/04/2027 · Transamerica Expo Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/nutri-ingredients-summit-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.350497+00:00",
-  "evento": {
-   "nome": "Nutri Ingredients Summit*",
-   "inicio": "2027-04-14",
-   "fim": "2027-04-15",
-   "local": "Transamerica Expo Center",
-   "tipo": "Feira",
-   "participantes": 10000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-internacional-de-autopecas-equipamentos-e-servicos-2027-04-20-3550308",
   "titulo": "Feira Internacional de Autopeças, Equipamentos e Serviços* · 20/04/2027 a 24/04/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27710,6 +27690,23 @@
    "gratuito",
    "f-guia",
    "l-santos"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "acquavias sp assume travessias da represa billings nesta sexta feira 1o e mantem",
+  "titulo": "AcquaVias SP assume travessias da Represa Billings nesta sexta-feira (1º) e mantém gratuidade",
+  "fonte": "www.diariodacptm.com.br",
+  "fonteUrl": "https://www.diariodacptm.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYkZ0clVFY2VrT1JkbXk4TDVvZDZrZGZsRmlPUURnS0dGc0ZvZG51dzFjYjlRU3ZFRmJ2VFI2RzJYSUJtQ1JRWFJhM25zZHU2ZVpzQU1wYjQ5cjhSVmZyOXZTbVJvcGJUSlNwOXp5UWZTczdWcm1oeDctUFFHTmtpczlScUhvV3ZZQzJKNFV3R2xtWXVHTXhv?oc=5",
+  "publicado": "2027-01-01T03:22:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2027-01-01T03:42:18.812292+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
   ],
   "enviado": false
  }
