@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:feira-internacional-de-alimentacao-saudavel-suplementos-produtos-naturais-e-saude-2027-06-09-3550308",
-  "titulo": "Feira Internacional de Alimentação Saudável, Suplementos, Produtos Naturais e Saúde * · 09/06/2027 a 12/06/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-alimentacao-saudavel-suplementos-produtos-naturais-e-saude-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.580135+00:00",
-  "evento": {
-   "nome": "Feira Internacional de Alimentação Saudável, Suplementos, Produtos Naturais e Saúde *",
-   "inicio": "2027-06-09",
-   "fim": "2027-06-12",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira",
-   "participantes": 60000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-internacional-de-produtos-organicos-e-agroecologia-2027-06-09-3550308",
   "titulo": "Feira Internacional de Produtos Orgânicos e Agroecologia * · 09/06/2027 a 12/06/2027 · Distrito Anhembi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27650,6 +27630,24 @@
    "games",
    "gratuito",
    "abertura-loja",
+   "festival-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "ilhabela promove festival gratuito com apresentacoes musicais em janeiro",
+  "titulo": "Ilhabela promove festival gratuito com apresentações musicais em janeiro",
+  "fonte": "spriomais",
+  "fonteUrl": "https://spriomais.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTy1EZVpkelBFUFZ1b0Zwb3d6ckFuUkpxMlhmc21kemYyMkxScWZYckJvMmNCWDM5NV81c1l4TFg5VHNXRU9PSGdUb2NXVmdrNUw4bnN3RjlRZ1Q5UHg0NkZQcUFPbTlEV2tpNHE3NjhwbjdQSnU4aGN0NkFNb3kxalJPWjZ6MUlOS2hoMWEta1k5RDlvMjRNRGdiOFJxVmh5RTV4ZkRlVUNiNWVkWXc?oc=5",
+  "publicado": "2027-01-01T17:42:55+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival Ilhabela São Sebastião 2027",
+  "detectadoEm": "2027-01-01T17:52:04.824873+00:00",
+  "tags": [
+   "gratuito",
+   "l-santos",
    "festival-outros"
   ],
   "enviado": false
