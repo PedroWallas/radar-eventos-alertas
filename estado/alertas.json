@@ -1,45 +1,5 @@
 [
  {
-  "id": "agenda:abf-franchising-expo-2027-06-30-3550308",
-  "titulo": "ABF Franchising Expo · 30/06/2027 a 03/07/2027 · Expo Center Norte, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/abf-franchising-expo-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.654360+00:00",
-  "evento": {
-   "nome": "ABF Franchising Expo",
-   "inicio": "2027-06-30",
-   "fim": "2027-07-03",
-   "local": "Expo Center Norte",
-   "tipo": "Feira",
-   "participantes": 45000
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:feira-de-tecnologias-de-impressao-para-os-mercados-de-serigrafia-comunicacao-visual-e-textil-2027-07-13-355030",
-  "titulo": "Feira de Tecnologias de Impressão para os Mercados de Serigrafia, Comunicação Visual e Têxtil · 13/07/2027 a 16/07/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-de-tecnologias-de-impressao-para-os-mercados-de-serigrafia-comunicacao-visual-e-textil-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.659803+00:00",
-  "evento": {
-   "nome": "Feira de Tecnologias de Impressão para os Mercados de Serigrafia, Comunicação Visual e Têxtil",
-   "inicio": "2027-07-13",
-   "fim": "2027-07-16",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira",
-   "participantes": 45000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:brazil-promotion-2027-08-03-3550308",
   "titulo": "Brazil Promotion · 03/08/2027 a 05/08/2027 · Distrito Anhembi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27645,5 +27605,42 @@
   ],
   "enviado": false,
   "naFila": true
+ },
+ {
+  "id": "chuva foi 46 a mais do que o esperado para dezembro em sao paulo diz cge",
+  "titulo": "Chuva foi 46% a mais do que o esperado para dezembro em São Paulo, diz CGE",
+  "fonte": "Metrópoles",
+  "fonteUrl": "https://www.metropoles.com",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkU5RTduQmRKTVozWjlLN2FrODh1OGtSZlRRU3ZfSUx5aWhWcWZzaEJqWXdWRjFuREoyN2lZZnRpaFdTRm5PN0x6czJDdXFmSTZPY0JqWnI4WUpKX1JIRWZsRzlwWTFQRkMxeEZITHd0czNraXMzMDVuN1Z2RGxvMk1fV0Z5TFFoTWJ0Tlg2S1YwNkFnb2ZPOVpFbkIwSWVqN3VVaGpGclRzR1hIYVE?oc=5",
+  "publicado": "2027-01-01T21:50:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "enchente alagamento São Paulo",
+  "detectadoEm": "2027-01-01T22:00:55.567419+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.metropoles.com/sao-paulo/chuva-foi-46-a-mais-do-que-o-esperado-para-dezembro-em-sao-paulo-diz-cge",
+  "tags": [
+   "chuva",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "clima para amanha em guarulhos 02 01 veja previsao de chuva",
+  "titulo": "Clima para amanhã em Guarulhos (02/01): veja previsão de chuva",
+  "fonte": "GCMais",
+  "fonteUrl": "https://gcmais.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzUtY0s0MHVuQTllOGdSWGFtV29HTDBDV2FSTklReFJyUzFJajNZUXVTLVZhMjFyZ05zUUxGc0N1TGN0Z0VMRjdhdG9XcTJ4TXd2LUwtd1gzeUNMX0E4X2N4ZF9fUlVxUVB4MHIyWUJOYnNFSTd4Tjc4SmRqX1hiSXhCbk5jRW9fb3dxcnhwZmw2dk9oTmpxcnlSejQ3cjUyeFZJ?oc=5",
+  "publicado": "2027-01-01T21:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "show Guarulhos 2027",
+  "detectadoEm": "2027-01-01T22:02:56.368528+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "chuva",
+   "l-grandesp"
+  ],
+  "enviado": false
  }
 ]
