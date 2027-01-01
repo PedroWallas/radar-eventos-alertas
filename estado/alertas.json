@@ -1,43 +1,5 @@
 [
  {
-  "id": "fonte:expocenternorte.com.br/eventos/bett-brasil",
-  "titulo": "Expo Center Norte: Bett Brasil Maior evento de inovação e tecnologia educacional da América Latina, que…",
-  "fonte": "Expo Center Norte",
-  "link": "https://www.expocenternorte.com.br/eventos/bett-brasil",
-  "publicado": "2026-12-09T18:01:44.255566+00:00",
-  "prioridade": "FONTE",
-  "rotulo": "🆕 Nova data em fonte oficial",
-  "busca": "fonte oficial: expocenternorte",
-  "detectadoEm": "2026-12-09T18:01:44.255566+00:00",
-  "tags": [
-   "tecnologia",
-   "startups",
-   "educacao",
-   "l-centernorte"
-  ],
-  "enviado": true
- },
- {
-  "id": "com fila de 350 mil sandy e junior esgotam ingressos da venda geral de shows em ",
-  "titulo": "Com fila de 350 mil, Sandy e Junior esgotam ingressos da venda geral de shows em SP em pouco mais de uma hora",
-  "fonte": "Banda B",
-  "fonteUrl": "https://www.bandab.com.br",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSzNjOG1DZDF5R1A2VVN5MmgzMUNQMmd5VkRJS2E5alpGblRNOEYwdGVsVXdSTVZ6UGJqdnpBZnRFY2xHV0xvek1yZEhBSk5LVmxoWnJWY2hFWW1SZXVVLW9LRUloMXNuM2pOZWZGb25WMTJZbDlMU2Y5WkhhZ05SQmlsVGlzWDVwS1IzWUc2YlVkb3Q1a1d1M1daTUdwTXZKZHFwOWVWMnRCUGF3SFZ4Rk9EQQ?oc=5",
-  "publicado": "2026-12-08T08:00:00+00:00",
-  "prioridade": "EVENTO",
-  "rotulo": "🎫 Venda, data extra ou mudança de data em SP",
-  "busca": "confirma show São Paulo 2027",
-  "detectadoEm": "2026-12-09T18:10:49.866133+00:00",
-  "anuncio": true,
-  "tags": [
-   "pop-br",
-   "f-venda",
-   "f-esgotado",
-   "l-capital"
-  ],
-  "enviado": true
- },
- {
   "id": "ivete sangalo encerra turne ivete clareou em campinas",
   "titulo": "Ivete Sangalo encerra turnê ‘Ivete Clareou’ em Campinas",
   "fonte": "Billboard Brasil",
@@ -27714,6 +27676,42 @@
   "detectadoEm": "2026-12-31T23:41:32.025842+00:00",
   "tags": [
    "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "oito artistas brasileiros ja tem shows marcados em estadios de sao paulo em 2027",
+  "titulo": "Oito artistas brasileiros já têm shows marcados em estádios de São Paulo em 2027",
+  "fonte": "A Tribuna",
+  "fonteUrl": "https://www.atribuna.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOVBwSFhnRl85Zjd4bzdVd2MtTGFZZzBoX1d6Um01Qjl1c2xrUF9CaVEwN1Q5NkFHRGdWT0NuLUxtODM5eXJoWnhZOVNMbDJoRUQzblN0SFpDQmY0MWhTWnl4eDlUTUZWYktKdEJaUGozZnV4VUxpSXo2N2JfWXQ4b0lPdTQ5TkQ5cU1LVWpXaHY1WmFfajcweWNFQ3NFT3dwRFM2QWMwUDhHSmNqVDZ3dmlFNEVTRkxoY28tb2ZRUTYwWGlFR1owWHlXYWpWVGZrTnhR?oc=5",
+  "publicado": "2027-01-01T00:26:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Nubank Parque",
+  "detectadoEm": "2027-01-01T00:41:04.677131+00:00",
+  "tags": [
+   "show-outros",
+   "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "sao paulo explica como usar aplicativo para garantir ingressos aos jogos",
+  "titulo": "São Paulo explica como usar aplicativo para garantir ingressos aos jogos",
+  "fonte": "Arquibancada Tricolor",
+  "fonteUrl": "https://www.arqtricolor.com",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUnJJQzFRX3NsRWhKWWVBWXVyX3phLVljRkEyLTZoNUI3LWdnbTRJTFpFUHJNcjE2cGNEMWV6aFhPdHpDXzdreXFlTDlOX29yOU1obG1jRXJCaWxUX0JfVUp0NHV3M0M0UmEwMTV0azBXTmFLX1dwZ3dCcmIxUGI5SU1za3pQalJhUWFqTFFn?oc=5",
+  "publicado": "2026-12-31T18:30:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2027-01-01T00:41:54.870143+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "esporte-outros",
+   "l-capital"
   ],
   "enviado": false
  }
