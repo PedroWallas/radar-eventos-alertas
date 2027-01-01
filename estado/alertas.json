@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:feira-internacional-de-seguranca-2027-06-08-3550308",
-  "titulo": "Feira Internacional de Segurança* · 08/06/2027 a 10/06/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-seguranca-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.566748+00:00",
-  "evento": {
-   "nome": "Feira Internacional de Segurança*",
-   "inicio": "2027-06-08",
-   "fim": "2027-06-10",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 58000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:fce-pharma-2027-06-08-3550308",
   "titulo": "FCE Pharma * · 08/06/2027 a 10/06/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27657,6 +27637,23 @@
   "tags": [
    "reveillon",
    "f-esgotado"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "simone mendes show intimidade em sao paulo",
+  "titulo": "Simone Mendes: Show Intimidade em São Paulo",
+  "fonte": "topingressos.com.br",
+  "fonteUrl": "https://topingressos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxR3N6dUUzQnVxUmkzMVNDeDVVbEQ1Ym5ab0RiaVkyOUN2M1VYSUJHX1BpUFBnWTM5bVlSVkc2ZnhMbVpUOEZSaG9mb3gxWnFEakN3YnhxRGN2UDQxb2lwbFZtV093TTJYdm1PMHhpU3o?oc=5",
+  "publicado": "2027-01-01T14:03:28+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Espaço Unimed 2027",
+  "detectadoEm": "2027-01-01T16:31:58.946560+00:00",
+  "tags": [
+   "sertanejo",
+   "l-capital"
   ],
   "enviado": false
  }
