@@ -1,45 +1,5 @@
 [
  {
-  "id": "agenda:brazil-promotion-2027-08-03-3550308",
-  "titulo": "Brazil Promotion · 03/08/2027 a 05/08/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/brazil-promotion-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.664013+00:00",
-  "evento": {
-   "nome": "Brazil Promotion",
-   "inicio": "2027-08-03",
-   "fim": "2027-08-05",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira",
-   "participantes": 10000
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:food-ingredients-south-america-2027-08-03-3550308",
-  "titulo": "Food Ingredients South America* · 03/08/2027 a 05/08/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/food-ingredients-south-america-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.669443+00:00",
-  "evento": {
-   "nome": "Food Ingredients South America*",
-   "inicio": "2027-08-03",
-   "fim": "2027-08-05",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 12000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:congresso-andav-2027-08-03-3550308",
   "titulo": "Congresso ANDAV · 03/08/2027 a 05/08/2027 · Transamerica Expo Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27640,6 +27600,41 @@
   "tags": [
    "chuva",
    "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "mais de 1 milhao celebram virada do ano em fortaleza com shows e fogos",
+  "titulo": "Mais de 1 milhão celebram virada do ano em Fortaleza com shows e fogos",
+  "fonte": "Gazeta News Guarulhos",
+  "fonteUrl": "https://gazetanewsguarulhos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPemxMSVJNQXl0dzE4NW1YbnVxQ3F1YU9jbVJOQjlVMHpLLU0yOFNCek9aY1p6T3FNbmw4TzVTd0llNWdwbnZUdDRhYnJMZjBjMW9pZjNhWXZ4aGpXdTBEX3BPaEhvcm1BeVZHbHcxRU9FNXhscFg1YXlHcXBTbVRHNGZUZ0l2c0N6bEFwM2lVaVBYcXRhXzRGdlhPZ1lkNko3amZ5czQzc0Q3QQ?oc=5",
+  "publicado": "2027-01-01T22:04:36+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Guarulhos 2027",
+  "detectadoEm": "2027-01-01T22:51:28.519861+00:00",
+  "tags": [
+   "reveillon",
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "inmet preve chuvas acima da media no nordeste e em areas do sudeste em janeiro",
+  "titulo": "Inmet prevê chuvas acima da média no Nordeste e em áreas do Sudeste em janeiro",
+  "fonte": "Gazeta News Guarulhos",
+  "fonteUrl": "https://gazetanewsguarulhos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORlJSVnRRQzRrOFdpS2VBMVFXRXp2bjZIZU9mQlZ6cGczY0ZBQ1dseVR6dUlTX2xVTmdkMDg3MGxVUGtfdVJWR0E1OWpnZG5zZkd4TWpPaUlYeWF2RnBNM1pMQ3lJSzF1TFRZb3NZZ0FVOXZrTFUzRngyblVOeEpOblkzRUxLVGRMLVA2ZWJXT01kTXI2Wll2YkFIQ0Z3eUQ3THZGbHl4TGJPTHZRVHVwWU1maTI?oc=5",
+  "publicado": "2027-01-01T16:36:10+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "show Guarulhos 2027",
+  "detectadoEm": "2027-01-01T22:51:28.521445+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/433601-inmet-preve-chuvas-acima-da-media-em-areas-do-nordeste-sudeste-e-centro-oeste-em-janeiro.html",
+  "tags": [
+   "chuva"
   ],
   "enviado": false
  }
