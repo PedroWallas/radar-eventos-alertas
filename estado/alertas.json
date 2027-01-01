@@ -1,23 +1,5 @@
 [
  {
-  "id": "faltam 100 dias para o lollapalooza brasil 2027 9 atracoes do festival somam 30 ",
-  "titulo": "Faltam 100 dias para o Lollapalooza Brasil 2027: 9 atrações do festival somam 30 indicações ao Grammy",
-  "fonte": "Mix FM",
-  "fonteUrl": "https://radiomixfm.com.br",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TVXNlSU9meExaRXdDNFR6V1ZrYlpWOVlzak9XTnJrc0FHelhQcFgxd2tBMFBSUlQ1M0RsZGNibzhCYXVUMjJuYnVnanBuU0hPM09KaHdxUzBjdUNtbGM0SUdqejU0TC1TY2NIRWRFVktTcVRuc3c?oc=5",
-  "publicado": "2026-12-09T17:40:34+00:00",
-  "prioridade": "ALTO",
-  "rotulo": "🎤 Grande evento anunciado",
-  "busca": "festival música eletrônica São Paulo 2027",
-  "detectadoEm": "2026-12-09T18:21:45.833666+00:00",
-  "anuncio": true,
-  "tags": [
-   "lolla",
-   "f-atracoes"
-  ],
-  "enviado": true
- },
- {
   "id": "agenda:congresso-brasileiro-de-harmonizacao-facial-2027-03-19-3550308",
   "titulo": "Congresso Brasileiro de Harmonização Facial · 19/03/2027 a 20/03/2027 · PRO MAGNO Centro de Eventos, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27708,6 +27690,27 @@
   "tags": [
    "samba",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "paralisacao de onibus em sao bernardo do campo sp br7 acusa prefeitura de inadim",
+  "titulo": "Paralisação de ônibus em São Bernardo do Campo (SP): BR7 acusa prefeitura de inadimplência e aponta desequilíbrio contratual de R$ 40 milhões",
+  "fonte": "Diário do Transporte",
+  "fonteUrl": "https://diariodotransporte.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZXRxSktndWMwNEdBSk5SZE5zZWdUd0VOWV9pYjd3WjVuNUluWVZQVEhjdFlDWF8xTFpHM2UwOElBM1I4Z0VDUmpZZ1VCeUZSUk5MWnVBaWhsbTZFMllxY3c4aWVwMThORW5EZXBtbkJ0a0tkLTRaVzlNQVV2QlZoaFQ2SkNBNVVJRnpxdUV1SlBla0pldG02OGVWWWVkVFU5aHFYNGZ6TFB1bC1ubDU4SGprWUdvdlcwV0I1dGxyQWNRb21VaG1iOEpidjlXTENQa3Yta2lMbFJEaE9KYklEUVJhM1RqdTFrVDlsZUNJaWJCZGhNaWZmaVRLQUNzek5ONTQ0MUJRWEVHYmxnNzVCWtIBlgJBVV95cUxPcWk3VW1LTU41UFd5cmpsT3pFdkN4UDlMeFlxT0piMFZ3QlhrbU13ZjBPNENJNkRoMjFFSDZpc05jb3pldEFWYUtpZThHSkRCNVJYUzZxNjJXZWN4VXFaS3pLT0tJWHJVdUktTV96RklDU1lkMXg3RXpMeEM5eFJUZlFsSWlLX0ZPSldXMmxreF9PMmEwUjRub3hPam1KVmJaVFRVX00teXBWOUFwdndvczhnc2VqZ2RaNldoeG1iZGc1Sm1ETjNkSTBHTlpRX0NLTFdVTzRUcWZwdWhXS1k0SGM4VkFGRkE5LXV3enMwWi15cVBpVUg4SldzREZaOWhLeHdiZTEzUGtILUR4bUlzSzVBUGtrZw?oc=5",
+  "publicado": "2027-01-01T02:03:45+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2027-01-01T02:52:12.860435+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://diariodotransporte.com.br/2026/12/31/paralisacao-de-onibus-em-sao-bernardo-do-campo-sp-br7-acusa-prefeitura-de-inadimplencia-e-aponta-desequilibrio-contratual-de-r-40-milhoes/",
+  "tags": [
+   "onibus",
+   "greve",
+   "prefeitura",
+   "l-grandesp"
   ],
   "enviado": false
  }
