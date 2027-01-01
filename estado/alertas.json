@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:congresso-nacional-sobre-gestao-de-pessoas-2027-08-10-3550308",
-  "titulo": "Congresso Nacional Sobre Gestão de Pessoas · 10/08/2027 a 12/08/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/congresso-nacional-sobre-gestao-de-pessoas-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.673736+00:00",
-  "evento": {
-   "nome": "Congresso Nacional Sobre Gestão de Pessoas",
-   "inicio": "2027-08-10",
-   "fim": "2027-08-12",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Congresso",
-   "participantes": 50000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:concrete-show-south-america-2027-08-17-3550308",
   "titulo": "Concrete Show South America · 17/08/2027 a 19/08/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27632,6 +27612,23 @@
   "tags": [
    "sertanejo",
    "reveillon"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "necrologia de piracicaba e regiao metropolitana confira 22 notas de falecimento ",
+  "titulo": "Necrologia de Piracicaba e Região Metropolitana: confira 22 notas de falecimento desta sexta-feira (1)",
+  "fonte": "PIRANOT",
+  "fonteUrl": "https://www.piranot.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPb0k3T0NmTmtzTWltTWt6T2duTE5RaEdzYnRpbWNGRW1TQnRXNGd2VHpPYVgzVFJpdnJnMk5IaGMwbmRybnZndXE1SEJjN21JVmJKWFJoSDhLZ2RqMUlWWnZTS180bEJ2NmlsYlo4TWdVaVRuRlF0OEdsZFpfTlhUbk9oeUVsMnBTT3dMWGkzVzVUQXdqN18yblkzZWQ1QWJqU3lGVng2cGxKalh1NUFHUWRSWXRFanh2RGoyQUdBSmUwU1ptWEpUUkQtTVBwTjg2UlVxTlpsYnVZMVR1T1E?oc=5",
+  "publicado": "2027-01-01T22:52:19+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Piracicaba 2027",
+  "detectadoEm": "2027-01-01T23:41:56.377278+00:00",
+  "tags": [
+   "l-interior",
+   "outros"
   ],
   "enviado": false
  }
