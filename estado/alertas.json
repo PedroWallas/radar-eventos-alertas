@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:congresso-brasileiro-da-cannabis-medicinal-2027-05-20-3550308",
-  "titulo": "Congresso Brasileiro da Cannabis Medicinal * · 20/05/2027 a 22/05/2027 · Transamerica Expo Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/congresso-brasileiro-da-cannabis-medicinal-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.518796+00:00",
-  "evento": {
-   "nome": "Congresso Brasileiro da Cannabis Medicinal *",
-   "inicio": "2027-05-20",
-   "fim": "2027-05-22",
-   "local": "Transamerica Expo Center",
-   "tipo": "Congresso"
-  },
-  "enviado": false
- },
- {
   "id": "agenda:forum-mooveon-27-2027-05-25-3550308",
   "titulo": "Fórum MoOveOn 27 · 25/05/2027 · Expo Center Norte, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27678,6 +27659,23 @@
    "f-venda",
    "esporte-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "vocem na copinha 2027 confira jogos elenco e como retirar seu ingresso em assis",
+  "titulo": "VOCEM na Copinha 2027: confira jogos, elenco e como retirar seu ingresso em Assis",
+  "fonte": "Assiscity",
+  "fonteUrl": "https://www.assiscity.com",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqOUl2aGxYcXV4cEJIX2JTV29yQmFIZXZJYmY5SWtzUzl0S21hX2NTV2NoN0VUQ2Nvd3lpRUVReXgtN0V2S3h4VXAxdG83ek9yNEdEVk9RenJncnR5TFRaS1oyUUlWT0VURlV3TTVyZkxuX0MxSG9zM290eFU0QXc?oc=5",
+  "publicado": "2027-01-01T13:33:18+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "feriado prolongado São Paulo 2027",
+  "detectadoEm": "2027-01-01T14:22:17.177349+00:00",
+  "tags": [
+   "f-venda",
+   "esporte-outros"
   ],
   "enviado": false
  }
