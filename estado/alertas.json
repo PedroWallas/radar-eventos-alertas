@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:bim-forum-conference-brasil-2027-05-06-3550308",
-  "titulo": "BIM Fórum Conference Brasil · 06/05/2027 a 07/05/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/bim-forum-conference-brasil-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.446047+00:00",
-  "evento": {
-   "nome": "BIM Fórum Conference Brasil",
-   "inicio": "2027-05-06",
-   "fim": "2027-05-07",
-   "local": "Distrito Anhembi",
-   "tipo": "Fórum",
-   "participantes": 1000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-de-tecnologias-para-automacao-inteligente-de-processos-2027-05-11-3550308",
   "titulo": "Feira de Tecnologias Para Automação Inteligente de Processos* · 11/05/2027 a 12/05/2027 · Centro de Convenções Frei Caneca, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27697,6 +27677,23 @@
    "local": "Tokio Marine Hall",
    "tipo": ""
   },
+  "enviado": false
+ },
+ {
+  "id": "previsao do tempo em sao bernardo do campo hoje veja como fica o clima nesta sex",
+  "titulo": "Previsão do tempo em São Bernardo do Campo hoje: veja como fica o clima nesta sexta-feira",
+  "fonte": "Terra",
+  "fonteUrl": "https://www.terra.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNdE1tWlItZlMtV3FiMWJIZlZDZTNzVzJoakhqWWZRZ3h3LS1kLUVwSTA2RFVQdnFlQlZTWGNMcG5GSFBNU0JiMXRuZXY3cTFyY2NLcmJJX0lUa2JtUXN6UEd4alRsOFRtY29pa1ZSYXhaZWgyd3ZQQk5HbU14ZzV3VE9XUlpPLXZqYi0xN0I3REdIOXJGVkhMYXdKQ3lHWWsxY2VvRkRkMXI0Z3Nkek9ac0dSU1dCMjExRWdORktVMExaMVlMeVd2OXhkTTM3V1Brc1pMbFAxSTZ6Nnd5VG9HQWl6cUtrdjlLakJjaVo3X1RjNmVSa2tZTUZjRjhLVEVOOVQzeEVvRG44SEhaMEZIOFRXenA?oc=5",
+  "publicado": "2027-01-01T07:39:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2027-01-01T08:41:48.258306+00:00",
+  "tags": [
+   "l-grandesp",
+   "outros"
+  ],
   "enviado": false
  }
 ]
