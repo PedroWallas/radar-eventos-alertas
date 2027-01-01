@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:iam-tech-day-2027-05-05-3550308",
-  "titulo": "Iam Tech Day · 05/05/2027 a 06/05/2027 · Transamerica Expo Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/iam-tech-day-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.442242+00:00",
-  "evento": {
-   "nome": "Iam Tech Day",
-   "inicio": "2027-05-05",
-   "fim": "2027-05-06",
-   "local": "Transamerica Expo Center",
-   "tipo": "Congresso",
-   "participantes": 2000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:bim-forum-conference-brasil-2027-05-06-3550308",
   "titulo": "BIM Fórum Conference Brasil · 06/05/2027 a 07/05/2027 · Distrito Anhembi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27698,6 +27678,25 @@
    "l-santos",
    "show-outros"
   ],
+  "enviado": false
+ },
+ {
+  "id": "agenda:lance-de-escola-2027-02-06-3550308",
+  "titulo": "Lance de Escola · 06/02/2027 · Tokio Marine Hall, São Paulo",
+  "fonte": "Ticketmaster",
+  "link": "https://www.ticketmaster.com.br/event/lance-de-escola-tokio-marine-hall",
+  "publicado": "2027-01-01T07:12:27+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "agenda do estado",
+  "detectadoEm": "2027-01-01T07:33:25.145104+00:00",
+  "evento": {
+   "nome": "Lance de Escola",
+   "inicio": "2027-02-06",
+   "fim": "2027-02-06",
+   "local": "Tokio Marine Hall",
+   "tipo": ""
+  },
   "enviado": false
  }
 ]
