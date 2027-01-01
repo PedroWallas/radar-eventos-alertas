@@ -1,45 +1,5 @@
 [
  {
-  "id": "agenda:feira-de-tecnologias-para-automacao-inteligente-de-processos-2027-05-11-3550308",
-  "titulo": "Feira de Tecnologias Para Automação Inteligente de Processos* · 11/05/2027 a 12/05/2027 · Centro de Convenções Frei Caneca, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-de-tecnologias-para-automacao-inteligente-de-processos-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.465954+00:00",
-  "evento": {
-   "nome": "Feira de Tecnologias Para Automação Inteligente de Processos*",
-   "inicio": "2027-05-11",
-   "fim": "2027-05-12",
-   "local": "Centro de Convenções Frei Caneca",
-   "tipo": "Feira",
-   "participantes": 5000
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:feira-internacional-da-agroindustria-feed-food-tecnologia-e-processamento-2027-05-11-3550308",
-  "titulo": "Feira Internacional da Agroindústria Feed & Food Tecnologia e Processamento* · 11/05/2027 a 13/05/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-da-agroindustria-feed-food-tecnologia-e-processamento-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.473217+00:00",
-  "evento": {
-   "nome": "Feira Internacional da Agroindústria Feed & Food Tecnologia e Processamento*",
-   "inicio": "2027-05-11",
-   "fim": "2027-05-13",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira",
-   "participantes": 12000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-brasileira-de-seguranca-contra-incendio-2027-05-12-3550308",
   "titulo": "Feira Brasileira de Segurança Contra Incêndio* · 12/05/2027 a 14/05/2027 · Transamerica Expo Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27693,6 +27653,44 @@
   "tags": [
    "l-grandesp",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "campinas tem previsao de quarta feira com sol e maxima de 35c veja tendencias po",
+  "titulo": "Campinas tem previsão de quarta-feira com sol e máxima de 35°C; veja tendências por cidade",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQRG9nUmQxUnVxWkZTdXYzbzg1QXhyOW1lRTdxMnpXR2JESHlVaVNCS1NvX01MZDdaUlNfNXZiNW9YRUlMN2d1enBhR0ZNdGczRnVSYzhaNjB6V3gyanE3ZVNRckNual9WQWhwMU5HdWYzNWhMek4xLUo1SXEwX3lBcDh4RUNwd0tuclFDY1JhOEtyQmRMYlV6THhXT3Npdkp5aUd2QjhaU3pTZ2VsRGJUcDdKYmZPeEpxSjdGOWg5S2swY2V2WEZoWnNsSnJnLVQ5czZGbzJYTnlrX3E3TEpHTHFtblNwd3RxVDRocWwzMU52VmpwUjFFWldWSzdYTG0wOUh4T3o4VVJDRGFPX0EtUUxJTV9YaUoyT3Z2eEhR0gGsAkFVX3lxTFBIUlVFS1lza2kzMDlYQ044dDAwYUlNV2F0WGptMUxWWmJybWVidG9tTWdrUXZrSlJuX3lEN3V5ZG5kX0RhR25ZNTJ4N2JiekVVeHowMFJHaVU5a2tkMEZJb1ktS3hOTmtHVGswVDhCWVRPYktsRmNubDRtVUNvc2xNVWtMMURTbTdibHlYenQ1NVc5SEJFcGlycjRuTm5mYk4wU1hBQU1oVE00ZWVRR0dCMkFOMlFCQ255X2JEams2dFJ0bmRlNkN5YkZDWW15Z2h2ZGZRUkM0NklFZENuM0RRTkxyU0Vydnl3dE9rTjdWQ1kxenJGakdrcklGWGVCRUdzcEhaOWhqN2RtdzgwTXVUaHhyYVVXTUROMTBYazNqeFZIV0xpYkVoLWJkRQ?oc=5",
+  "publicado": "2027-01-01T08:49:47+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2027-01-01T10:21:41.593277+00:00",
+  "tags": [
+   "l-interior",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "praia grande sp tem shows e atracoes gratuitas durante a temporada de verao",
+  "titulo": "Praia Grande, SP, tem shows e atrações gratuitas durante a temporada de verão",
+  "fonte": "G1",
+  "fonteUrl": "https://g1.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdWF3R3pjZ242bC1xZWRNSU4ySVlhUll1N19mMGw0NnZOUUp5X0VWOEtNNURUUHhtSkE2T0xScVZENTNlc0EtZnpKZENCQkFxVTl6V3g5ckZrV3lHR1hPZ3pYTl80R1pReTA2eEt2QVV3dlN5dWNOOG50OFpIWVBNLVRqRmVSVi1qSTdESlBFblZOeFdFbTdIaEh1Sk9zYlNiLWhJdXBhT3dzNEFJdHdNd3JRTXRsQkNRQnNxTWpQaVl2ODc4aXhyZlVGZGpGYmhlOWVYTGxaRWNMNnJoenpDcVloaG1qQUpudTBUNm0zUm42NWlfWExqNdIBhwJBVV95cUxQYjc4QnlKTUR0a3JxYksyYzRzejBDSi1VWEI5SV95ZXUtVjBOM1RBdmk0WUs2YXBmYXRUcmN4N0ZVdUdOdFA3dGJRQUZiVXJVRm16c1JHMTFlV1EzZ1plT2JfU0cwNFVRbnVnUW52RTJITG5tc1A3MU44LXAwTkRPS01rVmlFVnJKdUpoWFFEMnNDemM5Q19Wd1BTWUVTMTJieElBMUxPUDROZ0hvbndFdm93WEphVWl0UVdJMl93SGdKVElDbklYbDFsT2YxVjl1TUJuT215bkZHWk0zNkJwYWdrMFhyYlR5TUR2REpZMDI4UXhNVVExd1RnM0p3OFBDNTFxaUt2MA?oc=5",
+  "publicado": "2026-12-31T00:32:21+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Santos 2027",
+  "detectadoEm": "2027-01-01T10:21:55.325817+00:00",
+  "anuncio": true,
+  "tags": [
+   "show-gratis",
+   "gratuito",
+   "f-atracoes",
+   "l-santos",
+   "l-grandesp"
   ],
   "enviado": false
  }
