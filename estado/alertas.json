@@ -1,24 +1,5 @@
 [
  {
-  "id": "ivete sangalo encerra turne ivete clareou em campinas",
-  "titulo": "Ivete Sangalo encerra turnê ‘Ivete Clareou’ em Campinas",
-  "fonte": "Billboard Brasil",
-  "fonteUrl": "https://billboard.com.br",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CLWlSaDR6ejFNZ2JNQzdoQkZaTUtIUVBEd3dGVDVaSHpSZlhQRm5OVHdDb09xek91WUt6TmdNMkYtcTVoRjV6WFBuaEJJYzJrTXo0VGR5Y0VCajJpTncxd0s4Vm1YY2FGZmVwWmw2aXlWVEhNZnNEdGpjNA?oc=5",
-  "publicado": "2026-12-09T18:03:47+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Campinas 2027",
-  "detectadoEm": "2026-12-09T18:11:17.746153+00:00",
-  "anuncio": true,
-  "tags": [
-   "pop-br",
-   "f-balanco",
-   "l-interior"
-  ],
-  "enviado": true
- },
- {
   "id": "show de 50 anos de matogrosso mathias em bauru abre venda de ingressos nesta qua",
   "titulo": "Show de 50 anos de Matogrosso & Mathias em Bauru abre venda de ingressos nesta quarta-feira (9)",
   "fonte": "Social Bauru",
@@ -27712,6 +27693,24 @@
    "f-venda",
    "esporte-outros",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "g7news giulio cercato energy a avenida paulista ja esta no clima da virada na no",
+  "titulo": "G7News. Giulio Cercato · Energy. A Avenida Paulista já está no clima da virada! Na noite desta quinta-feira (31), o público ocupa a via em São Paulo para acompanhar a festa de Réveillon e celebrar a chegada de 2027.\n\nA expectativa é de uma noite movimentada, com música, shows e queima de fogos no cartão-postal mais famoso da capital paulista. Tudo indica que a contagem regressiva vai ser daquelas de encher o feed e o coração.\n\nCréditos: @Leco Viana (ig) | leco viana (fb) | @Lecoviana (yt) | Leco Viana (tk) | Leco Viana (x) | | myhood",
+  "fonte": "Facebook",
+  "fonteUrl": "https://www.facebook.com",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYV9fbUhDOG9SRTlNaEt1YWlfWWRHYXBrcnZwQnRNY0x0TVNSNGhBMll6b3BKSGZQT05iNkVoRUY0YTJONW1KSzhUMzAzWGlTU2dxUVM4ZE84NUtFaWx1UlBxUTJ6MkdCWUlsOElHRWlwSk5GakducFlpalFoQ18wbGlVT3lnWUpDNzQzbDRSOWk5WVM0OGRtNTNiZmdwZ3BQWGJQR3Zxa0dLX2hOdFM3Q1VxSVdWekxWR0ltc1RxbzdHdkk3b0ZhRlJJMUdkZl9xVXZVTmxpdV83R0lNZzFsSURyYV8?oc=5",
+  "publicado": "2026-12-31T23:30:11+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show gratuito Avenida Paulista",
+  "detectadoEm": "2027-01-01T01:40:37.048687+00:00",
+  "tags": [
+   "reveillon",
+   "l-paulista",
+   "show-outros"
   ],
   "enviado": false
  }
