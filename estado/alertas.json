@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:forum-mooveon-27-2027-05-25-3550308",
-  "titulo": "Fórum MoOveOn 27 · 25/05/2027 · Expo Center Norte, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/forum-mooveon-27-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.528168+00:00",
-  "evento": {
-   "nome": "Fórum MoOveOn 27",
-   "inicio": "2027-05-25",
-   "fim": "2027-05-25",
-   "local": "Expo Center Norte",
-   "tipo": "Fórum",
-   "participantes": 1500
-  },
-  "enviado": false
- },
- {
   "id": "agenda:festival-internacional-de-danca-arte-e-cultura-2027-05-27-3550308",
   "titulo": "Festival Internacional de Dança, Arte e Cultura · 27/05/2027 a 30/05/2027 · WTC Events Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27676,6 +27656,23 @@
   "tags": [
    "f-venda",
    "esporte-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "velorio do goleiro diogenes e familiares acontece em santos nesta sexta feira",
+  "titulo": "Velório do goleiro Diógenes e familiares acontece em Santos nesta sexta-feira",
+  "fonte": "vtvnews.com.br",
+  "fonteUrl": "https://vtvnews.com.br",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYnpwckQxdHg3ME0wOXV0TXlMa2tBUE1vMzZzZy02ZWtWVEhfNVR3TXBvQ1M3LUxtUklYM3diVHhua3pjYnNjSTdpSHBGYjEtdEpuT0hBRDM4Z1pJZTBYQXJPZ3JHczlSZUxqNnVGa0p4VXpndFkwTFlKdjRQY1lLa2E4Nmd6VUsyVmkwTG5VVThaaHlGMnFxczV1OENTQ00?oc=5",
+  "publicado": "2027-01-01T14:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Campinas 2027",
+  "detectadoEm": "2027-01-01T14:31:40.575021+00:00",
+  "tags": [
+   "l-santos",
+   "outros"
   ],
   "enviado": false
  }
