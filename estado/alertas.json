@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:congresso-andav-2027-08-03-3550308",
-  "titulo": "Congresso ANDAV · 03/08/2027 a 05/08/2027 · Transamerica Expo Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/congresso-andav-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.673656+00:00",
-  "evento": {
-   "nome": "Congresso ANDAV",
-   "inicio": "2027-08-03",
-   "fim": "2027-08-05",
-   "local": "Transamerica Expo Center",
-   "tipo": "Congresso",
-   "participantes": 18000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:congresso-nacional-sobre-gestao-de-pessoas-2027-08-10-3550308",
   "titulo": "Congresso Nacional Sobre Gestão de Pessoas · 10/08/2027 a 12/08/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27635,6 +27615,23 @@
   "linkReal": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/433601-inmet-preve-chuvas-acima-da-media-em-areas-do-nordeste-sudeste-e-centro-oeste-em-janeiro.html",
   "tags": [
    "chuva"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "apos quase 170 shows em 2026 gusttavo lima tera primeiro reveillon em familia em",
+  "titulo": "Após quase 170 shows em 2026, Gusttavo Lima terá primeiro Réveillon em família em 28 anos e outros 4 famosos também preferem ficar longe das grandes festas",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQTWlSSW5oQWROZ1VFbXYwSFRxbldnVjExWHJsSGJiVmFFQUpzc2FtWXo3M3JrYkt5XzMtOExXUjM5YU5LT3dCeHh2eGhBRTZwZ2pjNEZsTUN0dW15ZXExRlJORXNwNjNKUEZfa25EM3VlMmNzZlBUaFVIZ3lfRGdYdGV0TzJXT2Z4WTNyNUJ2MnVlZmp1bkp6cUdyM3hGaEpJYUJCWXV6WlctamR1bDdNMkpnR3FKc093alhBNUFGMl82NGtwOW1jQXJ6QU5QcENyUk16THRpX2VHdVlEUXVtSDR5WTlxc3BCbkpwLXlzX3FiSTFrYVRUcHpfUFF4dnBVU2ZKbnRiM3ppaE9YZDRpejhsems0VTR6d1VNV2lmdlpFMXNu?oc=5",
+  "publicado": "2027-01-01T22:45:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival gastronômico São Paulo 2027",
+  "detectadoEm": "2027-01-01T23:03:12.496958+00:00",
+  "tags": [
+   "sertanejo",
+   "reveillon"
   ],
   "enviado": false
  }
