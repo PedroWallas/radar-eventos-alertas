@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:rh-summit-2027-05-04-3550308",
-  "titulo": "RH Summit · 04/05/2027 a 05/05/2027 · Expo Center Norte, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/rh-summit-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.433464+00:00",
-  "evento": {
-   "nome": "RH Summit",
-   "inicio": "2027-05-04",
-   "fim": "2027-05-05",
-   "local": "Expo Center Norte",
-   "tipo": "Feira",
-   "participantes": 8000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:iam-tech-day-2027-05-05-3550308",
   "titulo": "Iam Tech Day · 05/05/2027 a 06/05/2027 · Transamerica Expo Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27699,6 +27679,24 @@
   "tags": [
    "onibus",
    "l-interior"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "musica fogos silenciosos e shows cancelados marcam a chegada de 2027 no litoral ",
+  "titulo": "Música, fogos silenciosos e shows cancelados marcam a chegada de 2027 no Litoral Norte",
+  "fonte": "GZH",
+  "fonteUrl": "https://gauchazh.clicrbs.com.br",
+  "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOUVZxajl3Ym91Y0RIRk5pWnlIRTlxOUp6dFo5ZlBvbTI1YlEwZ2p0QW9BVHpsa3BEd05jaXljbnRfZTV3d1N5Z2Z3ZkkyeEFwdGlkS3NsNFJOcFpDRU5lM3RGWjA5ME02S0tmUHNEVkhmcU1fVUV5bjJhajMtYlhuZXozSVJzUTF0VXBvTFlkVG9GNy05Q1d2RVQ3a3l2bEUwOEFUbXc4LWxjWnFneTg3RFBWSHJ4aHdsbHhXSUNtY0ppQmZfV0hsZjg1aWItYzRMdjE3Q3lLRWNGeGEwTWtaYXhPc0dKanpGRTk5MnNhNWJUaW1YdTZ5bXpDbjJKcS0yaHh5N1RnNkJDcjZ0NzdGZTln?oc=5",
+  "publicado": "2027-01-01T05:11:39+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Expo Center Norte 2027 feira",
+  "detectadoEm": "2027-01-01T05:51:01.925836+00:00",
+  "tags": [
+   "f-cancel",
+   "l-santos",
+   "show-outros"
   ],
   "enviado": false
  }
