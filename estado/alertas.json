@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:festival-internacional-de-danca-arte-e-cultura-2027-05-27-3550308",
-  "titulo": "Festival Internacional de Dança, Arte e Cultura · 27/05/2027 a 30/05/2027 · WTC Events Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/festival-internacional-de-danca-arte-e-cultura-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.533229+00:00",
-  "evento": {
-   "nome": "Festival Internacional de Dança, Arte e Cultura",
-   "inicio": "2027-05-27",
-   "fim": "2027-05-30",
-   "local": "WTC Events Center",
-   "tipo": "Festival",
-   "participantes": 8000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:congresso-da-sociedade-de-cardiologia-do-estado-de-sao-paulo-2027-05-27-3550308",
   "titulo": "Congresso da Sociedade de Cardiologia do Estado de São Paulo · 27/05/2027 a 29/05/2027 · Transamerica Expo Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27673,6 +27653,23 @@
   "tags": [
    "l-santos",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "rafael e victor sa treinam nas ferias antes da reapresentacao do sao paulo para ",
+  "titulo": "Rafael e Victor Sá treinam nas férias antes da reapresentação do São Paulo para 2027",
+  "fonte": "懂球帝",
+  "fonteUrl": "https://m.dongqiudi.com",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10TlAwRkpjamprNWs3dVh4SjZYWGtRaGJLaFRCNmZhUEJlRTdUVFV6NXhuR1ZFYmM4bXBEZ2ZyOGFpTS1rTzRWdld0V2Y5d1k?oc=5",
+  "publicado": "2027-01-01T14:50:59+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2027-01-01T15:00:47.622629+00:00",
+  "tags": [
+   "feriado",
+   "l-capital"
   ],
   "enviado": false
  }
