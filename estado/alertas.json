@@ -1,22 +1,5 @@
 [
  {
-  "id": "salao de exposicoes de santo andre recebe mostra romper da carne de thatiana car",
-  "titulo": "Salão de Exposições de Santo André recebe mostra Romper da Carne, de Thatiana Cardoso",
-  "fonte": "ABC Repórter",
-  "fonteUrl": "https://abcreporter.com.br",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xOXhpSkpYLTJaeS1pazMzZGJMb244RnJZUy1UMGVFVXRzb0ljeW5sR2hpMWh1SGdMTFJkRTBDMGxfeEFhbzNPYlJYSnBsdUtGSWlmMWlhNnFmV01vTG1vS0NrbUdiTUZ6MWoySWx4dVpHVkNuN0ZfUQ?oc=5",
-  "publicado": "2026-12-09T17:15:00+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "show Santo André 2027",
-  "detectadoEm": "2026-12-09T18:11:36.773814+00:00",
-  "tags": [
-   "exposicao",
-   "l-grandesp"
-  ],
-  "enviado": true
- },
- {
   "id": "faltam 100 dias para o lollapalooza brasil 2027 9 atracoes do festival somam 30 ",
   "titulo": "Faltam 100 dias para o Lollapalooza Brasil 2027: 9 atrações do festival somam 30 indicações ao Grammy",
   "fonte": "Mix FM",
@@ -27708,6 +27691,23 @@
   "tags": [
    "reveillon",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "o maior encontro do samba o ultimo show em sao paulo",
+  "titulo": "O Maior Encontro do Samba: o último show em São Paulo",
+  "fonte": "topingressos.com.br",
+  "fonteUrl": "https://topingressos.com.br",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KeXVvcVIyaDNDZE1wN3RualBIa3BqU1RaaG9hS1hJdzItVWhlN3p4UEpVRGlDTmlkcEQ0czJ1T3NLMC0xajdteHJUT1hsd1hEM2xmd1pGZkViVXE2RjlodkZZN1YwYUhXSXdSMTNPOG80UGpSUDRPbQ?oc=5",
+  "publicado": "2026-12-30T15:30:44+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Nubank Parque",
+  "detectadoEm": "2027-01-01T02:21:22.701032+00:00",
+  "tags": [
+   "samba",
+   "l-capital"
   ],
   "enviado": false
  }
