@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:encontro-internacional-textil-de-moda-e-negocios-2027-09-21-3550308",
-  "titulo": "Encontro Internacional Têxtil, de Moda e Negócios · 21/09/2027 a 23/09/2027 · Expo Center Norte, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/encontro-internacional-textil-de-moda-e-negocios-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.779320+00:00",
-  "evento": {
-   "nome": "Encontro Internacional Têxtil, de Moda e Negócios",
-   "inicio": "2027-09-21",
-   "fim": "2027-09-23",
-   "local": "Expo Center Norte",
-   "tipo": "Feira",
-   "participantes": 7000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:drink-technology-brasil-2027-09-21-3550308",
   "titulo": "Drink Technology Brasil · 21/09/2027 a 23/09/2027 · Distrito Anhembi, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27615,6 +27595,25 @@
   "tags": [
    "eletronica",
    "festival-musica"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "qatar airways cancela voos para sao paulo em meio a nova escalada militar no ori",
+  "titulo": "Qatar Airways cancela voos para São Paulo em meio a nova escalada militar no Oriente Médio",
+  "fonte": "Panrotas",
+  "fonteUrl": "https://www.panrotas.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTzVOc2ZTT2pWNTFZaGNZUTdLd2EybXFlVnlkSDZ6dW16NFAwWWMyQi0wNGJvRnlaWlZFNWlXbXI4dG1seFM2NmtLQkNHWk10d2tTQ08tdmFrOHBGTGVxcVJXcEMzTklXMko2c3F1dFZuckt0NmtnVmJ4MWlWczZfVjNDd0dIVkp0NHhkMllxbUlHNGlOY2w0QjJEN2UtY0lBa3Y2b1BQcGI5R0VvdDQ0MDRCZE5SUGRKYUV2LVpOcXFHTmhkUlZ6UUNBbnYzUUUwdlB2UmUyWHgwVEVv?oc=5",
+  "publicado": "2027-01-02T12:37:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "feira de negócios São Paulo 2027",
+  "detectadoEm": "2027-01-02T13:31:23.176682+00:00",
+  "tipoAlerta": "ruptura",
+  "tags": [
+   "aeroporto",
+   "f-cancel",
+   "l-capital"
   ],
   "enviado": false
  }
