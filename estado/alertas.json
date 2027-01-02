@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:feira-internacional-da-industria-eletrica-eletronica-energia-e-automacao-2027-09-14-3550308",
-  "titulo": "Feira Internacional da Indústria Elétrica, Eletrônica, Energia e Automação* · 14/09/2027 a 17/09/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-da-industria-eletrica-eletronica-energia-e-automacao-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.748846+00:00",
-  "evento": {
-   "nome": "Feira Internacional da Indústria Elétrica, Eletrônica, Energia e Automação*",
-   "inicio": "2027-09-14",
-   "fim": "2027-09-17",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 52000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feed-formulation-latin-america-2027-09-14-3550308",
   "titulo": "Feed Formulation Latin America* · 14/09/2027 a 16/09/2027 · Expo Center Norte, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27620,6 +27600,24 @@
    "reveillon",
    "transito",
    "rodovia"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "rush volta ao brasil apos 17 anos na 1a turne sem neil peart",
+  "titulo": "Rush volta ao Brasil após 17 anos, na 1ª turnê sem Neil Peart",
+  "fonte": "TV Sim Brasil",
+  "fonteUrl": "https://tvsimbrasil.com.br",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSFJOSTk5NzNJd2htY0pkV0l5VFhMNVVrNzBEUExLZGR2cnBxeUJLNzFKU1FBNkxEMDRnTjlJbTFXV29zV0sydVYxem5EZ1lJUXliNTZJTTM0T3hnVWRMd2hJaExpSmIwd1NhTlR3X043U0JfUTVyRWlhZ0FXblA5ODBMR1NEZ25tZVN2YW1DdEFKdVdacTQzcE1sT0R0dUJ2S3hBRnI0S3I1YmhW?oc=5",
+  "publicado": "2027-01-02T09:47:53+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "show Allianz Parque 2027",
+  "detectadoEm": "2027-01-02T10:01:01.483841+00:00",
+  "anuncio": true,
+  "tags": [
+   "rock",
+   "f-anuncio"
   ],
   "enviado": false
  }
