@@ -715,6 +715,11 @@
 "lat":-23.54049,
 "lng":-46.63674
 },
+"av chibaras|sao paulo":{
+"b":"Indianópolis",
+"lat":-23.60582,
+"lng":-46.65529
+},
 "av da liberdade 532|sao paulo":{
 "b":"Liberdade",
 "lat":-23.55723,
@@ -1010,6 +1015,11 @@
 "b":"Liberdade",
 "lat":-23.5714,
 "lng":-46.63251
+},
+"bar do chefe|sao paulo":{
+"b":"Vila Bancária",
+"lat":-23.58881,
+"lng":-46.51051
 },
 "bar do chico|sao paulo":{
 "b":"Canindé",
