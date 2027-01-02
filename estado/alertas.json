@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:feed-formulation-latin-america-2027-09-14-3550308",
-  "titulo": "Feed Formulation Latin America* · 14/09/2027 a 16/09/2027 · Expo Center Norte, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feed-formulation-latin-america-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.760889+00:00",
-  "evento": {
-   "nome": "Feed Formulation Latin America*",
-   "inicio": "2027-09-14",
-   "fim": "2027-09-16",
-   "local": "Expo Center Norte",
-   "tipo": "Conferência"
-  },
-  "enviado": false
- },
- {
   "id": "agenda:congresso-brasileiro-de-refrigeracao-ar-condicionado-ventilacao-aquecimento-tratamento-de-ar-e-aguas-2027-09-1",
   "titulo": "Congresso Brasileiro de Refrigeração, Ar Condicionado, Ventilação, Aquecimento, Tratamento de Ar e Águas* · 15/09/2027 a 17/09/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27617,6 +27598,25 @@
   "tags": [
    "rock",
    "f-anuncio"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "rio faz inveja a sao paulo no quesito falta de luz",
+  "titulo": "Rio faz 'inveja' a São Paulo no quesito falta de luz",
+  "fonte": "O GLOBO",
+  "fonteUrl": "https://oglobo.globo.com",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSm9lYjhKTjJfR2ZPOERTZ0ZrdmtvcW1lVUZUWHgyWndLbENoazBwY1NMVFhSRG9tbUNQdS1uV25rYVNZQWRfNjl4RUF1UVctS0ZiU1FvQnp5elNPYWtDNEtsTmxua2pkcHBydC1HMGR0cFZYMkJZdHZIeGhuTWxGUFo4ZElyRklvYy1fYUd6ak50NkRGS1A1SEJtVlRWSHVDN2J4ZFE4cGd2Qmh0VlBfcDQxQdIBwgFBVV95cUxNSEpHMzJKbngxMHdDUDRsNGdDVDN6SHhfaDlsSV9GcGNhU1VVb2tQVWZnTEdKWk5BeHNVbldWWklyTVJlb2ZYX3BZTko3bzB6RjNmR3oycndVN2s5QnNRQzhaS05GOE1DOURoMktZVHFnQjktOHI2UFRmektwSndGdVRGOWw0VElXT200SXhhNHF0TG5keEN2dTU0MU5LdXFmdlZrWlVoR0x5VzRIcElvSnpBdmNqNWItNlV0cU1TS0Z0UQ?oc=5",
+  "publicado": "2027-01-02T11:00:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "apagão falta de energia São Paulo",
+  "detectadoEm": "2027-01-02T11:10:56.252581+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2027/01/rio-faz-inveja-a-sao-paulo-no-quesito-falta-de-luz.ghtml",
+  "tags": [
+   "energia",
+   "l-capital"
   ],
   "enviado": false
  }
