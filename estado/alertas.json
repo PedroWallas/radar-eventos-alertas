@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:feira-brasileira-de-solucoes-ambientais-corporativas-2027-08-24-3550308",
-  "titulo": "Feira Brasileira de Soluções Ambientais Corporativas* · 24/08/2027 a 26/08/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-brasileira-de-solucoes-ambientais-corporativas-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.699085+00:00",
-  "evento": {
-   "nome": "Feira Brasileira de Soluções Ambientais Corporativas*",
-   "inicio": "2027-08-24",
-   "fim": "2027-08-26",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-de-resgate-atendimento-pre-hospitalar-combate-a-incendio-e-emergencias-quimicas-2027-08-24-3550308",
   "titulo": "Feira de Resgate, Atendimento Pré-Hospitalar Combate a Incêndio e Emergências Químicas* · 24/08/2027 a 26/08/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27625,6 +27606,25 @@
    "f-venda",
    "f-atracoes",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "santos aguarda aval da cbf para iniciar venda de ingressos na vila",
+  "titulo": "Santos aguarda aval da CBF para iniciar venda de ingressos na Vila",
+  "fonte": "Gazeta Esportiva",
+  "fonteUrl": "https://www.gazetaesportiva.com",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMDR2VTVybi1OREFBbEl5OXRBSU5QX3oyU3dvUE0wMHc4Yl9fcnVrMFlZUEV3dTJvY21xYU1wNVVweDVNcTFpQmU5ZjNxRy0tUmdaOTAxa0xuSktSbTU2NmZWTGNsUklVMGlJWDE0aklyZE9DV3czbllEdm0tOFBVU0ZDa3VrLUJxWDI0RDRGbWR5ZUlWSjRqN0FiUlNWaTF3Z3B2ZzBWYTZ1eEhVSkVR0gGvAUFVX3lxTE8wNHZVNXJuLU5EQUFsSXk5dEFJTlBfejJTd29QTTAwdzhiX19ydWswWVlQRXd1Mm9jbXFhTXA1VXB4NU1xMWlCZTlmM3FHLS1SZ1o5MDFrTG5KS1JtNTY2ZlZMY2xSSVUwaUlYMTRqSXJkT0NXdzNuWUR2bS04UFVTRkNrdWstQnFYMjRENEZtZHllSVZKNGo3QWJSU1ZpMXdncHZnMFZhNnV4SFVKRVE?oc=5",
+  "publicado": "2027-01-01T18:05:05+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "ingressos à venda show São Paulo",
+  "detectadoEm": "2027-01-02T07:31:43.130642+00:00",
+  "anuncio": true,
+  "tags": [
+   "f-venda",
+   "l-santos",
+   "outros"
   ],
   "enviado": false
  }
