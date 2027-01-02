@@ -1,25 +1,5 @@
 [
  {
-  "id": "agenda:concrete-show-south-america-2027-08-17-3550308",
-  "titulo": "Concrete Show South America · 17/08/2027 a 19/08/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/concrete-show-south-america-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.678944+00:00",
-  "evento": {
-   "nome": "Concrete Show South America",
-   "inicio": "2027-08-17",
-   "fim": "2027-08-19",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira e Congresso",
-   "participantes": 26000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-internacional-de-saude-e-seguranca-no-trabalho-2027-08-24-3550308",
   "titulo": "Feira Internacional de Saúde e Segurança No Trabalho * · 24/08/2027 a 26/08/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27629,6 +27609,24 @@
   "tags": [
    "l-interior",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "com pecas feitas de madeira resgatada do mar paes de fermentacao natural e music",
+  "titulo": "Com peças feitas de madeira resgatada do mar, pães de fermentação natural e música ao vivo, feira no litoral de SP abre programação de verão de 2027",
+  "fonte": "Diário do Litoral",
+  "fonteUrl": "https://www.diariodolitoral.com.br",
+  "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxObGQ5RmNqMUdHQ2RTbEdrbXhUREh4YUJOaUNValZoUkFsNWFWUkFrdVJ5OTktMW5QQ2hmVVVHT2JyWGp4SGpTOHJDdXJFSDhrR0dJLU92NjdSaFpCcnZBNjZkcWEta0FIXzFCOHVWcTdMbkFNMlA0WE5LSnJvSEdUSHZzUjFmU0F0M1VpeTdsRnRRdzFpZzJ3V2w2X3V3ME1RcEpGcWsyQko3QzJ2UlJLeE5tb3NqeUFZaEY1MUZNYnN3QzhyaDl4b1FReGhxQVRYekRzVFVkMzlpQmZ0blFvcGRlSFVzSGU2VUpyc2ZPbHZJb20xVmloSDVybW16QXV0OEJZYzhfQlJSUkFkVFJtM0U2ZlNpbW9h?oc=5",
+  "publicado": "2027-01-02T01:31:00+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival gastronômico São Paulo 2027",
+  "detectadoEm": "2027-01-02T02:22:16.344992+00:00",
+  "tags": [
+   "f-guia",
+   "l-santos",
+   "show-outros"
   ],
   "enviado": false
  }
