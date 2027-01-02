@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:feira-de-resgate-atendimento-pre-hospitalar-combate-a-incendio-e-emergencias-quimicas-2027-08-24-3550308",
-  "titulo": "Feira de Resgate, Atendimento Pré-Hospitalar Combate a Incêndio e Emergências Químicas* · 24/08/2027 a 26/08/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-de-resgate-atendimento-pre-hospitalar-combate-a-incendio-e-emergencias-quimicas-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.709636+00:00",
-  "evento": {
-   "nome": "Feira de Resgate, Atendimento Pré-Hospitalar Combate a Incêndio e Emergências Químicas*",
-   "inicio": "2027-08-24",
-   "fim": "2027-08-26",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-brasileira-de-solucoes-contra-incendio-2027-08-24-3550308",
   "titulo": "Feira Brasileira de Soluções Contra Incêndio* · 24/08/2027 a 26/08/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27625,6 +27606,25 @@
    "f-venda",
    "l-santos",
    "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "shows internacionais no brasil em 2027 veja datas cidades e atracoes",
+  "titulo": "Shows internacionais no Brasil em 2027: veja datas, cidades e atrações",
+  "fonte": "tmc.com.br",
+  "fonteUrl": "https://tmc.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa2ZkY3ZXYzRZbnYyazZxNEpTeG9CRDVOQ0tfeWhfYk1PNTZMRzRGZUxVbUZOUDNqQzhEN2t4TGxVbTEwQy1FOWd0ajBINkRDZGhkMGc5ZzhQbE1MdGtpMnRwdDNrRjB4QmVCRDB6czJSLVFHUmFZamo0R2M5NlY0SXNFQmZrR0VzSkp3?oc=5",
+  "publicado": "2027-01-02T09:00:00+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🌎 Show no Brasil (confira a cidade)",
+  "busca": "show único no Brasil São Paulo",
+  "detectadoEm": "2027-01-02T09:10:47.480917+00:00",
+  "anuncio": true,
+  "linkReal": "https://tmc.com.br/entretenimento/shows-internacionais-brasil-2027-agenda-completa/",
+  "tags": [
+   "f-atracoes",
+   "show-outros"
   ],
   "enviado": false
  }
