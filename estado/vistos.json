@@ -1,6 +1,5 @@
 {
  "chaves": [
-  "cmn define regras de credito de ate r 3 bi para empresas aereas em 2027",
   "iptu de sp base de calculo sobe 5 para 2027 diz prefeitura",
   "hospitais preveem pressao em negociacoes com planos de saude em 2027",
   "camara de cuiaba suspende ponto facultativo e convoca sessoes na vespera de ano novo para votar loa e projetos do executivo",
@@ -4999,10 +4998,11 @@
   "inter recusa oferta de grande clube paulista e planeja manter dois laterais para 2027",
   "redarbor brasil projeta contratacoes seletivas e foco em competencias para empresas em 2027",
   "gui negao prefere o inter ao erzurumspor e negocio pode sair em horas",
-  "nba europa anuncia primeiras franquias em janeiro com real madrid na lideranca"
+  "nba europa anuncia primeiras franquias em janeiro com real madrid na lideranca",
+  "agua em sp 97 dos imoveis ja tem abastecimento"
  ],
  "iniciado": true,
- "ultimaExecucao": "2027-01-02T05:11:51.769757+00:00",
+ "ultimaExecucao": "2027-01-02T05:22:50.649312+00:00",
  "agendaAte": "2027-01-01T07:12:27+00:00",
  "cidadeAte": "2027-01-02T04:33:59",
  "avisados": {
