@@ -1,24 +1,5 @@
 [
  {
-  "id": "agenda:congresso-brasileiro-de-refrigeracao-ar-condicionado-ventilacao-aquecimento-tratamento-de-ar-e-aguas-2027-09-1",
-  "titulo": "Congresso Brasileiro de Refrigeração, Ar Condicionado, Ventilação, Aquecimento, Tratamento de Ar e Águas* · 15/09/2027 a 17/09/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/congresso-brasileiro-de-refrigeracao-ar-condicionado-ventilacao-aquecimento-tratamento-de-ar-e-aguas-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.772112+00:00",
-  "evento": {
-   "nome": "Congresso Brasileiro de Refrigeração, Ar Condicionado, Ventilação, Aquecimento, Tratamento de Ar e Águas*",
-   "inicio": "2027-09-15",
-   "fim": "2027-09-17",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Congresso"
-  },
-  "enviado": false
- },
- {
   "id": "agenda:encontro-internacional-textil-de-moda-e-negocios-2027-09-21-3550308",
   "titulo": "Encontro Internacional Têxtil, de Moda e Negócios · 21/09/2027 a 23/09/2027 · Expo Center Norte, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27617,6 +27598,23 @@
   "tags": [
    "energia",
    "l-capital"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "alok e show de drones abrem dia 8 o festival de verao em sao sebastiao",
+  "titulo": "Alok e Show de Drones abrem dia 8 o festival de verão em São Sebastião",
+  "fonte": "Notícias das Praias",
+  "fonteUrl": "https://noticiasdaspraias.com",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdVdyMFl1RWQ4MHBxUlpfRHMtemQ2OXdCOVRkU0Z2MUNoUHdTNDdSRTFtZmltcTVUUVJxR040M2FnV1Q4cFl6cXFmQ244TjdxdGE4WFdqZTJsUEx1NjVrajUteDRDWDQwZFY1SnhjOWJqZ1dqSldGUGpRb21ZZ1BvbGl0ZkR0MTlkcm1Rb2hDOFpIMG1wemJxcG1kY3oyZ29fSDdHWUgwWXFyNWNObEdtalBn?oc=5",
+  "publicado": "2027-01-02T12:00:13+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "festival Ilhabela São Sebastião 2027",
+  "detectadoEm": "2027-01-02T12:12:14.624117+00:00",
+  "tags": [
+   "eletronica",
+   "festival-musica"
   ],
   "enviado": false
  }
