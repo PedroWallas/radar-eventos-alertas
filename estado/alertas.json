@@ -1,64 +1,5 @@
 [
  {
-  "id": "agenda:feira-brasileira-de-solucoes-contra-incendio-2027-08-24-3550308",
-  "titulo": "Feira Brasileira de Soluções Contra Incêndio* · 24/08/2027 a 26/08/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-brasileira-de-solucoes-contra-incendio-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.714591+00:00",
-  "evento": {
-   "nome": "Feira Brasileira de Soluções Contra Incêndio*",
-   "inicio": "2027-08-24",
-   "fim": "2027-08-26",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira"
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:feira-internacional-de-tecnologia-e-design-em-vidro-2027-09-08-3550308",
-  "titulo": "Feira Internacional de Tecnologia E Design Em Vidro* · 08/09/2027 a 11/09/2027 · Distrito Anhembi, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-tecnologia-e-design-em-vidro-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.721256+00:00",
-  "evento": {
-   "nome": "Feira Internacional de Tecnologia E Design Em Vidro*",
-   "inicio": "2027-09-08",
-   "fim": "2027-09-11",
-   "local": "Distrito Anhembi",
-   "tipo": "Feira",
-   "participantes": 16000
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:feira-internacional-de-refrigeracao-ar-condicionado-ventilacao-aquecimento-e-tratamento-do-ar-e-de-aguas-2027-",
-  "titulo": "Feira Internacional de Refrigeração, AR Condicionado, Ventilação, Aquecimento e Tratamento do AR e de Águas* · 14/09/2027 a 17/09/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-refrigeracao-ar-condicionado-ventilacao-aquecimento-e-tratamento-do-ar-e-de-aguas-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.739793+00:00",
-  "evento": {
-   "nome": "Feira Internacional de Refrigeração, AR Condicionado, Ventilação, Aquecimento e Tratamento do AR e de Águas*",
-   "inicio": "2027-09-14",
-   "fim": "2027-09-17",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 20000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-internacional-da-industria-eletrica-eletronica-energia-e-automacao-2027-09-14-3550308",
   "titulo": "Feira Internacional da Indústria Elétrica, Eletrônica, Energia e Automação* · 14/09/2027 a 17/09/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27625,6 +27566,60 @@
   "tags": [
    "f-atracoes",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "festa de sao sebastiao 2027 em piloezinhos tem shows dias 19 e 20",
+  "titulo": "Festa de São Sebastião 2027 em Pilõezinhos tem shows dias 19 e 20",
+  "fonte": "Imprensa 24h",
+  "fonteUrl": "https://imprensa24h.com.br",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSUpMZkJNMnluamdjeV9Rd2VNWmxyb3Z4N1cwdlRlZG4xYXR3cUY2eG9lbkpFb216Q1NZTXREY0RCclZVQU54clo2ZmNjVkVzRHliclhOeFRVdkgtR2h0aEZFSWhRY3cxc3JVRVNpYm8xemt4dUVyeWgwMVNEelJKd2RkNXBqcWNoWVAydg?oc=5",
+  "publicado": "2027-01-02T09:01:54+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "show Jundiaí 2027",
+  "detectadoEm": "2027-01-02T09:42:17.133130+00:00",
+  "tags": [
+   "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "greve de onibus de sao bernardo do campo sp entra no terceiro dia neste sabado 2",
+  "titulo": "Greve de ônibus de São Bernardo do Campo (SP) entra no terceiro dia neste sábado (2) e amplia incertezas de passageiros e trabalhadores",
+  "fonte": "Diário do Transporte",
+  "fonteUrl": "https://diariodotransporte.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQaVRndWUzek5XVURVSk5sLW5MUlBMM0o1NERyMkN0c2lnTFFMcE5ua1Myd1ZmRks0b3dlTEx0SHRjRkVqdm1ySTBWZDZldFh3TzJxRTZfbFdvbVlOZjlrbHVlNEZxejdBelBmbEh5XzZLckRGSUtEakRFVHBlaVZzajd1SmpQOUZHenVzTlNxdVN6XzBUU2FBYmh6QVQwSHB0SmUyNDA2clBsWmc1MkFSVUdTRmJURjJfZUNTN2VsQUxSSzUycTl0TklLSWg0VzF0WVBVazZQS2ozdTVRN2NMLUFqVWVyLXVhQ25rSUVzcG15U0t4Yk93c2lvZ1ZaRVJGNlZLeGk2c2nSAY4CQVVfeXFMUEZKLTlRMVdnWjE5WjcydVhVdHlyNm1rNHhiQlBqS29lQW05WVVYWkVkWU5NUTlSNk1iWUFMV2s4YW9NdnlybXN1YVBDNXZaTEpOM3F2bzlGLWdUcmQ3V2JUM2RIZXJRcm5Cb1EtcnVrZ1NhRjZKZWlKVmpSZG1lUmNDZGNLaTRUV1h6Q1RKRjV3RzQ1ZU9TS010U1lEeE9jcUNzN3NjejVqSkV5OUdsQ3Y1WVF1QkRQYWJRbkZPYXBKdzJZRXN2dkNzcUJjNUltRVJQNDhDZTRKNlBtSktfZ0x5U3ZEOE5Qd1M1V3QyeHMycGc0dU54Sm56YTUybnJtOFBkdjRPWG5kRzh1R2ln?oc=5",
+  "publicado": "2027-01-02T09:05:51+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "⚠️ Ruptura em SP",
+  "busca": "show São Bernardo do Campo 2027",
+  "detectadoEm": "2027-01-02T09:42:22.711070+00:00",
+  "tipoAlerta": "ruptura",
+  "linkReal": "https://diariodotransporte.com.br/2027/01/02/greve-de-onibus-de-sao-bernardo-do-campo-sp-entra-no-terceiro-dia-neste-sabado-2-e-amplia-incertezas-de-passageiros-e-trabalhadores/",
+  "tags": [
+   "onibus",
+   "greve",
+   "l-grandesp"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "viagem para o reveillon tem 25 km de congestionamento na imigrantes e lentidao n",
+  "titulo": "Viagem para o Réveillon tem 25 km de congestionamento na Imigrantes e lentidão na Anchieta nesta manhã de quinta-feira",
+  "fonte": "Gazeta de São Paulo",
+  "fonteUrl": "https://www.gazetasp.com.br",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQV2NHNmNWdDBhUm5qT1FBSG11S1libTdYUUlGdTJEaDV0TEllSV9EcTUwVGkyRF9WYnF5MVp2dmVIZHB6SmZSMFBUSEJ3V21CSklfamY5T0VCQlFuWkhsUmZpaWVrX292R3N4cFZYQTBqTjF4ZU5ZYjhHbG0wc0FlM0ZpVG1FM1Y5OXRCbUVGTjVFdUdPb21BUW5WTHlzR2Y5bjYybmxQR0w1UG9PNHVUZjBSUjdaXy1nMllxU2g0M0dsU21TTmEyM0hXbXZvbmlsRUMzOEZZOHd3dFJvS1pIalhmc0VlVUhIM2c?oc=5",
+  "publicado": "2026-12-31T11:15:07+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "Réveillon litoral paulista shows",
+  "detectadoEm": "2027-01-02T09:42:45.477175+00:00",
+  "tags": [
+   "reveillon",
+   "transito",
+   "rodovia"
   ],
   "enviado": false
  }
