@@ -1,45 +1,5 @@
 [
  {
-  "id": "agenda:feira-internacional-de-saude-e-seguranca-no-trabalho-2027-08-24-3550308",
-  "titulo": "Feira Internacional de Saúde e Segurança No Trabalho * · 24/08/2027 a 26/08/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/feira-internacional-de-saude-e-seguranca-no-trabalho-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.686668+00:00",
-  "evento": {
-   "nome": "Feira Internacional de Saúde e Segurança No Trabalho *",
-   "inicio": "2027-08-24",
-   "fim": "2027-08-26",
-   "local": "São Paulo Expo Exhibition & Convention Center",
-   "tipo": "Feira",
-   "participantes": 48000
-  },
-  "enviado": false
- },
- {
-  "id": "agenda:intersolar-south-america-2027-08-24-3550308",
-  "titulo": "Intersolar South America* · 24/08/2027 a 26/08/2027 · Expo Center Norte, São Paulo",
-  "fonte": "Visite São Paulo",
-  "link": "https://visitesaopaulo.com/evento/intersolar-south-america-2027/",
-  "publicado": "2026-12-09T18:22:50+00:00",
-  "prioridade": "REGISTRO",
-  "rotulo": "Registro (sem aviso)",
-  "busca": "agenda do estado",
-  "detectadoEm": "2026-12-09T18:33:32.691659+00:00",
-  "evento": {
-   "nome": "Intersolar South America*",
-   "inicio": "2027-08-24",
-   "fim": "2027-08-26",
-   "local": "Expo Center Norte",
-   "tipo": "Feira e Congresso",
-   "participantes": 58000
-  },
-  "enviado": false
- },
- {
   "id": "agenda:feira-brasileira-de-solucoes-ambientais-corporativas-2027-08-24-3550308",
   "titulo": "Feira Brasileira de Soluções Ambientais Corporativas* · 24/08/2027 a 26/08/2027 · São Paulo Expo Exhibition & Convention Center, São Paulo",
   "fonte": "Visite São Paulo",
@@ -27627,6 +27587,44 @@
    "f-guia",
    "l-santos",
    "show-outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "youclub sp na high club em sao paulo em 2027",
+  "titulo": "YOUCLUB.SP na High Club em São Paulo em 2027",
+  "fonte": "ingressomais.com.br",
+  "fonteUrl": "https://ingressomais.com.br",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43Y3NZVkpIVkRIaWpYeVVna1Y1UUVPR1dMb2g3cTcyY3hFRzd1SHlVUUo1MkZJX1o5cG9WdkJVMWdfWUJES0IwZXZGSnFzUlRXSDg0TmQzOXVldUR4d1lvM0JNeTlSbjA?oc=5",
+  "publicado": "2026-12-31T18:35:24+00:00",
+  "prioridade": "REGISTRO",
+  "rotulo": "Registro (sem aviso)",
+  "busca": "musical estreia São Paulo 2027",
+  "detectadoEm": "2027-01-02T04:51:57.816227+00:00",
+  "tags": [
+   "l-capital",
+   "outros"
+  ],
+  "enviado": false
+ },
+ {
+  "id": "victor lou e ephigenia em sao paulo ingressos e line up",
+  "titulo": "Victor Lou e Ephigenia em São Paulo: ingressos e line-up",
+  "fonte": "ingressomais.com.br",
+  "fonteUrl": "https://ingressomais.com.br",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yVTA1OGlWMDZTaHc3YVpIdlJObmVMRXhDY0xPQzItbkgwaEJidEVfWkgzeXlKTUNJODJtWlBHdFk4dUFiaUZhODdwYlNaRzR6NXJlTGNWVlY1eWRrclVoLWZEUnpQcDB0WkRxZjhR?oc=5",
+  "publicado": "2026-12-31T10:37:16+00:00",
+  "prioridade": "EVENTO",
+  "rotulo": "🎤 Evento anunciado em SP",
+  "busca": "festival música eletrônica São Paulo 2027",
+  "detectadoEm": "2027-01-02T04:52:35.009268+00:00",
+  "anuncio": true,
+  "linkReal": "https://ingressomais.com.br/victor-lou-sao-paulo-ingressos-2/",
+  "tags": [
+   "festival-musica",
+   "f-venda",
+   "f-atracoes",
+   "l-capital"
   ],
   "enviado": false
  }
